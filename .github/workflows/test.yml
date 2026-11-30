@@ -229,12 +229,40 @@ jobs:
       - name: Run offline integration tests
         run: python -m pytest tests/ -m "integration and not slow" -q --tb=short -n 0
 
+  compose-validation:
+    name: Compose config validation
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      # Config-only: never builds, starts services, deploys, or needs secrets.
+      - name: Validate the local demo Compose profile
+        run: |
+          set -euo pipefail
+          docker compose --profile demo config --quiet
+          services="$(docker compose --profile demo config --services)"
+          for expected in pipeline web-demo; do
+            echo "$services" | grep -Fxq "$expected" || {
+              echo "::error::demo profile does not resolve service '$expected'"
+              exit 1
+            }
+          done
+          rendered="$(docker compose --profile demo config)"
+          for flag in 'DEMO_REQUIRE_MODE: "true"' 'DEMO_MODE: "true"'; do
+            echo "$rendered" | grep -Fq "$flag" || {
+              echo "::error::demo profile is missing read-only flag '$flag'"
+              exit 1
+            }
+          done
+          docker compose -f docker-compose.demo.yml config --quiet
+
   required-tests:
     name: Tests
     if: always()
-    # typecheck is merge-blocking via this aggregator (ruleset requires "Tests").
-    # Approvals stay 0; do not weaken the mypy ratchet.
-    needs: [lint, security, test, integration-tests, typecheck]
+    # typecheck and compose-validation are merge-blocking via this aggregator
+    # (ruleset requires "Tests"). Approvals stay 0; do not weaken the gates.
+    needs: [lint, security, test, integration-tests, typecheck, compose-validation]
     runs-on: ubuntu-latest
     steps:
       - name: Verify required jobs succeeded
