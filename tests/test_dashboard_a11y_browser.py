@@ -156,6 +156,15 @@ def _corpus_status_payload() -> dict:
         "diseases": CORPUS_FIXTURE_ROWS,
         "total_matching": len(CORPUS_FIXTURE_ROWS),
         "aggregate": {},
+        "curation_tier_counts": {
+            "ci_validated": 3,
+            "L3": 2,
+            "L2": 1,
+            "L1": 0,
+            "L0": 0,
+            "scaffold": 4,
+            "blocked": 0,
+        },
         "top_config_gaps": [],
     }
 
@@ -173,10 +182,20 @@ def _open_dashboard(page: Page, static_server: str) -> None:
         "**/api/system/corpus-status*",
         lambda route: route.fulfill(status=200, content_type="application/json", body=payload),
     )
+    # Answer the parallel coverage fetch too. Otherwise its in-flight failure
+    # can land after the next test in this shared session has reset state.
+    coverage = json.dumps({"report": {"per_disease": [], "scope": {"population_modules": 10403}}})
+    page.route(
+        "**/api/system/evidence-coverage*",
+        lambda route: route.fulfill(status=200, content_type="application/json", body=coverage),
+    )
     page.goto(f"{static_server}/index.html", wait_until="domcontentloaded")
     page.wait_for_function(
         f"() => document.querySelectorAll('.corpus-table tbody tr').length === "
         f"{len(CORPUS_FIXTURE_ROWS)}"
+    )
+    page.wait_for_function(
+        "() => ['loaded', 'failed', 'empty'].includes(corpusBrowserState.evidenceStatus)"
     )
 
 
@@ -472,6 +491,30 @@ def test_empty_corpus_filter_is_a_distinct_empty_state(page: Page, static_server
     page.evaluate("() => renderCorpusTable([])")
     expect(page.locator(".corpus-table .table-state--empty")).to_have_count(1)
     expect(page.locator(".corpus-table .table-state--error")).to_have_count(0)
+
+
+def test_corpus_tier_cards_show_formal_display_counts(page: Page, static_server: str) -> None:
+    _open_dashboard(page, static_server)
+    expect(page.locator("#tier-count-ci-validated")).to_have_text("3")
+    expect(page.locator("#tier-count-scaffold")).to_have_text("4")
+
+
+def test_corpus_tier_card_is_keyboard_operable(page: Page, static_server: str) -> None:
+    """Tier filtering must work without a pointer, including the new states."""
+    _open_dashboard(page, static_server)
+    card = page.locator('.corpus-tier-card[data-tier="ci_validated"]')
+    card.focus()
+    assert page.evaluate("() => document.activeElement.dataset.tier") == "ci_validated"
+    with page.expect_response("**/api/system/evidence-coverage*"):
+        page.keyboard.press("Enter")
+    page.wait_for_function("() => corpusBrowserState.tier === 'ci_validated'")
+    expect(card).to_have_attribute("aria-pressed", "true")
+    expect(page.locator('.tier-filter-pill[data-tier="ci_validated"]')).to_have_attribute(
+        "aria-pressed", "true"
+    )
+    # Let the fetch triggered by this activation settle before the next test in
+    # the shared Playwright session resets corpus state.
+    page.wait_for_function("() => corpusBrowserState.evidenceStatus !== 'loading'")
 
 
 def test_focus_returns_to_submit_after_workspace_state_change(

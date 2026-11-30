@@ -123,3 +123,35 @@ def test_dashboard_css_transitions_stay_off_layout_properties() -> None:
             if tokens and tokens[0] in _LAYOUT_TRANSITION_PROPS:
                 offenders.append(tokens[0])
     assert not offenders, f"layout-property transitions found: {offenders}"
+
+
+def test_corpus_tier_controls_expose_all_states_with_keyboard_support() -> None:
+    """Scaffold and CI-validated states must be visible and operable."""
+    html = (ROOT / "index.html").read_text(encoding="utf-8")
+    for tier in ("ci_validated", "scaffold", "L3", "L2", "L1", "L0", "blocked"):
+        assert f'data-tier="{tier}"' in html, tier
+    assert (
+        html.count('role="button" tabindex="0" aria-pressed="false" class="corpus-tier-card') >= 7
+    )
+    assert 'value="curation_tier"' in html  # curated-first default sort
+
+    js = (ROOT / "js" / "dashboard.js").read_text(encoding="utf-8")
+    assert "sortBy: 'curation_tier'" in js
+    assert "d.curation_tier || d.tier" in js
+    assert 'aria-label="${escapeHtml(tierLabel)}"' in js
+    assert "event.key === 'Enter' || event.key === ' '" in js
+    assert "setAttribute('aria-pressed'" in js
+
+    css = (ROOT / "css" / "dashboard.css").read_text(encoding="utf-8")
+    assert ".corpus-tier-badge.scaffold" in css
+    assert ".corpus-tier-badge.ci_validated" in css
+    assert ".tier-filter-pill.active" in css
+
+
+def test_corpus_tier_legend_names_are_honest() -> None:
+    """The sample UI must not present scaffolds as curated modules."""
+    html = (ROOT / "index.html").read_text(encoding="utf-8")
+    assert "500-module readiness sample" in html
+    assert "Auto-generated scaffold" in html
+    assert "CI-validated counts" in html
+    assert "not corpus-wide totals" in html

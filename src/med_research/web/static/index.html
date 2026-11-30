@@ -729,9 +729,11 @@
                         <p>
                             10,404 disease modules are registered. This browser reads a
                             <strong>500-module readiness sample</strong>, so the counts on this
-                            panel describe that sample and are not corpus-wide totals. Curated and
-                            generated modules are labelled separately because they carry different
-                            evidence.
+                            panel describe that sample and are not corpus-wide totals. Generated
+                            scaffolds, readiness tiers, and CI-validated modules are labelled
+                            separately because they carry different evidence. CI-validated counts
+                            overlap the L2/L3 readiness counts; they identify the same modules that
+                            hosted CI validates on every run.
                         </p>
                     </div>
                     <div class="corpus-head-actions">
@@ -741,37 +743,47 @@
 
                 <!-- Tier Distribution Metric Cards -->
                 <div class="corpus-tier-grid" id="corpus-tier-cards" aria-label="Corpus Tier Distribution">
-                    <div class="corpus-tier-card tier-all active" data-tier="">
+                    <div role="button" tabindex="0" aria-pressed="true" class="corpus-tier-card tier-all active" data-tier="">
                         <div class="tier-header"><span class="tier-label">All Modules</span><span class="tier-code">ALL</span></div>
                         <div class="tier-count" id="tier-count-all">…</div>
                         <div class="tier-desc">Modules in this sample</div>
                     </div>
-                    <div class="corpus-tier-card tier-l3" data-tier="L3">
+                    <div role="button" tabindex="0" aria-pressed="false" class="corpus-tier-card tier-l3" data-tier="L3">
                         <div class="tier-header"><span class="tier-label">Curated literature</span><span class="tier-code">L3</span></div>
                         <div class="tier-count" id="tier-count-l3">…</div>
                         <div class="tier-desc">Hand-curated gene list · study accessions not recorded</div>
                     </div>
-                    <div class="corpus-tier-card tier-l2" data-tier="L2">
+                    <div role="button" tabindex="0" aria-pressed="false" class="corpus-tier-card tier-l2" data-tier="L2">
                         <div class="tier-header"><span class="tier-label">Tier L2</span><span class="tier-code">L2</span></div>
                         <div class="tier-count" id="tier-count-l2">…</div>
                         <div class="tier-desc">Pipeline Ready · Full KG</div>
                     </div>
-                    <div class="corpus-tier-card tier-l1" data-tier="L1">
+                    <div role="button" tabindex="0" aria-pressed="false" class="corpus-tier-card tier-l1" data-tier="L1">
                         <div class="tier-header"><span class="tier-label">Tier L1</span><span class="tier-code">L1</span></div>
                         <div class="tier-count" id="tier-count-l1">…</div>
                         <div class="tier-desc">Partial Knowledge Graph</div>
                     </div>
-                    <div class="corpus-tier-card tier-l0" data-tier="L0">
+                    <div role="button" tabindex="0" aria-pressed="false" class="corpus-tier-card tier-l0" data-tier="L0">
                         <div class="tier-header"><span class="tier-label">Tier L0</span><span class="tier-code">L0</span></div>
                         <div class="tier-count" id="tier-count-l0">…</div>
-                        <div class="tier-desc">Base Scaffold Module</div>
+                        <div class="tier-desc">No knowledge-graph data</div>
                     </div>
-                    <div class="corpus-tier-card tier-blocked" data-tier="blocked">
+                    <div role="button" tabindex="0" aria-pressed="false" class="corpus-tier-card tier-ci-validated" data-tier="ci_validated">
+                        <div class="tier-header"><span class="tier-label">CI-validated core</span><span class="tier-code">CI</span></div>
+                        <div class="tier-count" id="tier-count-ci-validated">…</div>
+                        <div class="tier-desc">Strict-validated on every CI run</div>
+                    </div>
+                    <div role="button" tabindex="0" aria-pressed="false" class="corpus-tier-card tier-scaffold" data-tier="scaffold">
+                        <div class="tier-header"><span class="tier-label">Auto-generated scaffold</span><span class="tier-code">SCAF</span></div>
+                        <div class="tier-count" id="tier-count-scaffold">…</div>
+                        <div class="tier-desc">Generated module, not pipeline-ready</div>
+                    </div>
+                    <div role="button" tabindex="0" aria-pressed="false" class="corpus-tier-card tier-blocked" data-tier="blocked">
                         <div class="tier-header"><span class="tier-label">Blocked</span><span class="tier-code">BLK</span></div>
                         <div class="tier-count" id="tier-count-blocked">…</div>
                         <div class="tier-desc">Validation / Slug issues</div>
                     </div>
-                    <div class="corpus-tier-card tier-symptoms" data-tier="symptoms">
+                    <div role="button" tabindex="0" aria-pressed="false" class="corpus-tier-card tier-symptoms" data-tier="symptoms">
                         <div class="tier-header"><span class="tier-label">Symptoms</span><span class="tier-code">SYM</span></div>
                         <div class="tier-count" id="tier-count-symptoms">…</div>
                         <div class="tier-desc">Clinical phenotypes active</div>
@@ -781,12 +793,14 @@
                 <!-- Filter & Search Toolbar -->
                 <div class="corpus-filter-bar">
                     <div class="tier-pills-group" id="corpus-tier-pills" aria-label="Filter by Tier">
-                        <button type="button" class="tier-filter-pill active" data-tier="">All</button>
-                        <button type="button" class="tier-filter-pill" data-tier="L3">L3</button>
-                        <button type="button" class="tier-filter-pill" data-tier="L2">L2</button>
-                        <button type="button" class="tier-filter-pill" data-tier="L1">L1</button>
-                        <button type="button" class="tier-filter-pill" data-tier="L0">L0</button>
-                        <button type="button" class="tier-filter-pill" data-tier="blocked">Blocked</button>
+                        <button type="button" class="tier-filter-pill active" aria-pressed="true" data-tier="">All</button>
+                        <button type="button" class="tier-filter-pill" aria-pressed="false" data-tier="ci_validated" title="CI-validated core module">CI</button>
+                        <button type="button" class="tier-filter-pill" aria-pressed="false" data-tier="L3" title="Curated literature consensus">L3</button>
+                        <button type="button" class="tier-filter-pill" aria-pressed="false" data-tier="L2" title="Pipeline-ready (strict validation)">L2</button>
+                        <button type="button" class="tier-filter-pill" aria-pressed="false" data-tier="L1" title="Partial knowledge graph">L1</button>
+                        <button type="button" class="tier-filter-pill" aria-pressed="false" data-tier="L0" title="No knowledge-graph data">L0</button>
+                        <button type="button" class="tier-filter-pill" aria-pressed="false" data-tier="scaffold" title="Auto-generated scaffold — not pipeline-ready">Scaffold</button>
+                        <button type="button" class="tier-filter-pill" aria-pressed="false" data-tier="blocked">Blocked</button>
                     </div>
                     <input type="search" id="corpus-disease-search" class="corpus-search-input" placeholder="Search by disease name or ID (e.g. lupus, arthritis, alzheimer)…" autocomplete="off">
                     <select id="corpus-gap-filter" class="corpus-select" aria-label="Filter by missing config gap">
@@ -799,6 +813,7 @@
                         <option value="unknown">Unclassified only</option>
                     </select>
                     <select id="corpus-sort-by" class="corpus-select" aria-label="Sort by">
+                        <option value="curation_tier">Sort: Curated first (default)</option>
                         <option value="disease_id">Sort: Disease ID</option>
                         <option value="name">Sort: Name</option>
                         <option value="tier">Sort: Readiness Tier</option>

@@ -386,7 +386,10 @@ async def disease_registry() -> DiseasesResponse:
 
 @router.get("/api/system/corpus-status")
 async def corpus_status(
-    tier: str | None = Query(None, description="Optional tier filter (L3, L2, L1, L0, blocked)"),
+    tier: str | None = Query(
+        None,
+        description="Optional tier filter (ci_validated, L3, L2, L1, L0, scaffold, blocked)",
+    ),
     gap: str | None = Query(None, description="Optional config gap filter"),
     curation: str | None = Query(
         None, description="Optional curation-state filter (curated, generated, unknown)"
@@ -394,11 +397,16 @@ async def corpus_status(
     search: str | None = Query(None, description="Search by disease ID or name"),
     limit: int = Query(50, ge=1, le=500),
     offset: int = Query(0, ge=0),
-    sort_by: str = Query("disease_id", description="Sort field"),
+    sort_by: str = Query("curation_tier", description="Sort field"),
     sort_desc: bool = Query(False, description="Sort descending"),
 ) -> dict[str, Any]:
     """Return corpus readiness tier aggregate and filterable disease completeness from the batch report."""
     from med_research.diseases.corpus_status import DEFAULT_STATUS_PATH, load_status_report
+    from med_research.diseases.curation_tiers import (
+        CURATION_TIER_DEFINITIONS,
+        CURATION_TIER_LABELS,
+        effective_curation_tier,
+    )
 
     report = load_status_report(DEFAULT_STATUS_PATH)
     if not report:
@@ -408,18 +416,40 @@ async def corpus_status(
     aggregate = report.get("aggregate", {})
     gap_counts: dict[str, int] = {}
     curation_counts: dict[str, int] = {"curated": 0, "generated": 0, "unknown": 0}
-    per_disease = report.get("per_disease", [])
+    curation_tier_counts: dict[str, int] = {}
+    # Copy rows: the display-tier fields must not mutate a cached report.
+    per_disease = [dict(row) for row in report.get("per_disease", [])]
     for row in per_disease:
         for g in row.get("config_gaps", []):
             gap_counts[g] = gap_counts.get(g, 0) + 1
         state = str(row.get("curation_state") or "unknown")
         curation_counts[state] = curation_counts.get(state, 0) + 1
+
+        readiness = str(row.get("tier") or "blocked")
+        # An auto-generated partial module is a scaffold, not a curated L1.
+        # Pipeline-ready generated modules keep their strict-readiness tier.
+        if state == "generated" and readiness in ("L0", "L1"):
+            display_tier = "scaffold"
+        else:
+            display_tier = effective_curation_tier(readiness, str(row.get("disease_id") or ""))
+        row["curation_tier"] = display_tier
+        row["tier_label"] = CURATION_TIER_LABELS.get(display_tier, display_tier)
+        row["tier_definition"] = CURATION_TIER_DEFINITIONS.get(display_tier, "")
+        row["ci_validated"] = str(row.get("disease_id") or "") in CI_VALIDATED_DISEASES
+        curation_tier_counts[display_tier] = curation_tier_counts.get(display_tier, 0) + 1
     top_gaps = sorted(gap_counts.items(), key=lambda item: item[1], reverse=True)[:10]
 
     filtered = per_disease
     if tier:
         target_tier = tier.strip().lower()
-        filtered = [r for r in filtered if str(r.get("tier", "")).lower() == target_tier]
+        # Match the formal display tier and the underlying readiness tier so a
+        # CI-validated L3 module still appears under L3 as well as ci_validated.
+        filtered = [
+            r
+            for r in filtered
+            if target_tier
+            in (str(r.get("curation_tier", "")).lower(), str(r.get("tier", "")).lower())
+        ]
     if gap:
         target_gap = gap.strip()
         filtered = [r for r in filtered if target_gap in r.get("config_gaps", [])]
@@ -443,14 +473,30 @@ async def corpus_status(
         "disease_id",
         "name",
         "tier",
+        "curation_tier",
         "gene_count",
         "drug_count",
         "pathway_count",
         "symptom_count",
     }
-    key = sort_by if sort_by in valid_sort_keys else "disease_id"
+    key = sort_by if sort_by in valid_sort_keys else "curation_tier"
+
+    # Default sort puts inspectable curated/reference modules first while
+    # keeping scaffolds visible and honestly labelled.
+    tier_priority = {
+        "ci_validated": 0,
+        "L3": 1,
+        "L2": 2,
+        "L1": 3,
+        "L0": 4,
+        "scaffold": 5,
+        "blocked": 6,
+    }
 
     def get_sort_val(item: dict[str, Any]) -> Any:
+        if key == "curation_tier":
+            display = str(item.get("curation_tier") or "")
+            return (tier_priority.get(display, 99), str(item.get("disease_id") or ""))
         val = item.get(key)
         if val is None:
             return "" if isinstance(key, str) else 0
@@ -463,6 +509,15 @@ async def corpus_status(
     return {
         "aggregate": aggregate,
         "curation_counts": dict(sorted(curation_counts.items())),
+        "curation_tier_counts": dict(sorted(curation_tier_counts.items())),
+        "tier_legend": [
+            {
+                "tier": name,
+                "label": label,
+                "definition": CURATION_TIER_DEFINITIONS.get(name, ""),
+            }
+            for name, label in CURATION_TIER_LABELS.items()
+        ],
         "top_config_gaps": [{"field": k, "count": v} for k, v in top_gaps],
         "report_path": str(DEFAULT_STATUS_PATH),
         "total_matching": total_matching,

@@ -2819,7 +2819,7 @@ const corpusBrowserState = {
     gap: '',
     curation: '',
     search: '',
-    sortBy: 'disease_id',
+    sortBy: 'curation_tier',
     sortDesc: false,
     searchTimer: null,
     totalMatching: 0,
@@ -2891,7 +2891,7 @@ async function loadCorpusStatus(resetPage = false) {
         corpusBrowserState.totalMatching = data.total_matching || 0;
         corpusBrowserState.curationCounts = data.curation_counts || null;
 
-        renderCorpusTierCards(data.aggregate || {});
+        renderCorpusTierCards(data.aggregate || {}, data.curation_tier_counts || {});
         renderCorpusGapFilter(data.top_config_gaps || []);
         renderCorpusGapsBreakdown(data.top_config_gaps || []);
         renderCorpusTable(data.diseases || []);
@@ -2917,7 +2917,7 @@ async function loadCorpusStatus(resetPage = false) {
     }
 }
 
-function renderCorpusTierCards(agg) {
+function renderCorpusTierCards(agg, curationTierCounts = {}) {
     const setCardCount = (id, val) => {
         const el = document.getElementById(id);
         if (el) el.textContent = typeof val === 'number' ? val.toLocaleString() : (val || '0');
@@ -2927,6 +2927,9 @@ function renderCorpusTierCards(agg) {
     setCardCount('tier-count-l2', agg.L2 ?? agg.L2_pipeline_ready ?? 0);
     setCardCount('tier-count-l1', agg.L1 ?? 0);
     setCardCount('tier-count-l0', agg.L0 ?? 0);
+    const displayCounts = curationTierCounts || {};
+    setCardCount('tier-count-ci-validated', displayCounts.ci_validated ?? 0);
+    setCardCount('tier-count-scaffold', displayCounts.scaffold ?? 0);
     setCardCount('tier-count-blocked', agg.blocked ?? 0);
     setCardCount('tier-count-symptoms', agg.symptoms_populated ?? '—');
 }
@@ -2981,7 +2984,12 @@ function renderCorpusTable(diseases) {
     const shown = (value) => (value === null ? '—' : String(value));
 
     const rows = diseases.map(d => {
-        const tier = d.tier || 'L0';
+        // The badge shows the formal display tier (scaffold, CI-validated, or
+        // readiness tier); the full label and definition stay available to
+        // assistive tech and hover without claiming more than the data says.
+        const tier = d.curation_tier || d.tier || 'L0';
+        const tierLabel = d.tier_label || tier;
+        const tierDefinition = d.tier_definition || '';
         const gaps = (d.config_gaps || []).slice(0, 3).map(g => `<span class="corpus-gap-tag">${escapeHtml(g)}</span>`).join('');
         const extraGaps = (d.config_gaps || []).length > 3 ? `<span class="corpus-gap-tag">+${(d.config_gaps.length - 3)}</span>` : '';
         const genes = num(d.gene_count);
@@ -3005,7 +3013,7 @@ function renderCorpusTable(diseases) {
 
         return `
             <tr data-corpus-row="${escapeHtml(d.disease_id)}">
-                <td><span class="corpus-tier-badge ${escapeHtml(tier)}">${escapeHtml(tier)}</span></td>
+                <td><span class="corpus-tier-badge ${escapeHtml(tier)}" title="${escapeHtml(tierDefinition)}" aria-label="${escapeHtml(tierLabel)}">${escapeHtml(tier)}</span></td>
                 <td>
                     <div class="corpus-row-title">${escapeHtml(d.name || d.disease_id)}</div>
                     <code class="corpus-row-id">${escapeHtml(d.disease_id)}</code>
@@ -3250,14 +3258,29 @@ function initCorpusBrowser() {
     if (corpusBrowserState.initialized) return;
     corpusBrowserState.initialized = true;
 
-    // Tier Cards click handler
+    // Tier cards are clickable divs, so they need an explicit button role and
+    // keyboard activation. The pills are already native buttons.
     document.querySelectorAll('.corpus-tier-card[data-tier]').forEach(card => {
-        card.addEventListener('click', () => {
+        const activate = () => {
             const tier = card.dataset.tier;
-            document.querySelectorAll('.corpus-tier-card').forEach(c => c.classList.toggle('active', c === card));
-            document.querySelectorAll('.tier-filter-pill').forEach(p => p.classList.toggle('active', (p.dataset.tier || '') === (tier || '')));
+            document.querySelectorAll('.corpus-tier-card').forEach(c => {
+                c.classList.toggle('active', c === card);
+                c.setAttribute('aria-pressed', String(c === card));
+            });
+            document.querySelectorAll('.tier-filter-pill').forEach(p => {
+                const selected = (p.dataset.tier || '') === (tier || '');
+                p.classList.toggle('active', selected);
+                p.setAttribute('aria-pressed', String(selected));
+            });
             corpusBrowserState.tier = tier || '';
             void loadCorpusStatus(true);
+        };
+        card.addEventListener('click', activate);
+        card.addEventListener('keydown', (event) => {
+            if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                activate();
+            }
         });
     });
 
@@ -3265,8 +3288,15 @@ function initCorpusBrowser() {
     document.querySelectorAll('.tier-filter-pill[data-tier]').forEach(pill => {
         pill.addEventListener('click', () => {
             const tier = pill.dataset.tier;
-            document.querySelectorAll('.tier-filter-pill').forEach(p => p.classList.toggle('active', p === pill));
-            document.querySelectorAll('.corpus-tier-card').forEach(c => c.classList.toggle('active', (c.dataset.tier || '') === (tier || '')));
+            document.querySelectorAll('.tier-filter-pill').forEach(p => {
+                p.classList.toggle('active', p === pill);
+                p.setAttribute('aria-pressed', String(p === pill));
+            });
+            document.querySelectorAll('.corpus-tier-card').forEach(c => {
+                const selected = (c.dataset.tier || '') === (tier || '');
+                c.classList.toggle('active', selected);
+                c.setAttribute('aria-pressed', String(selected));
+            });
             corpusBrowserState.tier = tier || '';
             void loadCorpusStatus(true);
         });
