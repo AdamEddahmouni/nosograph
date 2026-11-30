@@ -44,6 +44,8 @@ Shipped in v2.3.0 (2026-08-21):
 
 Internal assessment: [Post-v2.3 roadmap assessment](docs/audits/post-v2.3-roadmap-assessment.md) · Engineering plan: [P2 master plan](docs/roadmaps/p2-master-plan.md)
 
+Backlog reconciliation (2026-11-30, `master` `271bdca73`): PR #134 merged and PR #116 was auto-closed by that merge. Issues #33, #55, #59, #61, #64, #65, #67, and #69 are closed with code/commit evidence; #62, #63, #70, and #71 are partially landed and remain open pending their full acceptance criteria. See the reconciliation note on [issue #96](https://github.com/AdamEddahmouni/nosograph/issues/96). Published package version remains 0.2.1.
+
 ---
 
 ## Now (P2 Wave 1–2 — Evidence-Native Research Experience)
@@ -56,7 +58,7 @@ Internal assessment: [Post-v2.3 roadmap assessment](docs/audits/post-v2.3-roadma
 | Evidence Quality Model (structured dimensions) | v0.1.0 | INCLUDED_IN_V0.1.0 (code + heuristics; ADR-001 file is still missing) |
 | Playwright / UI reliability fixes | v0.1.0 | INCLUDED_IN_V0.1.0 (hosted slow suite, not merge-blocking) |
 | NosoGraph Compare V2 | v0.2.0 | RELEASED_IN_V0.2.0; UI, exports, drill-down, API, and Playwright coverage complete |
-| Tier-gated Atlas navigation | v0.2.0 | PLANNED (v0.2.0 shipped without Atlas) |
+| Tier-gated Atlas navigation | v0.2.0 | PARTIAL — tier labels/counts landed in the corpus browser (`feat(web): label curation and evidence coverage in the disease atlas`); tier-gated navigation, default curated routes, and filter/empty-state tests still PLANNED (#62) |
 
 ---
 
@@ -64,8 +66,8 @@ Internal assessment: [Post-v2.3 roadmap assessment](docs/audits/post-v2.3-roadma
 
 | Item | Status |
 |------|--------|
-| Public read-only demo (`DEMO_MODE`, safe dataset) | `DEMO_MODE` + fixture snapshot builder / `nosograph demo` **implemented** for local/self-host (default off). Compose **`demo`** profile documented. **Not deployed** — no hosted public app. |
-| Source sync expansion (HPOA, MONDO, ClinicalTrials.gov) | Importers exist; **sync registration** still PLANNED (Open Targets is the registered sync source) |
+| Public read-only demo (`DEMO_MODE`, safe dataset) | `DEMO_MODE` + fixture snapshot builder / `nosograph demo` **implemented** for local/self-host (default off), with fail-closed read-only safety controls (PR #116). Compose **`demo`** profile documented. **Not deployed** — no hosted public app (#68). |
+| Source sync expansion (HPOA, MONDO, ClinicalTrials.gov) | HPOA and MONDO are now **registered sync sources** with checksum/diff logic; hosted dry-run proof still exists only for Open Targets. Full lifecycle support (#70, #71) and ClinicalTrials.gov (#72) remain PLANNED |
 | Phenopacket export prototype | PLANNED / `NOT_IMPLEMENTED` |
 | Python SDK (OpenAPI-generated) | PLANNED |
 | Literature intelligence foundation | **Implemented** as `literature_mining` + workspace PubMed connectors (tested in unit/integration as applicable). Productized “intelligence layer” still PLANNED. |
