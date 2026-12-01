@@ -233,8 +233,11 @@ def test_demo_browser_public_flow(demo_browser, demo_server) -> None:
         result = page.locator(".condition-result-item", has_text=SUPPORTED_CONDITION_LABEL)
         expect(result).to_be_visible()
         result.click()
+        # Display capitalization comes from the snapshot's name field, not
+        # from this test. Match case-insensitively so a data refresh cannot
+        # turn a harmless title-case label into a browser failure.
         expect(page.locator("#condition-explorer-detail h3")).to_contain_text(
-            SUPPORTED_CONDITION_LABEL
+            re.compile(re.escape(SUPPORTED_CONDITION_LABEL), re.IGNORECASE)
         )
         expect(page.locator("#condition-explorer-detail")).to_contain_text("HAS_PHENOTYPE")
 
@@ -242,7 +245,9 @@ def test_demo_browser_public_flow(demo_browser, demo_server) -> None:
         page.goto(f"{base}/index.html?claim_id={claim_id}#evidence-explorer")
         page.wait_for_function("() => document.body.dataset.booted === 'true'")
         expect(page.locator("#evidence-explorer-title")).to_be_visible()
-        expect(page.locator(".evidence-claim-header h3")).to_contain_text(SUPPORTED_CONDITION_LABEL)
+        expect(page.locator(".evidence-claim-header h3")).to_contain_text(
+            re.compile(re.escape(SUPPORTED_CONDITION_LABEL), re.IGNORECASE)
+        )
         expect(page.locator("#evidence-explorer-filters")).to_be_visible()
         expect(page.locator(".evidence-card")).to_have_count(1)
         expect(page.locator("#evidence-provenance-title")).to_be_visible()
