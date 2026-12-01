@@ -46,6 +46,20 @@ external connectors, LLM extraction, and persisted comparison runs.
 5. Add `HEROKU_API_KEY` and `HEROKU_APP_NAME` as GitHub repository secrets —
    only as secrets, never in the repository.
 
+## CI config validation
+
+The `Tests` workflow runs a lightweight `compose-validation` job (required via
+the `Tests` aggregator). It validates both Compose files with
+`docker compose --profile demo config --quiet` and
+`docker compose -f docker-compose.demo.yml config --quiet`, asserts the `demo`
+profile resolves the `pipeline` and `web-demo` services, and checks the rendered
+config keeps `DEMO_REQUIRE_MODE` and `DEMO_MODE` enabled. It never builds,
+starts, or deploys a service and needs no secrets. Runner prerequisite: Docker
+Compose (`ubuntu-latest` provides it).
+
+This check validates the **local** FastAPI demo profile only. GitHub Pages
+serves MkDocs documentation and is never a demo or API host.
+
 ## Local demo (no hosting)
 
 ```bash
