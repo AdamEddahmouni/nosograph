@@ -10,7 +10,10 @@ fixed by v0.2.1.
 Reconciliation (2026-11-30, `master` `271bdca73`): A1 and A5 were already resolved via
 PR #102/#115; A7 is now resolved on `master` (commit `fada676cf`, tier-scoped validation).
 Tracking issues #33, #55, #59, #61, #64, #65, #67, and #69 were closed with evidence;
-#62, #63, #70, and #71 are partially landed and stay open. See [issue #96](https://github.com/AdamEddahmouni/nosograph/issues/96).
+#63, #70, and #71 are partially landed and stay open. See [issue #96](https://github.com/AdamEddahmouni/nosograph/issues/96).
+Follow-up (2026-12-01): #62 landed via PR #139 — the Atlas browser and the nav
+disease picker now share one formal display-tier model (`curation_tiers`), so
+scaffolds can no longer read as curated modules.
 A2 (httpx2), A3 (SHAP/Matplotlib), A4 (UTC utility), and A6 (PyPI publishing) remain open.
 
 ### A1. Continue the incremental mypy ratchet across remaining runtime boundaries
