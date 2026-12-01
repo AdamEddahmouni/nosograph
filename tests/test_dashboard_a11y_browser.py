@@ -493,6 +493,66 @@ def test_empty_corpus_filter_is_a_distinct_empty_state(page: Page, static_server
     expect(page.locator(".corpus-table .table-state--error")).to_have_count(0)
 
 
+def test_disease_picker_names_formal_tiers(page: Page, static_server: str) -> None:
+    """Issue #62: the nav picker names scaffold/L-tiers/CI, not only gene counts."""
+    payload = {
+        "count": 3,
+        "diseases": [
+            {
+                "id": "generated_example",
+                "name": "Generated Example",
+                "genes": 3,
+                "curation_tier": "scaffold",
+                "tier_label": "Auto-generated scaffold",
+            },
+            {
+                "id": "sle",
+                "name": "Systemic Lupus Erythematosus",
+                "genes": 45,
+                "curation_tier": "ci_validated",
+                "tier_label": "CI-validated core module",
+            },
+            {
+                "id": "ad",
+                "name": "Alzheimer Disease",
+                "genes": 12,
+                "curation_tier": "L3",
+                "tier_label": "Curated literature consensus",
+            },
+        ],
+    }
+    page.route(
+        "**/api/system/diseases*",
+        lambda route: route.fulfill(
+            status=200, content_type="application/json", body=json.dumps(payload)
+        ),
+    )
+    page.goto(f"{static_server}/index.html", wait_until="domcontentloaded")
+    page.wait_for_function(
+        "() => document.querySelector('#disease-selector').tomselect"
+        " && Object.keys(document.querySelector('#disease-selector').tomselect.options).length === 3"
+    )
+    # Curated-first ordering, and every option carries its formal tier.
+    tiers = page.evaluate(
+        "() => Object.entries(document.querySelector('#disease-selector').tomselect.options)"
+        ".map(([value, option]) => [value, option.tier])"
+    )
+    assert tiers == [
+        ["sle", "ci_validated"],
+        ["ad", "L3"],
+        ["generated_example", "scaffold"],
+    ]
+    page.locator("#disease-selector + .ts-wrapper .ts-control").click()
+    options = page.locator(".ts-dropdown .option")
+    expect(options).to_have_count(3)
+    labels = options.all_inner_texts()
+    assert "Systemic Lupus Erythematosus" in labels[0]
+    assert "CI" in labels[0]
+    assert "L3" in labels[1]
+    assert "SCAF" in labels[2]
+    assert page.evaluate("() => document.querySelector('#disease-selector').value") == "sle"
+
+
 def test_corpus_tier_cards_show_formal_display_counts(page: Page, static_server: str) -> None:
     _open_dashboard(page, static_server)
     expect(page.locator("#tier-count-ci-validated")).to_have_text("3")

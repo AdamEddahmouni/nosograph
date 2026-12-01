@@ -5428,11 +5428,16 @@ function setupNavUi() {
 function initDiseaseTomSelect(selector, diseases, active) {
     if (typeof TomSelect === 'undefined') return null;
 
-    const options = diseases.map(d => ({
-        value: d.id,
-        text: d.name,
-        genes: d.genes,
-    }));
+    const options = diseases
+        .map(d => ({
+            value: d.id,
+            text: d.name,
+            genes: d.genes,
+            tier: diseaseDisplayTier(d),
+            tierLabel: d.tier_label || diseaseDisplayTier(d),
+            rank: diseaseTierRank(d),
+        }))
+        .sort((a, b) => (a.rank - b.rank) || a.text.localeCompare(b.text));
 
     const control = new TomSelect(selector, {
         options,
@@ -5448,15 +5453,39 @@ function initDiseaseTomSelect(selector, diseases, active) {
         render: {
             option(data, escape) {
                 const genes = data.genes ? ` <small>(${data.genes} genes)</small>` : '';
-                return `<div>${escape(data.text)}${genes}</div>`;
+                return `<div>${diseaseTierTag(data.tier, data.tierLabel, escape)}${escape(data.text)}${genes}</div>`;
             },
             item(data, escape) {
-                return `<div>${escape(data.text)}</div>`;
+                return `<div>${escape(data.text)} ${diseaseTierTag(data.tier, data.tierLabel, escape)}</div>`;
             },
         },
     });
     control.wrapper.classList.add('nav-select-ts');
     return control;
+}
+
+// Formal tiers for the nav disease picker, mirroring the Atlas corpus browser.
+const DISEASE_TIER_ORDER = ['ci_validated', 'L3', 'L2', 'L1', 'L0', 'scaffold', 'blocked'];
+
+function diseaseDisplayTier(disease) {
+    return disease.curation_tier || disease.readiness_tier || '';
+}
+
+function diseaseTierRank(disease) {
+    const rank = DISEASE_TIER_ORDER.indexOf(diseaseDisplayTier(disease));
+    return rank === -1 ? DISEASE_TIER_ORDER.length : rank;
+}
+
+function diseaseTierCode(tier) {
+    if (tier === 'ci_validated') return 'CI';
+    if (tier === 'scaffold') return 'SCAF';
+    return tier || '';
+}
+
+function diseaseTierTag(tier, tierLabel, escape) {
+    if (!tier) return '';
+    const label = tierLabel || tier;
+    return `<span class="disease-tier-tag ${escape(tier)}" title="${escape(label)}" aria-label="${escape(label)}">${escape(diseaseTierCode(tier))}</span>`;
 }
 
 function activeDiseaseInfo() {
@@ -5565,8 +5594,8 @@ function getActiveDisease() {
 
 function pickDefaultDiseaseId(diseases) {
     if (!Array.isArray(diseases) || diseases.length === 0) return '';
-    const preferred = diseases.find(d => d.readiness_tier === 'ci_validated' || d.readiness_tier === 'L3')
-        || diseases.find(d => d.readiness_tier === 'L2')
+    const preferred = diseases.find(d => ['ci_validated', 'L3'].includes(diseaseDisplayTier(d)))
+        || diseases.find(d => diseaseDisplayTier(d) === 'L2')
         || diseases[0];
     return (preferred && preferred.id) || diseases[0].id || '';
 }
@@ -5602,8 +5631,14 @@ async function loadDiseaseSelector() {
         diseaseSelectControl = null;
     }
 
-    const options = diseases.map(d =>
-        `<option value="${escapeHtml(d.id)}">${escapeHtml(d.name)}${d.genes ? ` (${d.genes} genes)` : ''}</option>`).join('');
+    const options = diseases
+        .slice()
+        .sort((a, b) => (diseaseTierRank(a) - diseaseTierRank(b)) || String(a.name).localeCompare(String(b.name)))
+        .map(d => {
+            const tier = diseaseTierCode(diseaseDisplayTier(d));
+            const tierSuffix = tier ? ` · ${tier}` : '';
+            return `<option value="${escapeHtml(d.id)}">${escapeHtml(d.name)}${tierSuffix}${d.genes ? ` (${d.genes} genes)` : ''}</option>`;
+        }).join('');
     selector.innerHTML = options;
     selector.value = active;
 

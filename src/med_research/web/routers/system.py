@@ -226,12 +226,14 @@ async def disease_registry() -> DiseasesResponse:
     from med_research.diseases.base import Disease
     from med_research.diseases.context import (
         _counts_from_status_report,
+        _curation_state_from_status_report,
         _gaps_from_status_report,
         _registry_by_id,
         _tier_from_status_report,
     )
     from med_research.diseases.coverage import coverage_for_disease
     from med_research.diseases.coverage_report import DEFAULT_MODULE_INPUTS
+    from med_research.diseases.curation_tiers import CURATION_TIER_LABELS, display_curation_tier
     from med_research.diseases.scaffold import sanitize_id
     from med_research.exceptions import DataValidationError
 
@@ -239,6 +241,7 @@ async def disease_registry() -> DiseasesResponse:
     coverage_module_ids = {entry["coverage_module"]: entry["module_id"] for entry in catalog}
     registry_index = _registry_by_id()
     tier_index = _tier_from_status_report()
+    curation_state_index = _curation_state_from_status_report()
     gap_index = _gaps_from_status_report()
     counts_index = _counts_from_status_report()
 
@@ -271,6 +274,9 @@ async def disease_registry() -> DiseasesResponse:
             d_cnt = precomputed.get("drugs", 0) if precomputed else 0
             p_cnt = precomputed.get("pathways", 0) if precomputed else 0
             t_val = tier_index.get(disease_id, "blocked")
+            display_tier = display_curation_tier(
+                t_val, disease_id, curation_state_index.get(disease_id)
+            )
             g_val = gap_index.get(disease_id, [])
 
             mod_cov = {
@@ -302,6 +308,8 @@ async def disease_registry() -> DiseasesResponse:
                     mondo_curie=reg.get("mondo_id"),
                     efo_id=reg.get("efo_id"),
                     readiness_tier=t_val,
+                    curation_tier=display_tier,
+                    tier_label=CURATION_TIER_LABELS.get(display_tier, display_tier),
                     config_gaps=g_val,
                     coverage={
                         "core": core_cov_dict,
@@ -370,6 +378,8 @@ async def disease_registry() -> DiseasesResponse:
                 mondo_curie=reg.get("mondo_id"),
                 efo_id=reg.get("efo_id"),
                 readiness_tier=tier_index.get(disease_id),
+                curation_tier="ci_validated",
+                tier_label=CURATION_TIER_LABELS["ci_validated"],
                 config_gaps=gap_index.get(disease_id, []),
                 coverage={
                     "core": core_cov.to_dict(),
@@ -405,7 +415,7 @@ async def corpus_status(
     from med_research.diseases.curation_tiers import (
         CURATION_TIER_DEFINITIONS,
         CURATION_TIER_LABELS,
-        effective_curation_tier,
+        display_curation_tier,
     )
 
     report = load_status_report(DEFAULT_STATUS_PATH)
@@ -426,12 +436,9 @@ async def corpus_status(
         curation_counts[state] = curation_counts.get(state, 0) + 1
 
         readiness = str(row.get("tier") or "blocked")
-        # An auto-generated partial module is a scaffold, not a curated L1.
-        # Pipeline-ready generated modules keep their strict-readiness tier.
-        if state == "generated" and readiness in ("L0", "L1"):
-            display_tier = "scaffold"
-        else:
-            display_tier = effective_curation_tier(readiness, str(row.get("disease_id") or ""))
+        # Shared with the disease picker: an auto-generated partial module is a
+        # scaffold, not a curated L1.
+        display_tier = display_curation_tier(readiness, str(row.get("disease_id") or ""), state)
         row["curation_tier"] = display_tier
         row["tier_label"] = CURATION_TIER_LABELS.get(display_tier, display_tier)
         row["tier_definition"] = CURATION_TIER_DEFINITIONS.get(display_tier, "")

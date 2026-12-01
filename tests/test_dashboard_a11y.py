@@ -148,6 +148,21 @@ def test_corpus_tier_controls_expose_all_states_with_keyboard_support() -> None:
     assert ".tier-filter-pill.active" in css
 
 
+def test_disease_picker_exposes_formal_tiers() -> None:
+    """Issue #62: the nav picker names the same formal tiers as the Atlas."""
+    js = (ROOT / "js" / "dashboard.js").read_text(encoding="utf-8")
+    assert "DISEASE_TIER_ORDER" in js
+    assert "disease.curation_tier || disease.readiness_tier" in js
+    assert "d.tier_label" in js
+    assert "disease-tier-tag" in js
+    assert "diseaseTierCode" in js
+    assert "diseaseTierRank" in js
+
+    css = (ROOT / "css" / "dashboard.css").read_text(encoding="utf-8")
+    for tier in ("ci_validated", "scaffold", "L3", "L2", "L1", "L0", "blocked"):
+        assert f".disease-tier-tag.{tier}" in css, tier
+
+
 def test_corpus_tier_legend_names_are_honest() -> None:
     """The sample UI must not present scaffolds as curated modules."""
     html = (ROOT / "index.html").read_text(encoding="utf-8")
