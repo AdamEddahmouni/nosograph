@@ -91,6 +91,9 @@ class DiseaseInfo(BaseModel):
     mondo_curie: str | None = None
     efo_id: str | None = None
     readiness_tier: str | None = None
+    #: Formal display tier (scaffold, L0–L3, ci_validated, blocked) and its label.
+    curation_tier: str | None = None
+    tier_label: str | None = None
     config_gaps: list[str] = Field(default_factory=list)
     coverage: dict[str, Any] = Field(default_factory=dict)
 

@@ -58,7 +58,7 @@ Backlog reconciliation (2026-11-30, `master` `271bdca73`): PR #134 merged and PR
 | Evidence Quality Model (structured dimensions) | v0.1.0 | INCLUDED_IN_V0.1.0 (code + heuristics; ADR-001 file is still missing) |
 | Playwright / UI reliability fixes | v0.1.0 | INCLUDED_IN_V0.1.0 (hosted slow suite, not merge-blocking) |
 | NosoGraph Compare V2 | v0.2.0 | RELEASED_IN_V0.2.0; UI, exports, drill-down, API, and Playwright coverage complete |
-| Tier-gated Atlas navigation | v0.2.0 | PARTIAL — tier labels/counts landed in the corpus browser (`feat(web): label curation and evidence coverage in the disease atlas`); tier-gated navigation, default curated routes, and filter/empty-state tests still PLANNED (#62) |
+| Tier-gated Atlas navigation | v0.2.0 | IMPLEMENTED (#62, PR #139) — formal display tiers (scaffold / L0–L3 / CI-validated / blocked) in the Atlas browser and the nav disease picker, curated-first default sort, keyboard-operable tier filters, and API/static/browser coverage |
 
 ---
 

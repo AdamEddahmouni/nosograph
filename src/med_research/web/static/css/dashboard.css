@@ -2114,6 +2114,8 @@ footer .footer-note { color: var(--ng-ink-muted); max-width: 640px; margin: 6px 
 .corpus-tier-card.tier-l0 .tier-count { color: var(--ng-provenance); }
 .corpus-tier-card.tier-blocked .tier-count { color: var(--ng-error); }
 .corpus-tier-card.tier-symptoms .tier-count { color: var(--ng-teal); }
+.corpus-tier-card.tier-ci-validated .tier-count { color: var(--ng-success); }
+.corpus-tier-card.tier-scaffold .tier-count { color: var(--ng-ink-muted); }
 .corpus-filter-bar {
     display: flex;
     flex-wrap: wrap;
@@ -2168,11 +2170,32 @@ footer .footer-note { color: var(--ng-ink-muted); max-width: 640px; margin: 6px 
     font-family: var(--ng-font-mono);
     border: 1px solid transparent;
 }
-.corpus-tier-badge.L3 { background: color-mix(in srgb, var(--ng-success) 12%, transparent); color: var(--ng-success); border-color: color-mix(in srgb, var(--ng-success) 30%, transparent); }
-.corpus-tier-badge.L2 { background: color-mix(in srgb, var(--ng-info) 12%, transparent); color: var(--ng-info); border-color: color-mix(in srgb, var(--ng-info) 30%, transparent); }
-.corpus-tier-badge.L1 { background: color-mix(in srgb, var(--ng-warning) 12%, transparent); color: var(--ng-warning); border-color: color-mix(in srgb, var(--ng-warning) 30%, transparent); }
-.corpus-tier-badge.L0 { background: color-mix(in srgb, var(--ng-provenance) 12%, transparent); color: var(--ng-provenance); border-color: color-mix(in srgb, var(--ng-provenance) 30%, transparent); }
-.corpus-tier-badge.blocked { background: color-mix(in srgb, var(--ng-error) 12%, transparent); color: var(--ng-error); border-color: color-mix(in srgb, var(--ng-error) 30%, transparent); }
+/* The nav disease picker names the same formal tiers as the Atlas badges. */
+.disease-tier-tag {
+    display: inline-block;
+    margin-right: 0.35rem;
+    padding: 0 0.35rem;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    vertical-align: middle;
+}
+.corpus-tier-badge.L3,
+.disease-tier-tag.L3 { background: color-mix(in srgb, var(--ng-success) 12%, transparent); color: var(--ng-success); border-color: color-mix(in srgb, var(--ng-success) 30%, transparent); }
+.corpus-tier-badge.L2,
+.disease-tier-tag.L2 { background: color-mix(in srgb, var(--ng-info) 12%, transparent); color: var(--ng-info); border-color: color-mix(in srgb, var(--ng-info) 30%, transparent); }
+.corpus-tier-badge.L1,
+.disease-tier-tag.L1 { background: color-mix(in srgb, var(--ng-warning) 12%, transparent); color: var(--ng-warning); border-color: color-mix(in srgb, var(--ng-warning) 30%, transparent); }
+.corpus-tier-badge.L0,
+.disease-tier-tag.L0 { background: color-mix(in srgb, var(--ng-provenance) 12%, transparent); color: var(--ng-provenance); border-color: color-mix(in srgb, var(--ng-provenance) 30%, transparent); }
+.corpus-tier-badge.blocked,
+.disease-tier-tag.blocked { background: color-mix(in srgb, var(--ng-error) 12%, transparent); color: var(--ng-error); border-color: color-mix(in srgb, var(--ng-error) 30%, transparent); }
+.corpus-tier-badge.scaffold,
+.disease-tier-tag.scaffold { background: color-mix(in srgb, var(--ng-ink-muted) 12%, transparent); color: var(--ng-ink-muted); border-color: color-mix(in srgb, var(--ng-ink-muted) 30%, transparent); }
+.corpus-tier-badge.ci_validated,
+.disease-tier-tag.ci_validated { background: color-mix(in srgb, var(--ng-success) 12%, transparent); color: var(--ng-success); border-color: color-mix(in srgb, var(--ng-success) 30%, transparent); }
 .corpus-gap-tag {
     display: inline-block;
     background: color-mix(in srgb, var(--ng-error) 8%, transparent);

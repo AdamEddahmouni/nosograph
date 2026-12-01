@@ -73,6 +73,25 @@ def effective_curation_tier(readiness_tier: str, disease_id: str) -> str:
     return readiness_tier
 
 
+def display_curation_tier(
+    readiness_tier: str, disease_id: str, curation_state: str | None = None
+) -> str:
+    """Return the tier a product surface should show for one module.
+
+    An auto-generated partial module is a scaffold, not a curated L1: the KG
+    entities exist but the config was never curated. Anything else keeps its
+    strict-readiness tier (with CI-validated membership applied).
+    """
+    if curation_state == "generated" and readiness_tier in ("L0", "L1"):
+        return "scaffold"
+    return effective_curation_tier(readiness_tier, disease_id)
+
+
+def tier_label_for(tier: str) -> str:
+    """Return the human label for a tier code, falling back to the code."""
+    return CURATION_TIER_LABELS.get(tier, tier)
+
+
 def tier_summary_row(disease_id: str, readiness_tier: str, **extra: Any) -> dict[str, Any]:
     """Build a coverage-report row with formal tier metadata."""
     effective = effective_curation_tier(readiness_tier, disease_id)
