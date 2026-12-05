@@ -122,8 +122,10 @@ def test_search_shows_the_term_that_matched(tmp_path):
             for line in run(root, "--search", term).stdout.splitlines()
             if f"] {name} - " in line
         )
-        # A hit has to explain itself: the matched term is in the printed line.
-        assert term in line.lower(), line
+        excerpt = line.split(f"] {name} - ", 1)[1]
+        # A hit has to explain itself: the term and the words around it are both shown.
+        assert term in excerpt.lower(), line
+        assert len(excerpt) >= 90, line
 
     with pytest.raises(subprocess.CalledProcessError) as miss:
         run(root, "--search", "no-such-skill")
@@ -180,6 +182,17 @@ def test_tracked_index_is_exactly_what_the_sync_would_write():
 
     rendered = module.render_index().encode("utf-8")
     assert (ROOT / "skills-index.md").read_bytes() == rendered, "stale: re-run the sync"
+
+
+def test_snippet_keeps_a_term_wider_than_the_window():
+    module = load_sync_module()
+    wide = "wide-" + "x" * 200
+    description = "start " + "padding " * 40 + wide
+
+    assert module.snippet(description, wide) == f"...{wide}"
+    assert module.snippet(description, "start").startswith("start")
+    assert "end-term" in module.snippet(description + " end-term", "end-term")
+    assert module.snippet("short description", "absent") == "short description"
 
 
 def test_allowlist_ignores_comments_and_blank_lines(tmp_path):
