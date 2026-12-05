@@ -37,6 +37,9 @@ STRAYS = os.path.join(LIBRARY, "_strays")
 FLAG = re.compile(r"^disable-model-invocation:[^\n]*\n?", re.MULTILINE)
 DESCRIPTION = re.compile(r"^description:\s*(.+?)(?:\n[a-zA-Z-]+:|\n---)", re.S | re.MULTILINE)
 
+INDEX_WIDTH = 110
+SEARCH_WIDTH = 150
+
 
 def skill_md(skills_dir: str, name: str) -> str:
     return os.path.join(skills_dir, name, "SKILL.md")
@@ -54,6 +57,42 @@ def describe(skills_dir: str, name: str) -> str:
         text = handle.read()
     match = DESCRIPTION.search(text)
     return " ".join(match.group(1).split()).lstrip("> -").strip("\"'") if match else ""
+
+
+def snippet(description: str, term: str = "", width: int = INDEX_WIDTH) -> str:
+    """A one-line description, keeping ``term`` visible when it sits past the head."""
+    shortened = textwrap.shorten(description, width, placeholder="...")
+    needle = term.lower()
+    if not needle:
+        return shortened
+    at = description.lower().find(needle)
+    if at == -1 or needle in shortened.lower():
+        return shortened
+    body_width = width - 6  # room for an ellipsis on either side
+    start = max(0, at - max(0, (body_width - len(term)) // 2))
+    stop = min(len(description), start + body_width)
+    start = max(0, stop - body_width)
+    body, lead = description[start:stop], at - start
+    if start > 0:
+        space = body.find(" ", 0, lead)  # never cut into the match itself
+        if space != -1:
+            body, lead = body[space + 1 :], lead - space - 1
+    if stop < len(description):
+        space = body.rfind(" ", lead + len(term))
+        if space != -1:
+            body = body[:space]
+    return f"{'...' if start > 0 else ''}{body}{'...' if stop < len(description) else ''}"
+
+
+def load_allowlist() -> list[str]:
+    """Curated skill names in file order, ignoring comments and blank lines."""
+    names = []
+    with open(ALLOWLIST, encoding="utf-8") as handle:
+        for line in handle:
+            entry = line.strip()
+            if entry and not entry.startswith("#"):
+                names.append(entry)
+    return names
 
 
 def manifest(path: str) -> list[tuple[str, int, int]]:
@@ -151,7 +190,7 @@ def promote(allow: set[str], stats: dict[str, int]) -> None:
             shutil.rmtree(os.path.join(LIBRARY, name))
 
 
-def write_index() -> None:
+def render_index() -> str:
     active = {name: describe(CANONICAL, name) for name in skills(CANONICAL)}
     library = {name: describe(LIBRARY, name) for name in skills(LIBRARY)}
     chars = sum(len(description) for description in active.values())
@@ -169,14 +208,18 @@ def write_index() -> None:
         "",
         "## Active",
         "",
-        *(f"- `{n}` - {textwrap.shorten(d, 110, placeholder='...')}" for n, d in active.items()),
+        *(f"- `{n}` - {snippet(d)}" for n, d in active.items()),
         "",
         "## Library (on demand)",
         "",
-        *(f"- `{n}` - {textwrap.shorten(d, 110, placeholder='...')}" for n, d in library.items()),
+        *(f"- `{n}` - {snippet(d)}" for n, d in library.items()),
     ]
+    return "\n".join(lines) + "\n"
+
+
+def write_index() -> None:
     with open(INDEX, "w", encoding="utf-8", newline="\n") as handle:
-        handle.write("\n".join(lines) + "\n")
+        handle.write(render_index())
 
 
 def search(term: str) -> int:
@@ -193,7 +236,7 @@ def search(term: str) -> int:
             description = describe(skills_dir, name)
             if needle in name.lower() or needle in description.lower():
                 hits += 1
-                print(f"[{label}] {name} - {textwrap.shorten(description, 150, placeholder='...')}")
+                print(f"[{label}] {name} - {snippet(description, needle, SEARCH_WIDTH)}")
     print(f"{hits} match(es) for {term!r}")
     return 0 if hits else 1
 
@@ -207,8 +250,7 @@ def main() -> int:
 
     if not os.path.isfile(ALLOWLIST):
         raise SystemExit(f"missing allowlist: {ALLOWLIST}")
-    with open(ALLOWLIST, encoding="utf-8") as handle:
-        allow = {line.strip() for line in handle if line.strip() and not line.startswith("#")}
+    allow = set(load_allowlist())
     installed = {*skills(CANONICAL), *skills(DERIVED), *skills(LIBRARY)}
     if allow and not installed:
         raise SystemExit(

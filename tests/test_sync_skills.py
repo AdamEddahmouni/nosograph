@@ -8,6 +8,7 @@ parameters.
 
 from __future__ import annotations
 
+import importlib
 import os
 import re
 import subprocess
@@ -102,7 +103,7 @@ def test_second_run_changes_nothing(tmp_path):
         assert counter in output
 
 
-def test_search_reads_past_the_index_truncation(tmp_path):
+def test_search_shows_the_term_that_matched(tmp_path):
     root = project(tmp_path, "beta\n")
     skill(
         root / ".agents" / "skills",
@@ -115,8 +116,14 @@ def test_search_reads_past_the_index_truncation(tmp_path):
         "Another archived skill. " + "padding " * 40 + "with lighthouse budgets at the end.",
     )
 
-    assert "beta" in run(root, "--search", "axe-core").stdout
-    assert "gamma" in run(root, "--search", "lighthouse").stdout
+    for term, name in (("axe-core", "beta"), ("lighthouse", "gamma")):
+        line = next(
+            line
+            for line in run(root, "--search", term).stdout.splitlines()
+            if f"] {name} - " in line
+        )
+        # A hit has to explain itself: the matched term is in the printed line.
+        assert term in line.lower(), line
 
     with pytest.raises(subprocess.CalledProcessError) as miss:
         run(root, "--search", "no-such-skill")
@@ -138,25 +145,51 @@ def test_search_emits_utf8_under_a_legacy_console_encoding(tmp_path):
     assert "\ufffd" not in output
 
 
-def test_index_active_section_matches_the_allowlist():
-    """Editing the allowlist without re-running the sync must fail here, not in prod."""
-    entries = [
-        line.strip()
-        for line in (ROOT / "skills-allowlist.txt").read_text(encoding="utf-8").splitlines()
-        if line.strip() and not line.startswith("#")
-    ]
-    assert len(entries) == len(set(entries)), "duplicate names in skills-allowlist.txt"
+def load_sync_module():
+    """The script itself, so the index guard compares against its own renderer."""
+    sys.path.insert(0, str(SCRIPT.parent))
+    try:
+        return importlib.import_module("sync_skills")
+    finally:
+        sys.path.remove(str(SCRIPT.parent))
+
+
+def test_tracked_index_matches_the_allowlist():
+    """CI-safe: both files are tracked, while the catalogue itself is gitignored."""
+    module = load_sync_module()
+    names = module.load_allowlist()
+    assert len(names) == len(set(names)), "duplicate names in skills-allowlist.txt"
 
     index = (ROOT / "skills-index.md").read_text(encoding="utf-8")
-    assert "## Active" in index, "index headings changed; update this test"
-    assert "## Library" in index, "index headings changed; update this test"
     active = index.split("## Active", 1)[1].split("## Library", 1)[0]
-    listed = set(re.findall(r"^- `([^`]+)`", active, re.MULTILINE))
+    assert set(re.findall(r"^- `([^`]+)`", active, re.MULTILINE)) == set(names)
 
     header = re.search(r"(\d+) are \*\*active\*\*", index)
-    assert header, "index header no longer reports the active count; update this test"
-    assert listed == set(entries)
-    assert int(header.group(1)) == len(entries)
+    assert header, "index header no longer reports the active count"
+    assert int(header.group(1)) == len(names)
+
+
+@pytest.mark.skipif(
+    not (ROOT / "skills-library").is_dir(),
+    reason="the catalogue is gitignored, so it is only installed on a developer machine",
+)
+def test_tracked_index_is_exactly_what_the_sync_would_write():
+    """A stale description, count, or library entry in the index must fail here."""
+    module = load_sync_module()
+    assert set(module.load_allowlist()) == set(module.skills(module.CANONICAL))
+
+    rendered = module.render_index().encode("utf-8")
+    assert (ROOT / "skills-index.md").read_bytes() == rendered, "stale: re-run the sync"
+
+
+def test_allowlist_ignores_comments_and_blank_lines(tmp_path):
+    root = project(tmp_path, "# curated set\n  # indented comment\n\nalpha\n")
+    skill(root / ".agents" / "skills", "alpha", "alpha")
+
+    output = run(root).stdout
+
+    assert "allowlisted=1" in output
+    assert "active=1" in output
 
 
 def test_refuses_to_rewrite_the_index_with_nothing_installed(tmp_path):
