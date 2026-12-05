@@ -9,13 +9,15 @@ parameters.
 from __future__ import annotations
 
 import os
+import re
 import subprocess
 import sys
 from pathlib import Path
 
 import pytest
 
-SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "sync_skills.py"
+ROOT = Path(__file__).resolve().parents[1]
+SCRIPT = ROOT / "scripts" / "sync_skills.py"
 
 
 def project(tmp_path: Path, allowlist: str) -> Path:
@@ -134,6 +136,27 @@ def test_search_emits_utf8_under_a_legacy_console_encoding(tmp_path):
 
     assert "\u2014" in output
     assert "\ufffd" not in output
+
+
+def test_index_active_section_matches_the_allowlist():
+    """Editing the allowlist without re-running the sync must fail here, not in prod."""
+    entries = [
+        line.strip()
+        for line in (ROOT / "skills-allowlist.txt").read_text(encoding="utf-8").splitlines()
+        if line.strip() and not line.startswith("#")
+    ]
+    assert len(entries) == len(set(entries)), "duplicate names in skills-allowlist.txt"
+
+    index = (ROOT / "skills-index.md").read_text(encoding="utf-8")
+    assert "## Active" in index, "index headings changed; update this test"
+    assert "## Library" in index, "index headings changed; update this test"
+    active = index.split("## Active", 1)[1].split("## Library", 1)[0]
+    listed = set(re.findall(r"^- `([^`]+)`", active, re.MULTILINE))
+
+    header = re.search(r"(\d+) are \*\*active\*\*", index)
+    assert header, "index header no longer reports the active count; update this test"
+    assert listed == set(entries)
+    assert int(header.group(1)) == len(entries)
 
 
 def test_refuses_to_rewrite_the_index_with_nothing_installed(tmp_path):
