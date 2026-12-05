@@ -180,9 +180,9 @@ def write_index() -> None:
 
 
 def search(term: str) -> int:
-    # Windows consoles default to a legacy code page; skill descriptions are free text.
+    # Windows consoles default to a legacy code page; emit UTF-8 regardless.
     if hasattr(sys.stdout, "reconfigure"):
-        sys.stdout.reconfigure(errors="replace")
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     needle = term.strip().lower()
     if not needle:
         print("empty search term")
