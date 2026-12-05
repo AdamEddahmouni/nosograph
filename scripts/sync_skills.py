@@ -137,7 +137,7 @@ def promote(allow: set[str], stats: dict[str, int]) -> None:
     for name in sorted(allow):
         canonical = os.path.join(CANONICAL, name)
         if not os.path.isfile(os.path.join(canonical, "SKILL.md")):
-            fallbacks = (os.path.join(LIBRARY, name), *(os.path.join(d, name) for d in ACTIVE))
+            fallbacks = (os.path.join(LIBRARY, name), os.path.join(DERIVED, name))
             source = next(
                 (p for p in fallbacks if os.path.isfile(os.path.join(p, "SKILL.md"))), None
             )
@@ -157,8 +157,9 @@ def promote(allow: set[str], stats: dict[str, int]) -> None:
 
 
 def write_index() -> None:
-    active, library = skills(CANONICAL), skills(LIBRARY)
-    chars = sum(len(describe(CANONICAL, name)) for name in active)
+    active = {name: describe(CANONICAL, name) for name in skills(CANONICAL)}
+    library = {name: describe(LIBRARY, name) for name in skills(LIBRARY)}
+    chars = sum(len(description) for description in active.values())
     lines = [
         "# Agent skill catalogue",
         "",
@@ -173,17 +174,11 @@ def write_index() -> None:
         "",
         "## Active",
         "",
-        *(
-            f"- `{n}` - {textwrap.shorten(describe(CANONICAL, n), 110, placeholder='...')}"
-            for n in active
-        ),
+        *(f"- `{n}` - {textwrap.shorten(d, 110, placeholder='...')}" for n, d in active.items()),
         "",
         "## Library (on demand)",
         "",
-        *(
-            f"- `{n}` - {textwrap.shorten(describe(LIBRARY, n), 110, placeholder='...')}"
-            for n in library
-        ),
+        *(f"- `{n}` - {textwrap.shorten(d, 110, placeholder='...')}" for n, d in library.items()),
     ]
     with open(INDEX, "w", encoding="utf-8", newline="\n") as handle:
         handle.write("\n".join(lines) + "\n")
@@ -193,7 +188,11 @@ def search(term: str) -> int:
     # Windows consoles default to a legacy code page; skill descriptions are free text.
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(errors="replace")
-    needle, hits = term.lower(), 0
+    needle = term.strip().lower()
+    if not needle:
+        print("empty search term")
+        return 2
+    hits = 0
     for label, skills_dir in (("active", CANONICAL), ("library", LIBRARY)):
         for name in skills(skills_dir):
             description = describe(skills_dir, name)
@@ -208,13 +207,17 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--search", metavar="TERM", help="find a skill in either tier")
     args = parser.parse_args()
-    if args.search:
+    if args.search is not None:
         return search(args.search)
 
     if not os.path.isfile(ALLOWLIST):
         raise SystemExit(f"missing allowlist: {ALLOWLIST}")
     with open(ALLOWLIST, encoding="utf-8") as handle:
         allow = {line.strip() for line in handle if line.strip() and not line.startswith("#")}
+    if allow and not {*skills(CANONICAL), *skills(DERIVED), *skills(LIBRARY)}:
+        raise SystemExit(
+            "no skills installed: run `npx skills install` first (see skills-lock.json)"
+        )
 
     stats = dict.fromkeys(("archived", "refreshed", "promoted", "derived", "cleaned"), 0)
     strays = set_aside_strays()

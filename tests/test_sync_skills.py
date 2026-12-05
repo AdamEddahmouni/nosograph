@@ -12,6 +12,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+import pytest
+
 SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "sync_skills.py"
 
 
@@ -35,14 +37,14 @@ def skill(root: Path, name: str, description: str) -> Path:
     return directory
 
 
-def run(root: Path, *args: str) -> subprocess.CompletedProcess[str]:
+def run(root: Path, *args: str, check: bool = True) -> subprocess.CompletedProcess[str]:
     return subprocess.run(
         [sys.executable, str(root / "scripts" / "sync_skills.py"), *args],
         cwd=root,
         capture_output=True,
         text=True,
         encoding="utf-8",
-        check=True,
+        check=check,
     )
 
 
@@ -109,3 +111,37 @@ def test_search_reads_past_the_index_truncation(tmp_path):
 
     assert "beta" in run(root, "--search", "axe-core").stdout
     assert "gamma" in run(root, "--search", "lighthouse").stdout
+
+    with pytest.raises(subprocess.CalledProcessError) as miss:
+        run(root, "--search", "no-such-skill")
+    assert miss.value.returncode == 1
+    with pytest.raises(subprocess.CalledProcessError) as empty:
+        run(root, "--search", "")
+    assert empty.value.returncode == 2
+
+
+def test_refuses_to_rewrite_the_index_with_nothing_installed(tmp_path):
+    root = project(tmp_path, "alpha\n")
+    index = root / "skills-index.md"
+    index.write_text("previous catalogue\n", encoding="utf-8")
+
+    with pytest.raises(subprocess.CalledProcessError):
+        run(root)
+
+    assert index.read_text(encoding="utf-8") == "previous catalogue\n"
+
+
+def test_strips_the_model_invocation_flag_without_reformatting(tmp_path):
+    root = project(tmp_path, "beta\n")
+    path = skill(root / ".agents" / "skills", "beta", "beta") / "SKILL.md"
+    path.write_text(
+        "---\nname: beta\ndescription: beta\ndisable-model-invocation: true\n---\n\nline one\nline two\n",
+        encoding="utf-8",
+    )
+
+    run(root)
+
+    text = path.read_text(encoding="utf-8")
+    assert "disable-model-invocation" not in text
+    assert text.endswith("\n---\n\nline one\nline two\n")
+    assert "\n\n---" not in text
