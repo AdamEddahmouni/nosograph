@@ -99,7 +99,7 @@ if it exists only locally or unpushed. GitHub Pages is not the app.
 - ~1.5k Agent Skills are installed (see `skills-lock.json`). Clients list every
   skill found in `.agents/skills/` (Codebuff/Freebuff priority) and
   `.claude/skills/` (Claude Code compatibility) in the request, and the whole
-  catalogue is ~115k tokens per request, so it is split in two.
+  catalogue is ~113k tokens per request, so it is split in two.
 - `skills-allowlist.txt` holds the curated set; `python scripts/sync_skills.py`
   copies exactly those into both auto-loaded directories and moves everything
   else to `skills-library/`, which no client scans. A library skill stays

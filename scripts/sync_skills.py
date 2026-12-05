@@ -1,15 +1,11 @@
 """Keep the installed agent-skill catalogue out of every prompt.
 
-Freebuff/Codebuff, Claude Code and the other agent clients list every skill in
-``.agents/skills/*/SKILL.md`` and ``.claude/skills/*/SKILL.md`` in the request;
-the whole catalogue is ~1.5k skills and ~113k tokens per request.
-
-So it is split:
-
-* ``skills-allowlist.txt`` — the curated set, copied into both auto-loaded
-  directories and offered to the model by name.
-* ``skills-library/`` — everything else, installed and readable but in no
-  directory any client scans. Promote one by adding its name to the allowlist.
+Clients list every skill in ``.agents/skills/*/SKILL.md`` and
+``.claude/skills/*/SKILL.md`` in the request, and the full catalogue is ~1.5k
+skills and ~113k tokens per request. So it is split: ``skills-allowlist.txt``
+is the curated set, copied into both auto-loaded directories and offered to the
+model by name; ``skills-library/`` holds everything else, installed and readable
+but in no directory any client scans.
 
 ``.agents/skills`` is canonical and ``.claude/skills`` is its copy;
 ``skills-index.md`` is generated for discovery. Run this after
@@ -18,9 +14,6 @@ into the auto-loaded directories::
 
     python scripts/sync_skills.py
     python scripts/sync_skills.py --search fhir
-
-Nothing is ever deleted: non-curated skills move to the library, and the
-``.claude`` copy is regenerated from ``.agents``.
 """
 
 from __future__ import annotations
@@ -29,6 +22,7 @@ import argparse
 import os
 import re
 import shutil
+import sys
 import textwrap
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -38,6 +32,7 @@ LIBRARY = os.path.join(ROOT, "skills-library")
 CANONICAL = os.path.join(ROOT, ".agents", "skills")
 DERIVED = os.path.join(ROOT, ".claude", "skills")
 ACTIVE = (CANONICAL, DERIVED)
+STRAYS = os.path.join(LIBRARY, "_strays")
 
 FLAG = re.compile(r"^disable-model-invocation:[^\n]*\n?", re.MULTILINE)
 DESCRIPTION = re.compile(r"^description:\s*(.+?)(?:\n[a-zA-Z-]+:|\n---)", re.S | re.MULTILINE)
@@ -51,9 +46,7 @@ def skills(skills_dir: str) -> list[str]:
     """Installed skill names under skills_dir."""
     if not os.path.isdir(skills_dir):
         return []
-    return sorted(
-        name for name in os.listdir(skills_dir) if os.path.isfile(skill_md(skills_dir, name))
-    )
+    return sorted(n for n in os.listdir(skills_dir) if os.path.isfile(skill_md(skills_dir, n)))
 
 
 def describe(skills_dir: str, name: str) -> str:
@@ -64,20 +57,20 @@ def describe(skills_dir: str, name: str) -> str:
 
 
 def manifest(path: str) -> list[tuple[str, int, int]]:
-    """(relative path, size, mtime) per file.
+    """(relative path, size, mtime_ns) per file.
 
     ``copytree`` preserves mtimes, so an untouched copy matches and a
     reinstalled or hand-edited skill does not.
     """
-    return sorted(
-        (
-            os.path.relpath(os.path.join(base, name), path).replace(os.sep, "/"),
-            os.path.getsize(os.path.join(base, name)),
-            os.path.getmtime(os.path.join(base, name)),
-        )
-        for base, _dirs, files in os.walk(path)
-        for name in files
-    )
+    found = []
+    for base, _dirs, files in os.walk(path):
+        for name in files:
+            full = os.path.join(base, name)
+            stat = os.stat(full)
+            found.append(
+                (os.path.relpath(full, path).replace(os.sep, "/"), stat.st_size, stat.st_mtime_ns)
+            )
+    return sorted(found)
 
 
 def replace_copy(source: str, target: str) -> None:
@@ -97,28 +90,34 @@ def unflag(path: str) -> bool:
     frontmatter, tail = text[opener.end() : closing], text[closing:]
     if not FLAG.search(frontmatter):
         return False
+    cleaned = FLAG.sub("", frontmatter).rstrip("\n")
     with open(path, "w", encoding="utf-8", newline="") as handle:
-        handle.write(text[: opener.end()] + FLAG.sub("", frontmatter) + tail)
+        handle.write(text[: opener.end()] + cleaned + tail)
     return True
 
 
-def prune_strays() -> int:
-    """Delete directories in the load paths that are not skills (interrupted copies)."""
-    removed = 0
+def set_aside_strays() -> int:
+    """Move directories that are not skills (interrupted copies) out of the load paths."""
+    moved = 0
     for skills_dir in ACTIVE:
         if not os.path.isdir(skills_dir):
             continue
         for name in os.listdir(skills_dir):
             entry = os.path.join(skills_dir, name)
-            if os.path.isdir(entry) and not os.path.isfile(os.path.join(entry, "SKILL.md")):
-                shutil.rmtree(entry)
-                removed += 1
-    return removed
+            if not os.path.isdir(entry) or os.path.isfile(skill_md(skills_dir, name)):
+                continue
+            target, serial = os.path.join(STRAYS, name), 1
+            os.makedirs(STRAYS, exist_ok=True)
+            while os.path.exists(target):
+                target = os.path.join(STRAYS, f"{name}-{serial}")
+                serial += 1
+            shutil.move(entry, target)
+            moved += 1
+    return moved
 
 
-def archive(allow: set[str]) -> tuple[int, int]:
+def archive(allow: set[str], stats: dict[str, int]) -> None:
     """Move every non-allowlisted skill out of the load paths into the library."""
-    archived = refreshed = 0
     for name in sorted({*skills(CANONICAL), *skills(DERIVED)} - allow):
         sources = [d for d in ACTIVE if os.path.isfile(skill_md(d, name))]
         target = os.path.join(LIBRARY, name)
@@ -130,16 +129,11 @@ def archive(allow: set[str]) -> tuple[int, int]:
         shutil.move(os.path.join(sources[0], name), target)
         for extra in sources[1:]:
             shutil.rmtree(os.path.join(extra, name))
-        if replacing:
-            refreshed += 1
-        else:
-            archived += 1
-    return archived, refreshed
+        stats["refreshed" if replacing else "archived"] += 1
 
 
-def promote(allow: set[str]) -> tuple[int, int, int]:
+def promote(allow: set[str], stats: dict[str, int]) -> None:
     """Put every allowlisted skill in .agents/skills and mirror it to .claude/skills."""
-    promoted = derived = cleaned = 0
     for name in sorted(allow):
         canonical = os.path.join(CANONICAL, name)
         if not os.path.isfile(os.path.join(canonical, "SKILL.md")):
@@ -151,20 +145,15 @@ def promote(allow: set[str]) -> tuple[int, int, int]:
                 print(f"WARNING: allowlisted but not installed anywhere: {name}")
                 continue
             replace_copy(source, canonical)
-            promoted += 1
+            stats["promoted"] += 1
         if unflag(os.path.join(canonical, "SKILL.md")):
-            cleaned += 1
-        derived_dir = os.path.join(DERIVED, name)
-        if manifest(canonical) != manifest(derived_dir):
-            replace_copy(canonical, derived_dir)
-            derived += 1
+            stats["cleaned"] += 1
+        derived = os.path.join(DERIVED, name)
+        if manifest(canonical) != manifest(derived):
+            replace_copy(canonical, derived)
+            stats["derived"] += 1
         if os.path.isdir(os.path.join(LIBRARY, name)):
             shutil.rmtree(os.path.join(LIBRARY, name))
-    return promoted, derived, cleaned
-
-
-def shorten(text: str, width: int = 110) -> str:
-    return textwrap.shorten(text, width=width, placeholder="...") if text else ""
 
 
 def write_index() -> None:
@@ -184,32 +173,40 @@ def write_index() -> None:
         "",
         "## Active",
         "",
-        *(f"- `{name}` - {shorten(describe(CANONICAL, name))}" for name in active),
+        *(
+            f"- `{n}` - {textwrap.shorten(describe(CANONICAL, n), 110, placeholder='...')}"
+            for n in active
+        ),
         "",
         "## Library (on demand)",
         "",
-        *(f"- `{name}` - {shorten(describe(LIBRARY, name))}" for name in library),
+        *(
+            f"- `{n}` - {textwrap.shorten(describe(LIBRARY, n), 110, placeholder='...')}"
+            for n in library
+        ),
     ]
     with open(INDEX, "w", encoding="utf-8", newline="\n") as handle:
         handle.write("\n".join(lines) + "\n")
 
 
 def search(term: str) -> int:
-    if not os.path.isfile(INDEX):
-        raise SystemExit("skills-index.md is missing; run this script without --search first")
-    needle = term.lower()
-    with open(INDEX, encoding="utf-8") as handle:
-        hits = [
-            line.rstrip() for line in handle if line.startswith("- `") and needle in line.lower()
-        ]
-    print("\n".join(hits) if hits else f"no skill matches {term!r}")
-    print(f"{len(hits)} match(es) for {term!r}")
+    # Windows consoles default to a legacy code page; skill descriptions are free text.
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(errors="replace")
+    needle, hits = term.lower(), 0
+    for label, skills_dir in (("active", CANONICAL), ("library", LIBRARY)):
+        for name in skills(skills_dir):
+            description = describe(skills_dir, name)
+            if needle in name.lower() or needle in description.lower():
+                hits += 1
+                print(f"[{label}] {name} - {textwrap.shorten(description, 150, placeholder='...')}")
+    print(f"{hits} match(es) for {term!r}")
     return 0 if hits else 1
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--search", metavar="TERM", help="find a skill in skills-index.md")
+    parser.add_argument("--search", metavar="TERM", help="find a skill in either tier")
     args = parser.parse_args()
     if args.search:
         return search(args.search)
@@ -219,14 +216,15 @@ def main() -> int:
     with open(ALLOWLIST, encoding="utf-8") as handle:
         allow = {line.strip() for line in handle if line.strip() and not line.startswith("#")}
 
-    strays = prune_strays()
-    archived, refreshed = archive(allow)
-    promoted, derived, cleaned = promote(allow)
+    stats = dict.fromkeys(("archived", "refreshed", "promoted", "derived", "cleaned"), 0)
+    strays = set_aside_strays()
+    archive(allow, stats)
+    promote(allow, stats)
     write_index()
+    counters = " ".join(f"{key}={value}" for key, value in stats.items())
     print(
-        f"active={len(skills(CANONICAL))} library={len(skills(LIBRARY))} allowlisted={len(allow)} "
-        f"archived={archived} refreshed={refreshed} promoted={promoted} "
-        f"derived={derived} cleaned={cleaned} strays={strays}"
+        f"active={len(skills(CANONICAL))} library={len(skills(LIBRARY))} "
+        f"allowlisted={len(allow)} strays={strays} {counters}"
     )
     return 0
 
