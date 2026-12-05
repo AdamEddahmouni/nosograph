@@ -132,8 +132,9 @@ def archive(allow: set[str], stats: dict[str, int]) -> None:
         stats["refreshed" if replacing else "archived"] += 1
 
 
-def promote(allow: set[str], stats: dict[str, int]) -> None:
+def promote(allow: set[str], stats: dict[str, int]) -> list[str]:
     """Put every allowlisted skill in .agents/skills and mirror it to .claude/skills."""
+    missing: list[str] = []
     for name in sorted(allow):
         canonical = os.path.join(CANONICAL, name)
         if not os.path.isfile(os.path.join(canonical, "SKILL.md")):
@@ -142,7 +143,7 @@ def promote(allow: set[str], stats: dict[str, int]) -> None:
                 (p for p in fallbacks if os.path.isfile(os.path.join(p, "SKILL.md"))), None
             )
             if source is None:
-                print(f"WARNING: allowlisted but not installed anywhere: {name}")
+                missing.append(name)
                 continue
             replace_copy(source, canonical)
             stats["promoted"] += 1
@@ -154,6 +155,8 @@ def promote(allow: set[str], stats: dict[str, int]) -> None:
             stats["derived"] += 1
         if os.path.isdir(os.path.join(LIBRARY, name)):
             shutil.rmtree(os.path.join(LIBRARY, name))
+
+    return missing
 
 
 def write_index() -> None:
@@ -222,13 +225,16 @@ def main() -> int:
     stats = dict.fromkeys(("archived", "refreshed", "promoted", "derived", "cleaned"), 0)
     strays = set_aside_strays()
     archive(allow, stats)
-    promote(allow, stats)
+    missing = promote(allow, stats)
     write_index()
     counters = " ".join(f"{key}={value}" for key, value in stats.items())
     print(
         f"active={len(skills(CANONICAL))} library={len(skills(LIBRARY))} "
         f"allowlisted={len(allow)} strays={strays} {counters}"
     )
+    if missing:
+        print(f"allowlisted but not installed: {' '.join(missing)}")
+        return 1
     return 0
 
 
