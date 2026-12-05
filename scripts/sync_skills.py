@@ -132,19 +132,13 @@ def archive(allow: set[str], stats: dict[str, int]) -> None:
         stats["refreshed" if replacing else "archived"] += 1
 
 
-def promote(allow: set[str], stats: dict[str, int]) -> list[str]:
+def promote(allow: set[str], stats: dict[str, int]) -> None:
     """Put every allowlisted skill in .agents/skills and mirror it to .claude/skills."""
-    missing: list[str] = []
     for name in sorted(allow):
         canonical = os.path.join(CANONICAL, name)
         if not os.path.isfile(os.path.join(canonical, "SKILL.md")):
             fallbacks = (os.path.join(LIBRARY, name), os.path.join(DERIVED, name))
-            source = next(
-                (p for p in fallbacks if os.path.isfile(os.path.join(p, "SKILL.md"))), None
-            )
-            if source is None:
-                missing.append(name)
-                continue
+            source = next(p for p in fallbacks if os.path.isfile(os.path.join(p, "SKILL.md")))
             replace_copy(source, canonical)
             stats["promoted"] += 1
         if unflag(os.path.join(canonical, "SKILL.md")):
@@ -155,8 +149,6 @@ def promote(allow: set[str], stats: dict[str, int]) -> list[str]:
             stats["derived"] += 1
         if os.path.isdir(os.path.join(LIBRARY, name)):
             shutil.rmtree(os.path.join(LIBRARY, name))
-
-    return missing
 
 
 def write_index() -> None:
@@ -217,24 +209,25 @@ def main() -> int:
         raise SystemExit(f"missing allowlist: {ALLOWLIST}")
     with open(ALLOWLIST, encoding="utf-8") as handle:
         allow = {line.strip() for line in handle if line.strip() and not line.startswith("#")}
-    if allow and not {*skills(CANONICAL), *skills(DERIVED), *skills(LIBRARY)}:
+    installed = {*skills(CANONICAL), *skills(DERIVED), *skills(LIBRARY)}
+    if allow and not installed:
         raise SystemExit(
             "no skills installed: run `npx skills install` first (see skills-lock.json)"
         )
+    missing = sorted(allow - installed)
+    if missing:
+        raise SystemExit(f"allowlisted but not installed: {' '.join(missing)}")
 
     stats = dict.fromkeys(("archived", "refreshed", "promoted", "derived", "cleaned"), 0)
     strays = set_aside_strays()
     archive(allow, stats)
-    missing = promote(allow, stats)
+    promote(allow, stats)
     write_index()
     counters = " ".join(f"{key}={value}" for key, value in stats.items())
     print(
         f"active={len(skills(CANONICAL))} library={len(skills(LIBRARY))} "
         f"allowlisted={len(allow)} strays={strays} {counters}"
     )
-    if missing:
-        print(f"allowlisted but not installed: {' '.join(missing)}")
-        return 1
     return 0
 
 

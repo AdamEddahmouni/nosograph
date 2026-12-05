@@ -131,15 +131,19 @@ def test_refuses_to_rewrite_the_index_with_nothing_installed(tmp_path):
     assert index.read_text(encoding="utf-8") == "previous catalogue\n"
 
 
-def test_fails_when_an_allowlisted_skill_is_not_installed(tmp_path):
+def test_unknown_allowlist_entry_fails_before_touching_anything(tmp_path):
     root = project(tmp_path, "alpha\nuninstalled-skill\n")
     skill(root / ".agents" / "skills", "alpha", "alpha")
+    index = root / "skills-index.md"
+    index.write_text("previous catalogue\n", encoding="utf-8")
 
     with pytest.raises(subprocess.CalledProcessError) as failure:
         run(root)
 
     assert failure.value.returncode == 1
-    assert "uninstalled-skill" in failure.value.output
+    assert "uninstalled-skill" in failure.value.stderr
+    assert index.read_text(encoding="utf-8") == "previous catalogue\n"
+    assert not (root / ".claude" / "skills").exists()
 
 
 def test_strips_the_model_invocation_flag_without_reformatting(tmp_path):
