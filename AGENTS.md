@@ -111,10 +111,11 @@ if it exists only locally or unpushed. GitHub Pages is not the app.
 - Run `python scripts/sync_skills.py` after any `npx skills add`/`update`/
   `install`: all three re-materialise the **entire** catalogue in the auto-loaded
   directories, which is ~113k tokens per request until the sync runs. They can
-  also overwrite locally edited copies (six allowlisted skills currently differ
-  from `skills-lock.json` and would be reset to the locked version).
+  also reset curated skills that were edited by hand, because the locked copy
+  wins on the next sync.
 - `.agents/skills/`, `.claude/skills/` and `skills-library/` are gitignored
-  because they are generated; only the lockfile, the allowlist and the index are
-  tracked. `npx skills install` then `python scripts/sync_skills.py` rebuilds them.
+  because they are generated; only the lockfile, the allowlist, the index and
+  `scripts/sync_skills.py` are tracked. `npx skills install` then
+  `python scripts/sync_skills.py` rebuilds them.
 - `medical-imaging-review` is vendored by hand (the CLI rejects its YAML), so it
   is absent from the lockfile and `npx skills install` will not restore it.
