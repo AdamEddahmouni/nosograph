@@ -1,0 +1,79 @@
+# Sprint log — Release unblock and beta gate (2026-12)
+
+Spec: [sprint-2026-12-plan.md](../roadmaps/sprint-2026-12-plan.md). Format: §17.
+Host: Windows + PowerShell/Git Bash; `make` is absent, so every gate below uses
+the §0.2 command map. Sprint calendar starts 2026-12-07; entries are dated when
+they were actually executed.
+
+## D1 — 2026-12-06
+
+Done: W0-1 baseline locked (snapshot below); W0-2 local gate sequence run; W0-3
+typecheck ratchet run; W1-R1 diagnosis (step 0) complete, Documentation staggered
+behind Tests, release-please action bumped; W1-R2 release authority documented;
+§8.2 three skills promoted (`python-pypi-package-builder`, `deploy-checklist`,
+`canary-watch`; sync: active=56 library=1491 allowlisted=56 strays=0).
+
+Verified:
+- G0 `ci-local` sequence → **not fully green**: 10 of 11 steps exit 0; `python
+  scripts/lock_verify.py` exits **1** (`drift detected: 2 missing, 0 mismatched
+  of 71 pins`: `nvidia-nccl-cu12`, `uvloop`). Both are Linux-only packages of the
+  Linux-resolved lock (via xgboost / uvicorn) with no Windows distribution, so
+  the Windows venv cannot satisfy them. The lock files themselves are fresh:
+  both `piptools compile --dry-run` calls exit 0 and
+  `lock_verify.py --compare-locks requirements-dev-lock.txt` exits 0.
+- G0 serial offline pytest → exit 0: **2913 passed, 21 skipped, 102 deselected
+  in 622.72s** (4 warnings: httpx2 TestClient deprecation, SHAP/Matplotlib
+  colormap).
+- G0b `typecheck` → exit 0: `Success: no issues found in 303 source files`.
+- Other G0 steps → exit 0: ruff check (5s), ruff format --check (2s), license
+  audit, import audit (4281 imports / 21369 files, 286s), public metadata,
+  registry harvest (discoverable=10404 harvest=10391 exclusions=13), public fonts.
+- G1 `check_commit_messages.py --range v0.2.1..HEAD` → not yet run.
+
+Discovered:
+- **Merge-count drift.** §3 says 23 merges since `v0.2.1`; measured: **34**
+  (`git log --merges`) / **24 first-parent merges** plus 7 direct commits.
+  W1-R3 must account for the measured set, not 23.
+- Demo component path drift: the plan lists `web/demo_mode.py`; the file is
+  `src/med_research/web/demo_mode.py`.
+- `lock_verify` cannot be green on this Windows host for the reason above;
+  recorded rather than worked around.
+- **W1-R1 diagnosis.** CodeQL passing runs (12:39Z, 15:54Z on 2026-12-05 and
+  the 21:02Z scheduled run) all have all three language jobs succeeding;
+  failing runs have all three failing with `API rate limit exceeded for
+  installation`. The simultaneous-start hypothesis is **not supported**: at
+  12:39Z and 15:54Z the same three workflows (Tests, Release Please, CodeQL)
+  started in the same minute and CodeQL still passed. The evidence supports
+  **cumulative installation-quota exhaustion within the hour**: CodeQL passes
+  when it is the first heavy consumer after a quiet hour and fails once Tests
+  (~9 jobs), PR CodeQL runs and docs have consumed quota. Every sampled
+  `pull_request` CodeQL run on 2026-12-05 also failed with the same string, not
+  only master pushes. Release Please fails on every push regardless of timing.
+
+Cut/added: none. `W5` not started (stretch, gated on D5).
+
+Next: owner actions #1 (PAT) and #7 (disable CodeQL default setup) so W1-R1 can
+land; then W1-R3 changelog reconstruction.
+
+### D1 snapshot (§3 re-measured against the live checkout)
+
+| Fact | Plan §3 | Measured 2026-12-06 | Drift |
+|---|---|---|---|
+| Branch / HEAD | `master` @ `f3aae3f46` | same; dirty: `ROADMAP.md` modified, sprint plan + `.pytest_tmp5/` untracked | none (as predicted) |
+| Package version | `0.2.1` | `0.2.1` (`pyproject.toml:7`, manifest) | none |
+| Next version | `0.3.0` MINOR, 175 commits parsed | `0.3.0` MINOR, 175 commits parsed | none |
+| Commits / merges since `v0.2.1` | 204 / 23 | 204 / **34** (24 first-parent) | **drift** |
+| `CHANGELOG.md` `[Unreleased]` bullets | 1 | 1 | none |
+| Open issues | 43 | 43 | none |
+| Open PRs | 13 (10 dependabot, #41, #136 draft, #144) | 13, same set | none |
+| Unit tier | 2934 of 3071 (137 deselected) | 2934 of 3071 (137 deselected) | none |
+| Markers | `slow`, `browser`, `unit`, `integration`, `network`; no `live` | same | none |
+| Required gate on HEAD | `Tests` ✅ | `Tests` ✅ (47541756567) | none |
+| Red workflows on HEAD | CodeQL ❌ intermittent, Release Please ❌ every push | same (47541756649 / 47541756504) | none |
+| Same commit, different trigger | scheduled CodeQL ✅ 21:02Z vs push ❌ 16:23Z | same | none |
+| CodeQL matrix | python, javascript-typescript, actions — all fail | all three fail together on failing runs | none |
+| Failure string | `API rate limit exceeded for installation` | same in both logs | none |
+| Demo components | `Dockerfile.demo`, `docker-compose.demo.yml`, `web/demo_mode.py`, `scripts/build_demo_snapshot.py`, CI `compose-validation`, `/api/ready` | all present; demo_mode at `src/med_research/web/demo_mode.py`; compose-validation job at `test.yml:232`; `/api/ready` at `system.py:124` | path drift only |
+| Demo deployment state | never served | same ("No public URL is live until a hosted smoke test passes") | none |
+| Dependabot policy | weekly Mon; pip 5, actions 3; only dev grouped | same, `rdkit` major ignore and `redis<6.5` guard present | none |
+| Release authority conflict | `next_release.py` says Release Please authoritative; `RELEASING.md` manual primary | same before W1-R2 | resolved by W1-R2 |
