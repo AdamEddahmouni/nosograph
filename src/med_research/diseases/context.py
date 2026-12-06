@@ -37,6 +37,21 @@ def _tier_from_status_report() -> dict[str, str]:
 
 
 @lru_cache(maxsize=1)
+def _curation_state_from_status_report() -> dict[str, str]:
+    """Return the batch report's generated/curated/unknown state per disease."""
+    if not _STATUS_PATH.is_file():
+        return {}
+    try:
+        data = json.loads(_STATUS_PATH.read_text(encoding="utf-8"))
+        return {
+            row["disease_id"]: str(row.get("curation_state") or "unknown")
+            for row in data.get("per_disease", [])
+        }
+    except (json.JSONDecodeError, KeyError, OSError):
+        return {}
+
+
+@lru_cache(maxsize=1)
 def _gaps_from_status_report() -> dict[str, list[str]]:
     if not _STATUS_PATH.is_file():
         return {}
@@ -133,5 +148,6 @@ def resolve_disease_context(disease_id: str, *, full_validate: bool = True) -> d
 def clear_context_cache() -> None:
     _registry_by_id.cache_clear()
     _tier_from_status_report.cache_clear()
+    _curation_state_from_status_report.cache_clear()
     _gaps_from_status_report.cache_clear()
     resolve_disease_context.cache_clear()
