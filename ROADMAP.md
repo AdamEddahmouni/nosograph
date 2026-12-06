@@ -121,7 +121,7 @@ Measurable gates before beta promotion:
 - Public read-only demo **live** with `DEMO_MODE` (**not** merely the flag existing in source)
 - Evidence Explorer usable on ci_validated diseases
 - Compare V2 workflow with exports and explicit missingness
-- Required CI green; Playwright slow suite ≥90% pass
+- Required CI green; Playwright slow suite ≥90% pass — **measured 2026-12-06: 54/54 (100%), three consecutive serial runs** of `pytest tests/ -m "browser and not network" -n 0` on the Windows dev host (126s / 225s / 139s); hosted CI re-measures via the `Browser tests` job
 - ≥2 source-sync hosted dry-run proofs
 - Tier semantics visible on all product surfaces
 
