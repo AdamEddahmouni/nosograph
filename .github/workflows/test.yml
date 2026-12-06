@@ -257,6 +257,43 @@ jobs:
           done
           docker compose -f docker-compose.demo.yml config --quiet
 
+  browser-tests:
+    name: Browser tests
+    # The deterministic Playwright gate (beta criterion 4), separate from the
+    # weekly live run: `network` is excluded by construction, so no live API
+    # call can hide behind a browser failure or the other way round.
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-lock.txt
+          pip install -r requirements-dev-lock.txt
+          python -m playwright install --with-deps chromium
+          pip install -e .
+
+      - name: Run the browser gate
+        run: python -m pytest tests/ -m "browser and not network" -n 0 -q --tb=short
+
+      - name: Upload Playwright failure diagnostics
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: playwright-browser-gate-diagnostics
+          path: test-artifacts/browser/
+          if-no-files-found: ignore
+          retention-days: 14
+
   required-tests:
     name: Tests
     if: always()
