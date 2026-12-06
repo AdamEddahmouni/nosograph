@@ -7,11 +7,12 @@ they were actually executed.
 
 ## D1 — 2026-12-06
 
-Done: W0-1 baseline locked (snapshot below); W0-2 local gate sequence run; W0-3
-typecheck ratchet run; W1-R1 diagnosis (step 0) complete, Documentation staggered
-behind Tests, release-please action bumped; W1-R2 release authority documented;
-§8.2 three skills promoted (`python-pypi-package-builder`, `deploy-checklist`,
-`canary-watch`; sync: active=56 library=1491 allowlisted=56 strays=0).
+Done: W0-1 baseline locked (snapshot below, PR #146); W0-2 local gate sequence
+run; W0-3 typecheck ratchet run; W1-R1 diagnosis (step 0) complete and
+Documentation staggered behind Tests (PR #147); W1-R5 release-please action
+bumped to v5.0.0 (PR #145); W1-R2 release authority documented (PR #148); §8.2
+three skills promoted (`python-pypi-package-builder`, `deploy-checklist`,
+`canary-watch`, PR #149; sync: active=56 library=1491 allowlisted=56 strays=0).
 
 Verified:
 - G0 `ci-local` sequence → **not fully green**: 10 of 11 steps exit 0; `python
