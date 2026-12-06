@@ -1,0 +1,76 @@
+# Model-invocable agent skills (one directory name per line).
+# Everything else installed under skills-library/ is loaded on demand instead of
+# being injected into every request. After changing this file run:
+#     python scripts/sync_skills.py
+#
+# Curated against what this repository actually uses: FastAPI + Pydantic v2,
+# DuckDB, Celery/Redis, pytest/Playwright, MkDocs, the vanilla-JS + Cytoscape
+# dashboard, and the biomedical sources its importers and pipeline call
+# (Open Targets, Reactome, ChEMBL, UniProt, ClinVar, openFDA, PubMed,
+# ClinicalTrials.gov, GTEx, bioRxiv, PDB/AlphaFold). Anything not listed here
+# stays installed in skills-library/ and is findable with --search.
+
+# --- engineering and delivery ---
+python-patterns
+python-testing-patterns
+pytest-coverage
+fastapi-patterns
+api-design
+error-handling
+docker-patterns
+ci-cd-and-automation
+github-workflow
+git-workflow-and-versioning
+code-review-and-quality
+code-simplification
+systematic-debugging
+security-and-hardening
+verification-before-completion
+architecture-decision-records
+observability-and-instrumentation
+test-driven-development
+planning-and-task-breakdown
+domain-modeling
+
+# --- data, jobs and realtime ---
+sql-best-practices
+redis-patterns
+websocket-development
+
+# --- scientific Python ---
+numpy-best-practices
+pandas-best-practices
+scikit-learn-best-practices
+shap
+biopython
+networkx
+matplotlib
+scientific-visualization
+pathway-enrichment
+ontology-term-resolution
+scientific-critical-thinking
+
+# --- biomedical sources the importers and pipeline call ---
+opentargets-database
+reactome-database
+chembl-database
+uniprot-database
+clinvar-database
+openfda-database
+pubmed-database
+clinical-trials-database
+gtex-database
+literature-search-biorxiv
+pdb-database
+alphafold-database-fetch-and-analyze
+
+# --- dashboard (vanilla JS, no framework) ---
+javascript-pro
+css
+html
+accessibility-engineering
+
+# --- docs and browser tests ---
+mkdocs
+technical-writing
+playwright-best-practices

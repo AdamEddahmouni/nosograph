@@ -13,7 +13,14 @@ from med_research import __version__
 from med_research.diseases.base import Disease
 from med_research.diseases.identifiers import CI_VALIDATED_DISEASES
 from med_research.pipeline.gateway import pipeline_gateway
-from med_research.web.config import CELERY_BROKER_URL, WORKSPACE_DB_PATH
+from med_research.web.config import (
+    CELERY_BROKER_URL,
+    WORKSPACE_DB_PATH,
+    parse_demo_snapshot_manifest,
+    parse_demo_snapshot_path,
+)
+from med_research.web.demo_mode import is_demo_mode
+from med_research.web.demo_snapshot import DemoSnapshotValidationError, validate_demo_snapshot
 from med_research.web.dependencies import (
     get_candidates,
     get_kg_drugs,
@@ -24,6 +31,7 @@ from med_research.web.dependencies import (
 from med_research.web.disease_params import resolve_optional_query_disease
 from med_research.web.models import (
     CoverageSummary,
+    DemoModeMetadata,
     DiseaseInfo,
     DiseasesResponse,
     HealthResponse,
@@ -95,9 +103,77 @@ def _check_knowledge_graph() -> dict[str, str]:
         return {"status": "error", "detail": str(exc)}
 
 
+@router.get("/api/demo_mode", response_model=DemoModeMetadata)
+async def demo_mode_metadata() -> DemoModeMetadata:
+    """Public metadata describing the current demo boundary.
+
+    This endpoint is read-only and intentionally does not expose operator secrets,
+    feature flags, or deployment internals.
+    """
+    import os as _os
+
+    demo = is_demo_mode()
+    snapshot_path = parse_demo_snapshot_path()
+    return DemoModeMetadata(
+        demo_mode=demo,
+        snapshot_path=(_os.environ.get("DEMO_SNAPSHOT_PATH", str(snapshot_path)) if demo else ""),
+        snapshot_version=_os.environ.get("DEMO_SNAPSHOT_VERSION", "") if demo else "",
+    )
+
+
 @router.get("/api/ready", response_model=ReadyResponse)
 async def ready() -> JSONResponse | dict[str, Any]:
-    """Readiness probe — verifies Redis, Celery, workspace DB, and KG preload."""
+    """Readiness probe — verifies Redis, Celery, workspace DB, and KG preload.
+
+    When the process is running in demo mode, the response also carries a small
+    ``demo`` block with snapshot lineage and the supported demo disease IDs, and
+    skips the self-hosted dependency probes the demo image does not ship.
+    """
+    import os as _os
+
+    if is_demo_mode():
+        database_path = parse_demo_snapshot_path()
+        manifest_path = parse_demo_snapshot_manifest()
+        try:
+            snapshot = validate_demo_snapshot(database_path, manifest_path)
+            manifest = snapshot.manifest
+            components = {
+                "snapshot": {"status": "ok"},
+            }
+            demo_fields: dict[str, Any] = {
+                "demo_mode": True,
+                "snapshot_version": manifest["snapshot_version"],
+                "dataset_date": manifest.get("generated_at", ""),
+                "supported_disease_ids": manifest.get("supported_disease_ids", []),
+            }
+            return JSONResponse(
+                status_code=200,
+                content={
+                    "status": "ok",
+                    "version": __version__,
+                    "timestamp": datetime.now().isoformat(),
+                    "components": components,
+                    "demo": demo_fields,
+                },
+            )
+        except DemoSnapshotValidationError as exc:
+            logger.warning("Demo snapshot readiness check failed: %s", exc)
+            return JSONResponse(
+                status_code=503,
+                content={
+                    "status": "error",
+                    "version": __version__,
+                    "timestamp": datetime.now().isoformat(),
+                    "components": {
+                        "snapshot": {"status": "error", "detail": "Demo snapshot validation failed"}
+                    },
+                    "demo": {
+                        "demo_mode": True,
+                        "snapshot_version": _os.environ.get("DEMO_SNAPSHOT_VERSION", ""),
+                    },
+                },
+            )
+
     components = {
         "redis": _check_redis(),
         "celery": _check_celery(),
@@ -117,6 +193,9 @@ async def ready() -> JSONResponse | dict[str, Any]:
         "components": components,
     }
     status_code = 200 if overall == "ok" else 503
+    # Always report demo state so clients can branch on one field.
+    payload["demo"] = {"demo_mode": False}
+
     return JSONResponse(status_code=status_code, content=payload)
 
 
@@ -147,12 +226,14 @@ async def disease_registry() -> DiseasesResponse:
     from med_research.diseases.base import Disease
     from med_research.diseases.context import (
         _counts_from_status_report,
+        _curation_state_from_status_report,
         _gaps_from_status_report,
         _registry_by_id,
         _tier_from_status_report,
     )
     from med_research.diseases.coverage import coverage_for_disease
     from med_research.diseases.coverage_report import DEFAULT_MODULE_INPUTS
+    from med_research.diseases.curation_tiers import CURATION_TIER_LABELS, display_curation_tier
     from med_research.diseases.scaffold import sanitize_id
     from med_research.exceptions import DataValidationError
 
@@ -160,6 +241,7 @@ async def disease_registry() -> DiseasesResponse:
     coverage_module_ids = {entry["coverage_module"]: entry["module_id"] for entry in catalog}
     registry_index = _registry_by_id()
     tier_index = _tier_from_status_report()
+    curation_state_index = _curation_state_from_status_report()
     gap_index = _gaps_from_status_report()
     counts_index = _counts_from_status_report()
 
@@ -192,6 +274,9 @@ async def disease_registry() -> DiseasesResponse:
             d_cnt = precomputed.get("drugs", 0) if precomputed else 0
             p_cnt = precomputed.get("pathways", 0) if precomputed else 0
             t_val = tier_index.get(disease_id, "blocked")
+            display_tier = display_curation_tier(
+                t_val, disease_id, curation_state_index.get(disease_id)
+            )
             g_val = gap_index.get(disease_id, [])
 
             mod_cov = {
@@ -223,6 +308,8 @@ async def disease_registry() -> DiseasesResponse:
                     mondo_curie=reg.get("mondo_id"),
                     efo_id=reg.get("efo_id"),
                     readiness_tier=t_val,
+                    curation_tier=display_tier,
+                    tier_label=CURATION_TIER_LABELS.get(display_tier, display_tier),
                     config_gaps=g_val,
                     coverage={
                         "core": core_cov_dict,
@@ -291,6 +378,8 @@ async def disease_registry() -> DiseasesResponse:
                 mondo_curie=reg.get("mondo_id"),
                 efo_id=reg.get("efo_id"),
                 readiness_tier=tier_index.get(disease_id),
+                curation_tier="ci_validated",
+                tier_label=CURATION_TIER_LABELS["ci_validated"],
                 config_gaps=gap_index.get(disease_id, []),
                 coverage={
                     "core": core_cov.to_dict(),
@@ -307,16 +396,27 @@ async def disease_registry() -> DiseasesResponse:
 
 @router.get("/api/system/corpus-status")
 async def corpus_status(
-    tier: str | None = Query(None, description="Optional tier filter (L3, L2, L1, L0, blocked)"),
+    tier: str | None = Query(
+        None,
+        description="Optional tier filter (ci_validated, L3, L2, L1, L0, scaffold, blocked)",
+    ),
     gap: str | None = Query(None, description="Optional config gap filter"),
+    curation: str | None = Query(
+        None, description="Optional curation-state filter (curated, generated, unknown)"
+    ),
     search: str | None = Query(None, description="Search by disease ID or name"),
     limit: int = Query(50, ge=1, le=500),
     offset: int = Query(0, ge=0),
-    sort_by: str = Query("disease_id", description="Sort field"),
+    sort_by: str = Query("curation_tier", description="Sort field"),
     sort_desc: bool = Query(False, description="Sort descending"),
 ) -> dict[str, Any]:
     """Return corpus readiness tier aggregate and filterable disease completeness from the batch report."""
     from med_research.diseases.corpus_status import DEFAULT_STATUS_PATH, load_status_report
+    from med_research.diseases.curation_tiers import (
+        CURATION_TIER_DEFINITIONS,
+        CURATION_TIER_LABELS,
+        display_curation_tier,
+    )
 
     report = load_status_report(DEFAULT_STATUS_PATH)
     if not report:
@@ -325,19 +425,48 @@ async def corpus_status(
         report = build_corpus_status(limit=50, include_symptom_source=False)
     aggregate = report.get("aggregate", {})
     gap_counts: dict[str, int] = {}
-    per_disease = report.get("per_disease", [])
+    curation_counts: dict[str, int] = {"curated": 0, "generated": 0, "unknown": 0}
+    curation_tier_counts: dict[str, int] = {}
+    # Copy rows: the display-tier fields must not mutate a cached report.
+    per_disease = [dict(row) for row in report.get("per_disease", [])]
     for row in per_disease:
         for g in row.get("config_gaps", []):
             gap_counts[g] = gap_counts.get(g, 0) + 1
+        state = str(row.get("curation_state") or "unknown")
+        curation_counts[state] = curation_counts.get(state, 0) + 1
+
+        readiness = str(row.get("tier") or "blocked")
+        # Shared with the disease picker: an auto-generated partial module is a
+        # scaffold, not a curated L1.
+        display_tier = display_curation_tier(readiness, str(row.get("disease_id") or ""), state)
+        row["curation_tier"] = display_tier
+        row["tier_label"] = CURATION_TIER_LABELS.get(display_tier, display_tier)
+        row["tier_definition"] = CURATION_TIER_DEFINITIONS.get(display_tier, "")
+        row["ci_validated"] = str(row.get("disease_id") or "") in CI_VALIDATED_DISEASES
+        curation_tier_counts[display_tier] = curation_tier_counts.get(display_tier, 0) + 1
     top_gaps = sorted(gap_counts.items(), key=lambda item: item[1], reverse=True)[:10]
 
     filtered = per_disease
     if tier:
         target_tier = tier.strip().lower()
-        filtered = [r for r in filtered if str(r.get("tier", "")).lower() == target_tier]
+        # Match the formal display tier and the underlying readiness tier so a
+        # CI-validated L3 module still appears under L3 as well as ci_validated.
+        filtered = [
+            r
+            for r in filtered
+            if target_tier
+            in (str(r.get("curation_tier", "")).lower(), str(r.get("tier", "")).lower())
+        ]
     if gap:
         target_gap = gap.strip()
         filtered = [r for r in filtered if target_gap in r.get("config_gaps", [])]
+    if curation:
+        target_curation = curation.strip().lower()
+        filtered = [
+            r
+            for r in filtered
+            if str(r.get("curation_state") or "unknown").lower() == target_curation
+        ]
     if search:
         s = search.strip().lower()
         filtered = [
@@ -351,14 +480,30 @@ async def corpus_status(
         "disease_id",
         "name",
         "tier",
+        "curation_tier",
         "gene_count",
         "drug_count",
         "pathway_count",
         "symptom_count",
     }
-    key = sort_by if sort_by in valid_sort_keys else "disease_id"
+    key = sort_by if sort_by in valid_sort_keys else "curation_tier"
+
+    # Default sort puts inspectable curated/reference modules first while
+    # keeping scaffolds visible and honestly labelled.
+    tier_priority = {
+        "ci_validated": 0,
+        "L3": 1,
+        "L2": 2,
+        "L1": 3,
+        "L0": 4,
+        "scaffold": 5,
+        "blocked": 6,
+    }
 
     def get_sort_val(item: dict[str, Any]) -> Any:
+        if key == "curation_tier":
+            display = str(item.get("curation_tier") or "")
+            return (tier_priority.get(display, 99), str(item.get("disease_id") or ""))
         val = item.get(key)
         if val is None:
             return "" if isinstance(key, str) else 0
@@ -370,12 +515,90 @@ async def corpus_status(
 
     return {
         "aggregate": aggregate,
+        "curation_counts": dict(sorted(curation_counts.items())),
+        "curation_tier_counts": dict(sorted(curation_tier_counts.items())),
+        "tier_legend": [
+            {
+                "tier": name,
+                "label": label,
+                "definition": CURATION_TIER_DEFINITIONS.get(name, ""),
+            }
+            for name, label in CURATION_TIER_LABELS.items()
+        ],
         "top_config_gaps": [{"field": k, "count": v} for k, v in top_gaps],
         "report_path": str(DEFAULT_STATUS_PATH),
         "total_matching": total_matching,
         "limit": limit,
         "offset": offset,
         "diseases": paginated,
+    }
+
+
+@router.get("/api/system/evidence-coverage")
+async def evidence_coverage(
+    disease: Annotated[
+        list[str] | None, Query(description="Disease id to measure directly (repeatable)")
+    ] = None,
+    tier: Annotated[
+        str | None, Query(description="Optional tier filter over the corpus sample")
+    ] = None,
+    search: Annotated[str | None, Query(description="Search by disease ID or name")] = None,
+    limit: Annotated[int, Query(ge=1, le=50)] = 25,
+    offset: Annotated[int, Query(ge=0)] = 0,
+) -> dict[str, Any]:
+    """Measure recorded evidence coverage for the diseases currently on screen.
+
+    The corpus table is backed by a bounded sample report, so this endpoint never
+    claims a full-corpus measurement. Coverage is computed only for the requested
+    page (a few milliseconds per module) and is always fresh; a row the caller did
+    not ask for is reported as unmeasured rather than as zero coverage.
+    """
+    from med_research.diseases.corpus_status import DEFAULT_STATUS_PATH, load_status_report
+    from med_research.diseases.evidence_coverage import build_evidence_coverage_report
+
+    if disease:
+        selected = [item for item in dict.fromkeys(disease) if item]
+        report = build_evidence_coverage_report(disease_ids=selected)
+        return {
+            "report": report,
+            "sample": {
+                "source": "explicit",
+                "total_matching": len(selected),
+                "limit": len(selected),
+                "offset": 0,
+                "population_modules": report["scope"]["population_modules"],
+            },
+        }
+
+    cached = load_status_report(DEFAULT_STATUS_PATH)
+    per_disease = cached.get("per_disease", []) if cached else []
+    rows = [row for row in per_disease if isinstance(row, dict) and row.get("disease_id")]
+    if tier:
+        target = tier.strip().lower()
+        rows = [row for row in rows if str(row.get("tier", "")).lower() == target]
+    if search:
+        needle = search.strip().lower()
+        rows = [
+            row
+            for row in rows
+            if needle in str(row.get("disease_id", "")).lower()
+            or needle in str(row.get("name", "")).lower()
+        ]
+    rows.sort(key=lambda row: str(row.get("disease_id", "")))
+    page = rows[offset : offset + limit]
+    selected = [str(row["disease_id"]) for row in page]
+    report = build_evidence_coverage_report(disease_ids=selected)
+    return {
+        "report": report,
+        "sample": {
+            "source": "data/reports/disease_batch_status.json",
+            "total_matching": len(rows),
+            "sample_rows": len(per_disease),
+            "measured": len(selected),
+            "limit": limit,
+            "offset": offset,
+            "population_modules": report["scope"]["population_modules"],
+        },
     }
 
 
