@@ -1,20 +1,13 @@
 name: Documentation
 
+# Staggered behind Tests on purpose: a merge used to fire Tests (~10 jobs),
+# Documentation and CodeQL at the same instant against one installation's API
+# quota. Running docs after Tests completes removes one concurrent consumer.
 on:
-  push:
+  workflow_run:
+    workflows: ["Tests"]
+    types: [completed]
     branches: [main, master]
-    paths:
-      - "docs/**"
-      - "mkdocs.yml"
-      - "docs-theme/**"
-      - "requirements-docs.txt"
-      - "README.md"
-      - "scripts/check_public_*.py"
-      - "tests/test_public_metadata.py"
-      - "pyproject.toml"
-      - "CITATION.cff"
-      - "codemeta.json"
-      - ".github/workflows/docs.yml"
   pull_request:
   workflow_dispatch:
 
@@ -25,6 +18,7 @@ concurrency:
 jobs:
   build:
     name: Documentation
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -32,6 +26,9 @@ jobs:
       id-token: write
     steps:
       - uses: actions/checkout@v7
+        with:
+          # Build the exact commit Tests validated when triggered by workflow_run.
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
@@ -51,13 +48,13 @@ jobs:
       - name: Validate shipped site
         run: python scripts/check_public_site_consistency.py
       - name: Upload Pages artifact
-        if: github.event_name == 'push' && (github.ref == 'refs/heads/master' || github.ref == 'refs/heads/main')
+        if: github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && (github.event.workflow_run.head_branch == 'master' || github.event.workflow_run.head_branch == 'main')
         uses: actions/upload-pages-artifact@v5
         with:
           path: site
 
   deploy:
-    if: github.event_name == 'push' && (github.ref == 'refs/heads/master' || github.ref == 'refs/heads/main')
+    if: github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' && (github.event.workflow_run.head_branch == 'master' || github.event.workflow_run.head_branch == 'main')
     needs: build
     runs-on: ubuntu-latest
     permissions:
