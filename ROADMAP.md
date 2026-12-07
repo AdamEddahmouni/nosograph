@@ -42,7 +42,7 @@ Shipped in v2.3.0 (2026-08-21):
 
 **Maturity:** PUBLIC_ALPHA · ~10,404 discoverable modules, mostly scaffolds ≠ deep curation. Public L2=88 / L3=2 are an n=500 sample.
 
-Internal assessment: [Post-v2.3 roadmap assessment](docs/audits/post-v2.3-roadmap-assessment.md) · Engineering plan: [P2 master plan](docs/roadmaps/p2-master-plan.md)
+Internal assessment: [Post-v2.3 roadmap assessment](docs/audits/post-v2.3-roadmap-assessment.md) · Engineering plan: [P2 master plan](docs/roadmaps/p2-master-plan.md) · Current sprint: [December 2026 sprint plan](docs/roadmaps/sprint-2026-12-plan.md)
 
 Backlog reconciliation (2026-11-30, `master` `271bdca73`): PR #134 merged and PR #116 was auto-closed by that merge. Issues #33, #55, #59, #61, #64, #65, #67, and #69 are closed with code/commit evidence; #62, #63, #70, and #71 are partially landed and remain open pending their full acceptance criteria. See the reconciliation note on [issue #96](https://github.com/AdamEddahmouni/nosograph/issues/96). Published package version remains 0.2.1.
 
