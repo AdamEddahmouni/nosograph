@@ -16,7 +16,7 @@ Treat these values as the maintainer checklist whenever positioning or the socia
 - Public repo `AdamEddahmouni/nosograph`
 - Issues, Discussions, Projects enabled
 - Dependabot config present (`.github/dependabot.yml`)
-- Current public-alpha release v0.2.1; archived releases: v0.2.0 and the v0.1.0 baseline
+- Current public-alpha release v0.3.0; previous releases: v0.2.1, v0.2.0 and the v0.1.0 baseline
 - Canonical About description and GitHub Pages homepage
 - Custom 1280×640 social preview from `docs/assets/brand/social-preview.png`
 - Private vulnerability reporting enabled. Secret scanning and push protection are **documented** as enabled; this environment could not re-verify via GitHub API (null/403). Do not treat them as proven from this file.

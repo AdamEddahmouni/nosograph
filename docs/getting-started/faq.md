@@ -5,7 +5,7 @@ description: Frequently asked questions about NosoGraph scope, data, citation, a
 
 # FAQ
 
-**NosoGraph v0.2.1.** Disease Intelligence. Connected. Open-source research software for connecting disease knowledge, evidence, and provenance across biomedical sources.
+**NosoGraph v0.3.0.** Disease Intelligence. Connected. Open-source research software for connecting disease knowledge, evidence, and provenance across biomedical sources.
 
 **Who is it for?** Researchers, developers, students, curators, and institutions evaluating open research software.
 

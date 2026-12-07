@@ -5,7 +5,7 @@ description: Cite the current NosoGraph release with the all-versions concept DO
 
 # Citation
 
-Use the repository `CITATION.cff` for canonical software metadata. The current version **0.2.1**. Because no v0.2.1 archive record exists yet, cite the all-versions concept DOI:
+Use the repository `CITATION.cff` for canonical software metadata. The current version **0.3.0**. Because no v0.3.0 archive record exists yet, cite the all-versions concept DOI:
 
 - [10.5281/zenodo.22055279](https://doi.org/10.5281/zenodo.22055279) — concept DOI for NosoGraph versions.
 - [10.5281/zenodo.22062925](https://doi.org/10.5281/zenodo.22062925) — historical v0.2.0 version DOI only.
