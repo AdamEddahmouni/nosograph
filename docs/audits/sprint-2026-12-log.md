@@ -103,6 +103,36 @@ Cut/added: no cuts. W5 still not started (stretch, gated on D5).
 Next: release PR (W1-R4) at the D5 checkpoint, then W6-2 (Windows quickstart)
 and the §11 exit-criteria sweep.
 
+### D2 addendum (same working day)
+
+Done: W5-G1 UTC clock (PR #162); W6-2 Windows PowerShell quickstart (PR #169);
+W6-3 issue triage (#31 closed via #156, six issues rewritten with entry points,
+steps and verification commands: #27, #28, #29, #30, #32, #34). Exploratory
+agent lanes (each feature split into its own PR): Mendelian randomization
+engine (#163), Ctrl/Cmd+K command palette (#164), knowledge-gap engine (#165),
+Compare CLI workflow (#166), concept glossary (#167), survival analysis engine
+(#168), meta-analysis engine (#170), import-graph auditor (#171), Phenopacket
+API (#172), shareable dashboard views (#173, stacked on #164).
+
+Verified: W5-G1 offline suite 2924 passed / 21 skipped (exit 0), mypy 304 files
+clean, PR gate clean; W6-2 `mkdocs build --strict` exit 0, serve probe 200 on
+`/api/health`, worker started against a temporary Redis, focused tests 3 passed;
+import-graph auditor against the real repo: 21,169 modules, 1,274 edges, 0
+import-time cycles, 4 baselined layering violations.
+
+Discovered: a bare `python` on this host is 3.10 (below the project minimum) and
+`py -3.12` does not resolve even though `py --list` shows 3.12 - `uv venv
+--python 3.12` is the verified path; the Linux-resolved locks need the
+`nvidia-*`/`uvloop`/`triton` filter to install on Windows; `mkdocs build` warns
+about one excluded link in `getting-started/demo.md` (pre-existing INFO, not an
+error).
+
+Cut/added: no cuts; added the exploratory lanes above (owner-directed ambition
+work, outside the sprint's §5 table but each file-disjoint and PR-separated).
+
+Next: owner merges; then the W1-R4 release PR, and W5-G2/G3 as the remaining
+stretch items.
+
 ### D1 snapshot (§3 re-measured against the live checkout)
 
 | Fact | Plan §3 | Measured 2026-12-06 | Drift |
