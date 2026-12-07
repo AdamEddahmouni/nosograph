@@ -1,6 +1,6 @@
 # Changelog
 
-## [0.3.0] - 2026-12-18
+## [0.3.0] - 2026-12-07
 
 **NosoGraph v0.3.0 - Beta gate preparation** (MINOR; `scripts/next_release.py --range v0.2.1..HEAD`)
 
