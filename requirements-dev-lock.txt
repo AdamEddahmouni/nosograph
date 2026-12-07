@@ -175,13 +175,13 @@ markdown-it-py==4.2.0
     # via rich
 markupsafe==3.0.3
     # via jinja2
-matplotlib==3.11.1
+matplotlib==3.11.2
     # via
     #   -r requirements.in
     #   gseapy
 mdurl==0.1.2
     # via markdown-it-py
-meeko==0.7.1
+meeko==0.8.0
     # via -r requirements.in
 mmh3==5.3.0
     # via chromadb
@@ -446,7 +446,7 @@ scipy==1.17.1
     #   sentence-transformers
     #   shap
     #   xgboost
-sentence-transformers==6.0.1
+sentence-transformers==6.2.0
     # via -r requirements-dev.in
 shap==0.51.0
     # via -r requirements.in
