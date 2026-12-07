@@ -13,9 +13,9 @@
 # Historical 10,407 was discoverable (10,404) plus the 3-id blocklist
 # (including the zz_scaffold_test fixture that is not a committed directory).
 # It is not a live counter.
-version: "0.2.1"
+version: "0.3.0"
 maturity: PUBLIC_ALPHA
-release_date: "2026-08-22"
+release_date: "2026-12-18"
 repository: "https://github.com/AdamEddahmouni/nosograph"
 python: ["3.11", "3.12"]
 metrics:
@@ -30,7 +30,7 @@ metrics:
   ci_validated: 8
   registered_pipeline_adapters: 25
   analysis_pipelines: 25
-  offline_tests: 2445
+  offline_tests: 3334
 metric_kind:
   registry_modules: full-corpus
   discoverable_modules: full-corpus

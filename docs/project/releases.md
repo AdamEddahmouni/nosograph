@@ -4,7 +4,7 @@ description: Current and historical NosoGraph releases on the public-alpha v0.x 
 
 # Releases
 
-Current public-alpha release: **v0.2.1**. Release notes: [v0.2.1 Stabilization](../release-notes/v0.2.1.md). Changelog: repository [`CHANGELOG.md`](https://github.com/AdamEddahmouni/nosograph/blob/master/CHANGELOG.md).
+Current public-alpha release: **v0.3.0**. Latest release notes: [v0.2.1 Stabilization](../release-notes/v0.2.1.md); older notes: [v0.2.1 Stabilization](../release-notes/v0.2.1.md). Changelog: repository [`CHANGELOG.md`](https://github.com/AdamEddahmouni/nosograph/blob/master/CHANGELOG.md).
 
 The [v0.2.0 Compare V2 release](../release-notes/v0.2.0.md) remains the most recent feature milestone and its archived record is historical metadata for v0.2.0 only.
 

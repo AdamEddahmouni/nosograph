@@ -5,7 +5,7 @@ description: How to evaluate NosoGraph locally and the status of a public hosted
 
 # Demo
 
-There is **no public hosted demo** in v0.2.1. GitHub Pages is MkDocs documentation. The FastAPI dashboard is local or self-hosted. Do not treat `https://adameddahmouni.github.io/nosograph/` as the application.
+There is **no public hosted demo** in v0.3.0. GitHub Pages is MkDocs documentation. The FastAPI dashboard is local or self-hosted. Do not treat `https://adameddahmouni.github.io/nosograph/` as the application.
 
 ## Local evaluation
 

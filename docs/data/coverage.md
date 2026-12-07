@@ -5,7 +5,7 @@ description: Read NosoGraph registry breadth, validation subsets, and curation-d
 
 # Disease coverage
 
-This page describes repository coverage metadata, not clinical coverage or scientific completeness. The current public snapshot is v0.2.1, released 2026-08-22; authoritative numbers live in [public-status.yaml](../generated/public-status.yaml).
+This page describes repository coverage metadata, not clinical coverage or scientific completeness. The current public snapshot is v0.3.0, released 2026-12-18; authoritative numbers live in [public-status.yaml](../generated/public-status.yaml).
 
 **These counts measure different things. Do not substitute one for another.**
 

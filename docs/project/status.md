@@ -5,7 +5,7 @@ description: Current NosoGraph release, maturity, repository metrics, and suppor
 
 # Current status
 
-**NosoGraph v0.2.1 · Public Alpha · 2026-08-22** (backlog reconciled 2026-11-30 at `master` `271bdca73`; see [issue #96](https://github.com/AdamEddahmouni/nosograph/issues/96))
+**NosoGraph v0.3.0 · Public Alpha · 2026-08-22** (backlog reconciled 2026-11-30 at `master` `271bdca73`; see [issue #96](https://github.com/AdamEddahmouni/nosograph/issues/96))
 
 NosoGraph is open-source research software for connecting biomedical knowledge, evidence, and provenance. It is for research use only, not medical advice, diagnosis, or clinical decision support. Live documentation is whatever SHA GitHub Pages currently serves from `master`; **GitHub Pages is documentation, not the FastAPI app**. The dashboard is local or self-hosted. There is **no hosted public demo**. Community/patient posting is not implemented.
 

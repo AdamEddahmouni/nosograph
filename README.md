@@ -81,7 +81,7 @@ Evidence records support claims; they are not automatic proof. Supporting, contr
 
 ## Current status
 
-**NosoGraph v0.2.1 · Public Alpha · repository snapshot 2026-08-22**
+**NosoGraph v0.3.0 · Public Alpha · repository snapshot 2026-12-18**
 
 | Repository-backed measure | Value |
 |---|---:|
@@ -94,7 +94,7 @@ Evidence records support claims; they are not automatic proof. Supporting, contr
 | Reference modules | 6 |
 | CI-validated modules | 8 |
 | Registered pipeline adapters | 25 |
-| Offline tests selected in the v0.2.1 suite | 2,445 |
+| Offline tests selected in the v0.3.0 suite | 3,334 |
 
 Values come from [`docs/generated/public-status.yaml`](docs/generated/public-status.yaml). **Discoverable ≠ harvest JSON ≠ curation depth.** Most modules are Open Targets scaffolds. L2=88 and L3=2 are an n=500 alphabetical sample, not a full-corpus count; the consensus set is 23. L3 is a hand-curated **literature consensus**, not a computed expression analysis; per-gene study accessions are not recorded. The stale public figure 10,407 was discoverable (10,404) plus the 3-id blocklist (including a test-only fixture). Regenerate live counts with `python scripts/refresh_public_status.py`. See [coverage](docs/data/coverage.md).
 
@@ -110,7 +110,7 @@ Questions belong in [GitHub Discussions](https://github.com/AdamEddahmouni/nosog
 
 ## Citation
 
-Cite v0.2.1 with the all-versions concept DOI [10.5281/zenodo.22055279](https://doi.org/10.5281/zenodo.22055279) until a v0.2.1 archive record exists. The historical version DOI [10.5281/zenodo.22062925](https://doi.org/10.5281/zenodo.22062925) identifies v0.2.0 only. Canonical metadata is available through GitHub's citation UI and [`CITATION.cff`](CITATION.cff).
+Cite v0.3.0 with the all-versions concept DOI [10.5281/zenodo.22055279](https://doi.org/10.5281/zenodo.22055279) until a v0.3.0 archive record exists. The historical version DOI [10.5281/zenodo.22062925](https://doi.org/10.5281/zenodo.22062925) identifies v0.2.0 only. Canonical metadata is available through GitHub's citation UI and [`CITATION.cff`](CITATION.cff).
 
 ```bibtex
 @software{nosograph2026,
@@ -118,7 +118,7 @@ Cite v0.2.1 with the all-versions concept DOI [10.5281/zenodo.22055279](https://
   author  = {Eddahmouni, Adam and NosoGraph contributors},
   year    = {2026},
   url     = {https://github.com/AdamEddahmouni/nosograph},
-  version = {0.2.1},
+  version = {0.3.0},
   doi     = {10.5281/zenodo.22055279}
 }
 ```
