@@ -2,11 +2,13 @@
 
 from __future__ import annotations
 
-from datetime import date, datetime, timezone
+from datetime import date, datetime
 from typing import Any, Callable, Literal, cast
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
+
+from med_research.timeutil import utc_now
 
 SourceName = Literal[
     "pubmed", "clinical_trials", "gwas", "fda_labels", "opentargets", "gtex", "biorxiv", "chembl"
@@ -29,7 +31,7 @@ ClaimRelationship = Literal[
 
 
 def _utc_now() -> datetime:
-    return datetime.now(timezone.utc)
+    return utc_now()
 
 
 def _canonical_url(value: str) -> str:

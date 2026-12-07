@@ -18,7 +18,6 @@ import json
 import logging
 import sys
 from collections import Counter
-from datetime import datetime
 from functools import partial
 from pathlib import Path
 from typing import Any, cast
@@ -35,6 +34,7 @@ from med_research.pipeline.knowledge_graph.config import load_genes as config_lo
 from med_research.pipeline.progress import StandardProgress, _tick, cli_progress
 from med_research.pipeline.results import TrialRecord, TrialRunResult
 from med_research.rate_limiter import rate_limited_sleep
+from med_research.timeutil import iso_utc
 
 logger = logging.getLogger(__name__)
 
@@ -586,7 +586,7 @@ def track_trials(
         "trials": trials,
         "stats": stats,
         "kg_crossref": kg_crossref,
-        "timestamp": datetime.now().isoformat(),
+        "timestamp": iso_utc(),
     }
     cache_set(NS_CLINICAL_TRIALS, cache_lookup_key, cache_data, use_cache=use_cache)
     logger.info("💾 Cached %d trials (namespace=%s)", len(trials), NS_CLINICAL_TRIALS)

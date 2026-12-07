@@ -19,7 +19,6 @@ Version semantics are deliberately conservative:
 from __future__ import annotations
 
 import shutil
-from datetime import UTC, datetime
 from pathlib import Path
 
 from med_research.biomed.identifiers import fingerprint_json
@@ -27,6 +26,7 @@ from med_research.biomed.imports.hpoa import HpoAnnotationAdapter
 from med_research.biomed.imports.models import ImportBundle, _artifact_checksum
 from med_research.biomed.models import ResourcePolicy
 from med_research.biomed.sync.models import SyncDiff, SyncProvenance, SyncStage
+from med_research.timeutil import utc_now
 
 
 class HpoaSyncSource:
@@ -172,7 +172,7 @@ class HpoaSyncSource:
             checksum=bundle.snapshot.checksum,
             snapshot_id=bundle.snapshot.id,
             manifest_fingerprint=fingerprint_json(payload),
-            retrieved_at=datetime.now(UTC),
+            retrieved_at=utc_now(),
             importer_name="HpoaSyncSource",
             importer_version="1.0.0",
             stages_completed=[SyncStage(item) for item in stages_completed],

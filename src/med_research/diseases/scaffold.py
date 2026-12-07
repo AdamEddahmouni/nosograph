@@ -40,6 +40,7 @@ from typing import Any, Callable, Optional, Union, cast
 from med_research.cache import CacheManager
 from med_research.exceptions import ConfigurationError
 from med_research.logging_config import get_logger
+from med_research.timeutil import iso_utc, utc_now
 
 logger = get_logger(__name__)
 
@@ -1786,14 +1787,14 @@ def _write_prune_backup(
     backup_dir = data_dir / "backups"
     backup_dir.mkdir(parents=True, exist_ok=True)
     # Microseconds so two prunes in the same second never clobber each other's backup.
-    backup_path = backup_dir / f"pruned_{disease_id}_{datetime.now():%Y%m%d_%H%M%S_%f}.json"
+    backup_path = backup_dir / f"pruned_{disease_id}_{utc_now():%Y%m%d_%H%M%S_%f}.json"
     pathway_memberships = {
         gid: [p["id"] for p in existing_pathways if gid in (p.get("key_components") or [])]
         for gid in sorted(pruned_gene_ids)
     }
     payload = {
         "disease_id": disease_id,
-        "pruned_at": datetime.now().isoformat(timespec="seconds"),
+        "pruned_at": iso_utc(timespec="seconds"),
         "note": (
             "Entities removed by `med-research disease refresh --prune` because no "
             "source reported them on this run. Restore with "

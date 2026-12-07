@@ -1,9 +1,9 @@
-import datetime
 import logging
 
 from fastapi import APIRouter, HTTPException
 from fastapi.responses import JSONResponse
 
+from med_research.timeutil import utc_now
 from med_research.web.config import PIPELINE_DIR
 from med_research.web.services.dossier_service import (
     collect_module_data,
@@ -30,7 +30,7 @@ async def generate_dossier():
     html_content = render_dossier_html(module_data)
 
     # 3. Create timestamped filenames
-    timestamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    timestamp = utc_now().strftime("%Y%m%dT%H%M%SZ")
     dossier_dir = PIPELINE_DIR / "dossier"
     dossier_dir.mkdir(parents=True, exist_ok=True)
     pdf_path = dossier_dir / f"{timestamp}_dossier.pdf"

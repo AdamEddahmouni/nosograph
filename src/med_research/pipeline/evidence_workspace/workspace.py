@@ -2,13 +2,13 @@
 
 from __future__ import annotations
 
-from datetime import datetime, timezone
 from typing import Any
 from uuid import uuid4
 
 from med_research.diseases.base import Disease
 from med_research.pipeline.progress import StandardProgress, _tick
 from med_research.pipeline.provenance import build_provenance, package_version
+from med_research.timeutil import utc_now
 
 from .extraction import extract_claims
 from .graph import build_graph_explanations
@@ -57,7 +57,7 @@ def run_workspace(
     validate_disease_contract(request.disease_id)
     run_id = f"ew-{uuid4().hex}"
     _tick(progress_callback, "validating request", 1, 8)
-    started = datetime.now(timezone.utc)
+    started = utc_now()
     search_terms = build_search_terms(request)
     _tick(progress_callback, "building search plan", 2, 8)
     source_map = sources or default_sources()
@@ -106,7 +106,7 @@ def run_workspace(
     for ranking in graph_candidates:
         ranking.graph_explanation_ids = [graph_by_candidate[ranking.candidate_id]]
     _tick(progress_callback, "building dossier", 7, 8)
-    completed = datetime.now(timezone.utc)
+    completed = utc_now()
     try:
         request_dump = request.model_dump(mode="json")
     except TypeError:

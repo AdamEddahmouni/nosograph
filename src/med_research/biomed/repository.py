@@ -41,6 +41,7 @@ from med_research.biomed.models import (
     ResourceSnapshot,
     RunStatus,
 )
+from med_research.timeutil import utc_now
 
 T = TypeVar("T")
 
@@ -101,7 +102,7 @@ def _dt_to_str(value: datetime | None) -> str | None:
 
 def _dt_from_str(value: str | None) -> datetime:
     if not value:
-        return datetime.now(UTC)
+        return utc_now()
     return datetime.fromisoformat(value)
 
 
@@ -791,7 +792,7 @@ class BiomedicalRepository:
         }
         fingerprint = research_run_fingerprint(fingerprint_payload)
         run_id = research_run_uuid(fingerprint)
-        now = datetime.now(tz=UTC)
+        now = utc_now()
         run = ResearchRun(
             id=run_id,
             parent_run_id=spec.parent_run_id,
@@ -921,17 +922,17 @@ class BiomedicalRepository:
             result_payload = current.result
             warning_payload = list(current.warnings)
             if status is RunStatus.RUNNING:
-                started_at = datetime.now(tz=UTC)
+                started_at = utc_now()
             if status is RunStatus.COMPLETED:
                 if result is None:
                     raise BiomedicalValidationError("Completed runs require a result payload")
-                finished_at = datetime.now(tz=UTC)
+                finished_at = utc_now()
                 result_payload = result
                 warning_payload = list(warnings or [])
             if status is RunStatus.FAILED:
                 if not warnings:
                     raise BiomedicalValidationError("Failed runs require warnings")
-                finished_at = datetime.now(tz=UTC)
+                finished_at = utc_now()
                 warning_payload = list(warnings)
             connection.execute(
                 """

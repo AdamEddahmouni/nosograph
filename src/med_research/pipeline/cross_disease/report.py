@@ -11,12 +11,12 @@ Generates a standalone HTML report with:
 
 import json
 from collections.abc import Mapping
-from datetime import datetime
 from pathlib import Path
 from typing import Any
 
 from med_research.pipeline.provenance import ProvenanceMetadata
 from med_research.pipeline.reporting import render_report, report_output_dir
+from med_research.timeutil import local_now
 
 
 def generate_html_report(
@@ -189,7 +189,7 @@ def generate_html_report(
         "reports/cross_disease.html",
         {
             "ctx_0": n_diseases,
-            "ctx_1": datetime.now().strftime("%B %d, %Y at %H:%M"),
+            "ctx_1": local_now().strftime("%B %d, %Y at %H:%M"),
             "ctx_2": len(mdd),
             "ctx_3": disease_cards_html,
             "ctx_4": n_shared_genes,

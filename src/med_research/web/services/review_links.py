@@ -7,9 +7,11 @@ import hashlib
 import hmac
 import json
 import os
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timedelta
 from typing import Any
 from urllib.parse import quote
+
+from med_research.timeutil import utc_now
 
 
 def _secret() -> str:
@@ -45,7 +47,7 @@ def create_review_link(
     """Create an expiring link, or return None when no deployment secret is configured."""
     if not _secret():
         return None
-    current = now or datetime.now(timezone.utc)
+    current = now or utc_now()
     payload = {
         "researcher_id": researcher_id,
         "digest_key": digest_key,
@@ -64,7 +66,7 @@ def verify_review_token(token: str, *, now: datetime | None = None) -> dict[str,
         if not secret or not hmac.compare_digest(actual, expected):
             return None
         payload = json.loads(base64.urlsafe_b64decode(encoded + "=" * (-len(encoded) % 4)).decode())
-        current_timestamp = int((now or datetime.now(timezone.utc)).timestamp())
+        current_timestamp = int((now or utc_now()).timestamp())
         if int(payload["expires_at"]) < current_timestamp:
             return None
         researcher_id = str(payload["researcher_id"])

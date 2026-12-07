@@ -29,7 +29,6 @@ from __future__ import annotations
 
 import shutil
 from collections.abc import Iterable
-from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
@@ -39,6 +38,7 @@ from med_research.biomed.imports.models import ImportBundle, _artifact_checksum
 from med_research.biomed.imports.mondo import MondoAdapter
 from med_research.biomed.models import ResourcePolicy
 from med_research.biomed.sync.models import SyncDiff, SyncProvenance, SyncStage
+from med_research.timeutil import utc_now
 
 # Count keys reported by ``diff``; iterated in a fixed order so repeated runs
 # produce byte-identical output.
@@ -244,7 +244,7 @@ class MondoSyncSource:
             checksum=bundle.snapshot.checksum,
             snapshot_id=bundle.snapshot.id,
             manifest_fingerprint=fingerprint_json(payload),
-            retrieved_at=datetime.now(UTC),
+            retrieved_at=utc_now(),
             importer_name="MondoSyncSource",
             importer_version=self.IMPORTER_VERSION,
             stages_completed=[SyncStage(item) for item in stages_completed],

@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import json
-from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Optional, cast
 
@@ -11,6 +10,7 @@ from med_research.diseases.base import Disease
 from med_research.diseases.curation_state import classify_curation_state
 from med_research.diseases.registry_quality import is_blocked_slug
 from med_research.diseases.tier_model import aggregate_tiers, compute_tier
+from med_research.timeutil import utc_now
 
 ROOT = Path(__file__).resolve().parents[3]
 DEFAULT_STATUS_PATH = ROOT / "data" / "reports" / "disease_batch_status.json"
@@ -90,7 +90,7 @@ def build_corpus_status(
     aggregate["L2_pipeline_ready"] = aggregate.get("L2", 0)
 
     return {
-        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "generated_at": utc_now().isoformat(),
         "aggregate": aggregate,
         "per_disease": per_disease,
     }

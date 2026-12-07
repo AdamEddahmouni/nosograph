@@ -3,12 +3,12 @@ HTML report generator for Evidence Monitor diff results.
 """
 
 from collections.abc import Mapping
-from datetime import datetime
 from pathlib import Path
 from typing import Any
 
 from med_research.pipeline.provenance import ProvenanceMetadata
 from med_research.pipeline.reporting import disease_context, render_report, report_output_dir
+from med_research.timeutil import local_now
 
 
 def generate_html_report(
@@ -37,7 +37,7 @@ def generate_html_report(
     total_changes = diff.get("total_changes", 0)
     alerts = diff.get("alerts", [])
     changes = diff.get("changes", {})
-    gen_time = datetime.now().strftime("%B %d, %Y at %H:%M")
+    gen_time = local_now().strftime("%B %d, %Y at %H:%M")
 
     # Counts
     prev_queries = len(prev_snapshot.get("queries", {}))

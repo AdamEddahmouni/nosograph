@@ -14,12 +14,12 @@ import base64
 import io
 import math
 from collections.abc import Mapping
-from datetime import datetime
 from pathlib import Path
 from typing import Any
 
 from med_research.pipeline.provenance import ProvenanceMetadata
 from med_research.pipeline.reporting import disease_context, render_report, report_output_dir
+from med_research.timeutil import local_now
 
 try:
     import matplotlib
@@ -92,7 +92,7 @@ def generate_bioinformatics_report(
             "enrichment_html": enrichment_html,
             "ppi_html": ppi_html,
             "gwas_html": gwas_html,
-            "generated_at": datetime.now().strftime("%B %d, %Y at %H:%M"),
+            "generated_at": local_now().strftime("%B %d, %Y at %H:%M"),
             "ctx_disease": context["name"],
             "ctx_disease_id": context["id"],
             "ctx_report_name": context["report_name"],

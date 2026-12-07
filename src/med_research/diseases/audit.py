@@ -15,12 +15,12 @@ best-effort — a failed audit write never fails the prune/restore itself.
 from __future__ import annotations
 
 import json
-from datetime import datetime
 from pathlib import Path
 from typing import Optional
 
 from med_research.diseases.scaffold import sanitize_id
 from med_research.logging_config import get_logger
+from med_research.timeutil import iso_utc
 
 logger = get_logger(__name__)
 
@@ -60,7 +60,7 @@ def append_audit(
     """
     row = {
         "version": AUDIT_VERSION,
-        "ts": datetime.now().isoformat(timespec="seconds"),
+        "ts": iso_utc(timespec="seconds"),
         **entry,
     }
     path = audit_path(disease_id, target_dir)
