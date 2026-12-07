@@ -1,7 +1,6 @@
 """Celery application and analysis tasks — with real-time progress reporting."""
 
 import os
-from datetime import datetime, timezone
 from typing import Any, Callable
 from uuid import uuid4
 
@@ -9,6 +8,7 @@ from celery import Celery
 
 from med_research.pipeline.progress import StandardProgress
 from med_research.pipeline.registry import celery_task_routes, module_catalog
+from med_research.timeutil import utc_now
 from med_research.web.config import CELERY_BROKER_URL, CELERY_RESULT_BACKEND
 
 
@@ -192,7 +192,7 @@ def task_dispatch_workspace_digests() -> dict[str, object]:
     from med_research.web.services.workspace_store import WorkspaceRunStore
 
     store = WorkspaceRunStore(WORKSPACE_DB_PATH)
-    researcher_ids = store.due_weekly_digest_researchers(datetime.now(timezone.utc))
+    researcher_ids = store.due_weekly_digest_researchers(utc_now())
     for researcher_id in researcher_ids:
         task_dispatch_workspace_digest.delay(researcher_id)
     return {"queued": len(researcher_ids), "researcher_ids": researcher_ids}

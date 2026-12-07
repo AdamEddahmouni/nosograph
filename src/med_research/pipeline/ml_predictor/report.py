@@ -10,12 +10,12 @@ Generates a standalone HTML report with:
 import base64
 import io
 from collections.abc import Mapping
-from datetime import datetime
 from pathlib import Path
 from typing import Any
 
 from med_research.pipeline.provenance import ProvenanceMetadata
 from med_research.pipeline.reporting import disease_context, render_report, report_output_dir
+from med_research.timeutil import local_now
 
 try:
     import matplotlib
@@ -81,7 +81,7 @@ def generate_ml_report(
             "importance_chart": importance_chart,
             "shap_chart": shap_chart,
             "feature_importance": feature_importance,
-            "generated_at": datetime.now().strftime("%B %d, %Y at %H:%M"),
+            "generated_at": local_now().strftime("%B %d, %Y at %H:%M"),
             "ctx_disease": context["name"],
             "ctx_disease_id": context["id"],
         },

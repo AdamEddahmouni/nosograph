@@ -2,9 +2,86 @@
 
 ## [Unreleased]
 
+**NosoGraph v0.3.0 - Beta gate preparation** (MINOR; `scripts/next_release.py --range v0.2.1..HEAD`)
+
+Every entry traces to a pull request merged since v0.2.1: 31 first-parent release
+entries (24 merge commits and 7 squash merges) covering 204 commits. A bare
+commit hash marks a direct commit on `master` with no PR.
+
+### Added
+
+- Tier-gated Atlas filters with explicit curation labels, so scaffold, curated, and L3 diseases are distinguishable in the explorer (#139).
+- Disease-level phenotype evidence export (CLI + JSON), evidence-coverage inspection, identifier audits, evidence-density gates, MONDO/HPOA sync-source registration, and RA ClinVar provenance with audit alerts (#134).
+- Local demo safety package: snapshot-backed demo mode, a `demo` CLI, and the Compose demo profile (#109).
+- Public documentation website redesign: token-driven landing page, dark-scheme focus rings, restyled tables and admonitions, and Home-first navigation (#54).
+- Visual system revamp: design tokens, dashboard shell restructure, compositor-only motion with reduced-motion support, mobile navigation keyboard/Esc contracts, and a responsive, colour-independent dashboard (`005d447c4`).
+
 ### Changed
 
-- The mypy ratchet (`make typecheck`) expands from 173 to 295 files in two waves: first the hardened pipeline modules (`pipeline/agent`, `pipeline/external`, `pipeline/lead_opt/pipeline.py`, `pipeline/matching_engine`, `pipeline/pharmacogenomics`, `pipeline/semantic_search/__init__.py`) and the `web/api/pgx`, `web/routers/biomed_analytics`, and `web/routers/stream` web surfaces, then all remaining tracked `src/med_research` modules outside the generated `diseases/` scaffold registry (109 files, including `pipeline/reporting.py`, `web/config.py`, `web/api_key.py`, `biomed/analytics`, `biomed/sync`, `biomed/imports` adapters, and the `web/routers/agent`, `lead_opt`, `patient_matching`, and `spatial` surfaces); the full list type-checks cleanly. The generated disease-scaffold tree (~20,800 files) remains intentionally out of scope.
+- The mypy ratchet (`make typecheck`) expands from 173 to 295 files in two waves: first the hardened pipeline modules (`pipeline/agent`, `pipeline/external`, `pipeline/lead_opt/pipeline.py`, `pipeline/matching_engine`, `pipeline/pharmacogenomics`, `pipeline/semantic_search/__init__.py`) and the `web/api/pgx`, `web/routers/biomed_analytics`, and `web/routers/stream` web surfaces, then all remaining tracked `src/med_research` modules outside the generated `diseases/` scaffold registry (109 files, including `pipeline/reporting.py`, `web/config.py`, `web/api_key.py`, `biomed/analytics`, `biomed/sync`, `biomed/imports` adapters, and the `web/routers/agent`, `lead_opt`, `patient_matching`, and `spatial` surfaces); the full list type-checks cleanly. The generated disease-scaffold tree (~20,800 files) remains intentionally out of scope (#115).
+- Source-of-truth stabilization across roadmap, status, and governance docs (#106, #137).
+- Public site release polish and metadata guard (#98).
+
+### Fixed
+
+- Skills `--search` keeps UTF-8 text intact, guards the index against drift, and never truncates the matching text (#142, #143).
+- Dashboard and API surfaces return graceful empty states when the biomedical store is missing (#110).
+- The demo browser test matches the snapshot condition label case-insensitively (#140).
+
+### Security
+
+- Resolved all four chromadb CVEs and 63 code-scanning alerts (#97).
+- Remediated certifi and Pillow advisories together (#132).
+- urllib3 2.8.0 clears PYSEC-2026-4175/4176/4177 (#120).
+
+### Dependencies
+
+- Runtime: websockets 17.1 (#100), mkdocs >=1.6.1,<2 (#46), gseapy 1.3.1 (#119), oauthlib 4.0.0 (#118).
+- Development: sentence-transformers 6.0.1 (#101), responses 0.26.3 (#99), chromadb 0.6.3 to 1.5.9 (#117).
+- GitHub Actions: upload-pages-artifact 3 to 5 (#44), deploy-pages 4 to 5 (#45).
+
+### Internal
+
+- Blocking mypy typecheck and the license/SBOM gate in CI (#102).
+- Demo Compose configuration validation without starting services (#138).
+- CI, accessibility, and harvest-exclusion hygiene (#107).
+- Agent-skill catalogue curated behind a prompt-safe sync (#141).
+- Demo artifact ignores and Open Targets fixture stabilization (#114).
+- Pre-project closure documentation and governance truth (#105).
+- The remaining commits since v0.2.1 are docs, tests, styles, builds, and chores inside the PRs above; nothing public is omitted silently.
+
+### Known limitations
+
+- Third-party warnings remain visible and documented: FastAPI/Starlette TestClient's future `httpx2` migration and SHAP/Matplotlib color-map deprecations (dependency-family work deferred to the ledger).
+- The mypy ratchet across remaining legacy runtime boundaries continues as incremental debt work.
+
+### Verification
+
+Commands run for this release (Windows host; `make` is absent, so the §0.2
+command map of `docs/roadmaps/sprint-2026-12-plan.md` is used):
+
+```bash
+python -m ruff check src tests
+python -m ruff format --check src tests
+python scripts/lock_verify.py
+python -m piptools compile --quiet --dry-run --output-file=requirements-lock.txt requirements.in
+python -m piptools compile --quiet --dry-run --output-file=requirements-dev-lock.txt requirements-dev.in -c requirements-lock.txt
+python scripts/lock_verify.py --compare-locks requirements-dev-lock.txt
+python scripts/check_licenses.py --lock requirements-lock.txt
+python scripts/check_imports.py
+python scripts/check_public_metadata.py
+python scripts/check_registry_harvest.py
+python scripts/check_public_fonts.py
+python -m pytest tests/ -m "unit and not network and not slow" -q --tb=short -n 0 --ignore=tests/test_evidence_workspace_browser.py --ignore=tests/test_dashboard_a11y_browser.py
+python -m mypy <the typecheck file list from the Makefile>
+```
+
+Measured at D1 of the 2026-12 sprint: offline tier **2913 passed, 21 skipped**
+in 622.72s; mypy **303 files clean**; unit tier 2934 of 3071 collected. The only
+non-zero local step is `lock_verify` on Windows (2 Linux-only pins,
+`nvidia-nccl-cu12` and `uvloop`, cannot install); the lock files themselves are
+fresh and mutually consistent. Release-time gates additionally run
+`python scripts/check_public_metadata.py` and `gh run list --branch master`.
 
 ## [0.2.1] — 2026-08-22
 

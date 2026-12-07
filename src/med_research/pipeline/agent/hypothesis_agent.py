@@ -7,13 +7,13 @@ therapeutic target hypotheses with confidence scores and experimental validation
 
 from __future__ import annotations
 
-import datetime
 import logging
 from collections.abc import Mapping, Sequence
 from dataclasses import asdict, dataclass, field
 from typing import Any, Dict, List, Optional
 
 from med_research.diseases.base import Disease, DiseaseProfile
+from med_research.timeutil import utc_now
 
 logger = logging.getLogger(__name__)
 
@@ -39,9 +39,7 @@ class TargetHypothesis:
     biomarkers: List[str]
     safety_considerations: List[str]
     recommended_assays: List[str]
-    generated_at: str = field(
-        default_factory=lambda: datetime.datetime.now(datetime.timezone.utc).isoformat()
-    )
+    generated_at: str = field(default_factory=lambda: utc_now().isoformat())
 
     def to_dict(self) -> Dict[str, Any]:
         return asdict(self)

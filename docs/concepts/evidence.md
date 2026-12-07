@@ -5,7 +5,7 @@ description: Canonical reference for NosoGraph evidence direction, claim attachm
 
 # Evidence
 
-Evidence records are source-linked records attached to typed claims. They provide context for inspection and can carry a directional relationship to the claim. This page is the canonical interpretation reference; product guides should link here rather than redefine the vocabulary.
+Evidence records are source-linked records attached to typed claims. They provide context for inspection and can carry a directional relationship to the claim. This page is the canonical interpretation reference; product guides should link here rather than redefine the vocabulary. The [glossary](glossary.md) collects the wider NosoGraph vocabulary in one place.
 
 > **Claim is not proof. Association is not causation.** Evidence direction describes how a stored record relates to a claim. It does not establish a universal confidence score, scientific finality, or clinical recommendation.
 

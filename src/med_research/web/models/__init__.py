@@ -6,6 +6,7 @@ from typing import Any, Optional
 from pydantic import BaseModel, Field
 
 from med_research import __version__
+from med_research.timeutil import iso_utc
 
 # ── System / Job Models ────────────────────────────────────────────────────
 
@@ -13,7 +14,7 @@ from med_research import __version__
 class HealthResponse(BaseModel):
     status: str = "ok"
     version: str = Field(default_factory=lambda: __version__)
-    timestamp: str = Field(default_factory=lambda: datetime.now().isoformat())
+    timestamp: str = Field(default_factory=lambda: iso_utc())
 
 
 class ComponentStatus(BaseModel):
@@ -30,7 +31,7 @@ class DemoModeMetadata(BaseModel):
 class ReadyResponse(BaseModel):
     status: str
     version: str = Field(default_factory=lambda: __version__)
-    timestamp: str = Field(default_factory=lambda: datetime.now().isoformat())
+    timestamp: str = Field(default_factory=lambda: iso_utc())
     components: dict[str, ComponentStatus]
     demo: dict[str, Any] | None = None
 

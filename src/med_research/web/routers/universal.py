@@ -11,6 +11,11 @@ from med_research.biomed.analytics.duckdb_engine import DuckDBBiomedicalEngine
 from med_research.biomed.comparison.service import ConditionComparisonService
 from med_research.biomed.errors import BiomedicalValidationError
 from med_research.biomed.identifiers import normalize_curie
+from med_research.biomed.knowledge_gaps.engine import KnowledgeGapEngine
+from med_research.biomed.knowledge_gaps.models import (
+    GapCategoryLiteral,
+    GapSeverityLiteral,
+)
 from med_research.biomed.models import EvidenceDirection, Predicate
 from med_research.biomed.nosograph_compare.service import (
     CompareRunIncompleteError,
@@ -19,6 +24,10 @@ from med_research.biomed.nosograph_compare.service import (
 )
 from med_research.biomed.store_readiness import require_schema_initialized
 from med_research.web.dependencies_biomed import BiomedicalRepositoryDep
+from med_research.web.models.knowledge_gaps import (
+    KnowledgeGapCohortView,
+    KnowledgeGapReportView,
+)
 from med_research.web.models.universal import (
     AnalyticsSharedMechanismView,
     AnalyticsStatsView,
@@ -47,6 +56,7 @@ from med_research.web.models.universal import (
 )
 from med_research.web.services import (
     comparison_service,
+    knowledge_gap_service,
     nosograph_compare_service,
     universal_service,
 )
@@ -63,6 +73,8 @@ router = APIRouter(prefix="/api/v1", tags=["Universal Biomedical"])
 PredicateQuery = Annotated[Predicate | None, Query()]
 EvidenceDirectionQuery = Annotated[EvidenceDirection | None, Query()]
 ResourceNameQuery = Annotated[str | None, Query()]
+GapCategoryQuery = Annotated[list[GapCategoryLiteral] | None, Query()]
+GapSeverityQuery = Annotated[list[GapSeverityLiteral] | None, Query()]
 
 
 @router.get("/conditions/search", response_model=PagedResponse[EntitySummaryView])
@@ -186,6 +198,60 @@ def get_claim_provenance(
     if repository.get_claim_by_id(claim_id) is None:
         raise HTTPException(status_code=404, detail=f"Claim '{claim_id}' not found")
     return universal_service.get_claim_provenance(repository, claim_id)
+
+
+@router.get(
+    "/conditions/{curie}/knowledge-gaps",
+    response_model=KnowledgeGapReportView,
+)
+def get_condition_knowledge_gaps(
+    curie: str,
+    repository: BiomedicalRepositoryDep,
+    category: GapCategoryQuery = None,
+    severity: GapSeverityQuery = None,
+    limit: int = Query(50, ge=1, le=200),
+    offset: int = Query(0, ge=0),
+) -> KnowledgeGapReportView:
+    require_schema_initialized(repository)
+    try:
+        normalized = normalize_curie(curie)
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
+    if repository.get_entity(normalized) is None:
+        raise HTTPException(status_code=404, detail=f"Condition '{curie}' not found")
+    report = KnowledgeGapEngine(repository).analyze_condition(normalized)
+    return knowledge_gap_service.to_report_view(
+        report,
+        categories=category,
+        severities=severity,
+        limit=limit,
+        offset=offset,
+    )
+
+
+@router.get("/nosograph/knowledge-gaps", response_model=KnowledgeGapCohortView)
+def get_knowledge_gap_cohort(
+    repository: BiomedicalRepositoryDep,
+    condition_curie: Annotated[list[str], Query()],
+    limit_per_condition: int = Query(20, ge=1, le=100),
+) -> KnowledgeGapCohortView:
+    require_schema_initialized(repository)
+    try:
+        cohort = KnowledgeGapEngine(repository).analyze_cohort(condition_curie)
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
+    except BiomedicalValidationError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
+    missing = [curie for curie in cohort.condition_curies if repository.get_entity(curie) is None]
+    if missing:
+        raise HTTPException(
+            status_code=404,
+            detail=f"Condition '{missing[0]}' not found",
+        )
+    return knowledge_gap_service.to_cohort_view(
+        cohort,
+        limit_per_condition=limit_per_condition,
+    )
 
 
 @router.post("/nosograph/compare", response_model=NosoGraphCompareResultView, deprecated=True)

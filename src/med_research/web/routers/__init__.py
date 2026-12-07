@@ -23,6 +23,7 @@ from med_research.web.routers.kg import router as kg_router
 from med_research.web.routers.lead_opt import router as lead_opt_router
 from med_research.web.routers.monitor import router as monitor_router
 from med_research.web.routers.patient_matching import router as patient_matching_router
+from med_research.web.routers.phenopacket import router as phenopacket_router
 from med_research.web.routers.repurpose import router as repurpose_router
 from med_research.web.routers.semantic import router as semantic_router
 from med_research.web.routers.spatial import router as spatial_router
@@ -64,6 +65,7 @@ routers = [
     jobs_router,
     stream_router,
     universal_router,
+    phenopacket_router,
     dossier_router,
     pgx_router,
     patient_matching_router,

@@ -27,9 +27,7 @@ test-slow:  ## Run live API/integration tests marked slow
 	python -m pytest tests/ -m slow -v --tb=short
 
 test-browser:  ## Run deterministic Playwright UI tests serially
-	python -m pytest tests/test_dashboard_a11y_browser.py -n 0 -q --tb=short
-	python -m pytest tests/test_evidence_workspace_browser.py -n 0 -q --tb=short
-	python -m pytest tests/test_evidence_explorer_ui.py -n 0 -q --tb=short
+	python -m pytest tests/ -m "browser and not network" -n 0 -q --tb=short
 
 test-unit:  ## Run unit tests only (fast, offline)
 	python -m pytest tests/ -m "unit" -q --tb=line
@@ -281,6 +279,7 @@ typecheck:  ## Run mypy on the expanded type-check scope
 	src/med_research/pipeline_errors.py \
 	src/med_research/rate_limiter.py \
 	src/med_research/templates/__init__.py \
+	src/med_research/timeutil.py \
 	src/med_research/treatments/__init__.py \
 	src/med_research/types.py \
 	src/med_research/web/__init__.py \

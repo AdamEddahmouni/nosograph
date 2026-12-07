@@ -116,6 +116,26 @@ If Heroku is unavailable, deploy the same image to Azure Container Apps:
    monitor credits in the Azure portal. Explicit shutdown:
    `az containerapp delete --name nosograph-demo --resource-group <rg>`.
 
+## Snapshot pin
+
+`data/demo/biomedical.manifest.json` is committed and pins the snapshot; the
+SQLite database is not committed (the image builds it at build time).
+
+| Field | Value |
+|---|---|
+| Snapshot version | `demo-c261bb954d784035` |
+| Manifest SHA-256 | `0274414AE422BFC382802529185D256398D1613AA3D001E480823A3CEBB8D893` |
+| Manifest size | 1,796 bytes |
+| Supported disease ids | 8 (`ad`, `ibd`, `ms`, `ra`, `sle`, `ss`, `ssc`, `t1d`) |
+| Legacy disease ids | 7 (`ibd`, `ms`, `ra`, `sle`, `ss`, `ssc`, `t1d`) |
+| Generator commit | `f3aae3f46` (2026-12-06) |
+| Fixture checksums | mondo `53ec9a18…`, hp `6d561f1c…`, hpoa `c1f9e70b…` (full values in the manifest) |
+
+Reproducibility: two independent builds on 2026-12-06 produced byte-identical
+manifests. The `.sqlite3` file itself is **not** byte-reproducible (SQLite page
+layout differs between builds), so it is pinned by the manifest's content
+checksums, not by a file hash.
+
 ## Snapshot refresh
 
 The demo dataset is immutable and built at image build time from checked-in

@@ -24,7 +24,8 @@ data/bulk/
 data/biomed/artifacts/
 data/biomedical.sqlite3
 data/demo/biomedical.sqlite3
-data/demo/biomedical.manifest.json
+# The demo snapshot manifest IS committed (it pins the fixture checksums and
+# snapshot version); only the SQLite database stays ignored.
 src/data/biomedical.sqlite3
 
 # IDE

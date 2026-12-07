@@ -6,13 +6,14 @@ Redis persistence fallback, task status lifecycle management, and event callback
 
 from __future__ import annotations
 
-import datetime
 import enum
 import logging
 import uuid
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from typing import Any, Callable, Dict, List, Optional
+
+from med_research.timeutil import utc_now
 
 logger = logging.getLogger(__name__)
 
@@ -32,9 +33,7 @@ class AsyncTask:
     status: TaskStatus = TaskStatus.PENDING
     progress: float = 0.0
     message: str = "Initialized"
-    created_at: str = field(
-        default_factory=lambda: datetime.datetime.now(datetime.timezone.utc).isoformat()
-    )
+    created_at: str = field(default_factory=lambda: utc_now().isoformat())
     started_at: Optional[str] = None
     completed_at: Optional[str] = None
     params: Dict[str, Any] = field(default_factory=dict)
@@ -82,7 +81,7 @@ class AsyncJobQueue:
 
         def _worker():
             task.status = TaskStatus.RUNNING
-            task.started_at = datetime.datetime.now(datetime.timezone.utc).isoformat()
+            task.started_at = utc_now().isoformat()
             task.message = "Running"
             try:
                 result = fn(*args, **kwargs)
@@ -90,13 +89,13 @@ class AsyncJobQueue:
                 task.progress = 1.0
                 task.message = "Completed successfully"
                 task.result = result
-                task.completed_at = datetime.datetime.now(datetime.timezone.utc).isoformat()
+                task.completed_at = utc_now().isoformat()
                 logger.info("Async task %s completed successfully", task_id)
             except Exception as e:
                 task.status = TaskStatus.FAILED
                 task.message = "Failed execution"
                 task.error = str(e)
-                task.completed_at = datetime.datetime.now(datetime.timezone.utc).isoformat()
+                task.completed_at = utc_now().isoformat()
                 logger.exception("Async task %s failed: %s", task_id, e)
 
         self._executor.submit(_worker)

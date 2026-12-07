@@ -42,7 +42,7 @@ Shipped in v2.3.0 (2026-08-21):
 
 **Maturity:** PUBLIC_ALPHA · ~10,404 discoverable modules, mostly scaffolds ≠ deep curation. Public L2=88 / L3=2 are an n=500 sample.
 
-Internal assessment: [Post-v2.3 roadmap assessment](docs/audits/post-v2.3-roadmap-assessment.md) · Engineering plan: [P2 master plan](docs/roadmaps/p2-master-plan.md)
+Internal assessment: [Post-v2.3 roadmap assessment](docs/audits/post-v2.3-roadmap-assessment.md) · Engineering plan: [P2 master plan](docs/roadmaps/p2-master-plan.md) · Current sprint: [December 2026 sprint plan](docs/roadmaps/sprint-2026-12-plan.md)
 
 Backlog reconciliation (2026-11-30, `master` `271bdca73`): PR #134 merged and PR #116 was auto-closed by that merge. Issues #33, #55, #59, #61, #64, #65, #67, and #69 are closed with code/commit evidence; #62, #63, #70, and #71 are partially landed and remain open pending their full acceptance criteria. See the reconciliation note on [issue #96](https://github.com/AdamEddahmouni/nosograph/issues/96). Published package version remains 0.2.1.
 
@@ -121,7 +121,7 @@ Measurable gates before beta promotion:
 - Public read-only demo **live** with `DEMO_MODE` (**not** merely the flag existing in source)
 - Evidence Explorer usable on ci_validated diseases
 - Compare V2 workflow with exports and explicit missingness
-- Required CI green; Playwright slow suite ≥90% pass
+- Required CI green; Playwright slow suite ≥90% pass — **measured 2026-12-06: 54/54 (100%), three consecutive serial runs** of `pytest tests/ -m "browser and not network" -n 0` on the Windows dev host (126s / 225s / 139s); hosted CI re-measures via the `Browser tests` job
 - ≥2 source-sync hosted dry-run proofs
 - Tier semantics visible on all product surfaces
 

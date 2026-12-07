@@ -25,7 +25,6 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime
 from pathlib import Path
 from typing import Any, cast
 
@@ -33,6 +32,7 @@ from med_research.cache import NS_EVIDENCE_GATHER, cache_get, cache_set, load_le
 from med_research.exceptions import ExternalAPIError, classify_api_error, retry_with_backoff
 from med_research.pipeline.progress import StandardProgress, _tick, cli_progress
 from med_research.pipeline.results import EvidenceGatherResult
+from med_research.timeutil import iso_utc
 
 logger = logging.getLogger(__name__)
 
@@ -353,7 +353,7 @@ def gather_evidence(
                 "results_by_source": {},
                 "crossref": {},
                 "all_results": [],
-                "generated_at": datetime.now().isoformat(),
+                "generated_at": iso_utc(),
                 "coverage": coverage.to_dict(),
                 "status": "blocked",
             }
@@ -412,7 +412,7 @@ def gather_evidence(
         "results_by_source": _counts_by_source(all_results),
         "crossref": crossref,
         "all_results": all_results,
-        "generated_at": datetime.now().isoformat(),
+        "generated_at": iso_utc(),
         "coverage": last_coverage.to_dict(),
         "status": ("limited_coverage" if last_coverage.level == "partial" else "ready"),
     }

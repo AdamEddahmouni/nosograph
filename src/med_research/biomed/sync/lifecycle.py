@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-from datetime import UTC, datetime
 from pathlib import Path
 from typing import TYPE_CHECKING
 
@@ -19,6 +18,7 @@ from med_research.biomed.sync.sources.hpoa import HpoaSyncSource
 from med_research.biomed.sync.sources.mondo import MondoSyncSource
 from med_research.biomed.sync.sources.opentargets import OpenTargetsSyncSource
 from med_research.logging_config import get_logger
+from med_research.timeutil import utc_now
 
 if TYPE_CHECKING:
     from med_research.biomed.repository import BiomedicalRepository
@@ -69,7 +69,7 @@ class SyncService:
                     stage=stage,
                     status=status,
                     message=message,
-                    finished_at=datetime.now(UTC),
+                    finished_at=utc_now(),
                     metadata={key: value for key, value in meta.items() if value is not None},
                 )
             )

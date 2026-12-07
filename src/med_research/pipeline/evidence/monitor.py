@@ -29,6 +29,7 @@ from med_research.pipeline.evidence.gatherer import gather_evidence
 from med_research.pipeline.knowledge_graph.config import load_genes as config_load_genes
 from med_research.pipeline.progress import StandardProgress, _tick, cli_progress
 from med_research.rate_limiter import rate_limited_sleep
+from med_research.timeutil import as_utc, iso_utc, utc_now
 
 logger = logging.getLogger(__name__)
 
@@ -157,7 +158,7 @@ def take_snapshot(
         _tick(progress_callback, "snapshot blocked", 1, 1)
         return {
             "snapshot_id": "",
-            "timestamp": datetime.now().isoformat(),
+            "timestamp": iso_utc(),
             "coverage": coverage.to_dict(),
             "status": "blocked",
             "queries": {},
@@ -171,7 +172,7 @@ def take_snapshot(
     tracked_queries = _tracked_queries(disease_id)
     entity_suffix = _entity_query_suffix(disease_id)
     drugs, genes = _load_tracked_entities()
-    timestamp = datetime.now()
+    timestamp = utc_now()
     snapshot_id = timestamp.strftime("%Y%m%d_%H%M%S")
 
     logger.info(f"\n📸 Taking snapshot: {snapshot_id}")
@@ -288,8 +289,10 @@ def compare_snapshots(prev: dict, curr: dict) -> dict:
         "changed_genes": [],
     }
 
-    prev_time = datetime.fromisoformat(prev["timestamp"])
-    curr_time = datetime.fromisoformat(curr["timestamp"])
+    # Snapshots written before W5-G1 store naive local timestamps; normalize
+    # both sides so old and new files still compare.
+    prev_time = as_utc(datetime.fromisoformat(prev["timestamp"]))
+    curr_time = as_utc(datetime.fromisoformat(curr["timestamp"]))
     hours_elapsed = (curr_time - prev_time).total_seconds() / 3600
 
     # Compare queries (use snapshot's own tracked query list, not global)
@@ -408,7 +411,7 @@ def compare_snapshots(prev: dict, curr: dict) -> dict:
         "total_changes": total_changes,
         "alerts": alerts,
         "changes": changes,
-        "generated_at": datetime.now().isoformat(),
+        "generated_at": iso_utc(),
     }
 
 

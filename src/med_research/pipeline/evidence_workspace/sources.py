@@ -2,9 +2,11 @@
 
 from __future__ import annotations
 
-from datetime import date, datetime, timezone
+from datetime import date
 from hashlib import sha1
 from typing import Any, Callable, Protocol, cast
+
+from med_research.timeutil import utc_now
 
 from .schemas import EvidenceRecord, ResearchRequest, SourceName, SourceStatus
 
@@ -115,7 +117,7 @@ def _record_from_dict(item: dict[str, Any], source: SourceName, terms: list[str]
             if key not in {"title", "url", "snippet", "abstract", "summary"}
         },
         query_context=terms,
-        retrieval_time=datetime.now(timezone.utc),
+        retrieval_time=utc_now(),
     )
 
 

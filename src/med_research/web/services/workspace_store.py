@@ -20,6 +20,7 @@ from med_research.pipeline.evidence_workspace.schemas import (
     serialize_workspace_request,
     serialize_workspace_result,
 )
+from med_research.timeutil import utc_now
 from med_research.web.identity import DEFAULT_RESEARCHER_ID
 
 
@@ -324,7 +325,7 @@ class WorkspaceRunStore:
 
     @staticmethod
     def _now() -> str:
-        return datetime.now(timezone.utc).isoformat()
+        return utc_now().isoformat()
 
     @staticmethod
     def _request_json(request: ResearchRequest) -> str:
@@ -637,7 +638,7 @@ class WorkspaceRunStore:
     def _weekly_period(
         now: datetime | None = None, timezone_name: str = "UTC"
     ) -> tuple[str, datetime, datetime]:
-        current = (now or datetime.now(timezone.utc)).astimezone(timezone.utc)
+        current = (now or utc_now()).astimezone(timezone.utc)
         try:
             zone = ZoneInfo(timezone_name)
         except ZoneInfoNotFoundError:
@@ -745,7 +746,7 @@ class WorkspaceRunStore:
 
     def due_weekly_digest_researchers(self, now: datetime | None = None) -> list[str]:
         """Return enabled researchers whose configured local schedule is due this minute."""
-        current = (now or datetime.now(timezone.utc)).astimezone(timezone.utc)
+        current = (now or utc_now()).astimezone(timezone.utc)
         with self._connect() as connection:
             rows = connection.execute(
                 """

@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import json
 import shutil
-from datetime import UTC, datetime
 from pathlib import Path
 
 from med_research.biomed.identifiers import fingerprint_json
@@ -13,6 +12,7 @@ from med_research.biomed.imports.opentargets_adapter import OpenTargetsImportAda
 from med_research.biomed.models import ResourcePolicy
 from med_research.biomed.sync.models import SyncDiff, SyncProvenance, SyncStage
 from med_research.diseases.bulk_store import manifest_path
+from med_research.timeutil import utc_now
 
 
 class OpenTargetsSyncSource:
@@ -77,7 +77,7 @@ class OpenTargetsSyncSource:
         shutil.copytree(fixture_src, target)
         manifest_payload = {
             "version": version,
-            "created_at": datetime.now(UTC).isoformat(),
+            "created_at": utc_now().isoformat(),
             "source": "fixtures",
             "tables": ["disease", "association_overall_direct", "known_drug", "disease_phenotype"],
             "path": str(target),
@@ -176,7 +176,7 @@ class OpenTargetsSyncSource:
             checksum=bundle.snapshot.checksum,
             snapshot_id=bundle.snapshot.id,
             manifest_fingerprint=fingerprint_json(payload),
-            retrieved_at=datetime.now(UTC),
+            retrieved_at=utc_now(),
             importer_name="OpenTargetsSyncSource",
             importer_version="1.0.0",
             stages_completed=[SyncStage(item) for item in stages_completed],

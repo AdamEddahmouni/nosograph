@@ -9,12 +9,12 @@ Generates a beautiful standalone HTML report with:
 """
 
 from collections.abc import Mapping
-from datetime import datetime
 from pathlib import Path
 from typing import Any
 
 from med_research.pipeline.provenance import ProvenanceMetadata
 from med_research.pipeline.reporting import disease_context, render_report, report_output_dir
+from med_research.timeutil import local_now
 
 
 def generate_html_report(
@@ -115,7 +115,7 @@ def generate_html_report(
             "top5_json": top5_json,
             "candidates": adapted_candidates,
             "gene_rankings": adapted_gene_rankings,
-            "generated_at": datetime.now().strftime("%B %d, %Y at %H:%M"),
+            "generated_at": local_now().strftime("%B %d, %Y at %H:%M"),
             "disease_id": context["name"],
         },
         disease_id,
