@@ -56,6 +56,53 @@ Cut/added: none. `W5` not started (stretch, gated on D5).
 Next: owner actions #1 (PAT) and #7 (disable CodeQL default setup) so W1-R1 can
 land; then W1-R3 changelog reconstruction.
 
+## D2 — 2026-12-07
+
+Done: W1-R3 changelog reconstruction (PR #150); W4-F1 browser denominator +
+three measurements (PR #151); W4-F3 browser CI job (PR #152); W4-F4 measured
+number in `ROADMAP.md` (PR #153); W3-E2 snapshot pin (PR #154); W3-E1 local demo
+proof; W2-D1 dependency merges #122, #123, #125, #126, #128, #133, #135 and
+#155 (filelock, which superseded #131); W2-D2 #124 orjson merged; W2-D3 #127
+chromadb merged; #144 merged; #41 carried over as #156 (merged).
+
+Verified:
+- G2 after every dependency merge: both `piptools compile --dry-run` calls and
+  `lock_verify.py --compare-locks` exit 0, and the offline suite exits 0
+  (2913/2914 passed, 21 skipped) after each merge.
+- G4: `pytest tests/ -m "browser and not network" -n 0` × 3 → **54/54 passed**
+  each run (126s / 225s / 139s), denominator 54 from `--collect-only`.
+- G3 (local): demo image built; `/api/health` 200; `/api/ready` 200 with
+  `demo_mode: true` and `snapshot_version demo-c261bb954d784035` (matches the
+  committed manifest); `POST /api/jobs` → 403 `demo_read_only`; `CORS_ORIGINS`
+  is an explicit list; `DASHBOARD_CSP_MODE=enforce`.
+- W3-E2: two independent snapshot builds → byte-identical manifests
+  (SHA-256 `0274414A…`).
+- G1 `check_commit_messages.py --range v0.2.1..f3aae3f46` → **exit 1**: one
+  pre-existing commit `26ec39d merge: integrate squashed PR #115 master into
+  PR #116 demo branch` uses the disallowed type `merge`. Not rewritten (history
+  rewrite is forbidden); recorded.
+
+Discovered:
+- `uv.lock` is **gitignored** (`.gitignore:18`) and untracked, so the "dual lock
+  set" is only local; the tracked locks are the `requirements*.txt` pair.
+- The dev lock must be regenerated on Linux: compiling it on Windows silently
+  drops Linux-only packages. The corrected #127 lock was compiled inside the
+  demo Docker image and all 13 checks went green.
+- CodeQL stayed quota-red on several PRs (all three language jobs). Owner
+  approved merging with CodeQL red, documented in issue #157 (§13 item 6).
+- #41 is a fork PR: after a branch update GitHub scheduled no CI for the new
+  head, so it can never satisfy required checks. Re-landed as #156 rather than
+  admin-merging; #41 stays open for the owner to close.
+- `lock_verify` on Windows still cannot be green: `nvidia-nccl-cu12` and
+  `uvloop` have no Windows wheels (venv re-synced with `uv pip install` of the
+  changed packages only, because the full lock install aborts on nccl).
+- Demo image build context is ~2 GB, so a rebuild takes ~40 min on this host.
+
+Cut/added: no cuts. W5 still not started (stretch, gated on D5).
+
+Next: release PR (W1-R4) at the D5 checkpoint, then W6-2 (Windows quickstart)
+and the §11 exit-criteria sweep.
+
 ### D1 snapshot (§3 re-measured against the live checkout)
 
 | Fact | Plan §3 | Measured 2026-12-06 | Drift |
