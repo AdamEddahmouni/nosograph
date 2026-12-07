@@ -7,6 +7,8 @@ Usage:
     nosograph --help
     nosograph diseases
     nosograph disease validate sle --strict
+    nosograph compare run MONDO:0007915 MONDO:0008383 --format markdown
+    nosograph compare history --limit 5
     nosograph demo build
     nosograph demo serve --host 127.0.0.1 --port 8000
     nosograph serve --host 127.0.0.1 --port 8000
@@ -255,6 +257,100 @@ def _add_registry_cli_commands(
     for action in getattr(subparsers, "_choices_actions", []):
         if action.dest in help_by_command:
             action.help = help_by_command[action.dest]
+
+
+_COMPARE_OUTPUT_FORMATS = ("summary", "json", "markdown")
+
+
+def _add_compare_common_arguments(
+    parser: argparse.ArgumentParser,
+    *,
+    dimensions: bool,
+) -> None:
+    """Options shared by ``compare run`` and ``compare show``."""
+    if dimensions:
+        from med_research.biomed.nosograph_compare.models import DEFAULT_DIMENSIONS
+
+        parser.add_argument(
+            "--dimension",
+            dest="dimensions",
+            action="append",
+            choices=list(DEFAULT_DIMENSIONS),
+            metavar="DIM",
+            help=(
+                "Dimension to compare (repeatable). Choices: "
+                f"{', '.join(DEFAULT_DIMENSIONS)}. Default: all five."
+            ),
+        )
+    parser.add_argument(
+        "--format",
+        choices=_COMPARE_OUTPUT_FORMATS,
+        default="summary",
+        help="Output format (default: summary)",
+    )
+    parser.add_argument(
+        "--output",
+        type=Path,
+        help="Write the rendered output to this file instead of stdout",
+    )
+    parser.add_argument(
+        "--require-comparable",
+        action="store_true",
+        help="Exit 2 when the result has insufficient data (for CI gates)",
+    )
+    parser.add_argument(
+        "--db",
+        type=Path,
+        help="Biomedical SQLite path (defaults to BIOMEDICAL_DB_PATH)",
+    )
+
+
+def _add_compare_cli_commands(subparsers: argparse._SubParsersAction) -> None:
+    """Register the NosoGraph Compare V2 developer workflow commands."""
+    compare = subparsers.add_parser(
+        "compare",
+        help="Run, inspect, and export NosoGraph Compare V2 cohort comparisons",
+        description=(
+            "NosoGraph Compare V2: deterministic comparison of 2-5 condition CURIEs. "
+            "`compare run` previews by default and never writes unless --save is "
+            "given; `compare show` and `compare history` read saved research runs. "
+            "The legacy pairwise similarity view remains under `biomed compare`."
+        ),
+    )
+    compare_sub = compare.add_subparsers(dest="compare_action", required=True)
+
+    run = compare_sub.add_parser(
+        "run",
+        help="Compare 2-5 conditions (preview by default; --save persists a research run)",
+    )
+    run.add_argument(
+        "conditions",
+        nargs="+",
+        metavar="CURIE",
+        help="Condition CURIEs to compare, e.g. MONDO:0007915 (2-5 unique)",
+    )
+    _add_compare_common_arguments(run, dimensions=True)
+    run.add_argument(
+        "--save",
+        action="store_true",
+        help="Persist the comparison as a research run (default: preview, no writes)",
+    )
+
+    show = compare_sub.add_parser("show", help="Render one saved Compare V2 research run")
+    show.add_argument("run_id", help="Research run UUID printed by `compare run --save`")
+    _add_compare_common_arguments(show, dimensions=False)
+
+    history = compare_sub.add_parser("history", help="List saved Compare V2 research runs")
+    history.add_argument("--limit", type=int, default=20, help="Maximum runs to list (default: 20)")
+    history.add_argument(
+        "--offset", type=int, default=0, help="Skip this many matching runs (default: 0)"
+    )
+    history.add_argument("--json", action="store_true", help="Print a JSON array")
+    history.add_argument(
+        "--db",
+        type=Path,
+        help="Biomedical SQLite path (defaults to BIOMEDICAL_DB_PATH)",
+    )
 
 
 def _build_parser() -> argparse.ArgumentParser:
@@ -851,6 +947,8 @@ def _build_parser() -> argparse.ArgumentParser:
         type=Path,
         help="Biomedical SQLite path (defaults to BIOMEDICAL_DB_PATH)",
     )
+
+    _add_compare_cli_commands(sub)
 
     semantic = sub.add_parser("semantic", help="Semantic search over biomedical abstracts")
     add_required_disease_cli_argument(semantic)
@@ -2416,6 +2514,234 @@ def cmd_biomed_compare(args: Any) -> int:
     return 0
 
 
+# Must match NosoGraphCompareService's persisted run type
+# (med_research.biomed.nosograph_compare.service); the service owns persistence.
+_COMPARE_V2_RUN_TYPE = "nosograph_compare_v2"
+_COMPARE_HISTORY_PAGE_SIZE = 200
+_COMPARE_HISTORY_SCAN_LIMIT = 10_000
+
+
+def cmd_compare(args: Any) -> int:
+    """Run, inspect, or export NosoGraph Compare V2 results."""
+    action = getattr(args, "compare_action", None)
+    if action == "run":
+        return _compare_run(args)
+    if action == "show":
+        return _compare_show(args)
+    if action == "history":
+        return _compare_history(args)
+    logger.error("Unknown compare action: %s", action)
+    return 1
+
+
+def _compare_run(args: Any) -> int:
+    """Compute a comparison (preview by default, persisted with ``--save``)."""
+    from med_research.biomed.errors import BiomedicalError
+    from med_research.biomed.nosograph_compare.service import NosoGraphCompareService
+
+    repository = _biomed_repository(args)
+    service = NosoGraphCompareService(repository)
+    try:
+        if args.save:
+            result = service.compare_many(args.conditions, dimensions=args.dimensions)
+        else:
+            result = service.compare_many_preview(args.conditions, dimensions=args.dimensions)
+    except (ValueError, RuntimeError, BiomedicalError) as exc:
+        logger.error("%s", exc)
+        return 1
+    if args.save:
+        logger.info("Saved comparison run %s", result.run_id)
+    return _compare_emit(result, args)
+
+
+def _compare_show(args: Any) -> int:
+    """Render a previously saved Compare V2 research run."""
+    from uuid import UUID
+
+    from med_research.biomed.nosograph_compare.service import (
+        CompareRunIncompleteError,
+        CompareRunNotFoundError,
+        NosoGraphCompareService,
+    )
+
+    try:
+        run_id = UUID(str(args.run_id))
+    except ValueError:
+        logger.error("Invalid research run id %r (expected a UUID)", args.run_id)
+        return 1
+    repository = _biomed_repository(args)
+    try:
+        result = NosoGraphCompareService(repository).get_comparison(run_id)
+    except (CompareRunNotFoundError, CompareRunIncompleteError) as exc:
+        logger.error("%s", exc)
+        return 1
+    return _compare_emit(result, args)
+
+
+def _compare_emit(result: Any, args: Any) -> int:
+    """Render a Compare V2 result to stdout or ``--output`` in the requested format."""
+    from med_research.biomed.nosograph_compare.models import CompareV2PreviewResult
+    from med_research.web.services.nosograph_compare_export import (
+        render_json,
+        render_markdown,
+    )
+    from med_research.web.services.nosograph_compare_service import (
+        to_compare_preview_view,
+        to_compare_v2_view,
+    )
+
+    if isinstance(result, CompareV2PreviewResult):
+        view = to_compare_preview_view(result)
+    else:
+        view = to_compare_v2_view(result)
+
+    output_format = getattr(args, "format", "summary")
+    if output_format == "json":
+        payload = render_json(view)
+    elif output_format == "markdown":
+        payload = render_markdown(view)
+    else:
+        payload = _render_compare_summary(view).encode("utf-8")
+
+    output_path = getattr(args, "output", None)
+    if output_path is not None:
+        output_path.parent.mkdir(parents=True, exist_ok=True)
+        output_path.write_bytes(payload)
+        logger.info("Wrote %s output to %s", output_format, output_path)
+    else:
+        sys.stdout.write(payload.decode("utf-8"))
+        sys.stdout.flush()
+
+    if getattr(args, "require_comparable", False) and view.status != "comparable":
+        logger.error("Comparison status is %s; failing --require-comparable", view.status)
+        return 2
+    return 0
+
+
+def _render_compare_summary(view: Any) -> str:
+    """Render the compact human-readable comparison summary."""
+    saved = view.run_id is not None
+    lines = [
+        "NosoGraph Compare V2",
+        "",
+        f"Status: {view.status}",
+        "Mode: "
+        + (
+            "saved research run"
+            if saved
+            else "preview (not saved; pass --save to persist a research run)"
+        ),
+    ]
+    if saved:
+        lines.append(f"Run ID: {view.run_id}")
+    lines.append("Conditions:")
+    lines.extend(
+        f"  - {view.condition_labels.get(curie, curie)} ({curie})"
+        for curie in view.condition_curies
+    )
+    lines.append(f"Dimensions: {', '.join(view.dimensions)}")
+    lines.append("")
+    for dimension in view.dimension_results:
+        distinct = sum(len(items) for items in dimension.unique_by_condition.values())
+        lines.append(
+            f"{dimension.dimension}: shared-by-all={len(dimension.shared_by_all)} "
+            f"shared-by-subset={len(dimension.shared_by_subset)} "
+            f"condition-distinct={distinct} warnings={len(dimension.warnings)}"
+        )
+    lines.append("")
+    if view.curation_warnings:
+        lines.append(f"Curation warnings ({len(view.curation_warnings)}):")
+        lines.extend(
+            f"  - [{item.code}] {item.dimension}: {item.message}" for item in view.curation_warnings
+        )
+    else:
+        lines.append("Curation warnings: none")
+    lines.extend(
+        [
+            "",
+            f"Claim-set fingerprint: {view.claim_set_fingerprint}",
+            f"Snapshots: {len(view.snapshot_ids)}",
+            "",
+            "Tip: use --format json or --format markdown for the full export.",
+            view.disclaimer.text,
+        ]
+    )
+    return "\n".join(lines) + "\n"
+
+
+def _compare_history(args: Any) -> int:
+    """List saved Compare V2 research runs, newest first."""
+    import json
+
+    if args.limit < 1:
+        logger.error("--limit must be >= 1")
+        return 1
+    if args.offset < 0:
+        logger.error("--offset must be >= 0")
+        return 1
+    repository = _biomed_repository(args)
+    runs = _collect_compare_runs(repository, limit=args.limit, offset=args.offset)
+    entries = [_compare_run_summary(run) for run in runs]
+    if args.json:
+        print(json.dumps(entries, indent=2, sort_keys=True))
+        return 0
+    if not entries:
+        print("No saved Compare V2 research runs were found.")
+        return 0
+    print("RUN_ID\tSTATUS\tCONDITIONS\tDIMENSIONS\tCREATED_AT")
+    for entry in entries:
+        print(
+            f"{entry['run_id']}\t{entry['status']}\t"
+            f"{','.join(entry['conditions'])}\t"
+            f"{','.join(entry['dimensions'])}\t{entry['created_at']}"
+        )
+    return 0
+
+
+def _collect_compare_runs(repository: Any, *, limit: int, offset: int) -> list[Any]:
+    """Page through research runs, skipping non-Compare runs before applying offset."""
+    matches: list[Any] = []
+    skipped = 0
+    scanned = 0
+    db_offset = 0
+    while len(matches) < limit and scanned < _COMPARE_HISTORY_SCAN_LIMIT:
+        page = repository.list_research_runs(limit=_COMPARE_HISTORY_PAGE_SIZE, offset=db_offset)
+        if not page.items:
+            break
+        for run in page.items:
+            scanned += 1
+            if run.run_type != _COMPARE_V2_RUN_TYPE:
+                continue
+            if skipped < offset:
+                skipped += 1
+                continue
+            matches.append(run)
+            if len(matches) >= limit:
+                break
+        db_offset += len(page.items)
+        if db_offset >= page.total:
+            break
+    return matches
+
+
+def _compare_run_summary(run: Any) -> dict[str, Any]:
+    """Project one persisted research run into a stable history entry."""
+    result = dict(run.result or {})
+    conditions = [str(item) for item in result.get("condition_curies", [])]
+    labels = dict(result.get("condition_labels") or {})
+    return {
+        "run_id": str(run.id),
+        "status": str(result.get("status", run.status.value)),
+        "run_status": run.status.value,
+        "conditions": conditions,
+        "condition_labels": {curie: str(labels.get(curie) or curie) for curie in conditions},
+        "dimensions": [str(item) for item in result.get("dimensions", [])],
+        "claim_set_fingerprint": str(result.get("claim_set_fingerprint", run.fingerprint)),
+        "snapshot_ids": [str(item) for item in run.snapshot_ids],
+        "created_at": run.created_at.isoformat(),
+    }
+
+
 def cmd_biomed_snapshots(args: Any) -> int:
     """List imported biomedical resource snapshots."""
     action = getattr(args, "biomed_snapshots_action", None)
@@ -3063,6 +3389,7 @@ def main() -> int:
         "workspace": cmd_workspace,
         "workspace-migrate": cmd_workspace_migrate,
         "biomed": cmd_biomed,
+        "compare": cmd_compare,
         "semantic": cmd_semantic,
         "evidence": cmd_evidence,
         "extractor": cmd_extractor,
