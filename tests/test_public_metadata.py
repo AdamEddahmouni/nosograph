@@ -7,6 +7,7 @@ import re
 import subprocess
 import sys
 import tomllib
+from datetime import date, timedelta
 from pathlib import Path
 
 import pytest
@@ -310,13 +311,13 @@ def test_rejects_stale_readme_public_metric(monkeypatch: pytest.MonkeyPatch) -> 
 
 def test_rejects_stale_readme_snapshot_date(monkeypatch: pytest.MonkeyPatch) -> None:
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    marker = re.search(r"repository snapshot (\d{4}-\d{2}-\d{2})", readme)
+    assert marker, "README must state the repository snapshot date"
+    stale = (date.fromisoformat(marker.group(1)) - timedelta(days=1)).isoformat()
     _assert_overlay_fails(
         monkeypatch,
         "README.md",
-        readme.replace(
-            "repository snapshot 2026-08-22",
-            "repository snapshot 2026-08-21",
-        ),
+        readme.replace(marker.group(0), f"repository snapshot {stale}"),
         "README.md snapshot date",
     )
 
