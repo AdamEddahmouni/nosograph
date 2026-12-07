@@ -1,0 +1,27 @@
+{
+  "comment": "Known import-graph findings accepted by scripts/audit_import_graph.py. Regenerate with --update-baseline after reviewing each entry.",
+  "cycles": [],
+  "version": 1,
+  "violations": [
+    {
+      "imported": "med_research.web.routers.system",
+      "importer": "med_research.diseases.base",
+      "rule": "diseases-no-web"
+    },
+    {
+      "imported": "med_research.web.config",
+      "importer": "med_research.diseases.bulk_store",
+      "rule": "diseases-no-web"
+    },
+    {
+      "imported": "med_research.web.config",
+      "importer": "med_research.diseases.id_resolver",
+      "rule": "diseases-no-web"
+    },
+    {
+      "imported": "med_research.web.config",
+      "importer": "med_research.diseases.symptom_harvester",
+      "rule": "diseases-no-web"
+    }
+  ]
+}
