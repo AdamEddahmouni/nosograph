@@ -13,6 +13,20 @@ updates:
           - "ruff"
           - "mypy*"
           - "pip-tools"
+      # Runtime patch and minor updates arrive as one PR, so a normal week
+      # produces at most two pip PRs (runtime-patch + dev-dependencies).
+      # Major updates stay separate and are reviewed one at a time.
+      runtime-patch:
+        patterns:
+          - "*"
+        exclude-patterns:
+          - "pytest*"
+          - "ruff"
+          - "mypy*"
+          - "pip-tools"
+        update-types:
+          - "patch"
+          - "minor"
     ignore:
       - dependency-name: "rdkit"
         update-types: ["version-update:semver-major"]
