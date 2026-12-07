@@ -190,3 +190,32 @@ Cut/added: W5-G2/G3 not started (stretch). No cuts.
 
 Next: owner approval for the v0.3.0 tag and GitHub Release (PR #174), then G5/G6
 and the D10 review.
+
+## D4 - 2026-12-07 (release, stretch close-out and backlog clear)
+
+Done: v0.3.0 tagged and GitHub Release published (owner-approved; PR #174).
+W5-G2 httpx2 TestClient migration plus the declared httpx runtime dependency
+(#179). W5-G3 closed as an upstream residual (#57): every shap release after
+0.51.0 requires Python >=3.12 while this project supports 3.11, so the colormap
+fix cannot land without dropping 3.11 - owner chose to keep 3.11 and document
+it. PR #136 split into six themed PRs (#180-#185) and closed. #41 closed as
+superseded by #156. Zero open pull requests remain.
+
+Verified (final master, after every merge):
+- lint exit 0; `check_public_metadata.py` exit 0 (version 0.3.0, 12 surfaces);
+- typecheck exit 0 (304 files);
+- offline suite exit 0: **3180 passed, 2 skipped** in 559.47s (3 warnings, all
+  the documented upstream SHAP colormap ones);
+- G6: Tests green and CodeQL green on consecutive master pushes; Release
+  Please residual accepted as non-blocking (issue #157, owner decision).
+
+Discovered: GitHub Actions had a major outage on 2026-12-07 19:29Z
+(https://stspg.io/cnznxb68y8n8); several runs queued for 3+ hours in a zombie
+state and were re-triggered with an empty commit once the service recovered.
+Also: `uv.lock` is gitignored, and dev locks must be regenerated on Linux.
+
+Cut/added: W5-G3 not fixed (upstream, documented). No gates cut.
+
+Next: nothing open. Remaining owner-facing items: the Release Please residual
+decision is recorded; #136/#41 are closed. Future work is the next sprint's
+scope (source-sync proofs are the next beta gate).
