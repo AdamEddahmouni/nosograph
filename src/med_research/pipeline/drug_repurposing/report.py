@@ -8,11 +8,13 @@ Generates a beautiful standalone HTML report with:
   - Interactive score breakdowns
 """
 
+from collections.abc import Mapping
 from datetime import datetime
 from pathlib import Path
 from typing import Any
 
-from med_research.pipeline.reporting import disease_context, render_report
+from med_research.pipeline.provenance import ProvenanceMetadata
+from med_research.pipeline.reporting import disease_context, render_report, report_output_dir
 
 
 def generate_html_report(
@@ -22,11 +24,11 @@ def generate_html_report(
     G: Any,
     disease_id: str = "sle",
     *,
-    provenance: dict | None = None,
+    provenance: ProvenanceMetadata | Mapping[str, Any] | None = None,
 ) -> str:
     """Generate a standalone report for the requested disease."""
 
-    output_path = Path(__file__).parent / "report.html"
+    output_path = report_output_dir(Path(__file__).parent) / "report.html"
     context = disease_context(disease_id)
 
     # Build gene->candidates mapping

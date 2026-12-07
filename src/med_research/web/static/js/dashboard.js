@@ -34,6 +34,9 @@ const activeJobs = {};
 const activeSockets = {};
 let workspaceSubmissionActive = false;
 let workspaceReviews = {};
+// Set when a run disables the focused submit button; the button gets focus
+// back once the run settles, so the keyboard user is not left on <body>.
+let submitFocusReturnPending = false;
 
 function setWorkspaceSubmissionState(state) {
     const form = document.getElementById('workspace-form');
@@ -46,8 +49,15 @@ function setWorkspaceSubmissionState(state) {
     if (result && active) result.setAttribute('aria-busy', 'true');
     if (result && !active) result.removeAttribute('aria-busy');
     if (submit) {
+        // Disabling the focused control silently drops focus to <body>. Record
+        // that the user was there and hand it back when the run settles.
+        if (active && document.activeElement === submit) submitFocusReturnPending = true;
         submit.disabled = active;
         submit.setAttribute('aria-busy', String(active));
+        if (!active && submitFocusReturnPending) {
+            submitFocusReturnPending = false;
+            submit.focus();
+        }
     }
     if (status) {
         const messages = {
@@ -66,6 +76,9 @@ function setWorkspaceSubmissionState(state) {
 const diseaseCache = { list: null };
 let diseaseSelectControl = null;
 let dashboardRefreshing = false;
+// True only when the server reports DEMO_MODE. Gates the non-persisting
+// Compare preview path, which is the only write-shaped route demo mode allows.
+let demoModeActive = false;
 
 const DASHBOARD_MODULE_REGISTRY = {
     kg: 'knowledge_graph',
@@ -176,6 +189,57 @@ function escapeHtml(text) {
         .replace(/'/g, '&#39;');
 }
 
+// Interaction-triggered scrolling must honor the reduced-motion preference
+// (WCAG 2.3.3): an explicit behavior:'smooth' argument bypasses the CSS
+// media query, so pick the behavior in JS at call time.
+function ngScrollBehavior() {
+    return window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+}
+
+// ── Focus continuity ─────────────────────────────────────────────────────
+// A re-render replaces nodes and a disabled control drops focus; in both cases
+// the keyboard user lands on <body>. These helpers re-point focus at a stable
+// identity once the DOM has settled, and give up quietly when the control is
+// genuinely gone (for example a row filtered out of a table).
+
+function focusSelectorFor(element) {
+    if (!element || !(element instanceof Element)) return '';
+    if (element.id) return `#${CSS.escape(element.id)}`;
+    const control = element.closest('[data-action]');
+    if (!control || !control.dataset.action) return '';
+    const action = `[data-action="${CSS.escape(control.dataset.action)}"]`;
+    if (!control.dataset.disease) return action;
+    return `${action}[data-disease="${CSS.escape(control.dataset.disease)}"]`;
+}
+
+function restoreFocus(selector) {
+    if (!selector) return false;
+    const target = document.querySelector(selector);
+    if (!target || !target.isConnected || typeof target.focus !== 'function') return false;
+    target.focus();
+    return document.activeElement === target;
+}
+
+// ── Navigation state ─────────────────────────────────────────────────────
+
+// Exactly one navigation item carries the current state. The class (styling)
+// and aria-current (assistive technology) are derived from the same id in one
+// place so they cannot drift apart or leave two items claiming to be current.
+function setActiveNavLink(sectionId) {
+    let active = null;
+    document.querySelectorAll('.nav-link[data-nav]').forEach(link => {
+        const isActive = link.dataset.nav === sectionId;
+        link.classList.toggle('active', isActive);
+        if (isActive) {
+            link.setAttribute('aria-current', 'true');
+            active = link;
+        } else {
+            link.removeAttribute('aria-current');
+        }
+    });
+    return active;
+}
+
 function workspaceDateLabel(value) {
     const text = String(value || '').trim();
     return text ? text.slice(0, 10) : 'Unknown date';
@@ -269,7 +333,7 @@ async function runModule(module) {
         }
     } catch (e) {
         resultEl.className = 'module-result visible error';
-        resultEl.innerHTML = `<strong>Error:</strong> ${e.message}`;
+        resultEl.innerHTML = `<strong>Error:</strong> ${escapeHtml(e.message)}`;
     }
 }
 
@@ -488,12 +552,11 @@ async function runNetworkAnalysis() {
             ['Algorithm', comm.algorithm],
         ]);
     } catch (e) {
-        resultEl.className = 'module-result visible error';
-        resultEl.innerHTML = `<strong>Error:</strong> ${e.message}`;
+        resultEl.className = 'module-result visible error';        resultEl.innerHTML = `<strong>Error:</strong> ${escapeHtml(e.message)}`;
     }
-}
+  }
 
-function updateElapsed(startTime) {
+  function updateElapsed(startTime) {
     const elapsed = Math.round((Date.now() - startTime) / 1000);
     return elapsed < 60 ? `${elapsed}s` : `${Math.round(elapsed / 60)}m ${elapsed % 60}s`;
 }
@@ -527,7 +590,7 @@ function settleJob(jobId, success, errorMessage = '') {
 
 function renderJobResult(module, resultEl, result) {
     if (!result) {
-        resultEl.innerHTML = '<div class="result-header">✅ Analysis Complete</div>';
+        resultEl.innerHTML = '<div class="result-header">Analysis complete</div>';
         return;
     }
 
@@ -657,9 +720,9 @@ function reviewControls(item, candidateType) {
     const review = workspaceReviews[key] || {};
     const tags = (review.tags || []).join(', ');
     return `<details class="workspace-review-card" data-candidate-id="${escapeHtml(item.candidate_id)}" data-candidate-type="${candidateType}">
-        <summary>📝 Researcher review${review.decision && review.decision !== 'unreviewed' ? ` · ${escapeHtml(review.decision)}` : ''}</summary>
+        <summary>Researcher review${review.decision && review.decision !== 'unreviewed' ? ` · ${escapeHtml(review.decision)}` : ''}</summary>
         <div class="workspace-review-fields">
-            <label>Decision<select data-review-field="decision"><option value="unreviewed" ${review.decision === 'unreviewed' || !review.decision ? 'selected' : ''}>Unreviewed</option><option value="pinned" ${review.decision === 'pinned' ? 'selected' : ''}>📌 Pin candidate</option><option value="rejected" ${review.decision === 'rejected' ? 'selected' : ''}>✕ Reject candidate</option></select></label>
+            <label>Decision<select data-review-field="decision"><option value="unreviewed" ${review.decision === 'unreviewed' || !review.decision ? 'selected' : ''}>Unreviewed</option><option value="pinned" ${review.decision === 'pinned' ? 'selected' : ''}>Pin candidate</option><option value="rejected" ${review.decision === 'rejected' ? 'selected' : ''}>Reject candidate</option></select></label>
             <label>Tags<input data-review-field="tags" maxlength="500" value="${escapeHtml(tags)}" placeholder="e.g. validate, safety, follow-up"></label>
             <label>Rationale<textarea data-review-field="rationale" maxlength="2000" rows="2" placeholder="Why did you make this decision?">${escapeHtml(review.rationale || '')}</textarea></label>
             <label>Notes<textarea data-review-field="notes" maxlength="5000" rows="2" placeholder="Research notes and next steps">${escapeHtml(review.notes || '')}</textarea></label>
@@ -908,13 +971,13 @@ function renderWorkspaceResult(el, payload) {
     const request = dossier.request || {};
     const sourceLabels = (request.sources || []).map(workspaceSourceLabel).join(', ') || 'not recorded';
     el.innerHTML = `
-        <div class="workspace-result-head"><div><strong>✅ Dossier ready</strong><small>${escapeHtml(dossier.run_id || '')} · ${evidence.length} evidence · ${claims.length} claims</small></div><div class="workspace-export-links"><button class="btn btn-secondary btn-sm" type="button" data-workspace-result-action="download-json">⬇ JSON</button>
-<button class="btn btn-secondary btn-sm" type="button" data-workspace-result-action="open-html">📄 HTML</button><button class="btn btn-secondary btn-sm" type="button" data-workspace-result-action="download-bundle">📦 Review bundle</button></div></div>
+        <div class="workspace-result-head"><div><strong>Dossier ready</strong><small>${escapeHtml(dossier.run_id || '')} · ${evidence.length} evidence · ${claims.length} claims</small></div><div class="workspace-export-links"><button class="btn btn-secondary btn-sm" type="button" data-workspace-result-action="download-json">JSON</button>
+<button class="btn btn-secondary btn-sm" type="button" data-workspace-result-action="open-html">HTML</button><button class="btn btn-secondary btn-sm" type="button" data-workspace-result-action="download-bundle">Review bundle</button></div></div>
         <div class="workspace-summary-grid"><div><b>${drugs.length}</b><span>drug candidates</span></div><div><b>${targets.length}</b><span>target candidates</span></div><div><b>${evidence.length}</b><span>evidence records</span></div><div><b>${warningCount}</b><span>warnings</span></div></div>
         <div class="workspace-provenance"><strong>Reproducibility</strong><span>Fingerprint: <code>${escapeHtml(provenance.fingerprint || 'not available')}</code></span><span>Research question: ${escapeHtml(request.question || 'not recorded')}</span><span>Sources: ${escapeHtml(sourceLabels)}</span><span>Disease: ${escapeHtml(request.disease_id || 'not recorded')}</span><span>Mode: ${escapeHtml(provenance.cache_or_live || dossier.manifest?.cache_or_live || 'unknown')}</span><button class="btn btn-secondary btn-sm" type="button" data-workspace-result-action="copy-fingerprint">Copy fingerprint</button></div>
         <div class="workspace-source-statuses">${sourceStatus || '<span class="workspace-muted">No source status available.</span>'}</div>
         <div class="workspace-quality-summary"><strong>Evidence quality:</strong> ${Object.entries(qualitySummary).filter(([key]) => !['totalScore', 'total'].includes(key)).map(([tier, count]) => `<span>${escapeHtml(tier.replace('_', ' '))}: ${count}</span>`).join('') || '<span>not classified</span>'}<span>average score: ${qualityAverage}</span></div>
-        <div class="workspace-result-columns"><section><h4>💊 Prioritized drugs</h4>${rankingRows(drugs, 'No drug ranking available.', 'drug')}</section><section><h4>🧬 Prioritized targets</h4>${rankingRows(targets, 'No target ranking available.', 'target')}</section></div>
+        <div class="workspace-result-columns"><section><h4>Prioritized drugs</h4>${rankingRows(drugs, 'No drug ranking available.', 'drug')}</section><section><h4>Prioritized targets</h4>${rankingRows(targets, 'No target ranking available.', 'target')}</section></div>
         <details><summary>Claims, citations, and confidence (${claims.length})</summary><div class="workspace-claims">${claimRows || '<p class="workspace-muted">No claims extracted.</p>'}</div></details>
         <details><summary>Knowledge-graph explanations (${paths.length})</summary><div class="workspace-claims">${pathRows || '<p class="workspace-muted">No graph explanations available.</p>'}</div></details>
         ${warningRows ? `<details><summary>Warnings (${warningCount})</summary><ul class="workspace-notices">${warningRows}</ul></details>` : ''}
@@ -977,7 +1040,7 @@ function generateDossier() {
             resultDiv.innerHTML = links;
         })
         .catch(err => {
-            resultDiv.innerHTML = `<span class="error">Error: ${err.message}</span>`;
+            resultDiv.innerHTML = `<span class="error">Error: ${escapeHtml(err.message)}</span>`;
         });
 }
 
@@ -1019,7 +1082,7 @@ function workspaceTrendPoint(item, runId) {
 function renderWorkspaceTrendTable(kind, runs, series) {
     const container = document.getElementById('workspace-trend-table');
     if (!container) return;
-    const exportButton = '<button class="btn btn-secondary btn-sm" type="button" data-action="workspace-trends-export">⬇ Download CSV</button>';
+    const exportButton = '<button class="btn btn-secondary btn-sm" type="button" data-action="workspace-trends-export">Download CSV</button>';
     if (!runs.length || !series.length) {
         container.innerHTML = `<div class="workspace-trend-table-head"><h4>Tabular trend data</h4>${exportButton}</div><p class="workspace-muted">No ${escapeHtml(kind)} trend data is available yet.</p>`;
         return;
@@ -1312,7 +1375,7 @@ async function openWorkspaceRun(runId) {
         const payload = await apiFetch(`/api/workspace/runs/${encodeURIComponent(runId)}`);
         if (!payload.dossier) throw new Error(payload.error || 'This run has no dossier');
         renderWorkspaceResult(document.getElementById('workspace-result'), { dossier: payload.dossier, html: payload.html || '' });
-        document.getElementById('workspace-result').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        document.getElementById('workspace-result').scrollIntoView({ behavior: ngScrollBehavior(), block: 'center' });
     } catch (error) {
         showToast(`Could not open run: ${error.message}`, 'error');
     }
@@ -1402,7 +1465,7 @@ function submitWorkspace(event) {
 }
 
 function renderModuleResult(rows) {
-    let html = '<div class="result-header">✅ Analysis Complete</div>';
+    let html = '<div class="result-header">Analysis complete</div>';
     for (const [label, value] of rows) {
         html += `<div class="result-row"><span class="result-label">${label}</span><span class="result-value">${formatNumber(value)}</span></div>`;
     }
@@ -1431,7 +1494,7 @@ function renderRepurposeResult(el, data) {
     }
     const top = data.candidates?.[0];
     const multiOmicsChips = top?.variant_functional_score
-        ? `<div style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap;"><span class="variant-impact-chip">🧬 Top Variant Score: ${top.variant_functional_score}/10</span><span class="gtex-tpm-chip">🩺 GTEx Concordance: ${Math.round((top.gtex_tissue_concordance || 0.8) * 100)}%</span></div>`
+        ? `<div style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap;"><span class="variant-impact-chip">Top Variant Score: ${top.variant_functional_score}/10</span><span class="gtex-tpm-chip">GTEx Concordance: ${Math.round((top.gtex_tissue_concordance || 0.8) * 100)}%</span></div>`
         : '';
     el.innerHTML = renderCoveragePanel(data.coverage) + renderModuleResult([
         ['Candidates Scored', data.total],
@@ -1547,9 +1610,9 @@ function renderMonitorResult(el, data) {
     }
     el.innerHTML = renderCoveragePanel(data.coverage) + renderModuleResult([
         ['Total Changes', data.total_changes],
-        ['🔴 High Alerts', high],
-        ['🟡 Medium Alerts', med],
-        ['🟢 Low Alerts', low],
+        ['High-severity alerts', high],
+        ['Medium-severity alerts', med],
+        ['Low-severity alerts', low],
         ['Hours Elapsed', (data.hours_elapsed || 0).toFixed(1) + 'h'],
     ]);
 }
@@ -1604,13 +1667,13 @@ function renderJobQueue() {
         const job = activeJobs[id];
         const shortId = id.slice(0, 12) + '…';
         const hasSocket = !!activeSockets[id];
-        const streamIcon = hasSocket ? '⚡' : '📡';
+        const streamIcon = hasSocket ? 'live' : 'poll';
         return `
             <div class="job-item">
                 <div class="job-info">
-                    <span class="job-module" style="background:rgba(129,140,248,0.1);color:#818cf8;">${job.module}</span>
+                    <span class="job-module">${job.module}</span>
                     <code style="font-size:0.72rem;color:var(--text-muted);">${shortId}</code>
-                    <span title="${hasSocket ? 'WebSocket streaming' : 'HTTP polling'}" style="font-size:0.65rem;">${streamIcon}</span>
+                    <span title="${hasSocket ? 'WebSocket streaming' : 'HTTP polling'}" class="job-stream">${streamIcon}</span>
                 </div>
                 <div class="job-status ${job.status}">
                     ${job.status === 'STARTED' ? '<span class="spinner" style="margin-right:6px;"></span>' : ''}
@@ -1651,7 +1714,7 @@ async function runCrossDisease() {
         renderCrossDiseaseComparison(data);
     } catch (err) {
         resultEl.className = 'module-result visible error';
-        resultEl.innerHTML = `<strong>Error:</strong> ${err.message}`;
+        resultEl.innerHTML = `<strong>Error:</strong> ${escapeHtml(err.message)}`;
     }
 }
 
@@ -1803,10 +1866,10 @@ function renderCrossDiseaseComparison(data) {
     }).join('');
 
     section.innerHTML = `
-        <h2 class="section-title"><span>🌐</span> Cross-Disease Comparison</h2>
+        <h2 class="section-title"><span class="section-kicker">Cross-disease</span>Cross-Disease Comparison</h2>
 
         <div class="cd-card">
-            <h3>🧬 Gene × Disease Association Heatmap <span style="font-weight:400;color:var(--text-muted);font-size:0.78rem;">(odds ratio by presence)</span></h3>
+            <h3>Gene × Disease Association Heatmap <span class="cd-h3-note">(odds ratio by presence)</span></h3>
             <table class="cd-table">
                 <thead><tr>
                     <th>Gene</th><th>Coverage</th>
@@ -1823,7 +1886,7 @@ function renderCrossDiseaseComparison(data) {
         </div>
 
         <div class="cd-card">
-            <h3>🔗 Disease Similarity Matrix <span style="font-weight:400;color:var(--text-muted);font-size:0.78rem;">(shared-biology Jaccard)</span></h3>
+            <h3>Disease Similarity Matrix <span class="cd-h3-note">(shared-biology Jaccard)</span></h3>
             <table class="cd-table" style="min-width:360px;">
                 <thead><tr><th></th>${simHeader}</tr></thead>
                 <tbody>${simRows}</tbody>
@@ -1831,11 +1894,11 @@ function renderCrossDiseaseComparison(data) {
         </div>
 
         <div class="cd-card">
-            <h3>💊 Multi-Disease Repurposing Candidates</h3>
+            <h3>Multi-Disease Repurposing Candidates</h3>
             ${drugRows || '<p style="color:var(--text-muted);font-size:0.8rem;">No multi-disease drug data.</p>'}
         </div>
     `;
-    section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    section.scrollIntoView({ behavior: ngScrollBehavior(), block: 'start' });
 }
 
 // ── Comparative Module View (biomarker / expression / synergy × 7 diseases) ──
@@ -1930,14 +1993,14 @@ function renderModuleComparison(data) {
     }).join('');
 
     section.innerHTML = `
-        <h2 class="section-title"><span>⚖️</span> Cross-Disease Module Comparison</h2>
+        <h2 class="section-title"><span class="section-kicker">Cross-disease</span>Cross-Disease Module Comparison</h2>
         <p style="color:var(--text-muted);font-size:0.82rem;margin-bottom:14px;">
             Biomarker discovery, gene-expression correlation, and drug synergy scored independently for
             every disease — stacked side by side so cross-disease patterns are visible at a glance.
         </p>
 
         <div class="cd-card">
-            <h3>🧬 Biomarker × Disease <span style="font-weight:400;color:var(--text-muted);font-size:0.78rem;">(composite score, ${bmTable.total} genes)</span></h3>
+            <h3>Biomarker × Disease <span class="cd-h3-note">(composite score, ${bmTable.total} genes)</span></h3>
             <table class="cd-table">
                 <thead><tr>${bmTable.header}</tr></thead>
                 <tbody>${bmTable.body}</tbody>
@@ -1945,7 +2008,7 @@ function renderModuleComparison(data) {
         </div>
 
         <div class="cd-card">
-            <h3>🧬 Expression Correlation × Disease <span style="font-weight:400;color:var(--text-muted);font-size:0.78rem;">(composite score, ${exTable.total} drugs)</span></h3>
+            <h3>Expression Correlation × Disease <span class="cd-h3-note">(composite score, ${exTable.total} drugs)</span></h3>
             <table class="cd-table">
                 <thead><tr>${exTable.header}</tr></thead>
                 <tbody>${exTable.body}</tbody>
@@ -1953,14 +2016,14 @@ function renderModuleComparison(data) {
         </div>
 
         <div class="cd-card">
-            <h3>🔗 Top Synergy Pairs per Disease</h3>
+            <h3>Top Synergy Pairs per Disease</h3>
             <table class="cd-table" style="min-width:480px;">
                 <thead><tr><th>Rank</th>${syHeader}</tr></thead>
                 <tbody>${syRows}</tbody>
             </table>
         </div>
     `;
-    section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    section.scrollIntoView({ behavior: ngScrollBehavior(), block: 'start' });
 }
 
 // ── Knowledge Graph Explorer ────────────────────────────────────────────
@@ -1990,7 +2053,7 @@ let kgRawElements = null;
 function scrollToExplorer() {
     const el = document.getElementById('kg-explorer');
     if (el) {
-        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        el.scrollIntoView({ behavior: ngScrollBehavior(), block: 'start' });
         initKGExplorer();
     }
 }
@@ -2010,14 +2073,14 @@ async function initKGExplorer() {
         updateKGStats();
         setupKGControls();
     } catch (e) {
-        canvas.innerHTML = `<div class="kg-loading"><strong style="color:#f87171;">⚠️ ${e.message}</strong></div>`;
+        canvas.innerHTML = `<div class="kg-loading"><strong style="color:var(--ng-error);">${escapeHtml(e.message)}</strong></div>`;
     }
 }
 
 function buildKGNetwork() {
     const canvas = document.getElementById('kg-canvas');
     if (!canvas || typeof vis === 'undefined') {
-        canvas.innerHTML = `<div class="kg-loading"><strong style="color:#f87171;">⚠️ vis-network library not loaded</strong></div>`;
+        canvas.innerHTML = `<div class="kg-loading"><strong style="color:var(--ng-error);">vis-network library not loaded</strong></div>`;
         return;
     }
 
@@ -2160,7 +2223,7 @@ function toggleKGPhysics() {
     kgNetwork.setOptions({ physics: { enabled: kgPhysicsEnabled } });
     const btn = document.getElementById('kg-physics-toggle');
     if (btn) {
-        btn.textContent = kgPhysicsEnabled ? '⏸ Pause Physics' : '▶ Resume Physics';
+        btn.textContent = kgPhysicsEnabled ? 'Pause Physics' : 'Resume Physics';
         btn.classList.toggle('active-overlay', !kgPhysicsEnabled);
     }
 }
@@ -2324,15 +2387,15 @@ async function runMultiDiseaseComparison() {
         });
         tableHtml += `</tbody></table>`;
 
-        let drugsHtml = `<div style="margin-top:20px;"><h4>💊 Top Multi-Disease Drug Candidates</h4><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;">`;
+        let drugsHtml = `<div style="margin-top:20px;"><h4>Top Multi-Disease Drug Candidates</h4><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;">`;
         drugs.slice(0, 10).forEach(d => {
             drugsHtml += `<div class="kg-rel" style="background:var(--surface);padding:8px 12px;border-radius:8px;border:1px solid var(--border);"><strong>${escapeHtml(d.name || d.id)}</strong> <span class="rel-type" style="margin-left:6px;">${(d.score || d.disease_count || 0)}</span></div>`;
         });
         drugsHtml += `</div></div>`;
 
-        resultDiv.innerHTML = `<div><h3>📊 Pairwise Jaccard Similarity Matrix</h3>${tableHtml}${drugsHtml}</div>`;
+        resultDiv.innerHTML = `<div><h3>Pairwise Jaccard Similarity Matrix</h3>${tableHtml}${drugsHtml}</div>`;
     } catch (e) {
-        resultDiv.innerHTML = `<p class="condition-comparison-placeholder" style="color:#f87171;">⚠️ ${escapeHtml(e.message)}</p>`;
+        resultDiv.innerHTML = `<p class="condition-comparison-placeholder" style="color:var(--ng-error);">${escapeHtml(e.message)}</p>`;
     }
 }
 
@@ -2600,6 +2663,12 @@ async function loadBiomedImportStatus() {
     if (!panel) return;
     try {
         const data = await apiFetch('/api/v1/snapshots?limit=50');
+        if (data.store_state?.status === 'uninitialized') {
+            const hint = data.store_state.initialization_hint
+                || 'Run: python -m med_research.cli biomed init, then import fixtures or sync sources.';
+            panel.innerHTML = `<p class="condition-explorer-placeholder">Canonical biomedical store is not initialized. ${escapeHtml(hint)}</p>`;
+            return;
+        }
         if (!data.items?.length) {
             panel.innerHTML = '<p class="condition-explorer-placeholder">No imported snapshots found. Run biomed import fixtures or full import.</p>';
             return;
@@ -2622,18 +2691,155 @@ async function loadBiomedImportStatus() {
 }
 
 // ── Corpus Health & Tier Browser State & Logic ───────────────────────────
+// ── Responsive data tables ───────────────────────────────────────────────
+// Column headers stay real <th scope> cells and the table keeps its native
+// semantics at every width. The compact (narrow-viewport) presentation only
+// borrows the rendered header text as a per-cell data-label, so a cell can be
+// read on its own once the header row is no longer beside it. Labels are
+// derived from the live header row, never hardcoded, so they cannot drift.
+
+function headerLabelsFor(table) {
+    const headerRow = table && table.tHead && table.tHead.rows[0];
+    if (!headerRow) return [];
+    return Array.from(headerRow.cells).map(cell => (cell.textContent || '').trim());
+}
+
+function labelTableCells(table) {
+    if (!table) return;
+    const labels = headerLabelsFor(table);
+    if (!labels.length) return;
+    Array.from(table.tBodies).forEach(body => {
+        Array.from(body.rows).forEach(row => {
+            // A row whose cell count does not match the header (colspan/rowspan
+            // state rows) has no unambiguous column for a label.
+            if (row.cells.length !== labels.length) return;
+            Array.from(row.cells).forEach((cell, index) => {
+                if (labels[index]) cell.dataset.label = labels[index];
+            });
+        });
+    });
+}
+
+function labelDataTables(root = document) {
+    if (!root || typeof root.querySelectorAll !== 'function') return;
+    root.querySelectorAll('table').forEach(labelTableCells);
+}
+
+// Render paths rebuild tables from many entry points. One rAF-debounced
+// observer keeps their compact labels in step without pushing the obligation
+// into every render function. It watches childList only, so its own attribute
+// writes cannot re-trigger it.
+function observeDataTables(root) {
+    if (!root || typeof MutationObserver === 'undefined') return;
+    let queued = false;
+    const observer = new MutationObserver(() => {
+        if (queued) return;
+        queued = true;
+        window.requestAnimationFrame(() => {
+            queued = false;
+            labelDataTables(root);
+        });
+    });
+    observer.observe(root, { childList: true, subtree: true });
+}
+
+// ── Announced table state ────────────────────────────────────────────────
+// Loading, empty, and error are distinct states, each carried by wording and a
+// glyph as well as colour. The announcement lives outside the table: a <td>
+// may not take a live-region role without breaking cell semantics.
+
+const TABLE_STATE_CLASS = {
+    loading: 'table-state table-state--loading',
+    empty: 'table-state table-state--empty',
+    error: 'table-state table-state--error',
+};
+
+function tableStateRow(message, state, columns) {
+    const cls = TABLE_STATE_CLASS[state] || TABLE_STATE_CLASS.empty;
+    return `<tr class="table-state-row"><td colspan="${columns}" class="${cls}">${escapeHtml(message)}</td></tr>`;
+}
+
+function announceCorpusTableState(state, message) {
+    const tableBody = document.getElementById('corpus-table-body');
+    const wrap = document.getElementById('corpus-table-wrap');
+    const status = document.getElementById('corpus-table-status');
+    const alert = document.getElementById('corpus-table-alert');
+    if (tableBody && state !== 'loaded') {
+        tableBody.innerHTML = tableStateRow(message, state, 7);
+    }
+    if (wrap) wrap.setAttribute('aria-busy', String(state === 'loading'));
+    if (state === 'error') {
+        if (alert) alert.textContent = message;
+        if (status) status.textContent = '';
+        return;
+    }
+    if (status) status.textContent = message;
+    if (alert) alert.textContent = '';
+}
+
+// ── Keyboard scrolling for scrollable regions ────────────────────────────
+// A scroll region is reachable by Tab; arrow keys then scroll it and Home/End
+// jump to the ends. Keys are left alone when focus is inside the region's own
+// controls, and motion stays instantaneous so reduced-motion is honoured.
+
+const SCROLL_REGION_SELECTOR = [
+    '.corpus-table-wrap',
+    '.condition-comparison-table-wrap',
+    '.workspace-trend-table-scroll',
+    '[data-scroll-region]',
+].join(', ');
+
+function handleScrollRegionKeydown(event) {
+    if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey) return;
+    const target = event.target;
+    if (!(target instanceof Element)) return;
+    const region = target.closest(SCROLL_REGION_SELECTOR);
+    // Only when the region itself is focused, never a control inside it.
+    if (!region || region !== target) return;
+    const step = Math.max(40, Math.round(region.clientHeight * 0.8));
+    switch (event.key) {
+        case 'ArrowDown': region.scrollTop += step; break;
+        case 'ArrowUp': region.scrollTop -= step; break;
+        case 'ArrowRight': region.scrollLeft += step; break;
+        case 'ArrowLeft': region.scrollLeft -= step; break;
+        case 'Home': region.scrollTop = 0; region.scrollLeft = 0; break;
+        case 'End': region.scrollTop = region.scrollHeight; region.scrollLeft = region.scrollWidth; break;
+        default: return;
+    }
+    event.preventDefault();
+}
+
+// Stable identity of the corpus control a re-render must return focus to.
+let corpusFocusSelector = '';
+
 const corpusBrowserState = {
     page: 1,
     limit: 25,
     tier: '',
     gap: '',
+    curation: '',
     search: '',
-    sortBy: 'disease_id',
+    sortBy: 'curation_tier',
     sortDesc: false,
     searchTimer: null,
     totalMatching: 0,
+    // Evidence coverage is measured per visible page only. Rows outside the
+    // measured page stay unmeasured rather than reporting a zero we never
+    // computed.
+    evidence: new Map(),
+    evidenceStatus: 'idle',
     initialized: false,
 };
+
+const CURATION_LABELS = {
+    curated: 'Curated',
+    generated: 'Generated',
+    unknown: 'Unclassified',
+};
+
+function curationLabel(state) {
+    return CURATION_LABELS[state] || CURATION_LABELS.unknown;
+}
 
 const DISEASE_TO_MONDO_MAP = {
     sle: 'MONDO:0007915',
@@ -2665,7 +2871,7 @@ async function loadCorpusStatus(resetPage = false) {
     const nextBtn = document.getElementById('corpus-next-page');
 
     if (tableBody) {
-        tableBody.innerHTML = '<tr><td colspan="7" style="text-align:center;padding:24px;color:var(--text-muted);"><span class="spinner"></span> Loading disease corpus data…</td></tr>';
+        announceCorpusTableState('loading', 'Loading disease corpus data…');
     }
 
     try {
@@ -2678,15 +2884,19 @@ async function loadCorpusStatus(resetPage = false) {
         });
         if (corpusBrowserState.tier) params.append('tier', corpusBrowserState.tier);
         if (corpusBrowserState.gap) params.append('gap', corpusBrowserState.gap);
+        if (corpusBrowserState.curation) params.append('curation', corpusBrowserState.curation);
         if (corpusBrowserState.search) params.append('search', corpusBrowserState.search);
 
         const data = await apiFetch(`/api/system/corpus-status?${params.toString()}`);
         corpusBrowserState.totalMatching = data.total_matching || 0;
+        corpusBrowserState.curationCounts = data.curation_counts || null;
 
-        renderCorpusTierCards(data.aggregate || {});
+        renderCorpusTierCards(data.aggregate || {}, data.curation_tier_counts || {});
         renderCorpusGapFilter(data.top_config_gaps || []);
         renderCorpusGapsBreakdown(data.top_config_gaps || []);
         renderCorpusTable(data.diseases || []);
+        void loadCorpusEvidence(data.diseases || []);
+        announceCorpusTableState('loaded', `Loaded ${corpusBrowserState.totalMatching.toLocaleString()} disease modules.`);
 
         const start = corpusBrowserState.totalMatching === 0 ? 0 : offset + 1;
         const end = Math.min(offset + corpusBrowserState.limit, corpusBrowserState.totalMatching);
@@ -2703,13 +2913,11 @@ async function loadCorpusStatus(resetPage = false) {
             nextBtn.disabled = corpusBrowserState.page >= maxPage;
         }
     } catch (error) {
-        if (tableBody) {
-            tableBody.innerHTML = `<tr><td colspan="7" style="text-align:center;padding:24px;color:#f87171;">⚠️ Failed to load corpus status: ${escapeHtml(error.message)}</td></tr>`;
-        }
+        announceCorpusTableState('error', `Failed to load corpus status: ${error.message}`);
     }
 }
 
-function renderCorpusTierCards(agg) {
+function renderCorpusTierCards(agg, curationTierCounts = {}) {
     const setCardCount = (id, val) => {
         const el = document.getElementById(id);
         if (el) el.textContent = typeof val === 'number' ? val.toLocaleString() : (val || '0');
@@ -2719,6 +2927,9 @@ function renderCorpusTierCards(agg) {
     setCardCount('tier-count-l2', agg.L2 ?? agg.L2_pipeline_ready ?? 0);
     setCardCount('tier-count-l1', agg.L1 ?? 0);
     setCardCount('tier-count-l0', agg.L0 ?? 0);
+    const displayCounts = curationTierCounts || {};
+    setCardCount('tier-count-ci-validated', displayCounts.ci_validated ?? 0);
+    setCardCount('tier-count-scaffold', displayCounts.scaffold ?? 0);
     setCardCount('tier-count-blocked', agg.blocked ?? 0);
     setCardCount('tier-count-symptoms', agg.symptoms_populated ?? '—');
 }
@@ -2761,54 +2972,75 @@ function renderCorpusTable(diseases) {
     const tbody = document.getElementById('corpus-table-body');
     if (!tbody) return;
     if (!diseases || !diseases.length) {
-        tbody.innerHTML = '<tr><td colspan="7" style="text-align:center;padding:24px;color:var(--text-muted);">No disease modules matched your filter criteria.</td></tr>';
+        tbody.innerHTML = tableStateRow('No disease modules matched your filter criteria.', 'empty', 8);
+        labelTableCells(tbody.closest('table'));
         return;
     }
 
+    // Unknown counts stay unknown: a missing count renders as an em dash and is
+    // left out of the bar scaling. Coercing it to 0 would read as an asserted
+    // zero, which the corpus data does not claim.
+    const num = (value) => (typeof value === 'number' && Number.isFinite(value) ? value : null);
+    const shown = (value) => (value === null ? '—' : String(value));
+
     const rows = diseases.map(d => {
-        const tier = d.tier || 'L0';
+        // The badge shows the formal display tier (scaffold, CI-validated, or
+        // readiness tier); the full label and definition stay available to
+        // assistive tech and hover without claiming more than the data says.
+        const tier = d.curation_tier || d.tier || 'L0';
+        const tierLabel = d.tier_label || tier;
+        const tierDefinition = d.tier_definition || '';
         const gaps = (d.config_gaps || []).slice(0, 3).map(g => `<span class="corpus-gap-tag">${escapeHtml(g)}</span>`).join('');
         const extraGaps = (d.config_gaps || []).length > 3 ? `<span class="corpus-gap-tag">+${(d.config_gaps.length - 3)}</span>` : '';
-        const genes = d.gene_count || 0;
-        const drugs = d.drug_count || 0;
-        const pathways = d.pathway_count || 0;
-        const symptoms = d.symptom_count || 0;
+        const genes = num(d.gene_count);
+        const drugs = num(d.drug_count);
+        const pathways = num(d.pathway_count);
+        const symptoms = num(d.symptom_count);
 
-        const maxEntities = Math.max(1, genes, drugs, pathways);
-        const genePct = Math.min(100, Math.round((genes / maxEntities) * 100));
-        const drugPct = Math.min(100, Math.round((drugs / maxEntities) * 100));
-        const pathPct = Math.min(100, Math.round((pathways / maxEntities) * 100));
+        const maxEntities = Math.max(1, genes || 0, drugs || 0, pathways || 0);
+        const genePct = genes === null ? 0 : Math.min(100, Math.round((genes / maxEntities) * 100));
+        const drugPct = drugs === null ? 0 : Math.min(100, Math.round((drugs / maxEntities) * 100));
+        const pathPct = pathways === null ? 0 : Math.min(100, Math.round((pathways / maxEntities) * 100));
+
+        // "None recorded" is a recorded zero; NOT_RECORDED is a missing field.
+        const symptomLabel = symptoms === null ? 'NOT_RECORDED'
+            : symptoms ? `${symptoms.toLocaleString()} recorded` : 'None recorded';
 
         const mondoCurie = d.mondo_curie || DISEASE_TO_MONDO_MAP[d.disease_id] || '—';
         const efoId = d.efo_id || '—';
 
+        const curation = d.curation_state || 'unknown';
+
         return `
-            <tr>
-                <td><span class="corpus-tier-badge ${escapeHtml(tier)}">${escapeHtml(tier)}</span></td>
+            <tr data-corpus-row="${escapeHtml(d.disease_id)}">
+                <td><span class="corpus-tier-badge ${escapeHtml(tier)}" title="${escapeHtml(tierDefinition)}" aria-label="${escapeHtml(tierLabel)}">${escapeHtml(tier)}</span></td>
                 <td>
-                    <div style="font-weight:700;color:var(--text);">${escapeHtml(d.name || d.disease_id)}</div>
-                    <code style="font-size:0.72rem;color:var(--text-muted);">${escapeHtml(d.disease_id)}</code>
+                    <div class="corpus-row-title">${escapeHtml(d.name || d.disease_id)}</div>
+                    <code class="corpus-row-id">${escapeHtml(d.disease_id)}</code>
                 </td>
                 <td>
-                    <div style="font-size:0.75rem;"><strong style="color:var(--accent);">${escapeHtml(mondoCurie)}</strong></div>
-                    <div style="font-size:0.7rem;color:var(--text-muted);">${escapeHtml(efoId)}</div>
+                    <div class="corpus-curie"><strong>${escapeHtml(mondoCurie)}</strong></div>
+                    <div class="corpus-efo">${escapeHtml(efoId)}</div>
                 </td>
                 <td>
-                    <div style="display:flex;flex-direction:column;gap:3px;font-size:0.72rem;">
-                        <div class="corpus-metric-bar"><span style="width:42px;color:#4ade80;">G: ${genes}</span><div class="corpus-mini-bar"><span style="width:${genePct}%;background:#4ade80;"></span></div></div>
-                        <div class="corpus-metric-bar"><span style="width:42px;color:#60a5fa;">D: ${drugs}</span><div class="corpus-mini-bar"><span style="width:${drugPct}%;background:#60a5fa;"></span></div></div>
-                        <div class="corpus-metric-bar"><span style="width:42px;color:#f59e0b;">P: ${pathways}</span><div class="corpus-mini-bar"><span style="width:${pathPct}%;background:#f59e0b;"></span></div></div>
+                    <div class="corpus-metric-list">
+                        <div class="corpus-metric-bar corpus-metric-bar--gene"><span class="corpus-metric-label">G: ${shown(genes)}</span><div class="corpus-mini-bar"><span style="width:${genePct}%"></span></div></div>
+                        <div class="corpus-metric-bar corpus-metric-bar--drug"><span class="corpus-metric-label">D: ${shown(drugs)}</span><div class="corpus-mini-bar"><span style="width:${drugPct}%"></span></div></div>
+                        <div class="corpus-metric-bar corpus-metric-bar--pathway"><span class="corpus-metric-label">P: ${shown(pathways)}</span><div class="corpus-mini-bar"><span style="width:${pathPct}%"></span></div></div>
                     </div>
                 </td>
                 <td>
-                    <span style="font-size:0.78rem;font-weight:600;color:${symptoms ? '#34d399' : 'var(--text-muted)'};">
-                        ${symptoms ? `🩺 ${symptoms}` : '—'}
-                    </span>
+                    <span class="corpus-symptom-count${symptoms ? ' is-recorded' : ''}">${escapeHtml(symptomLabel)}</span>
                 </td>
-                <td>${gaps || '<span style="color:#4ade80;font-size:0.75rem;">None (Complete)</span>'}${extraGaps}</td>
-                <td style="text-align:right;">
-                    <div style="display:flex;gap:4px;justify-content:flex-end;">
+                <td>${gaps || '<span class="corpus-gap-none">None (Complete)</span>'}${extraGaps}</td>
+                <td class="corpus-cell-evidence" data-evidence-for="${escapeHtml(d.disease_id)}">
+                    <span class="corpus-curation-badge ${escapeHtml(curation)}">${escapeHtml(curationLabel(curation))}</span>
+                    <div class="corpus-evidence-line" data-evidence-line data-state="pending">Measuring…</div>
+                </td>
+                <td class="corpus-cell-actions">
+                    <div class="corpus-action-group">
                         <button type="button" class="btn btn-secondary btn-sm" data-action="corpus-select-disease" data-disease="${escapeHtml(d.disease_id)}">Select</button>
+                        <button type="button" class="btn btn-secondary btn-sm" data-action="corpus-evidence-detail" data-disease="${escapeHtml(d.disease_id)}" aria-expanded="false">Evidence</button>
                     </div>
                 </td>
             </tr>
@@ -2816,30 +3048,239 @@ function renderCorpusTable(diseases) {
     }).join('');
 
     tbody.innerHTML = rows;
+    labelTableCells(tbody.closest('table'));
+
+    // The swap destroyed the control the user activated. Give focus back to the
+    // equivalent button for the same row when it still exists.
+    if (corpusFocusSelector) {
+        const selector = corpusFocusSelector;
+        corpusFocusSelector = '';
+        restoreFocus(selector);
+    }
 
     tbody.querySelectorAll('[data-action="corpus-select-disease"]').forEach(btn => {
         btn.addEventListener('click', () => {
             const did = btn.dataset.disease;
             if (did) {
+                corpusFocusSelector = focusSelectorFor(btn);
                 void refreshDashboardForDisease(did);
                 showToast(`Switched active disease to ${did}`, 'success');
             }
         });
     });
+
+    tbody.querySelectorAll('[data-action="corpus-evidence-detail"]').forEach(btn => {
+        btn.addEventListener('click', () => toggleCorpusEvidenceDetail(btn));
+    });
+}
+
+const EVIDENCE_STATE_LABELS = {
+    present: 'Recorded',
+    known_absent: 'Explicitly empty',
+    not_recorded: 'Not recorded',
+    invalid: 'Unreadable',
+};
+
+/**
+ * Measure evidence coverage for the rows currently on screen.
+ *
+ * The corpus table is backed by a bounded sample, so this asks only for the
+ * visible page and never presents the result as a corpus-wide measurement.
+ */
+async function loadCorpusEvidence(diseases) {
+    const status = document.getElementById('corpus-evidence-status');
+    const ids = diseases.map(d => d.disease_id).filter(Boolean);
+    corpusBrowserState.evidence = new Map();
+    corpusBrowserState.evidenceReport = null;
+
+    if (!ids.length) {
+        corpusBrowserState.evidenceStatus = 'empty';
+        return;
+    }
+
+    corpusBrowserState.evidenceStatus = 'loading';
+    if (status) status.textContent = 'Measuring evidence coverage for the visible page…';
+
+    try {
+        const params = new URLSearchParams();
+        ids.forEach(id => params.append('disease', id));
+        const data = await apiFetch(`/api/system/evidence-coverage?${params.toString()}`);
+        const report = data.report || {};
+        (report.per_disease || []).forEach(row => {
+            if (row && row.disease_id) corpusBrowserState.evidence.set(row.disease_id, row);
+        });
+        corpusBrowserState.evidenceReport = report;
+        corpusBrowserState.evidenceStatus = 'loaded';
+        applyCorpusEvidence();
+        if (status) {
+            const scope = report.scope || {};
+            const population = Number(scope.population_modules || 0).toLocaleString();
+            status.textContent = `Evidence coverage measured for ${corpusBrowserState.evidence.size} modules on this page of a ${population}-module registry. This is not a full-corpus measurement.`;
+        }
+    } catch (error) {
+        corpusBrowserState.evidenceStatus = 'failed';
+        applyCorpusEvidence();
+        if (status) {
+            status.textContent = 'Evidence coverage could not be measured; curation labels still come from the corpus readiness report.';
+        }
+    }
+}
+
+/** Fill the per-row evidence cells from the measured page, leaving gaps explicit. */
+function applyCorpusEvidence() {
+    document.querySelectorAll('[data-evidence-for]').forEach(cell => {
+        const line = cell.querySelector('[data-evidence-line]');
+        if (!line) return;
+        const row = corpusBrowserState.evidence.get(cell.dataset.evidenceFor);
+        if (!row) {
+            const failed = corpusBrowserState.evidenceStatus === 'failed';
+            line.dataset.state = failed ? 'failed' : 'unmeasured';
+            line.textContent = failed ? 'Coverage unavailable' : 'Not measured';
+            line.title = failed
+                ? 'The evidence-coverage request failed for this page.'
+                : 'Evidence coverage is measured only for the page it was requested for.';
+            return;
+        }
+        const provenance = row.provenance || {};
+        const total = Number(provenance.evidence_records || 0);
+        const cited = Number(provenance.present || 0);
+        const empty = Number(provenance.known_absent || 0);
+        const absent = Number(provenance.not_recorded || 0);
+        line.dataset.state = cited > 0 ? 'recorded' : (total > 0 ? 'uncited' : 'empty');
+        line.textContent = total
+            ? `${cited.toLocaleString()} / ${total.toLocaleString()} records cite a source`
+            : 'No evidence records';
+        // The empty-versus-absent distinction is the point of the report, so it
+        // is surfaced verbatim instead of being folded into a single gap count.
+        line.title = total
+            ? `Explicitly empty: ${empty.toLocaleString()}; citation field absent: ${absent.toLocaleString()}. A missing citation is not evidence of absence.`
+            : 'This module records no evidence-bearing records to cite.';
+    });
+}
+
+function renderEvidenceDetail(row) {
+    if (!row) {
+        return '<p class="corpus-detail-empty">Evidence coverage was not measured for this module in this view. It is measured only for the page it was requested for.</p>';
+    }
+
+    const provenance = row.provenance || {};
+    const categories = row.categories || {};
+    const categoryRows = Object.entries(categories).map(([key, entry]) => {
+        const state = entry.state || 'not_recorded';
+        const records = typeof entry.records === 'number' ? entry.records.toLocaleString() : '—';
+        let provenanceLabel = '—';
+        if (entry.provenance === 'not_applicable') {
+            provenanceLabel = 'Not applicable';
+        } else if (entry.provenance && typeof entry.provenance === 'object') {
+            provenanceLabel = `${Number(entry.provenance.present || 0).toLocaleString()} cited`;
+        }
+        return `<tr><th scope="row">${escapeHtml(entry.label || key)}</th><td>${escapeHtml(EVIDENCE_STATE_LABELS[state] || state)}</td><td>${records}</td><td>${escapeHtml(provenanceLabel)}</td></tr>`;
+    }).join('');
+
+    const failures = ((row.validation || {}).failures) || [];
+    const failureItems = failures.length
+        ? `<ul class="corpus-detail-list">${failures.map(f => `<li><code>${escapeHtml(f.field)}</code>: ${escapeHtml(f.status)} <span class="corpus-detail-class">${escapeHtml(f.class)}</span></li>`).join('')}</ul>`
+        : '<p class="corpus-detail-ok">Every strict validation check passes for this module.</p>';
+
+    const limitations = row.limitations || [];
+    const limitationItems = limitations.length
+        ? `<ul class="corpus-detail-list">${limitations.map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ul>`
+        : '';
+
+    const schemes = provenance.by_scheme || {};
+    const schemeText = Object.keys(schemes).length
+        ? Object.entries(schemes).map(([k, v]) => `${escapeHtml(k)}=${Number(v).toLocaleString()}`).join(', ')
+        : 'none recorded';
+
+    return `
+        <div class="corpus-detail-head">
+            <strong>${escapeHtml(row.name || row.disease_id)}</strong>
+            <span class="corpus-detail-meta">${escapeHtml(curationLabel(row.curation_state))} · readiness ${escapeHtml(row.readiness_tier || '—')}${row.ci_validated ? ' · CI-validated' : ''}</span>
+        </div>
+        <table class="corpus-detail-table">
+            <caption class="workspace-sr-only">Recorded evidence by category for ${escapeHtml(row.disease_id)}</caption>
+            <thead><tr><th scope="col">Category</th><th scope="col">Presence</th><th scope="col">Records</th><th scope="col">Provenance</th></tr></thead>
+            <tbody>${categoryRows}</tbody>
+        </table>
+        <p class="corpus-detail-summary">
+            ${Number(provenance.present || 0).toLocaleString()} of ${Number(provenance.evidence_records || 0).toLocaleString()} evidence records cite a source;
+            ${Number(provenance.known_absent || 0).toLocaleString()} are explicitly empty and
+            ${Number(provenance.not_recorded || 0).toLocaleString()} have no citation field at all.
+            Identifier schemes: ${schemeText}.
+        </p>
+        <h4 class="corpus-detail-heading">Missing data</h4>
+        ${failureItems}
+        <h4 class="corpus-detail-heading">Limitations</h4>
+        ${limitationItems || '<p class="corpus-detail-ok">No limitations recorded.</p>'}
+    `;
+}
+
+function closeCorpusEvidenceDetail(detail, btn) {
+    if (detail._escapeHandler) {
+        document.removeEventListener('keydown', detail._escapeHandler, true);
+        delete detail._escapeHandler;
+    }
+    detail.remove();
+    btn.setAttribute('aria-expanded', 'false');
+    btn.focus();
+}
+
+function toggleCorpusEvidenceDetail(btn) {
+    const diseaseId = btn.dataset.disease;
+    const rowEl = btn.closest('tr');
+    if (!diseaseId || !rowEl) return;
+
+    const existing = rowEl.nextElementSibling;
+    if (existing && existing.classList && existing.classList.contains('corpus-detail-row')) {
+        closeCorpusEvidenceDetail(existing, btn);
+        return;
+    }
+
+    const detail = document.createElement('tr');
+    detail.className = 'corpus-detail-row';
+    detail.innerHTML = `<td colspan="8"><div class="corpus-detail-body">${renderEvidenceDetail(corpusBrowserState.evidence.get(diseaseId))}</div></td>`;
+    rowEl.after(detail);
+    btn.setAttribute('aria-expanded', 'true');
+    btn.focus();
+
+    // Focus stays on the trigger, so Escape has to be observed at document
+    // level; listening on the inserted row would never receive the key.
+    const onKeyDown = event => {
+        if (event.key !== 'Escape') return;
+        event.stopPropagation();
+        closeCorpusEvidenceDetail(detail, btn);
+    };
+    detail._escapeHandler = onKeyDown;
+    document.addEventListener('keydown', onKeyDown, true);
 }
 
 function initCorpusBrowser() {
     if (corpusBrowserState.initialized) return;
     corpusBrowserState.initialized = true;
 
-    // Tier Cards click handler
+    // Tier cards are clickable divs, so they need an explicit button role and
+    // keyboard activation. The pills are already native buttons.
     document.querySelectorAll('.corpus-tier-card[data-tier]').forEach(card => {
-        card.addEventListener('click', () => {
+        const activate = () => {
             const tier = card.dataset.tier;
-            document.querySelectorAll('.corpus-tier-card').forEach(c => c.classList.toggle('active', c === card));
-            document.querySelectorAll('.tier-filter-pill').forEach(p => p.classList.toggle('active', (p.dataset.tier || '') === (tier || '')));
+            document.querySelectorAll('.corpus-tier-card').forEach(c => {
+                c.classList.toggle('active', c === card);
+                c.setAttribute('aria-pressed', String(c === card));
+            });
+            document.querySelectorAll('.tier-filter-pill').forEach(p => {
+                const selected = (p.dataset.tier || '') === (tier || '');
+                p.classList.toggle('active', selected);
+                p.setAttribute('aria-pressed', String(selected));
+            });
             corpusBrowserState.tier = tier || '';
             void loadCorpusStatus(true);
+        };
+        card.addEventListener('click', activate);
+        card.addEventListener('keydown', (event) => {
+            if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                activate();
+            }
         });
     });
 
@@ -2847,8 +3288,15 @@ function initCorpusBrowser() {
     document.querySelectorAll('.tier-filter-pill[data-tier]').forEach(pill => {
         pill.addEventListener('click', () => {
             const tier = pill.dataset.tier;
-            document.querySelectorAll('.tier-filter-pill').forEach(p => p.classList.toggle('active', p === pill));
-            document.querySelectorAll('.corpus-tier-card').forEach(c => c.classList.toggle('active', (c.dataset.tier || '') === (tier || '')));
+            document.querySelectorAll('.tier-filter-pill').forEach(p => {
+                p.classList.toggle('active', p === pill);
+                p.setAttribute('aria-pressed', String(p === pill));
+            });
+            document.querySelectorAll('.corpus-tier-card').forEach(c => {
+                const selected = (c.dataset.tier || '') === (tier || '');
+                c.classList.toggle('active', selected);
+                c.setAttribute('aria-pressed', String(selected));
+            });
             corpusBrowserState.tier = tier || '';
             void loadCorpusStatus(true);
         });
@@ -2871,6 +3319,16 @@ function initCorpusBrowser() {
     if (gapSelect) {
         gapSelect.addEventListener('change', () => {
             corpusBrowserState.gap = gapSelect.value;
+            void loadCorpusStatus(true);
+        });
+    }
+
+    // Curation filter dropdown: switches between curated modules, generated
+    // scaffolds, and the whole sample.
+    const curationSelect = document.getElementById('corpus-curation-filter');
+    if (curationSelect) {
+        curationSelect.addEventListener('change', () => {
+            corpusBrowserState.curation = curationSelect.value;
             void loadCorpusStatus(true);
         });
     }
@@ -3217,19 +3675,24 @@ function renderNosoGraphCompareResult(result) {
     const curationWarnings = (result.curation_warnings || []).map(item => `<li>${escapeHtml(item.message || item)}</li>`).join('');
     const statusLabel = result.status === 'comparable' ? 'Comparison ready' : 'Sparse comparison ready';
     const conditionChips = conditions.map(item => `<span class="condition-comparison-condition"><strong>${escapeHtml(item.label)}</strong><code>${escapeHtml(item.curie)}</code></span>`).join('');
+    // A preview has no run id, so its exports are POSTs against the preview
+    // contract rather than links to a persisted run.
+    const isPreview = result.preview === true || !result.run_id;
+    const exportActions = isPreview
+        ? `<button type="button" class="btn btn-secondary btn-sm" data-preview-export="json">Export JSON</button>
+           <button type="button" class="btn btn-secondary btn-sm" data-preview-export="markdown">Export Markdown</button>`
+        : `<a class="btn btn-secondary btn-sm" href="/api/v1/nosograph/comparisons/${encodeURIComponent(result.run_id)}/exports/json" download="nosograph-comparison-${escapeHtml(result.run_id)}.json">Export JSON</a>
+           <a class="btn btn-secondary btn-sm" href="/api/v1/nosograph/comparisons/${encodeURIComponent(result.run_id)}/exports/markdown" download="nosograph-comparison-${escapeHtml(result.run_id)}.md">Export Markdown</a>`;
     container.innerHTML = `
         <header class="condition-comparison-report-header">
             <div><p class="condition-comparison-eyebrow">${escapeHtml(statusLabel)}</p><h3>Evidence state comparison</h3><p>${conditions.length} conditions · ${result.dimensions?.length || 0} dimensions · no universal similarity score</p></div>
-            <div class="condition-comparison-export-actions">
-                <a class="btn btn-secondary btn-sm" href="/api/v1/nosograph/comparisons/${encodeURIComponent(result.run_id)}/exports/json" download="nosograph-comparison-${escapeHtml(result.run_id)}.json">Export JSON</a>
-                <a class="btn btn-secondary btn-sm" href="/api/v1/nosograph/comparisons/${encodeURIComponent(result.run_id)}/exports/markdown" download="nosograph-comparison-${escapeHtml(result.run_id)}.md">Export Markdown</a>
-            </div>
+            <div class="condition-comparison-export-actions">${exportActions}</div>
         </header>
         <div class="condition-comparison-condition-list" aria-label="Compared conditions">${conditionChips}</div>
         ${curationWarnings ? `<details class="condition-comparison-warning-summary"><summary>${result.curation_warnings.length} curation warning${result.curation_warnings.length === 1 ? '' : 's'}</summary><ul>${curationWarnings}</ul></details>` : ''}
         <div class="condition-comparison-tabs" role="tablist" aria-label="Comparison dimensions">${tabs}</div>
         <div class="condition-comparison-tab-panels">${panels || '<p class="condition-comparison-placeholder">No dimension results returned.</p>'}</div>
-        <p class="condition-comparison-meta">Run <code>${escapeHtml(result.run_id)}</code> · fingerprint <code>${escapeHtml(result.claim_set_fingerprint || 'n/a')}</code> · ${escapeHtml(result.algorithm_id)} v${escapeHtml(result.algorithm_version)}</p>
+        <p class="condition-comparison-meta">${isPreview ? 'preview (not persisted)' : `Run <code>${escapeHtml(result.run_id)}</code>`} · fingerprint <code>${escapeHtml(result.claim_set_fingerprint || 'n/a')}</code> · ${escapeHtml(result.algorithm_id)} v${escapeHtml(result.algorithm_version)}</p>
         <p class="condition-comparison-disclaimer">${disclaimer}</p>`;
     bindComparisonResultActions(container);
 }
@@ -3333,6 +3796,42 @@ function bindComparisonResultActions(container) {
         event.preventDefault();
         void openEvidenceExplorer(link.dataset.comparisonClaimId);
     }));
+    // Preview exports have no persisted run to link to, so they POST the same
+    // preview request and save the response as a file.
+    container.querySelectorAll('[data-preview-export]').forEach(button => button.addEventListener('click', event => {
+        void exportComparisonPreview(container, event.currentTarget.dataset.previewExport, event.currentTarget);
+    }));
+}
+
+async function exportComparisonPreview(container, format, button) {
+    const conditions = selectedComparisonConditions();
+    const dimensions = selectedComparisonDimensions();
+    if (!conditions.length) return;
+    const original = button.textContent;
+    button.disabled = true;
+    button.textContent = 'Preparing…';
+    try {
+        const response = await fetch('/api/v1/nosograph/comparisons/preview/export?format=' + encodeURIComponent(format), {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ condition_curies: conditions, dimensions }),
+        });
+        if (!response.ok) throw new Error('Preview export failed');
+        const blob = await response.blob();
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = format === 'markdown' ? 'nosograph-comparison-preview.md' : 'nosograph-comparison-preview.json';
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+        URL.revokeObjectURL(url);
+    } catch (error) {
+        showToast(error.message, 'error');
+    } finally {
+        button.disabled = false;
+        button.textContent = original;
+    }
 }
 
 function selectedComparisonDimensions() {
@@ -3360,7 +3859,12 @@ async function compareConditions() {
     setConditionComparisonBusy(true);
     container.innerHTML = '<p class="condition-comparison-placeholder"><span class="spinner"></span> Running NosoGraph compare…</p>';
     try {
-        const result = await apiFetch('/api/v1/nosograph/comparisons', {
+        // Demo mode blocks the persisted endpoint by design, so the public
+        // demo uses the non-persisting preview route instead.
+        const endpoint = demoModeActive
+            ? '/api/v1/nosograph/comparisons/preview'
+            : '/api/v1/nosograph/comparisons';
+        const result = await apiFetch(endpoint, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ condition_curies: conditions, dimensions }),
@@ -3411,6 +3915,16 @@ async function loadDuckDBGraphSummary() {
 
     try {
         const data = await apiFetch('/api/v1/biomed/analytics/summary');
+        if (data.store_state?.status === 'uninitialized') {
+            // Zero counters would read as "the store is built and empty".
+            [entEl, claimsEl, evEl, snapEl].forEach(el => { if (el) el.textContent = '—'; });
+            if (distEl) {
+                const hint = data.store_state.initialization_hint
+                    || 'Run: python -m med_research.cli biomed init, then import fixtures or sync sources.';
+                distEl.innerHTML = `<span class="condition-empty">Statistics not computed: the canonical biomedical store is not initialized. ${escapeHtml(hint)}</span>`;
+            }
+            return;
+        }
         if (entEl) entEl.textContent = (data.total_entities || 0).toLocaleString();
         if (claimsEl) claimsEl.textContent = (data.total_claims || 0).toLocaleString();
         if (evEl) evEl.textContent = (data.total_evidence || 0).toLocaleString();
@@ -3458,6 +3972,12 @@ function renderGraphPathways(res) {
     if (!container) return;
 
     if (!res || !res.paths || !res.paths.length) {
+        if (res?.store_state?.status === 'uninitialized') {
+            const hint = res.store_state.initialization_hint
+                || 'Run: python -m med_research.cli biomed init, then import fixtures or sync sources.';
+            container.innerHTML = `<p class="condition-comparison-placeholder">Pathways not computed: the canonical biomedical store is not initialized. ${escapeHtml(hint)}</p>`;
+            return;
+        }
         container.innerHTML = `<p class="condition-comparison-placeholder">No claim pathways found between ${escapeHtml(res.start_curie || '')} and ${escapeHtml(res.target_curie || '')} within depth ${res.max_depth || 3}.</p>`;
         return;
     }
@@ -3553,8 +4073,8 @@ function renderTargetPrioritization(res) {
                 <td>
                     <div style="display:flex;flex-direction:column;gap:4px;">
                         <div style="display:flex;gap:6px;align-items:center;">
-                            <span class="plddt-badge ${plddtClass}">⚡ ${plddt}% pLDDT</span>
-                            <span class="pocket-chip">📦 ${pocketVol} Å³</span>
+                            <span class="plddt-badge ${plddtClass}">${plddt}% pLDDT</span>
+                            <span class="pocket-chip">${pocketVol} Å³</span>
                         </div>
                         <div>
                             <span class="druggability-pill ${tierClass}">Docking: ${dockingScore} · ${tierLabel}</span>
@@ -3564,14 +4084,14 @@ function renderTargetPrioritization(res) {
                 <td style="width:140px;">
                     <div style="display:flex;align-items:center;gap:8px;">
                         <div class="vuln-progress-track" style="flex:1;">
-                            <div class="vuln-progress-fill" style="width:${vulnPct}%;"></div>
+                            <div class="vuln-progress-fill" style="transform:scaleX(${vulnPct / 100});"></div>
                         </div>
                         <span style="font-weight:700;font-size:0.82rem;min-width:32px;">${vulnPct}%</span>
                     </div>
                 </td>
                 <td style="text-align:right;">
                     <button type="button" class="btn btn-secondary btn-sm" data-action="inspect-3d-pocket" data-target="${escapeHtml(r.target_curie)}" data-label="${escapeHtml(r.target_label || r.target_curie)}" style="font-size:0.75rem;padding:3px 8px;">
-                        🔬 3D Pocket
+                        3D Pocket
                     </button>
                 </td>
             </tr>
@@ -3652,11 +4172,11 @@ async function openStructure3DModal(targetIdentifier, targetLabel) {
             <div class="struct-3d-wrapper">
                 <div id="alphafold-3d-canvas" class="struct-3d-canvas"></div>
                 <div class="struct-3d-controls">
-                    <button type="button" class="struct-control-btn active" id="btn-3d-cartoon" title="Cartoon View">🧬 Cartoon</button>
-                    <button type="button" class="struct-control-btn" id="btn-3d-surface" title="Solvent Accessible Surface">🌐 Surface</button>
-                    <button type="button" class="struct-control-btn" id="btn-3d-box" title="AutoDock Vina Bounding Grid">📦 Vina Grid</button>
-                    <button type="button" class="struct-control-btn" id="btn-3d-spin" title="Auto Rotate">🔄 Spin</button>
-                    <button type="button" class="struct-control-btn" id="btn-3d-reset" title="Reset Camera">🎯 Reset</button>
+                    <button type="button" class="struct-control-btn active" id="btn-3d-cartoon" title="Cartoon View">Cartoon</button>
+                    <button type="button" class="struct-control-btn" id="btn-3d-surface" title="Solvent Accessible Surface">Surface</button>
+                    <button type="button" class="struct-control-btn" id="btn-3d-box" title="AutoDock Vina Bounding Grid">Vina Grid</button>
+                    <button type="button" class="struct-control-btn" id="btn-3d-spin" title="Auto Rotate">Spin</button>
+                    <button type="button" class="struct-control-btn" id="btn-3d-reset" title="Reset Camera">Reset</button>
                 </div>
                 <div class="struct-3d-legend">
                     <span style="font-weight:600;margin-right:2px;">pLDDT:</span>
@@ -3730,7 +4250,7 @@ async function openStructure3DModal(targetIdentifier, targetLabel) {
         }, 50);
 
     } catch (err) {
-        modalBody.innerHTML = `<p class="condition-explorer-placeholder" style="color:#f87171;">⚠️ Failed to load structure: ${escapeHtml(err.message)}</p>`;
+        modalBody.innerHTML = `<p class="condition-explorer-placeholder" style="color:var(--ng-error);">Failed to load structure: ${escapeHtml(err.message)}</p>`;
     }
 }
 
@@ -3897,20 +4417,34 @@ function renderSharedMechanisms(res) {
     const container = document.getElementById('shared-mech-result');
     if (!container) return;
 
-    const jaccardPct = Math.round((res.jaccard_similarity || 0) * 100);
+    // null means the similarity was never computed (uninitialized store);
+    // 0.0 is a real finding that these conditions share no measured biology.
+    const computed = Number.isFinite(res.jaccard_similarity);
+    const jaccardPct = computed ? Math.round(res.jaccard_similarity * 100) : null;
+    const uninitialized = res.store_state?.status === 'uninitialized';
+    const readiness = uninitialized
+        ? `<p class="condition-explorer-placeholder">Canonical biomedical store is not initialized. ${escapeHtml(res.store_state.initialization_hint || 'Run: python -m med_research.cli biomed init, then import fixtures or sync sources.')}</p>`
+        : '';
+    const emptyPathways = uninitialized
+        ? '<span class="condition-empty">Not computed — the canonical biomedical store is not initialized.</span>'
+        : '<span class="condition-empty">No direct shared pathways reported.</span>';
+    const emptyGenes = uninitialized
+        ? '<span class="condition-empty">Not computed — the canonical biomedical store is not initialized.</span>'
+        : '<span class="condition-empty">No direct shared target genes reported.</span>';
     const pathways = (res.shared_pathways || []).map(p => `<span class="condition-chip" style="background:rgba(245,158,11,0.12);color:#f59e0b;border-color:rgba(245,158,11,0.25);">${escapeHtml(p)}</span>`).join('');
     const genes = (res.shared_genes || []).map(g => `<span class="condition-chip" style="background:rgba(74,222,128,0.12);color:#4ade80;border-color:rgba(74,222,128,0.25);">${escapeHtml(g)}</span>`).join('');
 
     container.innerHTML = `
         <div class="shared-mech-panel">
+            ${readiness}
             <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:14px;">
                 <div>
                     <h4 style="margin:0 0 4px;font-size:0.95rem;">${escapeHtml(res.condition_a)} &amp; ${escapeHtml(res.condition_b)}</h4>
                     <span style="font-size:0.75rem;color:var(--text-muted);">Vectorized DuckDB Pathway &amp; Target Intersection</span>
                 </div>
                 <div style="text-align:right;">
-                    <div class="shared-mech-score">${jaccardPct}%</div>
-                    <span style="font-size:0.7rem;color:var(--text-muted);">Jaccard Overlap Index</span>
+                    <div class="shared-mech-score">${computed ? `${jaccardPct}%` : '—'}</div>
+                    <span style="font-size:0.7rem;color:var(--text-muted);">${computed ? 'Jaccard Overlap Index' : 'Jaccard overlap not computed'}</span>
                 </div>
             </div>
 
@@ -3918,14 +4452,14 @@ function renderSharedMechanisms(res) {
                 <div style="font-size:0.75rem;font-weight:700;color:var(--text-muted);text-transform:uppercase;margin-bottom:6px;">
                     Shared Pathways (${(res.shared_pathways || []).length})
                 </div>
-                <div class="condition-chip-list">${pathways || '<span class="condition-empty">No direct shared pathways reported.</span>'}</div>
+                <div class="condition-chip-list">${pathways || emptyPathways}</div>
             </div>
 
             <div>
                 <div style="font-size:0.75rem;font-weight:700;color:var(--text-muted);text-transform:uppercase;margin-bottom:6px;">
                     Shared Associated Targets (${(res.shared_genes || []).length})
                 </div>
-                <div class="condition-chip-list">${genes || '<span class="condition-empty">No direct shared target genes reported.</span>'}</div>
+                <div class="condition-chip-list">${genes || emptyGenes}</div>
             </div>
         </div>
     `;
@@ -3960,6 +4494,13 @@ function renderCrossDiseaseMatrix(res) {
     const matrix = res.matrix || [];
     const details = res.details || {};
 
+    if (res.store_state?.status === 'uninitialized') {
+        const hint = res.store_state.initialization_hint
+            || 'Run: python -m med_research.cli biomed init, then import fixtures or sync sources.';
+        container.innerHTML = `<p class="condition-comparison-placeholder">Similarity matrix not computed: the canonical biomedical store is not initialized. ${escapeHtml(hint)}</p>`;
+        return;
+    }
+
     if (!conditions.length || !matrix.length) {
         container.innerHTML = '<p class="condition-comparison-placeholder">No similarity data returned for the requested diseases.</p>';
         return;
@@ -3969,11 +4510,14 @@ function renderCrossDiseaseMatrix(res) {
 
     const bodyRows = conditions.map((rowC, rIdx) => {
         const rowCells = conditions.map((colC, cIdx) => {
-            const val = matrix[rIdx] ? (matrix[rIdx][cIdx] ?? 0) : 0;
-            const pct = Math.round(val * 100);
+            // A missing cell is uncomputed, not a measured 0.0 overlap.
+            const raw = matrix[rIdx] ? matrix[rIdx][cIdx] : null;
+            const computed = Number.isFinite(raw);
+            const val = computed ? raw : null;
+            const pct = computed ? Math.round(val * 100) : null;
             const isDiag = rIdx === cIdx;
-            const bgAlpha = isDiag ? 0.35 : Math.max(0.08, val * 0.7);
-            const color = isDiag ? '#38bdf8' : (pct >= 50 ? '#4ade80' : (pct >= 20 ? '#fbbf24' : '#94a3b8'));
+            const bgAlpha = computed ? (isDiag ? 0.35 : Math.max(0.08, val * 0.7)) : 0.04;
+            const color = !computed ? 'var(--text-muted)' : (isDiag ? '#38bdf8' : (pct >= 50 ? '#4ade80' : (pct >= 20 ? '#fbbf24' : '#94a3b8')));
             const pairKey = `${rowC}___${colC}`;
             const detail = details[pairKey] || {};
             const sharedP = (detail.shared_pathways || []).length;
@@ -3981,9 +4525,9 @@ function renderCrossDiseaseMatrix(res) {
 
             return `
                 <td style="padding:6px;text-align:center;background:rgba(56,189,248,${bgAlpha});cursor:pointer;border:1px solid var(--border);"
-                    title="${escapeHtml(rowC)} ↔ ${escapeHtml(colC)}: ${pct}% Jaccard (${sharedP} pathways, ${sharedG} genes)"
+                    title="${escapeHtml(rowC)} ↔ ${escapeHtml(colC)}: ${computed ? `${pct}% Jaccard` : 'not computed'} (${sharedP} pathways, ${sharedG} genes)"
                     data-pair-key="${escapeHtml(pairKey)}">
-                    <span style="font-weight:700;font-size:0.78rem;color:${color};">${pct}%</span>
+                    <span style="font-weight:700;font-size:0.78rem;color:${color};">${computed ? `${pct}%` : '—'}</span>
                 </td>
             `;
         }).join('');
@@ -4103,7 +4647,7 @@ async function showKGNodeDetail(nodeId) {
         const d = await apiFetch(`/api/kg/node/${encodeURIComponent(nodeId)}?disease=${encodeURIComponent(disease)}`);
         renderKGDetail(panel, d);
     } catch (e) {
-        panel.innerHTML = `<strong style="color:#f87171;font-size:0.8rem;">⚠️ ${e.message}</strong>`;
+        panel.innerHTML = `<strong style="color:var(--ng-error);font-size:0.8rem;">${escapeHtml(e.message)}</strong>`;
     }
 }
 
@@ -4129,9 +4673,9 @@ function renderKGDetail(panel, d) {
         <span class="kg-node-type" style="background:${color}22;color:${color};">${typeLabel}</span>
         <div class="kg-field"><div class="kg-field-label">Node ID</div><div class="kg-field-value"><code style="font-size:0.72rem;">${escapeHtml(d.id)}</code></div></div>
         ${fields.join('')}
-        ${incoming ? `<div class="kg-section"><h5>⬅ Incoming (${d.incoming.length})</h5>${incoming}</div>` : ''}
-        ${outgoing ? `<div class="kg-section"><h5>➡ Outgoing (${d.outgoing.length})</h5>${outgoing}</div>` : ''}
-        <button type="button" class="btn btn-primary btn-sm" style="margin-top:14px;width:100%;" data-action="kg-expand-neighbors" data-node-id="${escapeHtml(d.id)}">🔍 Expand 2-Hop Subgraph</button>
+        ${incoming ? `<div class="kg-section"><h5>Incoming (${d.incoming.length})</h5>${incoming}</div>` : ''}
+        ${outgoing ? `<div class="kg-section"><h5>Outgoing (${d.outgoing.length})</h5>${outgoing}</div>` : ''}
+        <button type="button" class="btn btn-primary btn-sm" style="margin-top:14px;width:100%;" data-action="kg-expand-neighbors" data-node-id="${escapeHtml(d.id)}">Expand 2-Hop Subgraph</button>
     `;
 }
 
@@ -4140,7 +4684,7 @@ function clearKGDetail() {
     if (!panel) return;
     panel.innerHTML = `
         <div class="kg-detail-placeholder">
-            <div style="font-size:2rem;margin-bottom:8px;">🕸️</div>
+            <img src="/brand/mark.svg" alt="" width="40" height="40">
             <p>Select a node to inspect its drugs, pathways, and connections.</p>
         </div>`;
 }
@@ -4176,18 +4720,18 @@ function updateKGStats() {
 // ── Data Export ───────────────────────────────────────────────────────────
 
 const EXPORT_MODULES = [
-    ['repurpose', '💊 Drug Repurposing'],
-    ['cart', '🔬 CAR-T Scores'],
-    ['biomarker', '🧬 Biomarkers'],
-    ['trials', '📋 Clinical Trials'],
-    ['cross-disease', '🌐 Cross-Disease'],
-    ['synergy', '🔗 Drug Synergy'],
-    ['safety', '🛡️ Safety Scores'],
-    ['expression', '🧬 Expression'],
-    ['ml', '🧠 ML Predictions'],
-    ['screening', '🔬 Screening'],
-    ['network', '🌐 Network'],
-    ['literature', '📚 Literature'],
+    ['repurpose', 'Drug Repurposing'],
+    ['cart', 'CAR-T Scores'],
+    ['biomarker', 'Biomarkers'],
+    ['trials', 'Clinical Trials'],
+    ['cross-disease', 'Cross-Disease'],
+    ['synergy', 'Drug Synergy'],
+    ['safety', 'Safety Scores'],
+    ['expression', 'Expression'],
+    ['ml', 'ML Predictions'],
+    ['screening', 'Screening'],
+    ['network', 'Network'],
+    ['literature', 'Literature'],
 ];
 
 async function loadExportGrid() {
@@ -4208,8 +4752,8 @@ async function loadExportGrid() {
         <div class="export-item ${available ? '' : 'unavailable'}" title="${available ? `Export ${label}` : 'Run this module first to generate results'}">
             <span class="export-label">${label}</span>
             <div class="export-actions">
-                <a href="/api/export/json/${mod}" class="btn btn-secondary btn-sm">⬇ JSON</a>
-                <a href="/api/export/report/${mod}" class="btn btn-secondary btn-sm" target="_blank">📄 HTML</a>
+                <a href="/api/export/json/${mod}" class="btn btn-secondary btn-sm">JSON</a>
+                <a href="/api/export/report/${mod}" class="btn btn-secondary btn-sm" target="_blank">HTML</a>
             </div>
         </div>`).join('');
 }
@@ -4226,6 +4770,11 @@ function showToast(message, type = 'success') {
     }
     const toast = document.createElement('div');
     toast.className = `toast ${type}`;
+    // Each toast announces itself on insertion: an error is assertive so it is
+    // not missed, everything else is polite. The container deliberately has no
+    // live region of its own, otherwise every message would be announced twice.
+    toast.setAttribute('role', type === 'error' ? 'alert' : 'status');
+    if (type !== 'error') toast.setAttribute('aria-live', 'polite');
     toast.innerHTML = escapeHtml(message);
     container.appendChild(toast);
     setTimeout(() => {
@@ -4316,13 +4865,13 @@ async function openDiseaseManager() {
     const info = activeDiseaseInfo();
     section.innerHTML = `
         <div class="manage-header">
-            <h3>🛠️ Manage Disease Module — <span id="manage-disease-name">${escapeHtml(info.name)}</span></h3>
-            <button type="button" class="btn btn-secondary btn-sm" data-action="disease-manager-close">✕ Close</button>
+            <h3>Manage Disease Module — <span id="manage-disease-name">${escapeHtml(info.name)}</span></h3>
+            <button type="button" class="btn btn-secondary btn-sm" data-action="disease-manager-close">Close</button>
         </div>
         <div class="manage-summary" id="manage-summary"><span class="spinner"></span> Loading module…</div>
         <div class="manage-body">
             <div class="manage-block">
-                <h4>🔄 Refresh &amp; Prune</h4>
+                <h4>Refresh &amp; Prune</h4>
                 <p class="manage-hint">
                     Re-pull genes/drugs/pathways from GWAS Catalog, Open Targets, and Reactome, then drop
                     entities no source reported. A preview is always shown first — nothing is written until
@@ -4335,22 +4884,22 @@ async function openDiseaseManager() {
                     <label class="manage-opt"><input type="checkbox" id="mng-no-cache"> Bypass cache</label>
                 </div>
                 <div class="manage-actions">
-                    <button type="button" class="btn btn-primary" id="mng-prune-btn" data-action="disease-manager-prune">▶ Run Refresh &amp; Prune Preview</button>
+                    <button type="button" class="btn btn-primary" id="mng-prune-btn" data-action="disease-manager-prune">Run Refresh &amp; Prune Preview</button>
                 </div>
                 <div class="manage-result" id="mng-prune-result"></div>
             </div>
             <div class="manage-block">
-                <h4>🗂️ Backup History</h4>
+                <h4>Backup History</h4>
                 <p class="manage-hint">Prunes are snapshotted to <code>data/backups/</code>. Restore re-merges a backup verbatim — curated fields intact.</p>
                 <div id="mng-backups"><span class="spinner"></span> Loading backups…</div>
             </div>
             <div class="manage-block manage-block-full">
-                <h4>📜 Activity Log</h4>
+                <h4>Activity Log</h4>
                 <p class="manage-hint">Every prune and restore is recorded server-side to <code>data/audit_log.jsonl</code> — timestamp, entities removed/restored, and the backup involved — so module changes are fully traceable.</p>
                 <div class="audit-list" id="mng-audit"><span class="spinner"></span> Loading activity…</div>
             </div>
         </div>`;
-    section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    section.scrollIntoView({ behavior: ngScrollBehavior(), block: 'start' });
     loadManageSummary();
     loadManageBackups();
     loadManageAudit();
@@ -4372,12 +4921,12 @@ async function loadManageSummary() {
         ]);
         const entry = (registry.diseases || []).find(d => d.id === id) || {};
         el.innerHTML = `
-            <div class="manage-chip">🧬 <b>${entry.genes ?? '…'}</b> genes</div>
-            <div class="manage-chip">💊 <b>${entry.drugs ?? '…'}</b> drugs</div>
-            <div class="manage-chip">🗺️ <b>${entry.pathways ?? '…'}</b> pathways</div>
-            <div class="manage-chip">🗂️ <b>${backups.count ?? 0}</b> backup${backups.count === 1 ? '' : 's'}</div>`;
+            <div class="manage-chip"><b>${entry.genes ?? '…'}</b> genes</div>
+            <div class="manage-chip"><b>${entry.drugs ?? '…'}</b> drugs</div>
+            <div class="manage-chip"><b>${entry.pathways ?? '…'}</b> pathways</div>
+            <div class="manage-chip"><b>${backups.count ?? 0}</b> backup${backups.count === 1 ? '' : 's'}</div>`;
     } catch (e) {
-        el.innerHTML = `<span class="manage-err">⚠️ ${escapeHtml(e.message)}</span>`;
+        el.innerHTML = `<span class="manage-err">${escapeHtml(e.message)}</span>`;
     }
 }
 
@@ -4410,7 +4959,7 @@ async function loadManageBackups() {
             </div>`;
         }).join('');
     } catch (e) {
-        el.innerHTML = `<span class="manage-err">⚠️ ${escapeHtml(e.message)}</span>`;
+        el.innerHTML = `<span class="manage-err">${escapeHtml(e.message)}</span>`;
     }
 }
 
@@ -4448,7 +4997,7 @@ async function loadManageAudit() {
         }).join('') +
         (data.count > entries.length ? `<div class="manage-sub">Showing the last ${entries.length} of ${data.count} recorded actions.</div>` : '');
     } catch (e) {
-        el.innerHTML = `<span class="manage-err">⚠️ ${escapeHtml(e.message)}</span>`;
+        el.innerHTML = `<span class="manage-err">${escapeHtml(e.message)}</span>`;
     }
 }
 
@@ -4513,12 +5062,12 @@ async function runPrunePreview() {
 
     if (totalPrune === 0) {
         resultEl.className = 'manage-result visible success';
-        resultEl.innerHTML = `<strong>✅ Nothing to prune.</strong> Every existing entity was re-reported by at least one source.<br><span class="manage-sub">${mergeLines}</span>`;
+        resultEl.innerHTML = `<strong>Nothing to prune.</strong> Every existing entity was re-reported by at least one source.<br><span class="manage-sub">${mergeLines}</span>`;
         return;
     }
 
     const sourceChips = Object.entries(preview.sources || {})
-        .map(([s, ok]) => `${ok ? '✅' : '⚠️'} ${escapeHtml(s)}`).join(' ');
+        .map(([s, ok]) => `${ok ? 'OK' : 'MISSING'} · ${escapeHtml(s)}`).join('  ');
     const pruneChips = [
         ...pruneGenes.map(g => `<span class="candidate-chip gene">${escapeHtml(g)}</span>`),
         ...pruneDrugs.map(d => `<span class="candidate-chip drug">${escapeHtml(d)}</span>`),
@@ -4527,11 +5076,11 @@ async function runPrunePreview() {
     const body = `
         <p class="modal-note"><b>Sources:</b> ${sourceChips || '—'}</p>
         <p class="modal-note"><b>Merge (refresh):</b><br>${mergeLines}</p>
-        <p class="modal-note warn">⚠️ <b>${pruneGenes.length} gene${pruneGenes.length === 1 ? '' : 's'} and ${pruneDrugs.length} drug${pruneDrugs.length === 1 ? '' : 's'} would be removed</b> — no source reported them on this run. Every removed entity is backed up to <code>data/backups/</code> and can be restored verbatim later.</p>
+        <p class="modal-note warn"><b>${pruneGenes.length} gene${pruneGenes.length === 1 ? '' : 's'} and ${pruneDrugs.length} drug${pruneDrugs.length === 1 ? '' : 's'} would be removed</b> — no source reported them on this run. Every removed entity is backed up to <code>data/backups/</code> and can be restored verbatim later.</p>
         <div class="candidate-list">${pruneChips}</div>`;
 
     const confirmed = await openModal({
-        title: '⚠️ Refresh & Prune Preview',
+        title: 'Refresh & Prune Preview',
         body,
         confirmText: `Apply Prune (${totalPrune})`,
         cancelText: 'Cancel',
@@ -4555,7 +5104,7 @@ async function runPrunePreview() {
         const p = res.prune || {};
         resultEl.className = 'manage-result visible success';
         resultEl.innerHTML = `
-            <strong>✅ Prune applied.</strong> Removed ${p.genes?.length || 0} gene(s) and ${p.drugs?.length || 0} drug(s).
+            <strong>Prune applied.</strong> Removed ${p.genes?.length || 0} gene(s) and ${p.drugs?.length || 0} drug(s).
             ${p.backup ? `<br><span class="manage-sub">Backup: <code>${escapeHtml(p.backup)}</code></span>` : ''}`;
         showToast(`Prune complete — ${p.genes?.length || 0} gene(s), ${p.drugs?.length || 0} drug(s) removed and backed up.`);
         refreshManage();
@@ -4602,11 +5151,11 @@ async function previewRestore(index) {
     const bodyHtml = `
         <p class="modal-note">Backup: <code>${escapeHtml(filename)}</code></p>
         <p class="modal-note"><b>${nGenes} gene${nGenes === 1 ? '' : 's'}, ${nDrugs} drug${nDrugs === 1 ? '' : 's'}</b> would be restored verbatim (curated fields intact); <b>${nSkipped}</b> already present and skipped.</p>
-        ${pathways.length ? `<p class="modal-note">🔗 Re-attached to ${pathways.length} pathway(s): <span class="manage-sub">${pathways.slice(0, 10).map(escapeHtml).join(', ')}</span></p>` : ''}
+        ${pathways.length ? `<p class="modal-note">Re-attached to ${pathways.length} pathway(s): <span class="manage-sub">${pathways.slice(0, 10).map(escapeHtml).join(', ')}</span></p>` : ''}
         ${nGenes ? `<div class="candidate-list">${(restored.genes || []).map(g => `<span class="candidate-chip gene">${escapeHtml(g)}</span>`).join(' ')}</div>` : ''}`;
 
     const confirmed = await openModal({
-        title: '↩ Restore from backup',
+        title: 'Restore from backup',
         body: bodyHtml,
         confirmText: 'Restore',
         cancelText: 'Cancel',
@@ -4642,6 +5191,7 @@ async function checkAPIStatus() {
             indicator.textContent = '●';
             indicator.className = 'nav-link nav-status online';
             indicator.title = 'API Connected';
+            indicator.setAttribute('aria-label', 'API status: connected');
         }
         if (statApi) {
             statApi.textContent = 'Online';
@@ -4655,6 +5205,7 @@ async function checkAPIStatus() {
             indicator.textContent = '●';
             indicator.className = 'nav-link nav-status offline';
             indicator.title = 'API Disconnected';
+            indicator.setAttribute('aria-label', 'API status: disconnected');
         }
         if (statApi) {
             statApi.textContent = 'Offline';
@@ -4669,6 +5220,44 @@ function setStatsLoading(loading) {
     document.querySelectorAll('.stat-card .stat-value').forEach(el => {
         el.closest('.stat-card')?.classList.toggle('is-loading', loading);
     });
+}
+
+/**
+ * Reveal the public demo banner when the API reports DEMO_MODE.
+ *
+ * The banner is server-owned: it only appears if the running instance is the
+ * read-only public demo, so a normal self-host never claims to be one.
+ */
+async function loadDemoModeBanner() {
+    const banner = document.getElementById('demo-banner');
+    try {
+        const meta = await apiFetch('/api/demo_mode');
+        demoModeActive = Boolean(meta && meta.demo_mode === true);
+        if (!demoModeActive || !banner) {
+            if (banner) banner.hidden = true;
+            return;
+        }
+        // /api/ready carries the dataset date and snapshot version together,
+        // which is what the banner labels; fall back to the metadata endpoint.
+        let version = meta.snapshot_version || '';
+        let date = '';
+        try {
+            const ready = await apiFetch('/api/ready');
+            const demo = ready && ready.demo;
+            if (demo && demo.demo_mode === true) {
+                version = demo.snapshot_version || version;
+                date = demo.dataset_date || '';
+            }
+        } catch { /* readiness is best-effort for the banner */ }
+        const dateEl = document.getElementById('demo-banner-date');
+        const versionEl = document.getElementById('demo-banner-version');
+        if (dateEl) dateEl.textContent = date || '—';
+        if (versionEl) versionEl.textContent = version || '—';
+        banner.hidden = false;
+    } catch {
+        demoModeActive = false;
+        if (banner) banner.hidden = true;
+    }
 }
 
 function animateStatValue(el, value) {
@@ -4793,20 +5382,44 @@ async function refreshDashboardForDisease(diseaseId) {
 }
 
 function setupNavUi() {
+    // The nav links are in-page anchors, so "true" is the aria-current token
+    // (the state is "the current location in this document").
+
     const toggle = document.getElementById('nav-toggle');
     const menu = document.getElementById('nav-menu');
     if (toggle && menu) {
-        toggle.addEventListener('click', () => {
-            const open = menu.classList.toggle('is-open');
+        const setMenuOpen = (open) => {
+            menu.classList.toggle('is-open', open);
             toggle.setAttribute('aria-expanded', String(open));
+        };
+        toggle.addEventListener('click', () => {
+            setMenuOpen(!menu.classList.contains('is-open'));
+        });
+        // Esc collapses the disclosure and returns focus to its toggle, so
+        // keyboard users are never stranded inside a dismissed menu.
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && menu.classList.contains('is-open')) {
+                setMenuOpen(false);
+                toggle.focus();
+            }
+        });
+        // Activating a link collapses the menu so it cannot cover the target
+        // section on small screens. Hiding the focused link would drop focus
+        // to <body>, so return it to the disclosure toggle (same target as
+        // Esc) — predictable for keyboard users, ring-free for pointer users.
+        // Deferred to the next task: the browser's own click-gesture focus
+        // handling settles after this handler runs.
+        menu.addEventListener('click', (event) => {
+            if (event.target instanceof Element && event.target.closest('a')) {
+                setMenuOpen(false);
+                window.setTimeout(() => toggle.focus(), 0);
+            }
         });
     }
 
     const updateActiveNav = () => {
         const hash = window.location.hash.replace('#', '') || 'evidence-workspace';
-        document.querySelectorAll('.nav-link[data-nav]').forEach(link => {
-            link.classList.toggle('active', link.dataset.nav === hash);
-        });
+        setActiveNavLink(hash);
     };
     window.addEventListener('hashchange', updateActiveNav);
     updateActiveNav();
@@ -4815,11 +5428,16 @@ function setupNavUi() {
 function initDiseaseTomSelect(selector, diseases, active) {
     if (typeof TomSelect === 'undefined') return null;
 
-    const options = diseases.map(d => ({
-        value: d.id,
-        text: d.name,
-        genes: d.genes,
-    }));
+    const options = diseases
+        .map(d => ({
+            value: d.id,
+            text: d.name,
+            genes: d.genes,
+            tier: diseaseDisplayTier(d),
+            tierLabel: d.tier_label || diseaseDisplayTier(d),
+            rank: diseaseTierRank(d),
+        }))
+        .sort((a, b) => (a.rank - b.rank) || a.text.localeCompare(b.text));
 
     const control = new TomSelect(selector, {
         options,
@@ -4835,15 +5453,39 @@ function initDiseaseTomSelect(selector, diseases, active) {
         render: {
             option(data, escape) {
                 const genes = data.genes ? ` <small>(${data.genes} genes)</small>` : '';
-                return `<div>${escape(data.text)}${genes}</div>`;
+                return `<div>${diseaseTierTag(data.tier, data.tierLabel, escape)}${escape(data.text)}${genes}</div>`;
             },
             item(data, escape) {
-                return `<div>${escape(data.text)}</div>`;
+                return `<div>${escape(data.text)} ${diseaseTierTag(data.tier, data.tierLabel, escape)}</div>`;
             },
         },
     });
     control.wrapper.classList.add('nav-select-ts');
     return control;
+}
+
+// Formal tiers for the nav disease picker, mirroring the Atlas corpus browser.
+const DISEASE_TIER_ORDER = ['ci_validated', 'L3', 'L2', 'L1', 'L0', 'scaffold', 'blocked'];
+
+function diseaseDisplayTier(disease) {
+    return disease.curation_tier || disease.readiness_tier || '';
+}
+
+function diseaseTierRank(disease) {
+    const rank = DISEASE_TIER_ORDER.indexOf(diseaseDisplayTier(disease));
+    return rank === -1 ? DISEASE_TIER_ORDER.length : rank;
+}
+
+function diseaseTierCode(tier) {
+    if (tier === 'ci_validated') return 'CI';
+    if (tier === 'scaffold') return 'SCAF';
+    return tier || '';
+}
+
+function diseaseTierTag(tier, tierLabel, escape) {
+    if (!tier) return '';
+    const label = tierLabel || tier;
+    return `<span class="disease-tier-tag ${escape(tier)}" title="${escape(label)}" aria-label="${escape(label)}">${escape(diseaseTierCode(tier))}</span>`;
 }
 
 function activeDiseaseInfo() {
@@ -4923,10 +5565,6 @@ function setupDashboardActions() {
                 if (value) void openEvidenceExplorer(value);
                 break;
             }
-            case 'evidence-filter-change': {
-                if (activeEvidenceClaimId) void loadEvidenceExplorerClaim(activeEvidenceClaimId);
-                break;
-            }
             default: break;
         }
     });
@@ -4936,6 +5574,11 @@ function setupDashboardActions() {
         if (!control) return;
         if (control.dataset.action === 'disease-change') onDiseaseChange(control.value);
         if (control.dataset.action === 'workspace-trends-render') renderWorkspaceTrends();
+        // Selects fire change, not click: the evidence filters only re-query
+        // the claim when handled here.
+        if (control.dataset.action === 'evidence-filter-change' && activeEvidenceClaimId) {
+            void loadEvidenceExplorerClaim(activeEvidenceClaimId);
+        }
     });
 
     document.addEventListener('submit', event => {
@@ -4951,8 +5594,8 @@ function getActiveDisease() {
 
 function pickDefaultDiseaseId(diseases) {
     if (!Array.isArray(diseases) || diseases.length === 0) return '';
-    const preferred = diseases.find(d => d.readiness_tier === 'ci_validated' || d.readiness_tier === 'L3')
-        || diseases.find(d => d.readiness_tier === 'L2')
+    const preferred = diseases.find(d => ['ci_validated', 'L3'].includes(diseaseDisplayTier(d)))
+        || diseases.find(d => diseaseDisplayTier(d) === 'L2')
         || diseases[0];
     return (preferred && preferred.id) || diseases[0].id || '';
 }
@@ -4988,8 +5631,14 @@ async function loadDiseaseSelector() {
         diseaseSelectControl = null;
     }
 
-    const options = diseases.map(d =>
-        `<option value="${escapeHtml(d.id)}">${escapeHtml(d.name)}${d.genes ? ` (${d.genes} genes)` : ''}</option>`).join('');
+    const options = diseases
+        .slice()
+        .sort((a, b) => (diseaseTierRank(a) - diseaseTierRank(b)) || String(a.name).localeCompare(String(b.name)))
+        .map(d => {
+            const tier = diseaseTierCode(diseaseDisplayTier(d));
+            const tierSuffix = tier ? ` · ${tier}` : '';
+            return `<option value="${escapeHtml(d.id)}">${escapeHtml(d.name)}${tierSuffix}${d.genes ? ` (${d.genes} genes)` : ''}</option>`;
+        }).join('');
     selector.innerHTML = options;
     selector.value = active;
 
@@ -5177,8 +5826,8 @@ async function loadMultiDiseaseNetwork() {
                     <div style="margin-bottom:4px;"><strong>Degree:</strong> ${d.degree || 0} connections</div>
                     <div style="margin-bottom:4px;"><strong>Diseases:</strong> ${escapeHtml(assocs)}</div>
                     ${d.mechanism ? `<div style="margin-top:6px;"><strong>Mechanism:</strong> ${escapeHtml(d.mechanism)}</div>` : ''}
-                    ${d.is_shared_hub ? `<div style="margin-top:6px;color:#e879f9;font-weight:600;">✨ Multi-Disease Target Hub</div>` : ''}
-                    ${d.is_repurposing_bridge ? `<div style="margin-top:6px;color:#38bdf8;font-weight:600;">🔄 Drug Repurposing Bridge</div>` : ''}
+                    ${d.is_shared_hub ? `<div style="margin-top:6px;color:var(--ng-data-3);font-weight:600;">Multi-Disease Target Hub</div>` : ''}
+                    ${d.is_repurposing_bridge ? `<div style="margin-top:6px;color:var(--ng-data-7);font-weight:600;">Drug Repurposing Bridge</div>` : ''}
                 `;
             }
         });
@@ -5193,10 +5842,17 @@ async function loadMultiDiseaseNetwork() {
 document.addEventListener('DOMContentLoaded', async () => {
     setupDashboardActions();
     setupNavUi();
+    // Install the table labelling and scroll-region keyboard support before any
+    // network work: a failing fetch must not cost the page its non-network
+    // accessibility wiring for the rest of the session.
+    labelDataTables();
+    observeDataTables(document.getElementById('main-content') || document.body);
+    document.addEventListener('keydown', handleScrollRegionKeydown);
     const linkedParams = new URLSearchParams(window.location.search);
     await loadDiseaseSelector();
     updateDiseaseDisplay();
     await checkAPIStatus();
+    await loadDemoModeBanner();
     await loadPlatformStats();
     await refreshModuleMetadata();
     initKGExplorer();
@@ -5210,14 +5866,22 @@ document.addEventListener('DOMContentLoaded', async () => {
     void loadCorpusStatus();
     handleUniversalDeepLinks();
     loadExportGrid();
-    loadWorkspaceAuth();
-    loadWorkspaceHistory();
-    loadWorkspaceTrends();
-    loadWorkspaceNotificationSettings();
-    loadWorkspaceAlerts();
+    // The public demo has no workspace: skip the workspace fetches entirely
+    // rather than issuing requests the demo policy answers with 403.
+    if (!demoModeActive) {
+        loadWorkspaceAuth();
+        loadWorkspaceHistory();
+        loadWorkspaceTrends();
+        loadWorkspaceNotificationSettings();
+        loadWorkspaceAlerts();
+    }
     if (linkedParams.get('digest_key')) window.setTimeout(previewWorkspaceDigest, 250);
+
+    // Readiness signal: the dashboard chrome is wired and initial fetches have
+    // settled. Automation and integration tests wait on this instead of a timer.
+    document.body.dataset.booted = 'true';
 
     setInterval(checkAPIStatus, 30000);
     setInterval(loadPlatformStats, 60000);
-    setInterval(loadWorkspaceAlerts, 60000);
+    if (!demoModeActive) setInterval(loadWorkspaceAlerts, 60000);
 });

@@ -15,7 +15,8 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any, Mapping
 
-from med_research.pipeline.reporting import disease_context, render_report
+from med_research.pipeline.provenance import ProvenanceMetadata
+from med_research.pipeline.reporting import disease_context, render_report, report_output_dir
 
 try:
     import matplotlib
@@ -31,11 +32,14 @@ except ImportError:
 
 
 def generate_screening_report(
-    results: Mapping[str, Any], disease_id: str = "sle", *, provenance: dict | None = None
+    results: Mapping[str, Any],
+    disease_id: str = "sle",
+    *,
+    provenance: ProvenanceMetadata | Mapping[str, Any] | None = None,
 ) -> str:
     """Generate an HTML report from virtual screening results."""
 
-    output_path = Path(__file__).parent / "screening_report.html"
+    output_path = report_output_dir(Path(__file__).parent) / "screening_report.html"
     context = disease_context(disease_id)
     stats = results["stats"]
     coverage = results.get("coverage", {})

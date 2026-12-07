@@ -10,6 +10,15 @@ Thank you for helping improve **NosoGraph — Disease Intelligence. Connected.**
 | Disease / data curation | [docs/disease-curation.md](docs/disease-curation.md) + the Disease curation issue template |
 | Documentation | `pip install -r requirements-docs.txt` then `mkdocs serve`; see [docs/contributing/index.md](docs/contributing/index.md) |
 
+## Your first contribution
+
+1. Choose a scoped [`good first issue`](docs/project/good-first-issues.md) or open a [Discussion](https://github.com/AdamEddahmouni/nosograph/discussions) before proposing a large change.
+2. Follow the setup below and run the smallest relevant test while you work.
+3. Run `make ci-local` before opening a pull request (`make lint` + `make test-offline` do **not** cover format, locks, licenses, imports, metadata, harvest drift, or serial `-n 0`). `make test-integration` needs Redis and uses Celery eager mode like hosted CI (no worker required for that target). Documentation changes should also run `make docs-build`.
+4. Explain the user or research impact, validation performed, and any data/provenance implications in the pull request template.
+
+Documentation-only, source-integration, and disease-curation contributions are welcome; you do not need to modify the application runtime to contribute.
+
 Newcomers: look for `good first issue` and `help wanted`. Do not open public issues with secrets or PHI.
 
 ## Code of conduct
@@ -50,9 +59,18 @@ See [README.md](README.md) for alternative install paths and CLI usage.
   make ci-local
   ```
 
-  (`make lint` + `make test-offline` cover most of the same checks.)
+  Prefer `make ci-local` over `make lint` + `make test-offline` alone (those skip format, lock, license, import, metadata, and harvest checks).
 - Fill out the pull request template checklist
-- Ensure GitHub Actions `Tests` passes on your PR (public repos receive free hosted runners)
+- Ensure GitHub Actions `Tests` passes on your PR (public repos receive free hosted runners). `Tests` includes `typecheck` via the aggregator `needs:` list, so a red mypy ratchet fails the required check. Required approvals remain 0.
+
+### Typecheck scope policy
+
+`make typecheck` runs mypy over an explicit file list in the `Makefile` — it is a ratchet, not a directory walk:
+
+- The list covers every tracked `src/med_research` module **except** the generated `src/med_research/diseases/<slug>/` scaffold tree (~20,800 mechanically generated per-disease `config.py`/`__init__.py` files). Shared disease infrastructure (`diseases/base.py`, `diseases/coverage.py`, `diseases/schemas.py`, `diseases/harvest_registry.py`, `diseases/validation_batch.py`) **is** on the list.
+- Scaffolds are excluded because they are generated artifacts curated through validation (`disease validate`), not hand-written code; adding them would balloon CI runtime without catching meaningful regressions. Extend the scaffold tree through the curation tooling instead of editing configs by hand (see [docs/disease-curation.md](docs/disease-curation.md)).
+- **Do not remove files from the list.** If you add a new source module, add it to the list in the same PR and keep it strict (no new `# type: ignore` unless the error is understood and commented). Run `make typecheck` locally before pushing.
+- CI runs this list strictly in the `typecheck` job (no `continue-on-error`), and the `Tests` aggregator makes it merge-blocking.
 
 ## Security
 
@@ -69,7 +87,7 @@ make test-offline
 Equivalent:
 
 ```bash
-python -m pytest tests/ -m "unit and not network" -q
+python -m pytest tests/ -m "unit and not network and not slow" -q
 ```
 
 Fast unit tests (excluding `slow` and `integration`):

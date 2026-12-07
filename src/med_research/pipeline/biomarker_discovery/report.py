@@ -1,10 +1,13 @@
 """Biomarker Discovery HTML Report Generator."""
 
 import json
+from collections.abc import Mapping
 from datetime import datetime
 from pathlib import Path
+from typing import Any
 
-from med_research.pipeline.reporting import disease_context, render_report
+from med_research.pipeline.provenance import ProvenanceMetadata
+from med_research.pipeline.reporting import disease_context, render_report, report_output_dir
 
 
 def escape_html(value):
@@ -20,7 +23,10 @@ def escape_html(value):
 
 
 def generate_html_report(
-    results: list, disease_id: str = "sle", *, provenance: dict | None = None
+    results: list,
+    disease_id: str = "sle",
+    *,
+    provenance: ProvenanceMetadata | Mapping[str, Any] | None = None,
 ) -> str:
     """Generate integrated biomarker discovery report."""
     now = datetime.now().strftime("%B %d, %Y at %H:%M")
@@ -101,6 +107,6 @@ def generate_html_report(
         provenance=provenance,
     )
 
-    report_path = Path(__file__).parent / "report.html"
+    report_path = report_output_dir(Path(__file__).parent) / "report.html"
     report_path.write_text(html, encoding="utf-8")
     return str(report_path)

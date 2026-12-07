@@ -1,3 +1,7 @@
+---
+description: Why NosoGraph builds on standard biomedical ontologies — MONDO, HPO, GO, Reactome, Uberon — and how ontology snapshots are pinned for reproducibility.
+---
+
 # Ontology Policy
 
 ## Principles
@@ -34,7 +38,7 @@
 | HPO term IDs | STABLE |
 | FHIR Condition export | NOT_IMPLEMENTED |
 | OMOP concept mapping | NOT_IMPLEMENTED |
-| Phenopackets | NOT_IMPLEMENTED |
+| Phenopackets | EXPERIMENTAL |
 
 ## Curation rules
 

@@ -1,6 +1,15 @@
+---
+title: API and operations reference
+description: Run NosoGraph locally and use its FastAPI, biomedical, Compare, and Workspace API surfaces.
+---
+
 # API and operations reference
 
+**Scope:** local FastAPI server, versioned biomedical routes, Compare V2, Evidence Workspace jobs, and operational settings. This is the canonical API reference; the shorter [`using/api`](using/api.md) page remains as a compatibility entry point.
+
 The FastAPI application is `med_research.web.main:app`. It serves the dashboard at `/` and the OpenAPI surface under `/api`.
+
+> **Research use only.** API responses are computational research artifacts. Review source context, evidence direction, provenance, and missingness; do not treat an API response as diagnosis, treatment advice, or proof of causation.
 
 ## Start the server
 
@@ -133,12 +142,29 @@ Versioned read-only condition endpoints backed by the canonical biomedical store
 | GET | `/api/v1/analytics/targets/{curie}` | Prioritize disease targets using vectorized evidence and degree scoring (`top_k` 1–100) |
 | GET | `/api/v1/analytics/shared-mechanisms` | Compute shared biological pathways, genes, and Jaccard similarity between two condition CURIEs |
 | GET | `/api/v1/analytics/subgraph/{curie}` | Multi-hop subgraph traversal around an entity CURIE (`max_hops` 1–4, `limit` 1–500) |
-| GET | `/api/v1/biomed/pathways` | Find claim paths between a `start_curie` and `target_curie` (`max_depth` 1–5, `limit` 1–50) |
+| GET | `/api/v1/biomed/pathways` | Find claim paths between an entity pair (`max_depth` 1–5, `limit` 1–50) |
 | GET | `/api/v1/biomed/target-prioritization/{disease_curie}` | Rank targets for a disease by supporting/contradictory evidence and normalized centrality (`top_k` 1–50) |
 
-Compare V2 responses include `result_schema_version`, canonical condition and entity labels,
-exact claim IDs per condition, coverage, warnings, snapshot IDs, and a deterministic claim-set
-fingerprint. Result-schema versioning is independent of the biomedical algorithm version.
+#### Uninitialized store responses
+
+List and aggregate routes stay `200 OK` when the canonical store has not been initialized, but they carry an explicit readiness marker so an empty result is never read as absence of evidence:
+
+```json
+{
+  "items": [],
+  "total": 0,
+  "store_state": {
+    "status": "uninitialized",
+    "initialization_hint": "Initialize the canonical biomedical store with `python -m med_research.cli biomed init` ..."
+  }
+}
+```
+
+That covers `/api/v1/conditions/search`, `/api/v1/snapshots`, and the biomedical analytics routes above. `store_state` is absent or `null` once the store is initialized, so a missing marker means the store itself is ready and a zero or empty value is a real computed result. Similarity values that were not computed are `null`, not `0.0`; the cross-disease matrix returns an empty `matrix` rather than an all-zero square, because zero overlap is a finding and an unbuilt store is not.
+
+Single-resource routes (`/api/v1/conditions/{curie}`, `/api/v1/claims/{claim_id}`, and `/api/v1/analytics/targets/{curie}`) instead return `503` with `error_type: "BiomedicalStoreNotReadyError"` and the same `store_state` object, because their response body is a bare resource or list that cannot carry the marker.
+
+Compare V2 responses include `result_schema_version`, canonical condition and entity labels, exact claim IDs per condition, coverage, warnings, snapshot IDs, and a deterministic claim-set fingerprint. Result-schema versioning is independent of the biomedical algorithm version.
 
 Examples:
 
@@ -160,14 +186,9 @@ curl -X POST "http://127.0.0.1:8000/api/v1/comparisons" \
 curl "http://127.0.0.1:8000/api/v1/comparisons/{run_id}"
 ```
 
-For the complete Compare V2 request, response, warning, replay, and missingness contract, see
-[NosoGraph Compare](using/compare.md). The V2 endpoint persists its own
-`nosograph_compare_v2` run and returns that run ID in the response; the scored comparison lookup
-at `GET /api/v1/comparisons/{run_id}` only retrieves runs created by the separate scored
-`POST /api/v1/comparisons` endpoint.
+For the complete Compare V2 request, response, warning, replay, and missingness contract, see [NosoGraph Compare](using/compare.md). The V2 endpoint persists its own `nosograph_compare_v2` run and returns that run ID in the response; the scored comparison lookup at `GET /api/v1/comparisons/{run_id}` only retrieves runs created by the separate scored `POST /api/v1/comparisons` endpoint.
 
-Compare V2 replay and export routes return HTTP 404 for missing or non-Compare runs and HTTP 409
-when the Compare run has not completed.
+Compare V2 replay and export routes return HTTP 404 for missing or non-Compare runs and HTTP 409 when the Compare run has not completed.
 
 CLI comparison and graph analytics:
 
@@ -184,7 +205,7 @@ Live condition/gene lookups against external providers use the `live` command:
 python -m med_research.cli live --target JAK2 --disease ra --source all
 ```
 
-`live` supports `opentargets`, `gtex`, `chembl`, `uniprot`, and `biorxiv` sources through the `pipeline.external` connectors. The biomedical store import CLI accepts `mondo`, `hp`, `hpoa`, `clinvar`, `openfda`, `go`, `reactome`, and `uberon` (ClinVar/openFDA use pinned fixtures by default; see `make biomed-import-clinvar`).
+`live` supports `opentargets`, `gtex`, `chembl`, `uniprot`, and `biorxiv` sources through the `pipeline.external` connectors. The biomedical store import CLI accepts `mondo`, `hp`, `hpoa`, `clinvar`, `openfda`, `go`, `reactome`, and `uberon`.
 
 Corpus readiness tiers (L0–L3) are reported by `med-research disease corpus-status` and exposed at `GET /api/system/corpus-status`. Disease list responses include `mondo_curie`, `efo_id`, and `readiness_tier` when available.
 
@@ -212,7 +233,7 @@ Additional environment settings:
 | `LOCAL_AUTH_USERS` | empty | Development-only JSON map such as `{"alice":"password"}` or comma-separated `alice=password` accounts. Store it as a deployment secret. |
 | `AUTH_SESSION_SECRET` | empty | HMAC secret for local researcher session cookies; required outside `DEBUG` unless `API_KEY` is used as a fallback. |
 | `AUTH_TRUSTED_PROXY_IPS` | empty | Comma-separated proxy source IPs allowed to provide `X-Authenticated-User`, `X-Auth-Request-User`, or `Remote-User` when `AUTH_MODE=proxy`. |
-| `DASHBOARD_CSP_MODE` | `off` | Dashboard document CSP mode: `off`, `report-only`, or `enforce`. `DASHBOARD_CSP=true` is an alias for `enforce`. |
+| `DASHBOARD_CSP_MODE` | `enforce` | Dashboard and satellite HTML CSP: `off`, `report-only`, or `enforce`. `DASHBOARD_CSP=true` is an alias for `enforce`; `DASHBOARD_CSP=false` turns it off. |
 
 Researcher ownership is server-derived. In `AUTH_MODE=local`, call `POST /api/auth/login` with a configured local account; the API sets an expiring HttpOnly session cookie. In `AUTH_MODE=proxy`, the application accepts an identity header only from a source address listed in `AUTH_TRUSTED_PROXY_IPS`. The historical `X-Researcher-ID` header is accepted only in `DEBUG=true` compatibility mode and is never an authentication mechanism in production.
 
@@ -282,7 +303,7 @@ See [`evidence-workspace.md`](evidence-workspace.md) for the full request and do
 | `GET` | `/api/workspace/runs/{run_id}/graph` | Return the interactive evidence graph for candidates, claims, citations, pathways, and owned review decisions. |
 | `PUT` | `/api/workspace/runs/{run_id}/reviews` | Save a candidate decision, rationale, notes, tags, and “what changed my mind?” entry. |
 | `GET` | `/api/workspace/runs/{run_id}/review-bundle` | Download a citation-ready ZIP containing Markdown, CSV citations, exact dossier JSON, reviews, review events, and provenance. |
-| `GET` | `/api/workspace/candidate-history` | Track one candidate’s ranking, evidence additions/removals, and reviews across runs. |
+| `GET` | `/api/workspace/candidate-history` | Track one candidate's ranking, evidence additions/removals, and reviews across runs. |
 | `GET` | `/api/workspace/compare` | Compare runs with required `left` and `right` query parameters, including candidate evidence and review changes. |
 | `GET` | `/api/workspace/trends` | Trend run IDs, rankings, and candidate evidence changes; accepts repeated `run_ids` and `limit`. |
 
@@ -324,7 +345,7 @@ All routes below are `GET` unless stated otherwise. Disease-query support is lis
 | `/api/cross-disease/similarity` | — | Disease similarity matrix. |
 | `/api/cross-disease/drugs` | `top` | Multi-disease drug rankings. |
 | `/api/cross-disease/modules` | `top_synergy` | Comparative module results. |
-| `/api/system/diseases` | — | Discovered disease registry and counts (10,403 modules). |
+| `/api/system/diseases` | — | Discovered disease registry and counts (`Disease.list_all()`, currently 10,404). |
 | `/api/system/corpus-status` | — | Corpus readiness tier aggregate from latest batch report. |
 | `/api/system/modules` | `disease` (default `sle`) | Pipeline module catalog (registry module IDs, aliases, request schemas, contracts). |
 | `/api/ready` | — | Readiness check across Redis, Celery, workspace DB, and KG preload. |
@@ -336,19 +357,19 @@ The exact parameter constraints and response schemas are authoritative in `/api/
 
 All registry-backed modules can be queued via the unified endpoint:
 
-`POST /api/jobs/{module_id}` — query parameters validated by `GenericModuleJobRequest` (`disease_id`, module-specific opts). Dispatches through `task_run_module` → `registry_service.run_module_job()` → `execute_module()`. Registered modules include `admet`, `crispr`, `multi_omics`, and `structure_3d` alongside the classic modules; the exact request options are generated from the registry catalog and surfaced in `/api/openapi.json`.
+`POST /api/jobs/{module_id}` — query parameters validated by `GenericModuleJobRequest` (`disease_id`, module-specific opts). Dispatches through `task_run_module` -> `registry_service.run_module_job()` -> `execute_module()`. Registered modules include `admet`, `crispr`, `multi_omics`, and `structure_3d` alongside the classic modules; the exact request options are generated from the registry catalog and surfaced in `/api/openapi.json`.
 
 Legacy aliases remain for dashboard compatibility: `/api/jobs/gwas`, `/api/jobs/enrichment`, `/api/jobs/ppi`, `/api/jobs/literature`, `/api/jobs/screening`, `/api/jobs/trials`, `/api/jobs/ml`, `/api/jobs/synergy`, and `/api/jobs/safety`. These thin wrappers delegate to the same `run_module` Celery task.
 
 `POST /api/jobs/workspace` accepts a JSON `ResearchRequest` body for evidence workspace dossiers.
 
-`POST /api/jobs/run-all` queues a full pipeline orchestration (mirrors CLI `run-all`). Query parameters: `disease_id`, `full`, `parallel`, `skip_ml`, `export_html`, `no_cache`. Dispatches `task_run_all` → `registry_service.run_all_pipeline()` → `scheduler.py` + `execute_module()`. Successful Celery results include `modules_completed`, `report_paths` (when `export_html=true`), and any per-module `errors`.
+`POST /api/jobs/run-all` queues a full pipeline orchestration (mirrors CLI `run-all`). Query parameters: `disease_id`, `full`, `parallel`, `skip_ml`, `export_html`, `no_cache`. Dispatches `task_run_all` -> `registry_service.run_all_pipeline()` -> `scheduler.py` + `execute_module()`. Successful Celery results include `modules_completed`, `report_paths` (when `export_html=true`), and any per-module `errors`.
 
 When `export_html=true` on `POST /api/jobs/{module_id}`, the Celery result includes `report_path` in the task result payload.
 
 ### Error responses
 
-Validation failures return HTTP 422 with Pydantic error detail. Blocked pipeline modules on synchronous routes raise `ModuleNotAvailableError` and return **HTTP 409** with `{ "detail": "...", "error_type": "ModuleNotAvailableError" }`. Other pipeline execution failures from job handlers use structured errors via `error_handlers.py`.
+Validation failures return HTTP 422 with Pydantic error detail. Blocked pipeline modules on synchronous routes raise `ModuleNotAvailableError` and return HTTP 409 with `{ "detail": "...", "error_type": "ModuleNotAvailableError" }`. Other pipeline execution failures from job handlers use structured errors via `error_handlers.py`.
 
 ## Cache administration
 
@@ -389,10 +410,10 @@ Export modules are configured in `src/med_research/web/routers/export.py`; a mis
 
 ```bash
 # Start Redis, the API, and the worker
- docker compose --profile full up --build
+docker compose --profile full up --build
 
 # Run a CLI command in the pipeline container
- docker compose --profile cli run --rm pipeline diseases
+docker compose --profile cli run --rm pipeline diseases
 ```
 
 The Compose `web` service exposes port 8000. The `worker` service runs `celery -A med_research.web.tasks.analysis_tasks worker --loglevel=info --concurrency=2`, and the `beat` service runs the one required scheduler process. Do not run multiple Beat instances against the same deployment.

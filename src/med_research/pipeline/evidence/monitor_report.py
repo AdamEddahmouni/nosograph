@@ -2,11 +2,13 @@
 HTML report generator for Evidence Monitor diff results.
 """
 
+from collections.abc import Mapping
 from datetime import datetime
 from pathlib import Path
 from typing import Any
 
-from med_research.pipeline.reporting import disease_context, render_report
+from med_research.pipeline.provenance import ProvenanceMetadata
+from med_research.pipeline.reporting import disease_context, render_report, report_output_dir
 
 
 def generate_html_report(
@@ -14,7 +16,7 @@ def generate_html_report(
     prev_snapshot: dict,
     curr_snapshot: dict,
     *,
-    provenance: dict | None = None,
+    provenance: ProvenanceMetadata | Mapping[str, Any] | None = None,
     disease_id: str | None = None,
 ) -> str:
     """Generate a standalone HTML report from a snapshot diff.
@@ -146,7 +148,7 @@ def generate_html_report(
         provenance=provenance,
     )
 
-    out_path = Path(__file__).parent / "report.html"
+    out_path = report_output_dir(Path(__file__).parent) / "report.html"
     out_path.write_text(html, encoding="utf-8")
     return str(out_path)
 

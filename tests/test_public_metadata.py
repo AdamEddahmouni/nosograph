@@ -218,8 +218,15 @@ def test_product_surfaces_use_the_canonical_nosograph_identity() -> None:
     assert "fonts.googleapis.com" not in dashboard
     assert "⚡ API v" not in dashboard_js
     assert "🦠 ${info.label}" not in dashboard_js
+    assert 'href="/css/tokens.css"' in dashboard
+    app_tokens_css = (ROOT / "src/med_research/web/static/css/tokens.css").read_text(
+        encoding="utf-8"
+    )
     for color in ("#08142d", "#102246", "#19d2c7", "#2f86ff", "#7252f4"):
-        assert color in dashboard_css.lower()
+        assert color in app_tokens_css.lower()
+    assert re.search(r"#[0-9a-f]{3,8}\b", dashboard_css, re.IGNORECASE) is None
+    for token_ref in ("var(--ng-deep-navy)", "var(--ng-teal)", "var(--ng-violet)"):
+        assert token_ref in dashboard_css
     for font in (
         "InterVariable.woff2",
         "JetBrainsMono-Variable.woff2",
@@ -231,14 +238,18 @@ def test_product_surfaces_use_the_canonical_nosograph_identity() -> None:
     assert "docs/assets/brand/symbol.svg" in launcher
 
 
-def test_public_homepage_hero_uses_the_canonical_lockup() -> None:
+def test_public_site_uses_canonical_brand_and_accessible_naming() -> None:
     homepage = (ROOT / "docs/index.md").read_text(encoding="utf-8")
-    stylesheet = (ROOT / "docs/stylesheets/nosograph.css").read_text(encoding="utf-8")
+    config = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
+    header = (ROOT / "docs-theme/partials/header.html").read_text(encoding="utf-8")
+    stylesheet = (ROOT / "docs/stylesheets/home.css").read_text(encoding="utf-8")
 
-    assert 'src="assets/brand/tagline-lockup.svg"' in homepage
     assert 'class="ng-visually-hidden"' in homepage
-    assert ".ng-hero-lockup" in stylesheet
-    assert "body:has(.ng-homepage) .md-sidebar--primary" in stylesheet
+    assert "assets/brand/mark.svg" in config
+    assert "md-header__button md-logo ng-brand" in header
+    assert 'aria-label="{{ config.site_name }}"' in header
+    # Homepage full-bleed overrides are scoped by page context, not body:has().
+    assert "html.ng-page-home .md-sidebar--primary" in stylesheet
 
 
 def test_satellite_research_pages_use_public_brand_name() -> None:
@@ -263,3 +274,200 @@ def test_media_kit_contains_reusable_approved_marketing_copy() -> None:
     assert "## 50-word boilerplate" in launch_copy
     assert "## 150-word boilerplate" in launch_copy
     assert "## Calls to action" in launch_copy
+
+
+def test_readme_is_a_balanced_repository_front_door() -> None:
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+
+    required = (
+        "docs/assets/product/evidence-explorer.webp",
+        "## What you can do",
+        "## Choose your path",
+        "## Quick start",
+        "### For researchers",
+        "### For developers and contributors",
+        "Public alpha · research use only",
+    )
+    for marker in required:
+        assert marker in readme
+
+    assert "## At a glance" not in readme
+    assert "## Researcher path" not in readme
+    assert "## Developer path" not in readme
+    assert readme.index("## What you can do") < readme.index("## Quick start")
+    assert readme.index("## Choose your path") < readme.index("## Quick start")
+
+
+def test_rejects_stale_readme_public_metric(monkeypatch: pytest.MonkeyPatch) -> None:
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    _assert_overlay_fails(
+        monkeypatch,
+        "README.md",
+        readme.replace("| Discoverable modules | 10,404 |", "| Discoverable modules | 10,403 |"),
+        "README.md discoverable modules",
+    )
+
+
+def test_rejects_stale_readme_snapshot_date(monkeypatch: pytest.MonkeyPatch) -> None:
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    _assert_overlay_fails(
+        monkeypatch,
+        "README.md",
+        readme.replace(
+            "repository snapshot 2026-08-22",
+            "repository snapshot 2026-08-21",
+        ),
+        "README.md snapshot date",
+    )
+
+
+def test_live_metrics_skipped_when_package_missing(monkeypatch: pytest.MonkeyPatch) -> None:
+    checker = _load_checker()
+    monkeypatch.setattr(checker, "_package_importable", lambda _name: False)
+    checker.main()
+
+
+def test_copy_drift_fails_when_package_missing(monkeypatch: pytest.MonkeyPatch) -> None:
+    checker = _load_checker()
+    monkeypatch.setattr(checker, "_package_importable", lambda _name: False)
+    original_text = checker._text
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+
+    def overlay(path: str) -> str:
+        if path == "README.md":
+            return readme.replace(
+                "| Discoverable modules | 10,404 |",
+                "| Discoverable modules | 10,403 |",
+            )
+        return original_text(path)
+
+    monkeypatch.setattr(checker, "_text", overlay)
+    with pytest.raises(SystemExit, match="README.md discoverable modules"):
+        checker.main()
+
+
+def test_live_metric_mismatch_fails_when_package_present(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    checker = _load_checker()
+    assert checker._package_importable("med_research")
+    original_text = checker._text
+
+    def overlay(path: str) -> str:
+        text = original_text(path)
+        if path == "docs/generated/public-status.yaml":
+            return text.replace("discoverable_modules: 10404", "discoverable_modules: 1")
+        return text
+
+    monkeypatch.setattr(checker, "_text", overlay)
+    with pytest.raises(SystemExit, match="discoverable_modules"):
+        checker.main()
+
+
+def test_rejects_historical_10407_as_live_registry_metric(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    yaml_text = (ROOT / "docs" / "generated" / "public-status.yaml").read_text(encoding="utf-8")
+    _assert_overlay_fails(
+        monkeypatch,
+        "docs/generated/public-status.yaml",
+        yaml_text.replace("registry_modules: 10404", "registry_modules: 10407"),
+        "10407",
+    )
+
+
+def test_rejects_l2_sample_labeled_as_full_corpus(monkeypatch: pytest.MonkeyPatch) -> None:
+    yaml_text = (ROOT / "docs" / "generated" / "public-status.yaml").read_text(encoding="utf-8")
+    _assert_overlay_fails(
+        monkeypatch,
+        "docs/generated/public-status.yaml",
+        yaml_text.replace("l2_strict_validated: sample", "l2_strict_validated: full-corpus"),
+        "l2_strict_validated must remain metric_kind: sample",
+    )
+
+
+def test_rejects_pages_as_app_copy(monkeypatch: pytest.MonkeyPatch) -> None:
+    overview = (ROOT / "docs" / "architecture" / "overview.md").read_text(encoding="utf-8")
+    _assert_overlay_fails(
+        monkeypatch,
+        "docs/architecture/overview.md",
+        overview + "\nGitHub Pages hosts the FastAPI dashboard.\n",
+        "treats GitHub Pages as the app",
+    )
+
+
+def test_documentation_homepage_routes_both_audiences() -> None:
+    homepage = (ROOT / "docs/index.md").read_text(encoding="utf-8")
+    stylesheet = (ROOT / "docs/stylesheets/home.css").read_text(encoding="utf-8")
+
+    for marker in (
+        'class="ng-audience-routes"',
+        'href="#researchers"',
+        'href="#developers"',
+        'id="researchers"',
+        'id="developers"',
+        'id="contribute"',
+    ):
+        assert marker in homepage
+    assert ".ng-audience-routes" in stylesheet
+    assert "Registered integrations" not in homepage
+    assert "<strong>17</strong> registered integrations" not in homepage
+
+
+def test_supporting_public_surfaces_route_new_contributors() -> None:
+    contributing = (ROOT / "CONTRIBUTING.md").read_text(encoding="utf-8")
+    support = (ROOT / ".github" / "SUPPORT.md").read_text(encoding="utf-8")
+    pull_request = (ROOT / ".github" / "pull_request_template.md").read_text(encoding="utf-8")
+    settings = (ROOT / "docs" / "project" / "github-public-settings.md").read_text(encoding="utf-8")
+
+    assert "## Your first contribution" in contributing
+    assert "project/good-first-issues.md" in support
+    assert "project/status.md" in support
+    assert "make docs-build" in pull_request
+    assert "Open-source research software for connecting disease knowledge" in settings
+    assert "https://adameddahmouni.github.io/nosograph/" in settings
+
+
+def test_launch_copy_uses_current_public_release() -> None:
+    launch_copy = (ROOT / "docs" / "project" / "launch-copy.md").read_text(encoding="utf-8")
+
+    assert f"NosoGraph v{CURRENT_VERSION} is a public alpha" in launch_copy
+    assert f"NosoGraph v{CURRENT_VERSION} is Public Alpha" in launch_copy
+    assert "NosoGraph v0.2.0 is a public alpha" not in launch_copy
+    assert "NosoGraph v0.2.0 is Public Alpha" not in launch_copy
+
+
+def test_documentation_gate_is_strict_and_checks_shipped_site() -> None:
+    makefile = (ROOT / "Makefile").read_text(encoding="utf-8")
+    workflow = (ROOT / ".github" / "workflows" / "docs.yml").read_text(encoding="utf-8")
+
+    assert "python -m mkdocs build --strict" in makefile
+    assert "python scripts/check_public_site_consistency.py" in makefile
+    assert "python scripts/check_public_metadata.py" in workflow
+    assert "python scripts/check_public_fonts.py" in workflow
+    assert "python -m mkdocs build --strict" in workflow
+    assert "python scripts/check_public_site_consistency.py" in workflow
+    assert "pip install -r requirements-docs.txt" in workflow
+    # Docs job stays on the docs toolchain. Live metric imports run only when
+    # med_research is installed (Tests lint / make ci-local).
+    assert "pip install -e" not in workflow
+
+
+def test_typecheck_is_merge_blocking_via_tests_aggregator() -> None:
+    workflow = (ROOT / ".github" / "workflows" / "test.yml").read_text(encoding="utf-8")
+    needs_line = next(
+        line.strip() for line in workflow.splitlines() if line.strip().startswith("needs:")
+    )
+    required = {
+        name.strip() for name in needs_line.removeprefix("needs:").strip().strip("[]").split(",")
+    }
+    # Additional required jobs may be added without weakening the existing gates.
+    assert {
+        "lint",
+        "security",
+        "test",
+        "integration-tests",
+        "typecheck",
+        "compose-validation",
+    } <= required
+    assert "continue-on-error" not in workflow.split("typecheck:", 1)[1].split("security:", 1)[0]

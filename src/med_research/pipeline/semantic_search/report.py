@@ -1,9 +1,12 @@
 """Semantic Search HTML Report Generator."""
 
+from collections.abc import Mapping
 from datetime import datetime
 from pathlib import Path
+from typing import Any
 
-from med_research.pipeline.reporting import disease_context, render_report
+from med_research.pipeline.provenance import ProvenanceMetadata
+from med_research.pipeline.reporting import disease_context, render_report, report_output_dir
 
 
 def escape_html(value):
@@ -24,7 +27,7 @@ def generate_semantic_report(
     indexed_count: int,
     disease_id: str = "sle",
     *,
-    provenance: dict | None = None,
+    provenance: ProvenanceMetadata | Mapping[str, Any] | None = None,
 ) -> str:
     """Generate semantic search results report."""
     context = disease_context(disease_id)
@@ -43,6 +46,6 @@ def generate_semantic_report(
         provenance=provenance,
     )
 
-    report_path = Path(__file__).parent / "report.html"
+    report_path = report_output_dir(Path(__file__).parent) / "report.html"
     report_path.write_text(html, encoding="utf-8")
     return str(report_path)

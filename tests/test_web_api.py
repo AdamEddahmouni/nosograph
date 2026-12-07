@@ -166,6 +166,20 @@ class TestDiseasesRegistry:
             for field in ["id", "name", "genes", "drugs", "pathways"]:
                 assert field in d, f"Missing field: {field}"
 
+    def test_entries_expose_formal_curation_tiers(self, client):
+        """Issue #62: the disease picker needs the same tiers as the Atlas."""
+        from med_research.diseases.curation_tiers import CURATION_TIER_LABELS
+
+        diseases = client.get("/api/system/diseases").json()["diseases"]
+        by_id = {d["id"]: d for d in diseases}
+        assert by_id["sle"]["curation_tier"] == "ci_validated"
+        assert by_id["sle"]["tier_label"] == CURATION_TIER_LABELS["ci_validated"]
+        scaffold = next(d for d in diseases if d["curation_tier"] == "scaffold")
+        assert scaffold["tier_label"] == CURATION_TIER_LABELS["scaffold"]
+        for d in diseases:
+            assert d["curation_tier"] in CURATION_TIER_LABELS
+            assert d["tier_label"] == CURATION_TIER_LABELS[d["curation_tier"]]
+
     def test_disease_registry_lists_all_module_coverage_keys(self, client):
         from med_research.diseases.coverage_report import DEFAULT_MODULE_INPUTS
 
@@ -1714,6 +1728,15 @@ class TestAPIHardening:
             )
         assert resp.status_code == 200
 
+    def test_get_health_and_diseases_remain_public_when_api_key_set(self, client, monkeypatch):
+        import med_research.web.middleware as mw
+
+        monkeypatch.setattr(mw, "API_KEY", "test-secret")
+        health = client.get("/api/health")
+        diseases = client.get("/api/system/diseases")
+        assert health.status_code == 200
+        assert diseases.status_code == 200
+
     def test_rate_limit_middleware_returns_429(self, client, monkeypatch):
         import med_research.web.middleware as mw
 
@@ -1795,7 +1818,7 @@ class TestAPIHardening:
         from med_research.exceptions import MedResearchError
         from med_research.web import error_handlers
 
-        monkeypatch.setattr(error_handlers, "DEBUG", False)
+        monkeypatch.setattr(error_handlers, "DEBUG", False, raising=False)
         response = error_handlers._error_response(500, MedResearchError("secret internal detail"))
         payload = json.loads(response.body)
         assert payload["detail"] == "An internal server error occurred."

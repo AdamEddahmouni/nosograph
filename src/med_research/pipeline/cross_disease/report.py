@@ -10,16 +10,23 @@ Generates a standalone HTML report with:
 """
 
 import json
+from collections.abc import Mapping
 from datetime import datetime
 from pathlib import Path
+from typing import Any
 
-from med_research.pipeline.reporting import render_report
+from med_research.pipeline.provenance import ProvenanceMetadata
+from med_research.pipeline.reporting import render_report, report_output_dir
 
 
-def generate_html_report(results: dict, *, provenance: dict | None = None) -> str:
+def generate_html_report(
+    results: Mapping[str, Any],
+    *,
+    provenance: ProvenanceMetadata | Mapping[str, Any] | None = None,
+) -> str:
     """Generate a standalone HTML report and return the path."""
 
-    output_path = Path(__file__).parent / "report.html"
+    output_path = report_output_dir(Path(__file__).parent) / "report.html"
 
     d_summary = results["disease_summary"]
     disease_ids = sorted(d_summary.keys())

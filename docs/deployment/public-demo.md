@@ -1,6 +1,6 @@
 # Public hosted demo (design)
 
-**Status:** NOT deployed. v0.2.0 still identifies the public hosted demo as future work.
+**Status:** NOT deployed. The FastAPI app is local; a hosted-demo design exists; GitHub Pages is documentation; no public demo URL is deployed.
 
 ## Goals
 
@@ -26,4 +26,4 @@ Showcase `sle`, `ra`, `ad` because they are CI-validated with richer fixtures—
 
 ## Next action
 
-Implement `DEMO_MODE` in a dedicated P2-aligned issue; do not ship an unsafe open proxy.
+`DEMO_MODE` is implemented as a default-off opt-in on this branch. Do not deploy a public instance without a snapshot dataset, abuse budget, and operator authorization. Do not ship an unsafe open proxy.

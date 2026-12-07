@@ -1,3 +1,7 @@
+---
+description: How NosoGraph structures disease modules, claims, evidence, provenance, and runtime databases across versioned sources and local builds.
+---
+
 # Data Model
 
 ## Disease module schema
@@ -34,7 +38,7 @@ Required config fields for L2:
 | L0 | Missing core KG JSON files |
 | L1 | Partial KG or config gaps |
 | L2 | Strict validation pass |
-| L3 | L2 + entry in `CURATED_CONSENSUS_DISEASES` (hand-curated GEO expression) |
+| L3 | L2 + entry in `CURATED_CONSENSUS_DISEASES` (hand-curated literature consensus; study accessions not recorded) |
 
 Implementation: `diseases/tier_model.py`, `pipeline/gene_expression/geo.py`.
 
@@ -67,9 +71,9 @@ SQLite (default `data/evidence_workspace.sqlite3`):
 | Workspace DB | `data/evidence_workspace.sqlite3` | No |
 | Batch reports | `data/reports/` | Partial |
 
-## Corpus statistics (2026-08-20)
+## Corpus statistics (v0.2.1 snapshot)
 
-- **10,407** registry modules
-- **8** CI-validated curated (original set)
-- **~45** promoted L2 modules (test gate)
-- **23** L3 expression-curated modules
+- **10,404** discoverable modules — broad registry coverage, not equivalent to curation depth (see [coverage](../data/coverage.md))
+- **8** CI-validated curated diseases (original set)
+- **{{NG_L2_STRICT_VALIDATED}}** strict L2-validated modules (n=500 sample)
+- **2** L3 curated literature consensus modules (n=500 sample; consensus membership is 23)
