@@ -3,6 +3,9 @@
 
 pytest>=8.0
 pytest-cov>=4.1
+# Starlette's TestClient prefers httpx2 when present; httpx stays for the
+# runtime API clients. Dev-only: no production code imports httpx2.
+httpx2>=2.18,<3
 pytest-xdist>=3.5
 pytest-asyncio>=0.24
 ruff>=0.16.2
