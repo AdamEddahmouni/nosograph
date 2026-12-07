@@ -751,6 +751,15 @@ class BiomedicalRepository:
             ).fetchall()
             return [self._row_to_snapshot(row) for row in rows]
 
+    def claim_is_superseded(self, claim_id: UUID) -> bool:
+        """Return True when another claim in the store supersedes ``claim_id``."""
+        with self.database.connect() as connection:
+            superseded = connection.execute(
+                "SELECT id FROM claims WHERE supersedes_claim_id = ? LIMIT 1",
+                (_uuid_str(claim_id),),
+            ).fetchone()
+        return superseded is not None
+
     def claim_is_current(self, claim_id: UUID) -> bool:
         with self.database.connect() as connection:
             superseded = connection.execute(
