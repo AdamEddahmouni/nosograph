@@ -81,7 +81,7 @@ Evidence records support claims; they are not automatic proof. Supporting, contr
 
 ## Current status
 
-**NosoGraph v0.3.0 · Public Alpha · repository snapshot 2026-12-18**
+**NosoGraph v0.3.0 · Public Alpha · repository snapshot 2026-12-07**
 
 | Repository-backed measure | Value |
 |---|---:|
