@@ -1,0 +1,181 @@
+/* ==========================================================================
+   NosoGraph glossary.css — inline term definitions + the glossary page.
+
+   Loaded after docs.css. Consumes tokens.css only (no raw hex). Inline links
+   are progressive enhancement: without JavaScript the docs read unchanged,
+   and the glossary page is a plain Markdown list.
+   ========================================================================== */
+
+/* ---- Inline term links -------------------------------------------------- */
+
+.ng-gloss {
+  color: inherit;
+  text-decoration: underline dotted;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  text-decoration-color: var(--ng-border-strong);
+  cursor: help;
+}
+
+.ng-gloss:hover,
+.ng-gloss:focus-visible {
+  color: var(--ng-link);
+  text-decoration-style: solid;
+  text-decoration-color: currentColor;
+}
+
+/* ---- Definition tooltip -------------------------------------------------
+   Supplementary visual aid only. The accessible definition is the hidden
+   aria-describedby target, so the tooltip itself is aria-hidden and never
+   interactive: no hover target, no focus stop, no pointer capture. */
+
+.ng-gloss-tip {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: var(--ng-z-overlay);
+  display: block;
+  max-width: min(34rem, calc(100vw - 2rem));
+  padding: var(--ng-sp-12) var(--ng-sp-16);
+  border: var(--ng-border-w) solid var(--ng-border);
+  border-radius: var(--ng-radius-md);
+  background: var(--ng-elevated);
+  box-shadow: var(--ng-shadow-overlay);
+  color: var(--ng-ink);
+  font-family: var(--ng-font-text);
+  font-size: var(--ng-text-sm);
+  line-height: var(--ng-leading-body);
+  overflow-wrap: anywhere;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity var(--ng-fast) var(--ng-ease), transform var(--ng-fast) var(--ng-ease);
+}
+
+.ng-gloss-tip.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+.ng-gloss-tip strong {
+  display: block;
+  margin-bottom: 2px;
+  color: var(--ng-ink);
+  font-family: var(--ng-font-display);
+  font-size: var(--ng-text-md);
+  letter-spacing: 0;
+}
+
+.ng-gloss-tip span {
+  color: var(--ng-ink-soft);
+}
+
+/* ---- Glossary page toolbar --------------------------------------------- */
+
+.ng-glossary-toolbar {
+  display: grid;
+  gap: var(--ng-sp-12);
+  margin-block: var(--ng-sp-24) var(--ng-sp-32);
+  padding: var(--ng-sp-16);
+  border: var(--ng-border-w) solid var(--ng-border);
+  border-radius: var(--ng-radius-lg);
+  background: var(--ng-surface-alt);
+}
+
+.ng-glossary-filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ng-sp-8) var(--ng-sp-12);
+}
+
+.ng-glossary-filter-label {
+  font: 600 var(--ng-text-md)/1.2 var(--ng-font-display);
+  color: var(--ng-ink);
+}
+
+.ng-glossary-filter {
+  flex: 1 1 16rem;
+  min-width: 0;
+  max-width: 28rem;
+  padding: var(--ng-sp-8) var(--ng-sp-12);
+  border: var(--ng-border-w) solid var(--ng-border);
+  border-radius: var(--ng-radius-sm);
+  background: var(--ng-surface);
+  color: var(--ng-ink);
+  font: inherit;
+  font-size: var(--ng-text-md);
+}
+
+.ng-glossary-filter:focus-visible {
+  border-color: var(--ng-focus-ring);
+  outline: var(--ng-focus-ring-width) solid var(--ng-focus-ring);
+  outline-offset: var(--ng-focus-ring-offset);
+}
+
+.ng-glossary-hint,
+.ng-glossary-count {
+  margin: 0;
+  color: var(--ng-ink-muted);
+  font-size: var(--ng-text-sm);
+}
+
+.ng-glossary-count {
+  color: var(--ng-ink-soft);
+  font-variant-numeric: tabular-nums;
+}
+
+.ng-glossary-alpha {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ng-sp-4);
+}
+
+.ng-glossary-alpha a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2rem;
+  min-height: 2rem;
+  padding-inline: var(--ng-sp-4);
+  border: var(--ng-border-w) solid var(--ng-border);
+  border-radius: var(--ng-radius-sm);
+  background: var(--ng-surface);
+  color: var(--ng-link);
+  font: 600 var(--ng-text-sm)/1 var(--ng-font-mono);
+  text-decoration: none;
+}
+
+.ng-glossary-alpha a:hover,
+.ng-glossary-alpha a:focus-visible {
+  border-color: var(--ng-link);
+  background: var(--ng-hover);
+}
+
+/* ---- Glossary page entries --------------------------------------------- */
+
+.ng-glossary-page h2 {
+  margin-top: var(--ng-sp-32);
+  font-size: var(--ng-text-h3);
+}
+
+.ng-glossary-entry {
+  scroll-margin-top: 5rem;
+}
+
+.ng-glossary-entry[hidden] {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ng-gloss-tip {
+    transition: none;
+  }
+}
+
+@media print {
+  .ng-glossary-toolbar,
+  .ng-gloss-tip {
+    display: none;
+  }
+}

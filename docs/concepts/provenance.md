@@ -40,3 +40,4 @@ Provenance does not certify a source, turn an association into causation, or mak
 - [Evidence Explorer](../using/evidence-explorer.md) — inspect a claim in the local interface.
 - [Data sources](../data/sources.md) — read integration maturity and source-specific terms.
 - [Evidence semantics](evidence.md) — interpret `SUPPORTS`, `CONTRADICTS`, `INCONCLUSIVE`, and `UNASSERTED`.
+- [Glossary](glossary.md) — shared definitions for the terms used across the docs.

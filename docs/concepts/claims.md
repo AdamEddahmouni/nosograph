@@ -38,3 +38,5 @@ condition -> typed claim -> evidence -> study/source -> provenance
 Use [Evidence Explorer](../using/evidence-explorer.md) for the interaction path, and [Provenance](provenance.md) for the metadata contract. Use the [API reference](../api-reference.md) when you need structured claim responses.
 
 > **Research use only.** Claims are computational research artifacts. NosoGraph is not a diagnostic system, clinical decision-support system, or replacement for source literature.
+
+The [glossary](glossary.md) defines claim, evidence, provenance, and the other shared terms used across this site.
