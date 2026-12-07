@@ -60,28 +60,31 @@ def describe(skills_dir: str, name: str) -> str:
 
 
 def snippet(description: str, term: str = "", width: int = INDEX_WIDTH) -> str:
-    """A one-line description, keeping ``term`` visible when it sits past the head."""
+    """A one-line description, keeping ``term`` visible when it sits past the head.
+
+    A term wider than the window is printed whole rather than cut off.
+    """
     shortened = textwrap.shorten(description, width, placeholder="...")
-    needle = term.lower()
-    if not needle:
+    match = re.search(re.escape(term), description, re.IGNORECASE) if term else None
+    if match is None or match.group(0) in shortened:
         return shortened
-    at = description.lower().find(needle)
-    if at == -1 or needle in shortened.lower():
-        return shortened
+    start, end = match.span()
     body_width = width - 6  # room for an ellipsis on either side
-    start = max(0, at - max(0, (body_width - len(term)) // 2))
-    stop = min(len(description), start + body_width)
-    start = max(0, stop - body_width)
-    body, lead = description[start:stop], at - start
-    if start > 0:
-        space = body.find(" ", 0, lead)  # never cut into the match itself
-        if space != -1:
-            body, lead = body[space + 1 :], lead - space - 1
-    if stop < len(description):
-        space = body.rfind(" ", lead + len(term))
-        if space != -1:
-            body = body[:space]
-    return f"{'...' if start > 0 else ''}{body}{'...' if stop < len(description) else ''}"
+    if end - start >= body_width:
+        return f"...{description[start:end]}"
+    left = max(0, start - (body_width - (end - start)) // 2)
+    right = min(len(description), left + body_width)
+    left = max(0, right - body_width)
+    space = description.find(" ", left, start)  # trim the partial word, keep the context
+    if space != -1:
+        left = space + 1
+    space = description.rfind(" ", end, right)
+    if space != -1:
+        right = space
+    return (
+        f"{'...' if left > 0 else ''}{description[left:right]}"
+        f"{'...' if right < len(description) else ''}"
+    )
 
 
 def load_allowlist() -> list[str]:
@@ -236,7 +239,7 @@ def search(term: str) -> int:
             description = describe(skills_dir, name)
             if needle in name.lower() or needle in description.lower():
                 hits += 1
-                print(f"[{label}] {name} - {snippet(description, needle, SEARCH_WIDTH)}")
+                print(f"[{label}] {name} - {snippet(description, term.strip(), SEARCH_WIDTH)}")
     print(f"{hits} match(es) for {term!r}")
     return 0 if hits else 1
 
