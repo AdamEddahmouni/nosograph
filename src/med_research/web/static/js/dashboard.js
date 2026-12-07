@@ -2550,6 +2550,7 @@ async function renderConditionExplorer(curie) {
     const depthSelect = document.getElementById('condition-hierarchy-depth');
     if (!detail || !curie) return;
     activeConditionCurie = curie;
+    writeShareState({ curie });
     setConditionExplorerBusy(true);
     detail.innerHTML = '<p class="condition-explorer-placeholder"><span class="spinner"></span> Loading condition…</p>';
     const depth = Number(depthSelect?.value || 1);
@@ -2656,6 +2657,7 @@ function openConditionComparison(leftCurie, rightCurie, leftLabel, rightLabel) {
     window.location.hash = 'condition-comparison';
     if (leftCurie) addComparisonCurie(leftCurie, leftLabel);
     if (rightCurie) addComparisonCurie(rightCurie, rightLabel);
+    syncCompareState();
 }
 
 async function loadBiomedImportStatus() {
@@ -3385,19 +3387,33 @@ function initCorpusBrowser() {
 
 function handleUniversalDeepLinks() {
     const params = new URLSearchParams(window.location.search);
-    const curie = params.get('curie');
-    const left = params.get('left');
-    const right = params.get('right');
-    const claimId = params.get('claim_id');
-    if (claimId) {
-        window.location.hash = 'evidence-explorer';
-        void openEvidenceExplorer(claimId);
-    } else if (curie) {
-        window.location.hash = 'condition-explorer';
-        void renderConditionExplorer(curie);
-    }
-    if (left || right) {
-        openConditionComparison(left || '', right || '');
+    const hashParams = shareHashQuery();
+    const get = key => params.get(key) ?? hashParams.get(key) ?? '';
+    const state = readShareState();
+    const compare = get('compare');
+    const left = get('left');
+    const right = get('right');
+    // Boot-time application must not manufacture history entries or rewrite
+    // the incoming link; only real user actions push state.
+    shareStateApplying = true;
+    try {
+        if (state.claimId) {
+            window.location.hash = 'evidence-explorer';
+            void openEvidenceExplorer(state.claimId);
+        } else if (state.curie) {
+            window.location.hash = 'condition-explorer';
+            void renderConditionExplorer(state.curie);
+        }
+        if (compare) {
+            compare.split(',').map(value => value.trim()).filter(Boolean).forEach(curie => {
+                addComparisonCurie(curie, curie);
+            });
+        }
+        if (left || right) {
+            openConditionComparison(left || '', right || '');
+        }
+    } finally {
+        shareStateApplying = false;
     }
 }
 
@@ -3476,19 +3492,14 @@ function getEvidenceExplorerFilters() {
 }
 
 function syncEvidenceExplorerUrl(claimId) {
-    const params = new URLSearchParams(window.location.search);
-    if (claimId) params.set('claim_id', claimId);
-    else params.delete('claim_id');
     const filters = getEvidenceExplorerFilters();
-    if (filters.direction) params.set('evidence_direction', filters.direction);
-    else params.delete('evidence_direction');
-    if (filters.species) params.set('evidence_species', filters.species);
-    else params.delete('evidence_species');
-    if (filters.sort && filters.sort !== 'newest') params.set('evidence_sort', filters.sort);
-    else params.delete('evidence_sort');
-    const query = params.toString();
-    const next = `${window.location.pathname}${query ? `?${query}` : ''}${window.location.hash}`;
-    window.history.replaceState({}, '', next);
+    writeShareState({
+        claim_id: claimId || null,
+        evidence_direction: filters.direction || null,
+        evidence_species: filters.species || null,
+        evidence_sort: filters.sort && filters.sort !== 'newest' ? filters.sort : null,
+        disease: getActiveDisease() || null,
+    });
 }
 
 async function loadEvidenceExplorerClaim(claimId) {
@@ -3566,6 +3577,9 @@ async function loadEvidenceExplorerClaim(claimId) {
 async function openEvidenceExplorer(claimId) {
     if (!claimId) return;
     window.location.hash = 'evidence-explorer';
+    // Opening a claim is a primary navigation: keep it in history so Back
+    // returns to the previous claim instead of leaving the explorer.
+    writeShareState({ claim_id: claimId }, { mode: 'push' });
     await loadEvidenceExplorerClaim(claimId);
 }
 
@@ -3585,13 +3599,7 @@ function initEvidenceExplorer() {
     input?.addEventListener('keydown', event => {
         if (event.key === 'Enter') loadBtn?.click();
     });
-    const params = new URLSearchParams(window.location.search);
-    const direction = params.get('evidence_direction');
-    const species = params.get('evidence_species');
-    const sort = params.get('evidence_sort');
-    if (direction) document.getElementById('evidence-filter-direction').value = direction;
-    if (species) document.getElementById('evidence-filter-species').value = species;
-    if (sort) document.getElementById('evidence-filter-sort').value = sort;
+    applyEvidenceFiltersFromState(readShareState());
 }
 
 function updateEvidenceExplorerDiseaseBridge() {
@@ -3856,6 +3864,7 @@ async function compareConditions() {
         container.innerHTML = '<p class="condition-comparison-placeholder">Select at least one comparison dimension.</p>';
         return;
     }
+    syncCompareState();
     setConditionComparisonBusy(true);
     container.innerHTML = '<p class="condition-comparison-placeholder"><span class="spinner"></span> Running NosoGraph compare…</p>';
     try {
@@ -3898,7 +3907,10 @@ function initConditionComparison() {
     const input = document.getElementById('comparison-condition-curies');
     if (!button || !input) return;
     comparisonConditionControl = initConditionCurieTomSelect('#comparison-condition-curies', { multiple: true });
-    comparisonConditionControl?.on('change', updateComparisonSelectionStatus);
+    comparisonConditionControl?.on('change', () => {
+        updateComparisonSelectionStatus();
+        syncCompareState();
+    });
     button.addEventListener('click', () => { void compareConditions(); });
     input.addEventListener('change', updateComparisonSelectionStatus);
     updateComparisonSelectionStatus();
@@ -5360,6 +5372,7 @@ async function refreshDashboardForDisease(diseaseId) {
     if (dashboardRefreshing) return;
     dashboardRefreshing = true;
     window.localStorage.setItem('active-disease', diseaseId);
+    writeShareState({ disease: diseaseId }, { mode: 'push' });
     if (diseaseSelectControl && diseaseSelectControl.getValue() !== diseaseId) {
         diseaseSelectControl.setValue(diseaseId, true);
     }
@@ -5418,11 +5431,201 @@ function setupNavUi() {
     }
 
     const updateActiveNav = () => {
-        const hash = window.location.hash.replace('#', '') || 'evidence-workspace';
-        setActiveNavLink(hash);
+        setActiveNavLink(shareSectionId());
     };
     window.addEventListener('hashchange', updateActiveNav);
     updateActiveNav();
+}
+
+// ── Shareable views (URL state) ───────────────────────────────────────────
+// The URL is the portable description of a dashboard view: active disease,
+// open claim plus evidence filters, inspected condition, and comparison set.
+// Every value is optional and independent, so older links that carry only one
+// of them keep working. Reads accept the query string and the query part of
+// the hash (#condition-explorer?curie=…), because both shapes are already
+// produced by the product; writes canonicalize to the query string.
+let shareStateApplying = false;
+
+function shareHashQuery() {
+    const hash = window.location.hash || '';
+    const index = hash.indexOf('?');
+    return index === -1 ? new URLSearchParams() : new URLSearchParams(hash.slice(index + 1));
+}
+
+function shareSectionId() {
+    return (window.location.hash || '').replace(/^#/, '').split('?')[0] || 'evidence-workspace';
+}
+
+function readShareState() {
+    const params = new URLSearchParams(window.location.search);
+    const hashParams = shareHashQuery();
+    const get = key => params.get(key) ?? hashParams.get(key) ?? '';
+    const compareParam = get('compare');
+    const compare = compareParam
+        ? compareParam.split(',').map(value => value.trim()).filter(Boolean)
+        : [get('left'), get('right')].filter(Boolean);
+    return {
+        disease: get('disease'),
+        claimId: get('claim_id'),
+        direction: get('evidence_direction'),
+        species: get('evidence_species'),
+        sort: get('evidence_sort'),
+        curie: get('curie'),
+        compare: [...new Set(compare)],
+    };
+}
+
+function writeShareState(patch, { mode = 'replace' } = {}) {
+    if (shareStateApplying) return;
+    const params = new URLSearchParams(window.location.search);
+    // Canonicalize legacy hash queries (#section?curie=…) into the query
+    // string so the hash only ever names the section.
+    shareHashQuery().forEach((value, key) => {
+        if (!params.has(key)) params.set(key, value);
+    });
+    Object.entries(patch || {}).forEach(([key, value]) => {
+        if (value === null || value === undefined || value === '') params.delete(key);
+        else params.set(key, String(value));
+    });
+    // left/right are the legacy pair shape; the canonical compare parameter
+    // replaces them as soon as compare state is written.
+    if (Object.prototype.hasOwnProperty.call(patch || {}, 'compare')) {
+        params.delete('left');
+        params.delete('right');
+    }
+    const query = params.toString();
+    const hash = window.location.hash ? `#${shareSectionId()}` : '';
+    const next = `${window.location.pathname}${query ? `?${query}` : ''}${hash}`;
+    const current = `${window.location.pathname}${window.location.search}${window.location.hash}`;
+    if (next === current) return;
+    if (mode === 'push') window.history.pushState({ nosographView: true }, '', next);
+    else window.history.replaceState({ nosographView: true }, '', next);
+}
+
+function applyEvidenceFiltersFromState(state) {
+    const direction = document.getElementById('evidence-filter-direction');
+    const species = document.getElementById('evidence-filter-species');
+    const sort = document.getElementById('evidence-filter-sort');
+    if (direction && state.direction) direction.value = state.direction;
+    if (species && state.species) species.value = state.species;
+    if (sort && state.sort) sort.value = state.sort;
+}
+
+function resetEvidenceExplorer() {
+    activeEvidenceClaimId = null;
+    const input = document.getElementById('evidence-claim-input');
+    if (input) input.value = '';
+    const direction = document.getElementById('evidence-filter-direction');
+    const species = document.getElementById('evidence-filter-species');
+    const sort = document.getElementById('evidence-filter-sort');
+    if (direction) direction.value = '';
+    if (species) species.value = '';
+    if (sort) sort.value = 'newest';
+    const filters = document.getElementById('evidence-explorer-filters');
+    if (filters) filters.hidden = true;
+    const content = document.getElementById('evidence-explorer-content');
+    if (content) {
+        content.innerHTML = '<p class="evidence-explorer-placeholder">Enter a claim ID, open a claim from Condition Explorer, or follow a shared deep link (<code>?claim_id=…</code>).</p>';
+    }
+}
+
+function resetConditionExplorer() {
+    activeConditionCurie = null;
+    const detail = document.getElementById('condition-explorer-detail');
+    if (detail) {
+        detail.innerHTML = '<p class="condition-explorer-placeholder">Select a condition to inspect labels, hierarchy, claims, and snapshot provenance.</p>';
+    }
+}
+
+function syncCompareState() {
+    if (!comparisonConditionControl) return;
+    writeShareState({ compare: selectedComparisonConditions().join(',') || null });
+}
+
+function syncComparisonFromState(curies) {
+    if (!comparisonConditionControl) return;
+    const next = [...new Set((curies || []).filter(Boolean))].slice(0, 5);
+    const current = selectedComparisonConditions();
+    if (current.length === next.length && current.every((curie, index) => curie === next[index])) return;
+    comparisonConditionControl.clear(true);
+    next.forEach(curie => addComparisonCurie(curie, curie));
+}
+
+async function applyShareStateFromUrl() {
+    const state = readShareState();
+    setActiveNavLink(shareSectionId());
+    shareStateApplying = true;
+    try {
+        if (state.disease && state.disease !== getActiveDisease()
+            && (diseaseCache.list || []).some(disease => disease.id === state.disease)) {
+            await refreshDashboardForDisease(state.disease);
+        }
+        applyEvidenceFiltersFromState(state);
+        if (state.claimId && state.claimId !== activeEvidenceClaimId) {
+            await loadEvidenceExplorerClaim(state.claimId);
+        } else if (!state.claimId && activeEvidenceClaimId) {
+            resetEvidenceExplorer();
+        }
+        if (state.curie && state.curie !== activeConditionCurie) {
+            await renderConditionExplorer(state.curie);
+        } else if (!state.curie && activeConditionCurie) {
+            resetConditionExplorer();
+        }
+        syncComparisonFromState(state.compare);
+    } finally {
+        shareStateApplying = false;
+    }
+}
+
+function currentShareSnapshot() {
+    const filters = getEvidenceExplorerFilters();
+    return {
+        disease: getActiveDisease() || null,
+        claim_id: activeEvidenceClaimId || null,
+        evidence_direction: filters.direction || null,
+        evidence_species: filters.species || null,
+        evidence_sort: filters.sort && filters.sort !== 'newest' ? filters.sort : null,
+        curie: activeConditionCurie || null,
+        compare: selectedComparisonConditions().join(',') || null,
+    };
+}
+
+function buildShareableUrl() {
+    writeShareState(currentShareSnapshot());
+    return window.location.href;
+}
+
+async function copyShareableViewLink() {
+    const url = buildShareableUrl();
+    let copied = false;
+    try {
+        if (navigator.clipboard && navigator.clipboard.writeText && window.isSecureContext) {
+            await navigator.clipboard.writeText(url);
+            copied = true;
+        }
+    } catch {
+        copied = false;
+    }
+    if (!copied) {
+        const area = document.createElement('textarea');
+        area.value = url;
+        area.setAttribute('readonly', '');
+        area.style.position = 'fixed';
+        area.style.top = '-1000px';
+        document.body.appendChild(area);
+        area.select();
+        try {
+            copied = document.execCommand('copy');
+        } catch {
+            copied = false;
+        }
+        area.remove();
+    }
+    showToast(copied ? 'View link copied' : 'Could not copy the view link', copied ? 'success' : 'error');
+}
+
+function initShareableViewState() {
+    window.addEventListener('popstate', () => { void applyShareStateFromUrl(); });
 }
 
 // ── Command palette (Ctrl/⌘+K) ──────────────────────────────────────────
@@ -5573,6 +5776,14 @@ function commandBuildCorpus() {
             hint: 'Reload the disease corpus table',
             keywords: 'reload atlas tiers update',
             run: () => document.getElementById('corpus-refresh-btn')?.click(),
+        },
+        {
+            id: 'action:share-view',
+            group: 'Actions',
+            label: 'Copy link to this view',
+            hint: 'Share the current section, disease, claim, condition, and comparison',
+            keywords: 'share url link clipboard deep link copy',
+            run: () => { void copyShareableViewLink(); },
         },
         {
             id: 'action:api-health',
@@ -6038,6 +6249,7 @@ function setupDashboardActions() {
         if (!control) return;
         const action = control.dataset.action;
         switch (action) {
+            case 'share-view': void copyShareableViewLink(); break;
             case 'workspace-auth-login': void loginWorkspaceResearcher(); break;
             case 'workspace-auth-logout': void logoutWorkspaceResearcher(); break;
             case 'workspace-history-refresh': void loadWorkspaceHistory(); break;
@@ -6132,6 +6344,13 @@ async function loadDiseaseSelector() {
     }
 
     let active = getActiveDisease();
+    // A shared link outranks this browser's last selection, but only when the
+    // linked disease actually exists in the registry.
+    const sharedDisease = readShareState().disease;
+    if (fetched && sharedDisease && diseases.some(d => d.id === sharedDisease)) {
+        active = sharedDisease;
+        window.localStorage.setItem('active-disease', active);
+    }
     if (fetched) {
         const known = diseases.some(d => d.id === active);
         if (!known) {
@@ -6165,6 +6384,9 @@ async function loadDiseaseSelector() {
             if (selector.value) onDiseaseChange(selector.value);
         });
     }
+    // Capture the effective disease in the URL once, so every history entry
+    // (including the first) can restore it and copied links are complete.
+    if (active) writeShareState({ disease: active });
 }
 
 let cyMultiInstance = null;
@@ -6358,6 +6580,7 @@ async function loadMultiDiseaseNetwork() {
 document.addEventListener('DOMContentLoaded', async () => {
     setupDashboardActions();
     setupNavUi();
+    initShareableViewState();
     initCommandPalette();
     // Install the table labelling and scroll-region keyboard support before any
     // network work: a failing fetch must not cost the page its non-network
