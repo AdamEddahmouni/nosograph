@@ -53,6 +53,10 @@
                     <a href="/agent.html" class="nav-link">Target Agent</a>
                     <a href="/pgx.html" class="nav-link">PGx</a>
                     <a href="/api/docs" class="nav-link" target="_blank" rel="noopener">API Docs</a>
+                    <button type="button" class="nav-command-trigger" id="command-trigger" aria-haspopup="dialog" aria-controls="command-palette" aria-keyshortcuts="Control+K Meta+K" title="Search or jump to (Ctrl/⌘+K)">
+                        <span class="nav-command-trigger-label">Jump to…</span>
+                        <kbd class="nav-command-trigger-kbd" id="command-trigger-kbd" aria-hidden="true">Ctrl K</kbd>
+                    </button>
                 </div>
                 <span class="nav-instance">Local · Research use only</span>
             </div>
@@ -1370,6 +1374,29 @@
                 Report security issues privately. Do not submit secrets, PHI, or patient-identifiable data.
             </p>
         </footer>
+
+        <!-- ── Command palette (Ctrl/⌘+K) ──────────────────────────── -->
+        <div class="command-palette" id="command-palette" data-open="false">
+            <div class="command-palette-backdrop" data-command-close aria-hidden="true"></div>
+            <div class="command-palette-dialog" role="dialog" aria-modal="true" aria-labelledby="command-palette-title" aria-describedby="command-palette-help">
+                <h2 class="command-palette-title workspace-sr-only" id="command-palette-title">Jump to a section, tool, disease, or action</h2>
+                <div class="command-palette-search">
+                    <input id="command-input" class="command-palette-input" type="text" role="combobox"
+                           aria-expanded="false" aria-autocomplete="list" aria-controls="command-list"
+                           aria-labelledby="command-palette-title" aria-describedby="command-palette-help"
+                           autocomplete="off" spellcheck="false"
+                           placeholder="Search sections, tools, diseases, actions…">
+                    <button type="button" class="command-palette-close" id="command-close" aria-label="Close command palette">✕</button>
+                </div>
+                <div class="command-palette-results" id="command-list" role="listbox" aria-label="Commands"></div>
+                <p class="command-palette-empty" id="command-empty" role="status" hidden>No matching commands.</p>
+                <p class="command-palette-help" id="command-palette-help">
+                    <span><kbd>↑</kbd><kbd>↓</kbd> move</span>
+                    <span><kbd>Enter</kbd> open</span>
+                    <span><kbd>Esc</kbd> close</span>
+                </p>
+            </div>
+        </div>
 
     </div>
 

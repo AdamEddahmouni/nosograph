@@ -512,6 +512,157 @@ textarea:focus-visible, summary:focus-visible, [tabindex]:focus-visible,
 .ts-wrapper .ts-control::after { border-color: var(--ng-ink-muted) transparent transparent; }
 .ts-wrapper.nav-select-ts .ts-control { min-height: 32px; }
 
+/* ── Command palette (Ctrl/⌘+K) ────────────────────────────────────────── */
+.nav-command-trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--ng-surface);
+    border: 1px solid var(--ng-border);
+    color: var(--ng-ink-muted);
+    border-radius: var(--ng-radius-sm);
+    padding: 5px 8px;
+    font: 500 var(--ng-text-sm)/1 var(--ng-font-text);
+    cursor: pointer;
+    transition: color var(--ng-fast) var(--ng-ease), border-color var(--ng-fast) var(--ng-ease), background-color var(--ng-fast) var(--ng-ease);
+}
+.nav-command-trigger:hover { color: var(--ng-ink); border-color: var(--ng-border-strong); background: var(--ng-hover); }
+.nav-command-trigger:focus-visible { outline: var(--ng-focus-ring-width) solid var(--ng-focus-ring); outline-offset: var(--ng-focus-ring-offset); }
+.nav-command-trigger-kbd {
+    display: inline-block;
+    padding: 1px 5px;
+    border: 1px solid var(--ng-border);
+    border-radius: var(--ng-radius-xs);
+    background: transparent;
+    color: var(--ng-ink-muted);
+    font: 600 0.68rem/1.5 var(--ng-font-mono);
+    text-align: center;
+}
+
+.command-palette { position: fixed; inset: 0; z-index: var(--ng-z-modal); display: none; }
+.command-palette[data-open="true"] { display: block; }
+html.command-palette-open,
+html.command-palette-open body { overflow: hidden; }
+
+.command-palette-backdrop {
+    position: absolute;
+    inset: 0;
+    background: var(--ng-scrim);
+    opacity: 0;
+    transition: opacity var(--ng-fast) var(--ng-ease);
+}
+.command-palette[data-open="true"] .command-palette-backdrop { opacity: 1; }
+
+.command-palette-dialog {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: min(640px, calc(100vw - 32px));
+    max-height: min(70vh, 560px);
+    margin: min(14vh, 120px) auto 0;
+    overflow: hidden;
+    background: var(--ng-elevated);
+    color: var(--ng-ink);
+    border: 1px solid var(--ng-border-strong);
+    border-radius: var(--ng-radius-lg);
+    box-shadow: var(--ng-shadow-overlay);
+    opacity: 0;
+    transform: translateY(-8px) scale(0.98);
+    transition: transform var(--ng-fast) var(--ng-ease), opacity var(--ng-fast) var(--ng-ease);
+}
+.command-palette[data-open="true"] .command-palette-dialog { opacity: 1; transform: none; }
+
+.command-palette-search {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--ng-border);
+}
+.command-palette-input {
+    flex: 1;
+    min-width: 0;
+    background: transparent;
+    border: 0;
+    color: var(--ng-ink);
+    font: var(--ng-weight-regular) var(--ng-text-base)/1.4 var(--ng-font-text);
+    padding: 8px 4px;
+    outline: none;
+}
+.command-palette-input::placeholder { color: var(--ng-ink-muted); }
+.command-palette-input:focus-visible { outline: 2px solid var(--ng-focus-ring); outline-offset: 2px; border-radius: var(--ng-radius-sm); }
+.command-palette-close {
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+    background: transparent;
+    border: 1px solid var(--ng-border);
+    border-radius: var(--ng-radius-sm);
+    color: var(--ng-ink-muted);
+    font: var(--ng-text-sm)/1 var(--ng-font-text);
+    cursor: pointer;
+}
+.command-palette-close:hover { color: var(--ng-ink); border-color: var(--ng-border-strong); }
+.command-palette-close:focus-visible { outline: var(--ng-focus-ring-width) solid var(--ng-focus-ring); outline-offset: var(--ng-focus-ring-offset); }
+
+.command-palette-results { flex: 1; overflow-y: auto; padding: 6px; overscroll-behavior: contain; }
+.command-group-label {
+    margin: 8px 10px 4px;
+    color: var(--ng-ink-muted);
+    font: 700 0.62rem/1.4 var(--ng-font-mono);
+    letter-spacing: var(--ng-tracking-caps);
+    text-transform: uppercase;
+}
+.command-option {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    padding: 8px 10px;
+    border-left: 2px solid transparent;
+    border-radius: var(--ng-radius-sm);
+    cursor: pointer;
+}
+.command-option:hover { background: var(--ng-hover); }
+.command-option[aria-selected="true"] { background: var(--ng-active); border-left-color: var(--ng-teal); }
+.command-option-label { color: var(--ng-ink); font-size: var(--ng-text-ui); }
+.command-option-label mark {
+    background: transparent;
+    color: var(--ng-teal);
+    font-weight: var(--ng-weight-bold);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+.command-option-hint {
+    margin-left: auto;
+    color: var(--ng-ink-muted);
+    font-size: var(--ng-text-micro);
+    text-align: right;
+}
+.command-palette-empty { margin: 0; padding: 18px 16px; color: var(--ng-ink-muted); font-size: var(--ng-text-sm); text-align: center; }
+.command-palette-help {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 16px;
+    margin: 0;
+    padding: 8px 12px;
+    border-top: 1px solid var(--ng-border);
+    color: var(--ng-ink-muted);
+    font-size: var(--ng-text-micro);
+}
+.command-palette-help kbd {
+    display: inline-block;
+    min-width: 1.4em;
+    margin-right: 3px;
+    padding: 1px 5px;
+    border: 1px solid var(--ng-border);
+    border-bottom-width: 2px;
+    border-radius: var(--ng-radius-xs);
+    background: var(--ng-surface-alt);
+    color: var(--ng-ink-soft);
+    font: 600 0.68rem/1.5 var(--ng-font-mono);
+    text-align: center;
+}
+
 /* ── Layout container ──────────────────────────────────────────────────── */
 .container { max-width: 1320px; margin: 0 auto; padding: 24px 24px 8px; }
 
@@ -2883,6 +3034,7 @@ textarea:focus-visible {
 
     /* Touch targets: primary controls reach the 44px floor on phones. */
     .btn, .btn-sm, .nav-link, .nav-toggle, .nav-select, .tier-filter-pill,
+    .nav-command-trigger,
     .workspace-controls input, .workspace-controls select,
     .condition-explorer-toolbar input, .condition-explorer-toolbar select,
     .corpus-filter-bar input, .corpus-filter-bar select, .corpus-filter-bar button {
@@ -2899,6 +3051,14 @@ textarea:focus-visible {
     }
     input[type="checkbox"], input[type="radio"] { min-width: 24px; min-height: 24px; }
     .workspace-check, .workspace-alert-check { min-height: var(--ng-dash-tap); }
+
+    /* Command palette: the chord hint stays, result hints fold on phones. */
+    .command-palette-dialog {
+        width: calc(100vw - 16px);
+        max-height: calc(100vh - 16px);
+        margin-top: 8px;
+    }
+    .command-option-hint { display: none; }
 }
 
 @media (max-width: 560px) {
@@ -3009,7 +3169,7 @@ textarea:focus-visible {
     }
 
     .top-nav, .skip-link, footer, .demo-banner, .hero-actions, .btn,
-    .nav-meta, .workspace-form, .workspace-actions, .workspace-history-shell,
+    .nav-meta, .command-palette, .workspace-form, .workspace-actions, .workspace-history-shell,
     .workspace-alerts, .workspace-trends, .workspace-evidence-graph,
     .corpus-filter-bar, .corpus-pagination, .corpus-gaps-footer,
     #jobs, .structure-modal, .modal-backdrop, .spinner {

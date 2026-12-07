@@ -5425,6 +5425,522 @@ function setupNavUi() {
     updateActiveNav();
 }
 
+// ── Command palette (Ctrl/⌘+K) ──────────────────────────────────────────
+// One keyboard-first jump surface over the dashboard's own navigation.
+// Sections and tools are read from the rendered nav so they cannot drift,
+// diseases come from the loaded registry, and actions operate the page.
+const COMMAND_RECENT_KEY = 'nosograph-command-recent';
+const COMMAND_RECENT_LIMIT = 5;
+const COMMAND_RESULT_LIMIT = 60;
+const COMMAND_GROUP_ORDER = ['Recent', 'Sections', 'Research tools', 'Actions', 'Diseases'];
+const COMMAND_SECTION_LABELS = {
+    'evidence-workspace': 'Evidence Workspace',
+    modules: 'Analysis modules',
+    'kg-explorer': 'Knowledge graph explorer',
+    'corpus-status': 'Corpus health & tiers',
+    'condition-explorer': 'Condition Explorer',
+    'evidence-explorer': 'Evidence Explorer',
+    'condition-comparison': 'Compare conditions',
+    'graph-analytics': 'Graph analytics',
+    export: 'Export reports',
+    jobs: 'Background jobs',
+};
+const COMMAND_SECTION_HINTS = {
+    'evidence-workspace': 'Ask a research question about the selected disease',
+    modules: 'Run phenotype, genetics, pharmacology, and literature modules',
+    'kg-explorer': 'Inspect disease genes, drugs, and pathways as a network',
+    'corpus-status': 'Browse the Atlas by readiness tier and evidence coverage',
+    'condition-explorer': 'Search conditions and walk the ontology hierarchy',
+    'evidence-explorer': 'Trace claims to supporting, contradicting, and inconclusive evidence',
+    'condition-comparison': 'Compare shared and distinct biology across diseases',
+    'graph-analytics': 'Centrality, communities, and graph-level measures',
+    export: 'Download deterministic JSON and Markdown reports',
+    jobs: 'Follow queued and running background analyses',
+};
+const COMMAND_SECTION_KEYWORDS = {
+    'evidence-workspace': 'workspace question hypothesis research run agent',
+    modules: 'modules pipeline analysis tools run',
+    'kg-explorer': 'knowledge graph network kg nodes edges',
+    'corpus-status': 'corpus health atlas tier curation coverage scaffold',
+    'condition-explorer': 'conditions disease search hierarchy ontology mondo hpo',
+    'evidence-explorer': 'evidence claims provenance sources explorer trace',
+    'condition-comparison': 'compare comparison diseases shared distinct missing',
+    'graph-analytics': 'analytics graph centrality communities metrics',
+    export: 'export download reports json markdown',
+    jobs: 'jobs queue tasks background async',
+};
+
+const commandPaletteState = {
+    open: false,
+    items: [],
+    activeIndex: 0,
+    commands: [],
+    lastFocused: null,
+};
+
+function commandOptionId(index) {
+    return `command-option-${index}`;
+}
+
+function commandReadRecent() {
+    try {
+        const raw = JSON.parse(window.localStorage.getItem(COMMAND_RECENT_KEY) || '[]');
+        return Array.isArray(raw) ? raw.filter(id => typeof id === 'string').slice(0, COMMAND_RECENT_LIMIT) : [];
+    } catch {
+        return [];
+    }
+}
+
+function commandRemember(id) {
+    if (!id) return;
+    const next = [id, ...commandReadRecent().filter(existing => existing !== id)].slice(0, COMMAND_RECENT_LIMIT);
+    try {
+        window.localStorage.setItem(COMMAND_RECENT_KEY, JSON.stringify(next));
+    } catch {
+        // Storage can be unavailable (private mode); recents are optional.
+    }
+}
+
+function commandNavLabel(link) {
+    const text = Array.from(link.childNodes)
+        .filter(node => node.nodeType === Node.TEXT_NODE)
+        .map(node => node.textContent)
+        .join(' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+    return text || link.textContent.trim();
+}
+
+function commandBuildCorpus() {
+    const commands = [];
+    document.querySelectorAll('#nav-menu .nav-link[data-nav]').forEach(link => {
+        const section = link.dataset.nav;
+        commands.push({
+            id: `section:${section}`,
+            group: 'Sections',
+            label: COMMAND_SECTION_LABELS[section] || commandNavLabel(link),
+            hint: COMMAND_SECTION_HINTS[section] || 'Jump to this dashboard section',
+            keywords: COMMAND_SECTION_KEYWORDS[section] || section,
+            run: () => link.click(),
+        });
+    });
+    document.querySelectorAll('#nav-menu .nav-links--tools a.nav-link').forEach(link => {
+        const href = link.getAttribute('href') || '';
+        if (!href || href === '/api/docs') return;
+        commands.push({
+            id: `tool:${href}`,
+            group: 'Research tools',
+            label: commandNavLabel(link),
+            hint: 'Open this research tool',
+            keywords: `${href} tool satellite`,
+            run: () => { window.location.href = href; },
+        });
+    });
+    commands.push(
+        {
+            id: 'action:focus-disease',
+            group: 'Actions',
+            label: 'Focus disease selector',
+            hint: 'Change the selected disease from the top bar',
+            keywords: 'disease picker select switch active',
+            run: () => {
+                if (diseaseSelectControl && typeof diseaseSelectControl.focus === 'function') {
+                    diseaseSelectControl.focus();
+                    return;
+                }
+                document.getElementById('disease-selector')?.focus();
+            },
+        },
+        {
+            id: 'action:toggle-nav',
+            group: 'Actions',
+            label: 'Toggle navigation',
+            hint: 'Show or hide the dashboard menu',
+            keywords: 'menu nav mobile disclosure',
+            run: () => {
+                const toggle = document.getElementById('nav-toggle');
+                if (toggle && toggle.offsetParent !== null) {
+                    toggle.click();
+                    return;
+                }
+                document.querySelector('#nav-menu .nav-link')?.focus();
+            },
+        },
+        {
+            id: 'action:refresh-corpus',
+            group: 'Actions',
+            label: 'Refresh corpus health',
+            hint: 'Reload the disease corpus table',
+            keywords: 'reload atlas tiers update',
+            run: () => document.getElementById('corpus-refresh-btn')?.click(),
+        },
+        {
+            id: 'action:api-health',
+            group: 'Actions',
+            label: 'Check API health',
+            hint: 'Open /api/health',
+            keywords: 'status server ping',
+            run: () => { window.location.href = '/api/health'; },
+        },
+        {
+            id: 'action:api-docs',
+            group: 'Actions',
+            label: 'Open API documentation',
+            hint: 'Open /api/docs in a new tab',
+            keywords: 'openapi swagger developer reference',
+            run: () => { window.open('/api/docs', '_blank', 'noopener'); },
+        },
+    );
+    (diseaseCache.list || []).forEach(disease => {
+        if (!disease || !disease.id) return;
+        const tier = diseaseDisplayTier(disease);
+        const tierLabel = disease.tier_label || tier || 'Unrated';
+        commands.push({
+            id: `disease:${disease.id}`,
+            group: 'Diseases',
+            label: disease.name || disease.id,
+            hint: `Switch selected disease · ${tierLabel}`,
+            keywords: `${disease.id} disease switch ${tier}`,
+            run: () => {
+                if (diseaseSelectControl) {
+                    diseaseSelectControl.setValue(disease.id);
+                    return;
+                }
+                const selector = document.getElementById('disease-selector');
+                if (!selector) return;
+                selector.value = disease.id;
+                selector.dispatchEvent(new Event('change'));
+            },
+        });
+    });
+    return commands;
+}
+
+// Subsequence match with boundary and adjacency bonuses. Returns the matched
+// character indices so the rendered label can underline what the query hit.
+function commandFuzzyScore(query, text) {
+    const needle = String(query || '').toLowerCase();
+    const haystack = String(text || '').toLowerCase();
+    if (!needle) return { score: 0, indices: [] };
+    const direct = haystack.indexOf(needle);
+    if (direct !== -1) {
+        const boundary = direct === 0 || /[\s\-_/>]/.test(haystack[direct - 1]);
+        return {
+            score: 2000 - direct + (boundary ? 200 : 0),
+            indices: Array.from({ length: needle.length }, (_unused, offset) => direct + offset),
+        };
+    }
+    let queryIndex = 0;
+    let score = 0;
+    let previous = -2;
+    const indices = [];
+    for (let index = 0; index < haystack.length && queryIndex < needle.length; index += 1) {
+        if (haystack[index] !== needle[queryIndex]) continue;
+        score += index === previous + 1 ? 18 : 8;
+        if (index === 0 || /[\s\-_/>]/.test(haystack[index - 1])) score += 10;
+        indices.push(index);
+        previous = index;
+        queryIndex += 1;
+    }
+    return queryIndex === needle.length ? { score, indices } : null;
+}
+
+function commandMatchScore(query, text) {
+    const tokens = String(query || '').toLowerCase().split(/\s+/).filter(Boolean);
+    if (!tokens.length) return { score: 0, indices: [] };
+    let total = 0;
+    const indices = new Set();
+    for (const token of tokens) {
+        const match = commandFuzzyScore(token, text);
+        if (!match) return null;
+        total += match.score;
+        match.indices.forEach(index => indices.add(index));
+    }
+    return { score: total, indices: [...indices].sort((a, b) => a - b) };
+}
+
+function commandScore(query, command) {
+    const labelMatch = commandMatchScore(query, command.label);
+    if (labelMatch) return { score: labelMatch.score + 100, indices: labelMatch.indices };
+    const keywordMatch = commandMatchScore(query, `${command.keywords || ''} ${command.hint || ''}`);
+    if (keywordMatch) return { score: keywordMatch.score, indices: [] };
+    return null;
+}
+
+function commandHighlight(text, indices) {
+    const set = new Set(indices || []);
+    let html = '';
+    let buffer = '';
+    for (let index = 0; index < text.length; index += 1) {
+        const char = text[index];
+        if (set.has(index)) {
+            if (buffer) { html += escapeHtml(buffer); buffer = ''; }
+            html += `<mark>${escapeHtml(char)}</mark>`;
+        } else {
+            buffer += char;
+        }
+    }
+    return html + escapeHtml(buffer);
+}
+
+function commandFilter(query) {
+    const recentIds = query ? [] : commandReadRecent();
+    const byGroup = new Map();
+    const add = (group, command, score, indices) => {
+        if (!byGroup.has(group)) byGroup.set(group, []);
+        byGroup.get(group).push({ ...command, score, indices });
+    };
+    if (recentIds.length) {
+        for (const id of recentIds) {
+            const command = commandPaletteState.commands.find(candidate => candidate.id === id);
+            if (command) add('Recent', command, 0, []);
+        }
+    }
+    for (const command of commandPaletteState.commands) {
+        const match = commandScore(query, command);
+        if (!match) continue;
+        add(command.group, command, match.score, match.indices);
+    }
+    // With a query, a group whose best match is strong leads; grouping stays
+    // contiguous so the listbox never repeats a heading. Empty palettes keep
+    // the stable nav/tool/action order.
+    const bestScore = group => byGroup
+        .get(group)
+        .reduce((maximum, entry) => Math.max(maximum, entry.score), 0);
+    const groupOrder = query
+        ? [...byGroup.keys()].sort((a, b) => {
+            const byScore = bestScore(b) - bestScore(a);
+            return byScore || (COMMAND_GROUP_ORDER.indexOf(a) - COMMAND_GROUP_ORDER.indexOf(b));
+        })
+        : COMMAND_GROUP_ORDER.filter(group => byGroup.has(group));
+    const items = [];
+    for (const group of groupOrder) {
+        const entries = byGroup.get(group) || [];
+        if (query) entries.sort((a, b) => (b.score - a.score) || a.label.localeCompare(b.label));
+        // The full disease registry can be huge; keep an empty palette short
+        // and a broad query bounded while still keeping the best matches.
+        const cap = group === 'Diseases' ? (query ? 15 : 6) : 10;
+        for (const entry of entries.slice(0, cap)) {
+            if (items.length >= COMMAND_RESULT_LIMIT) break;
+            items.push({ ...entry, group });
+        }
+    }
+    return { items };
+}
+
+function commandRenderResults(query) {
+    const list = document.getElementById('command-list');
+    const empty = document.getElementById('command-empty');
+    if (!list) return;
+    const { items } = commandFilter(query);
+    commandPaletteState.items = items;
+    commandPaletteState.activeIndex = items.length ? 0 : -1;
+    list.innerHTML = '';
+    let currentGroup = null;
+    let groupContainer = null;
+    items.forEach((item, index) => {
+        if (item.group !== currentGroup) {
+            currentGroup = item.group;
+            groupContainer = document.createElement('div');
+            groupContainer.className = 'command-group';
+            groupContainer.setAttribute('role', 'presentation');
+            const label = document.createElement('p');
+            label.className = 'command-group-label';
+            label.setAttribute('role', 'presentation');
+            label.textContent = item.group;
+            groupContainer.appendChild(label);
+            list.appendChild(groupContainer);
+        }
+        const option = document.createElement('div');
+        option.id = commandOptionId(index);
+        option.className = 'command-option';
+        option.setAttribute('role', 'option');
+        option.setAttribute('aria-selected', 'false');
+        option.dataset.commandIndex = String(index);
+        const label = document.createElement('span');
+        label.className = 'command-option-label';
+        label.innerHTML = commandHighlight(item.label, item.indices);
+        option.appendChild(label);
+        if (item.hint) {
+            const hint = document.createElement('span');
+            hint.className = 'command-option-hint';
+            hint.textContent = item.hint;
+            option.appendChild(hint);
+        }
+        groupContainer.appendChild(option);
+    });
+    if (empty) empty.hidden = items.length > 0;
+    commandSetActive(items.length ? 0 : -1);
+}
+
+function commandSetActive(index) {
+    const input = document.getElementById('command-input');
+    const items = commandPaletteState.items;
+    if (!items.length) {
+        commandPaletteState.activeIndex = -1;
+        if (input) input.removeAttribute('aria-activedescendant');
+        document.querySelectorAll('#command-list [role="option"]').forEach(option => {
+            option.setAttribute('aria-selected', 'false');
+        });
+        return;
+    }
+    const next = ((index % items.length) + items.length) % items.length;
+    commandPaletteState.activeIndex = next;
+    document.querySelectorAll('#command-list [role="option"]').forEach(option => {
+        const selected = Number(option.dataset.commandIndex) === next;
+        option.setAttribute('aria-selected', String(selected));
+        option.classList.toggle('is-active', selected);
+    });
+    if (input) input.setAttribute('aria-activedescendant', commandOptionId(next));
+    const active = document.getElementById(commandOptionId(next));
+    if (active && typeof active.scrollIntoView === 'function') {
+        active.scrollIntoView({ block: 'nearest' });
+    }
+}
+
+function commandSetBackgroundInert(inert) {
+    ['header', 'main', 'footer'].forEach(selector => {
+        const element = document.querySelector(selector);
+        if (!element) return;
+        if (inert) element.setAttribute('inert', '');
+        else element.removeAttribute('inert');
+    });
+}
+
+function commandOpen(prefill = '') {
+    const palette = document.getElementById('command-palette');
+    const input = document.getElementById('command-input');
+    if (!palette || !input) return;
+    if (!commandPaletteState.open) {
+        commandPaletteState.lastFocused = document.activeElement;
+        commandPaletteState.open = true;
+        commandPaletteState.commands = commandBuildCorpus();
+        palette.dataset.open = 'true';
+        document.documentElement.classList.add('command-palette-open');
+        commandSetBackgroundInert(true);
+        input.setAttribute('aria-expanded', 'true');
+    }
+    input.value = prefill;
+    commandRenderResults(prefill);
+    input.focus();
+    input.select();
+}
+
+function commandClose() {
+    const palette = document.getElementById('command-palette');
+    const input = document.getElementById('command-input');
+    if (!palette || !commandPaletteState.open) return;
+    commandPaletteState.open = false;
+    palette.dataset.open = 'false';
+    document.documentElement.classList.remove('command-palette-open');
+    commandSetBackgroundInert(false);
+    if (input) {
+        input.setAttribute('aria-expanded', 'false');
+        input.value = '';
+    }
+    const list = document.getElementById('command-list');
+    if (list) list.innerHTML = '';
+    commandPaletteState.items = [];
+    commandPaletteState.activeIndex = -1;
+    const previous = commandPaletteState.lastFocused;
+    commandPaletteState.lastFocused = null;
+    if (previous && previous !== document.body && document.contains(previous) && typeof previous.focus === 'function') {
+        previous.focus();
+    } else {
+        document.getElementById('command-trigger')?.focus();
+    }
+}
+
+function commandActivate(index = commandPaletteState.activeIndex) {
+    const item = commandPaletteState.items[index];
+    if (!item) return;
+    commandRemember(item.id);
+    commandClose();
+    item.run();
+}
+
+function initCommandPalette() {
+    const trigger = document.getElementById('command-trigger');
+    const palette = document.getElementById('command-palette');
+    const input = document.getElementById('command-input');
+    const list = document.getElementById('command-list');
+    const close = document.getElementById('command-close');
+    if (!trigger || !palette || !input || !list) return;
+
+    const isMac = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent || '');
+    const kbd = document.getElementById('command-trigger-kbd');
+    if (kbd) kbd.textContent = isMac ? '⌘K' : 'Ctrl K';
+
+    trigger.addEventListener('click', () => commandOpen());
+    close?.addEventListener('click', () => commandClose());
+    palette.querySelectorAll('[data-command-close]').forEach(element => {
+        element.addEventListener('click', () => commandClose());
+    });
+
+    input.addEventListener('input', () => commandRenderResults(input.value));
+    input.addEventListener('keydown', event => {
+        switch (event.key) {
+            case 'ArrowDown':
+                event.preventDefault();
+                commandSetActive(commandPaletteState.activeIndex + 1);
+                break;
+            case 'ArrowUp':
+                event.preventDefault();
+                commandSetActive(commandPaletteState.activeIndex - 1);
+                break;
+            case 'Home':
+                if (input.value) return;
+                event.preventDefault();
+                commandSetActive(0);
+                break;
+            case 'End':
+                if (input.value) return;
+                event.preventDefault();
+                commandSetActive(commandPaletteState.items.length - 1);
+                break;
+            case 'Enter':
+                event.preventDefault();
+                commandActivate();
+                break;
+            default:
+                break;
+        }
+    });
+
+    // Escape and Tab belong to the dialog, not the input: both controls stay
+    // inside the modal, and Escape closes from either one.
+    palette.addEventListener('keydown', event => {
+        if (event.key === 'Escape') {
+            event.preventDefault();
+            commandClose();
+            return;
+        }
+        if (event.key !== 'Tab') return;
+        event.preventDefault();
+        const focusables = [input, close].filter(Boolean);
+        const index = focusables.indexOf(document.activeElement);
+        const next = event.shiftKey
+            ? (index <= 0 ? focusables.length - 1 : index - 1)
+            : (index + 1) % focusables.length;
+        focusables[next].focus();
+    });
+
+    list.addEventListener('click', event => {
+        const option = event.target.closest('[role="option"]');
+        if (!option) return;
+        commandActivate(Number(option.dataset.commandIndex));
+    });
+
+    document.addEventListener('keydown', event => {
+        if (event.defaultPrevented || event.repeat) return;
+        if ((event.ctrlKey || event.metaKey) && !event.altKey && event.key.toLowerCase() === 'k') {
+            event.preventDefault();
+            if (commandPaletteState.open) commandClose();
+            else commandOpen();
+        }
+    });
+}
+
 function initDiseaseTomSelect(selector, diseases, active) {
     if (typeof TomSelect === 'undefined') return null;
 
@@ -5842,6 +6358,7 @@ async function loadMultiDiseaseNetwork() {
 document.addEventListener('DOMContentLoaded', async () => {
     setupDashboardActions();
     setupNavUi();
+    initCommandPalette();
     // Install the table labelling and scroll-region keyboard support before any
     // network work: a failing fetch must not cost the page its non-network
     // accessibility wiring for the rest of the session.
