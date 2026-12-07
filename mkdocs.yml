@@ -77,6 +77,7 @@ theme:
 
 extra_javascript:
   - javascripts/home.js
+  - javascripts/glossary.js
 
 extra_css:
   - stylesheets/tokens.css
@@ -84,6 +85,7 @@ extra_css:
   - stylesheets/components.css
   - stylesheets/docs.css
   - stylesheets/home.css
+  - stylesheets/glossary.css
 
 plugins:
   - search
@@ -148,6 +150,7 @@ nav:
       - Graphs vs ontologies: concepts/graph-vs-ontology.md
       - MONDO and HPO: concepts/mondo-hpo.md
       - Community prototype: concepts/community-prototype.md
+      - Glossary: concepts/glossary.md
       - Data & sources:
           - Sources: data/sources.md
           - Coverage: data/coverage.md
