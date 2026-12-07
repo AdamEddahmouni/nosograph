@@ -3,8 +3,10 @@
 from __future__ import annotations
 
 import logging
-from datetime import datetime, timedelta, timezone
+from datetime import timedelta
 from typing import Any, Dict, List
+
+from med_research.timeutil import utc_now
 
 from .client import fetch_json
 
@@ -21,8 +23,8 @@ class BioRxivClient:
 
     def fetch_recent_preprints(self, days_back: int = 30, limit: int = 50) -> List[Dict[str, Any]]:
         """Fetch recent preprints from server across specified interval."""
-        end_date = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-        start_date = (datetime.now(timezone.utc) - timedelta(days=days_back)).strftime("%Y-%m-%d")
+        end_date = utc_now().strftime("%Y-%m-%d")
+        start_date = (utc_now() - timedelta(days=days_back)).strftime("%Y-%m-%d")
 
         url = f"{BIORXIV_API_BASE}/{self.server}/{start_date}/{end_date}/0/json"
         try:

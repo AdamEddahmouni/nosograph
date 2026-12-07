@@ -1,12 +1,12 @@
 """Semantic Search HTML Report Generator."""
 
 from collections.abc import Mapping
-from datetime import datetime
 from pathlib import Path
 from typing import Any
 
 from med_research.pipeline.provenance import ProvenanceMetadata
 from med_research.pipeline.reporting import disease_context, render_report, report_output_dir
+from med_research.timeutil import local_now
 
 
 def escape_html(value):
@@ -38,7 +38,7 @@ def generate_semantic_report(
             "query": query,
             "indexed_count": indexed_count,
             "n_results": len(results),
-            "generated_at": datetime.now().strftime("%B %d, %Y at %H:%M"),
+            "generated_at": local_now().strftime("%B %d, %Y at %H:%M"),
             "ctx_disease": context["name"],
             "ctx_disease_id": context["id"],
         },

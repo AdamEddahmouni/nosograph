@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-from datetime import UTC, datetime
 from typing import Sequence
 
 from med_research.biomed.identifiers import snapshot_uuid
@@ -11,6 +10,7 @@ from med_research.biomed.legacy.checksums import legacy_bundle_checksum
 from med_research.biomed.legacy.manifest import legacy_disease_ids, legacy_resource_version
 from med_research.biomed.legacy.projector import merge_projections, project_disease
 from med_research.biomed.models import ResourcePolicy, ResourceSnapshot
+from med_research.timeutil import utc_now
 
 
 class LegacyMigrationAdapter:
@@ -28,7 +28,7 @@ class LegacyMigrationAdapter:
             projections,
             snapshot_id=snapshot_id,
         )
-        now = datetime.now(tz=UTC)
+        now = utc_now()
         snapshot = ResourceSnapshot(
             id=snapshot_id,
             resource_name=self.resource_name,

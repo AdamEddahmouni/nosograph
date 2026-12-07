@@ -1,7 +1,9 @@
 import email.utils
 import random
 import time
-from datetime import datetime, timezone
+from datetime import timezone
+
+from med_research.timeutil import utc_now
 
 
 def rate_limited_sleep(base_seconds: float, jitter: float = 0.5) -> None:
@@ -61,7 +63,7 @@ def parse_retry_after(value: str | int | None) -> float | None:
             return None
         if retry_at.tzinfo is None:
             retry_at = retry_at.replace(tzinfo=timezone.utc)
-        seconds = (retry_at - datetime.now(timezone.utc)).total_seconds()
+        seconds = (retry_at - utc_now()).total_seconds()
 
     if seconds <= 0:
         return None

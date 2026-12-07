@@ -8,12 +8,12 @@ Generates a standalone HTML report showing:
 """
 
 from collections.abc import Mapping
-from datetime import datetime
 from pathlib import Path
 from typing import Any
 
 from med_research.pipeline.provenance import ProvenanceMetadata
 from med_research.pipeline.reporting import disease_context, render_report, report_output_dir
+from med_research.timeutil import local_now
 
 
 def generate_literature_report(
@@ -262,7 +262,7 @@ def generate_literature_report(
             "ctx_0": stats["total_articles"],
             "ctx_1": len(entities["genes"]),
             "ctx_2": len(entities["drugs"]),
-            "ctx_3": datetime.now().strftime("%B %d, %Y at %H:%M"),
+            "ctx_3": local_now().strftime("%B %d, %Y at %H:%M"),
             "ctx_4": stats["articles_with_matches"],
             "ctx_5": stats["genes_found"],
             "ctx_6": stats["drugs_found"],

@@ -1,9 +1,11 @@
-from datetime import datetime, timezone
+from datetime import datetime
 from enum import Enum
 from typing import Any, Generic, TypeVar
 from uuid import UUID
 
 from pydantic import BaseModel, ConfigDict, Field
+
+from med_research.timeutil import utc_now
 
 T = TypeVar("T")
 
@@ -95,9 +97,9 @@ class ResourceSnapshot(BaseModel):
     license_url: str = ""
     attribution: str = ""
     redistribution_policy: str = "permitted"
-    retrieved_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
-    downloaded_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
-    imported_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
+    retrieved_at: datetime = Field(default_factory=lambda: utc_now())
+    downloaded_at: datetime = Field(default_factory=lambda: utc_now())
+    imported_at: datetime = Field(default_factory=lambda: utc_now())
     importer_name: str = ""
     importer_version: str = ""
     counts: dict[str, int] = Field(default_factory=dict)
@@ -133,7 +135,7 @@ class EntityRevision(BaseModel):
     source_record_id: str = ""
     audit: dict[str, Any] = Field(default_factory=dict)
     attributes: dict[str, Any] = Field(default_factory=dict)
-    revised_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
+    revised_at: datetime = Field(default_factory=lambda: utc_now())
 
 
 class EntityMapping(BaseModel):
@@ -147,7 +149,7 @@ class EntityMapping(BaseModel):
     source_record_id: str | None = None
     notes: str = ""
     subject_entity_id: UUID | None = None
-    created_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
+    created_at: datetime = Field(default_factory=lambda: utc_now())
 
     @property
     def mapping_kind(self) -> MappingKind:
@@ -165,7 +167,7 @@ class Claim(BaseModel):
     supersedes_claim_id: UUID | None = None
     subject_entity_id: UUID | None = None
     object_entity_id: UUID | None = None
-    created_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
+    created_at: datetime = Field(default_factory=lambda: utc_now())
 
 
 class ClaimEvidence(BaseModel):
@@ -190,12 +192,12 @@ class ClaimEvidence(BaseModel):
     curator: str | None = None
     extraction_method: str | None = None
     importer_version: str | None = None
-    extracted_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
+    extracted_at: datetime = Field(default_factory=lambda: utc_now())
     limitations: list[str] = Field(default_factory=list)
     audit: dict[str, Any] = Field(default_factory=dict)
     snippet: str | None = None
     attributes: dict[str, Any] = Field(default_factory=dict)
-    created_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
+    created_at: datetime = Field(default_factory=lambda: utc_now())
 
 
 class ResearchRunCreate(BaseModel):
@@ -233,8 +235,8 @@ class ResearchRun(BaseModel):
     parent_run_id: UUID | None = None
     started_at: datetime | None = None
     finished_at: datetime | None = None
-    created_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
-    updated_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
+    created_at: datetime = Field(default_factory=lambda: utc_now())
+    updated_at: datetime = Field(default_factory=lambda: utc_now())
 
 
 class Page(BaseModel, Generic[T]):

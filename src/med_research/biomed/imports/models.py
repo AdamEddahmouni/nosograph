@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import hashlib
-from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 from uuid import UUID
@@ -20,6 +19,7 @@ from med_research.biomed.models import (
     ResourcePolicy,
     ResourceSnapshot,
 )
+from med_research.timeutil import utc_now
 
 
 class ImportRecordCounts(BaseModel):
@@ -139,7 +139,7 @@ class ImportBundle(BaseModel):
         checksum = _artifact_checksum(resolved)
         version = upstream_version.strip() or checksum[:16]
         snapshot_id = snapshot_uuid(policy.resource_name, version, checksum)
-        now = datetime.now(tz=UTC)
+        now = utc_now()
         snapshot = ResourceSnapshot(
             id=snapshot_id,
             resource_name=policy.resource_name,

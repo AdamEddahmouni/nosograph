@@ -32,7 +32,6 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime
 from pathlib import Path
 from typing import Any, cast
 
@@ -41,6 +40,7 @@ from med_research.exceptions import ExternalAPIError, classify_api_error, retry_
 from med_research.pipeline.evidence.gatherer import gather_evidence
 from med_research.pipeline.progress import StandardProgress, _tick, cli_progress
 from med_research.pipeline.results import EvidenceExtractionResult
+from med_research.timeutil import iso_utc
 
 logger = logging.getLogger(__name__)
 
@@ -350,7 +350,7 @@ def extract_all(
             "coverage": last_coverage.to_dict(),
             "status": "blocked",
             "error": "LLM extraction blocked: OPENAI_API_KEY is not configured.",
-            "generated_at": datetime.now().isoformat(),
+            "generated_at": iso_utc(),
         }
 
     if sources is None:
@@ -378,7 +378,7 @@ def extract_all(
             "coverage": last_coverage.to_dict(),
             "status": "blocked",
             "error": "No API key configured.",
-            "generated_at": datetime.now().isoformat(),
+            "generated_at": iso_utc(),
         }
 
     logger.info(f"\n🤖 LLM Evidence Extractor — Model: {model}")
@@ -449,7 +449,7 @@ def extract_all(
         "elapsed_seconds": round(elapsed, 1),
         "extractions": extractions,
         "stats": stats,
-        "generated_at": datetime.now().isoformat(),
+        "generated_at": iso_utc(),
         "coverage": last_coverage.to_dict(),
         "status": "ready",
     }

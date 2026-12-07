@@ -31,7 +31,6 @@ from __future__ import annotations
 import hashlib
 import json
 from dataclasses import dataclass
-from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Literal, Sequence, cast
 
@@ -56,6 +55,7 @@ from med_research.diseases.identifiers import REFERENCE_DISEASES
 from med_research.diseases.registry_quality import is_blocked_slug
 from med_research.diseases.tier_model import compute_tier
 from med_research.diseases.validation_batch import classify_failure
+from med_research.timeutil import utc_now
 
 REPORT_SCHEMA = "nosograph.evidence_coverage/1"
 
@@ -643,7 +643,7 @@ def build_evidence_coverage_report(
     ).hexdigest()
     return {
         **payload,
-        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "generated_at": utc_now().isoformat(),
         "fingerprint": f"sha256:{fingerprint}",
     }
 

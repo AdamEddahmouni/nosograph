@@ -1,12 +1,12 @@
 """Evidence Gatherer HTML Report Generator."""
 
 from collections.abc import Mapping
-from datetime import datetime
 from pathlib import Path
 from typing import Any
 
 from med_research.pipeline.provenance import ProvenanceMetadata
 from med_research.pipeline.reporting import disease_context, render_report, report_output_dir
+from med_research.timeutil import local_now
 
 
 def escape_html(value):
@@ -30,7 +30,7 @@ def generate_html_report(
     """Generate multi-source evidence gathering report."""
     resolved_disease_id = disease_id or (provenance or {}).get("disease_id", "sle")
     context = disease_context(resolved_disease_id)
-    now = datetime.now().strftime("%B %d, %Y at %H:%M")
+    now = local_now().strftime("%B %d, %Y at %H:%M")
     results = gathered["all_results"]
 
     source_icons = {

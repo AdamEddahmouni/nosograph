@@ -281,6 +281,7 @@ typecheck:  ## Run mypy on the expanded type-check scope
 	src/med_research/pipeline_errors.py \
 	src/med_research/rate_limiter.py \
 	src/med_research/templates/__init__.py \
+	src/med_research/timeutil.py \
 	src/med_research/treatments/__init__.py \
 	src/med_research/types.py \
 	src/med_research/web/__init__.py \

@@ -4,10 +4,11 @@ from __future__ import annotations
 
 import hashlib
 import json
-from datetime import datetime, timezone
 from typing import Any, cast
 
 from typing_extensions import TypedDict
+
+from med_research.timeutil import utc_now
 
 
 class ProvenanceMetadata(TypedDict, total=False):
@@ -35,7 +36,7 @@ SCHEMA_VERSION = "1.0"
 
 def utc_now_iso() -> str:
     """Return the current timestamp as an explicit UTC ISO-8601 string."""
-    return datetime.now(timezone.utc).isoformat()
+    return utc_now().isoformat()
 
 
 def package_version() -> str:

@@ -6,11 +6,11 @@ import contextlib
 import hashlib
 import json
 import sqlite3
-from datetime import UTC, datetime
 from pathlib import Path
 from typing import TYPE_CHECKING, Any
 
 from med_research.diseases.identifiers import CI_VALIDATED_DISEASES
+from med_research.timeutil import utc_now
 
 if TYPE_CHECKING:
     from med_research.biomed.repository import BiomedicalRepository
@@ -132,7 +132,7 @@ def build_demo_snapshot(output: Path, *, fixture_root: Path | None = None) -> Pa
 
     manifest = {
         "snapshot_version": _snapshot_version(fixtures),
-        "generated_at": datetime.now(tz=UTC).date().isoformat(),
+        "generated_at": utc_now().date().isoformat(),
         "schema_version": SCHEMA_VERSION,
         "supported_disease_ids": list(SUPPORTED_DISEASE_IDS),
         "legacy_disease_ids": legacy_disease_ids(),

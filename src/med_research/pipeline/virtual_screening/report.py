@@ -11,12 +11,12 @@ Generates a standalone HTML report showing:
 
 import base64
 import io
-from datetime import datetime
 from pathlib import Path
 from typing import Any, Mapping
 
 from med_research.pipeline.provenance import ProvenanceMetadata
 from med_research.pipeline.reporting import disease_context, render_report, report_output_dir
+from med_research.timeutil import local_now
 
 try:
     import matplotlib
@@ -347,7 +347,7 @@ def generate_screening_report(
             "ctx_1": stats["targets_screened"],
             "ctx_2": stats["compounds_screened"],
             "ctx_3": f"· {vina_docked_count} Real Docking Scores" if has_real_docking else "",
-            "ctx_4": datetime.now().strftime("%B %d, %Y at %H:%M"),
+            "ctx_4": local_now().strftime("%B %d, %Y at %H:%M"),
             "ctx_5": stats["vina_status"],
             "ctx_6": "available" if stats["rdkit_available"] else "not available",
             "ctx_7": stats["targets_screened"],

@@ -1,7 +1,6 @@
 """System API router — health checks, platform stats, disease registry."""
 
 import logging
-from datetime import datetime
 from pathlib import Path
 from typing import Annotated, Any, cast
 
@@ -13,6 +12,7 @@ from med_research import __version__
 from med_research.diseases.base import Disease
 from med_research.diseases.identifiers import CI_VALIDATED_DISEASES
 from med_research.pipeline.gateway import pipeline_gateway
+from med_research.timeutil import iso_utc
 from med_research.web.config import (
     CELERY_BROKER_URL,
     WORKSPACE_DB_PATH,
@@ -50,7 +50,7 @@ async def health() -> dict[str, Any]:
     return {
         "status": "ok",
         "version": __version__,
-        "timestamp": datetime.now().isoformat(),
+        "timestamp": iso_utc(),
     }
 
 
@@ -151,7 +151,7 @@ async def ready() -> JSONResponse | dict[str, Any]:
                 content={
                     "status": "ok",
                     "version": __version__,
-                    "timestamp": datetime.now().isoformat(),
+                    "timestamp": iso_utc(),
                     "components": components,
                     "demo": demo_fields,
                 },
@@ -163,7 +163,7 @@ async def ready() -> JSONResponse | dict[str, Any]:
                 content={
                     "status": "error",
                     "version": __version__,
-                    "timestamp": datetime.now().isoformat(),
+                    "timestamp": iso_utc(),
                     "components": {
                         "snapshot": {"status": "error", "detail": "Demo snapshot validation failed"}
                     },
@@ -189,7 +189,7 @@ async def ready() -> JSONResponse | dict[str, Any]:
     payload = {
         "status": overall,
         "version": __version__,
-        "timestamp": datetime.now().isoformat(),
+        "timestamp": iso_utc(),
         "components": components,
     }
     status_code = 200 if overall == "ok" else 503

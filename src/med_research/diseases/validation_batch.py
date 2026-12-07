@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import hashlib
 import json
-from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Literal
 
@@ -22,6 +21,7 @@ from med_research.diseases.evidence_gate import (
 from med_research.diseases.identifiers import CI_VALIDATED_DISEASES, REFERENCE_DISEASES
 from med_research.diseases.registry_quality import is_blocked_slug
 from med_research.diseases.tier_model import KG_FIELDS
+from med_research.timeutil import utc_now
 
 TierFilter = Literal["L2", "L3", "ci_validated", "reference", "all"]
 
@@ -283,7 +283,7 @@ def run_strict_validation_batch(
         bool(include_evidence) and total > 0 and evidence_assessed == total and evidenced == total
     )
     return {
-        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "generated_at": utc_now().isoformat(),
         "tier_filter": tier_filter,
         "summary": {
             "total": total,

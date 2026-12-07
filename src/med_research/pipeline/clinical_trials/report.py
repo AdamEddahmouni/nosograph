@@ -10,12 +10,12 @@ Generates a standalone HTML report showing:
 import base64
 import io
 from collections.abc import Mapping
-from datetime import datetime
 from pathlib import Path
 from typing import Any
 
 from med_research.pipeline.provenance import ProvenanceMetadata
 from med_research.pipeline.reporting import report_output_dir
+from med_research.timeutil import local_now
 
 try:
     import matplotlib
@@ -97,7 +97,7 @@ def generate_ct_report(
         {
             "ctx_0": stats["total_trials"],
             "ctx_1": stats["kg_matched_trials"],
-            "ctx_2": datetime.now().strftime("%B %d, %Y at %H:%M"),
+            "ctx_2": local_now().strftime("%B %d, %Y at %H:%M"),
             "ctx_3": stats_html,
             "ctx_4": (
                 f'<div class="chart-card"><h4>Trials by Phase</h4><img src="data:image/png;base64,{phase_chart_b64}" alt="Phase Distribution Chart"/></div>'
