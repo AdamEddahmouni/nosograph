@@ -7,6 +7,15 @@ This is the current open work queue. Everything below the divider is the preserv
 historical records, not open defects. Deferred work must not be described as
 fixed by v0.2.1.
 
+Reconciliation (2026-11-30, `master` `271bdca73`): A1 and A5 were already resolved via
+PR #102/#115; A7 is now resolved on `master` (commit `fada676cf`, tier-scoped validation).
+Tracking issues #33, #55, #59, #61, #64, #65, #67, and #69 were closed with evidence;
+#63, #70, and #71 are partially landed and stay open. See [issue #96](https://github.com/AdamEddahmouni/nosograph/issues/96).
+Follow-up (2026-12-01): #62 landed via PR #139 — the Atlas browser and the nav
+disease picker now share one formal display-tier model (`curation_tiers`), so
+scaffolds can no longer read as curated modules.
+A2 (httpx2), A3 (SHAP/Matplotlib), A4 (UTC utility), and A6 (PyPI publishing) remain open.
+
 ### A1. Continue the incremental mypy ratchet across remaining runtime boundaries
 
 > **Resolved on `master` via PR #102; published package version remains 0.2.1.** All 60 pre-existing mypy errors across 46 legacy runtime files have been fixed without new ignores or type suppression. `BasePipelineModule.report()` and all 18 pipeline module adapters are strictly aligned on `provenance: ProvenanceMetadata | None = None`. All pipeline `generate_*_report` and `render_report` helpers accept `ProvenanceMetadata | Mapping[str, Any] | None`. Web routers return typed Pydantic models / TypedDicts matching `pipeline.results`. `python -m mypy <full Makefile list>` exits 0 across the Makefile file-list ratchet. In `.github/workflows/test.yml`, `continue-on-error: true` and `|| true` have been removed, so the standalone `typecheck` job runs `make typecheck` strictly. Phase 2 adds `typecheck` to the Tests aggregator `needs:` list so a red ratchet fails the required `Tests` check. Do not call this a published v0.3.0.
@@ -52,6 +61,8 @@ fixed by v0.2.1.
 - **Recommended release target:** v0.4.0 (before any PyPI publication).
 
 ### A7. Reduce generated disease-scaffold validation cost and ambiguity while retaining strict curated gates
+
+> **Resolved on `master` (2026-11-30) via commit `fada676cf`; issue #61 closed.** `validate --all` and `validate-batch` now share one tier-filtered engine with deterministic seeded sampling, blocked-slug exclusion, failure grouping, structured output, and shared exit codes. `docs/using/validation.md` documents the semantics; `tests/test_validation_batch.py` covers them. Curated modules keep individual `disease validate <id> --strict` gates with no loosening. Published package version remains 0.2.1.
 
 - **Impact/rationale:** `disease validate --all --strict` walks 10,000+ auto-generated scaffolds, takes significant time, and exits non-zero by design, which makes it unusable as a gate and confusing as a signal.
 - **Evidence:** Repository guidance (README/AGENTS/release docs) explicitly warns the command is *expected* to fail on scaffold config gaps; hosted CI validates only the original curated eight individually.

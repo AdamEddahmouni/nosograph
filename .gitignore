@@ -49,6 +49,16 @@ evidence_gatherer/data/
 # Freebuff
 .freebuff/
 
+# Agent skills: the curated set is synced from skills-allowlist.txt into
+# .agents/skills/ and .claude/skills/; the rest is installed on demand into
+# skills-library/. All three are generated — rebuild them with
+# `npx skills install` then `python scripts/sync_skills.py`.
+.agents/skills/
+.claude/skills/
+skills-library/
+# The skills CLI mirrors the universal agent here as well; it is inert.
+data/skills/
+
 # Bioinformatics (all generated data)
 bioinformatics/data/
 
