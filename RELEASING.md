@@ -2,6 +2,28 @@
 
 This document describes how to cut a new NosoGraph release. The Python package still publishes as `med-research` during the compatibility period.
 
+## Release authority
+
+**Release Please is the authority for the release PR.** The `Release Please` workflow
+([`.github/workflows/release-please.yml`](.github/workflows/release-please.yml)) runs on
+every push to `master`, reads Conventional Commits against
+[`release-please-config.json`](release-please-config.json) and
+[`.release-please-manifest.json`](.release-please-manifest.json), and maintains the
+release pull request: version bump, `CHANGELOG.md` section, tag, and GitHub Release
+on merge.
+
+[`scripts/next_release.py`](scripts/next_release.py) is the **offline preview** of the
+same policy — it answers "none, patch, minor, or major?" without a token or network
+call:
+
+```bash
+python scripts/next_release.py --range v0.2.1..HEAD
+```
+
+The manual checklist under [Manual release checklist](#manual-release-checklist-fallback)
+is the **documented fallback**, not the primary path. Use it only when automation
+cannot do the job (trigger conditions are listed there).
+
 ## Versioning
 
 NosoGraph follows [Semantic Versioning](https://semver.org/) on a pre-1.0 public-alpha line:
@@ -14,7 +36,23 @@ The historical v2.1.0–v2.4.0 tags predate this deliberate public-alpha baselin
 
 The canonical version lives in [pyproject.toml](pyproject.toml) (`project.version`).
 
-## Release checklist
+## Automated release (normal path)
+
+1. Merge Conventional Commits to `master` through reviewed pull requests.
+2. Release Please opens or updates the release PR with the version bump and the
+   `CHANGELOG.md` section. Review the version (use `scripts/next_release.py` to
+   preview the classification) and the changelog.
+3. The repository owner approves and merges the release PR. Release Please then
+   creates the tag and the GitHub Release.
+   - Without a `RELEASE_PLEASE_TOKEN` secret, the release PR is opened with
+     `GITHUB_TOKEN` and its own pushes do not trigger `Tests` or `Documentation`.
+     Run the required checks on the release branch manually before merging.
+
+## Manual release checklist (fallback)
+
+Use this only when automation cannot: Release Please is broken or rate-limited,
+an emergency patch must ship immediately, or no token is available to open the
+release PR. Record the trigger in the release PR description.
 
 1. **Update [CHANGELOG.md](CHANGELOG.md)** with a dated entry under `## [X.Y.Z]` including:
    - Summary of user-visible changes
