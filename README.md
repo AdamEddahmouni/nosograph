@@ -29,6 +29,12 @@
 
 > **Public alpha · research use only.** NosoGraph is not medical advice, a diagnostic system, or clinical decision support. No public hosted demo is deployed; use the local Docker evaluation or CLI.
 
+## NosoVolution — the proposed next chapter
+
+**NosoVolution** is the approved name for the broader scientific research program being planned around the existing NosoGraph evidence platform. Its ambitions include reproducible mathematical models, experimental methods, and cross-disciplinary discovery; **these future systems are not claimed to be shipped in the current public alpha**.
+
+Read the [NosoVolution master-program documentation](docs/nosovolution/README.md), [research catalog](docs/nosovolution/research/INTERACTIVE_ATLAS_REV5.html), and [public launch plan](docs/nosovolution/PUBLIC_LAUNCH_CHECKLIST.md). The current `nosograph` repository, `med-research` package, and legacy import compatibility remain unchanged.
+
 ## What you can do
 
 | Capability | What it provides | Maturity |
@@ -81,7 +87,7 @@ Evidence records support claims; they are not automatic proof. Supporting, contr
 
 ## Current status
 
-**NosoGraph v0.3.0 · Public Alpha · repository snapshot 2026-12-07**
+**NosoGraph v0.2.1 · Public Alpha · repository snapshot 2026-08-22**
 
 | Repository-backed measure | Value |
 |---|---:|
@@ -89,14 +95,14 @@ Evidence records support claims; they are not automatic proof. Supporting, contr
 | On-disk module directories | 10,406 |
 | Harvest catalog entries | 10,391 |
 | Strict L2-validated modules (n=500 sample) | 88 |
-| L3 curated literature consensus (n=500 sample) | 2 |
+| L3 expression-curated (n=500 sample) | 2 |
 | Expression-consensus membership | 23 |
 | Reference modules | 6 |
 | CI-validated modules | 8 |
 | Registered pipeline adapters | 25 |
-| Offline tests selected in the v0.3.0 suite | 3,334 |
+| Offline tests selected in the v0.2.1 suite | 2,445 |
 
-Values come from [`docs/generated/public-status.yaml`](docs/generated/public-status.yaml). **Discoverable ≠ harvest JSON ≠ curation depth.** Most modules are Open Targets scaffolds. L2=88 and L3=2 are an n=500 alphabetical sample, not a full-corpus count; the consensus set is 23. L3 is a hand-curated **literature consensus**, not a computed expression analysis; per-gene study accessions are not recorded. The stale public figure 10,407 was discoverable (10,404) plus the 3-id blocklist (including a test-only fixture). Regenerate live counts with `python scripts/refresh_public_status.py`. See [coverage](docs/data/coverage.md).
+Values come from [`docs/generated/public-status.yaml`](docs/generated/public-status.yaml). **Discoverable ≠ harvest JSON ≠ curation depth.** Most modules are Open Targets scaffolds. L2=88 and L3=2 are an n=500 alphabetical sample, not a full-corpus count; the expression-consensus set is 23. The stale public figure 10,407 was discoverable (10,404) plus the 3-id blocklist (including a test-only fixture). Regenerate live counts with `python scripts/refresh_public_status.py`. See [coverage](docs/data/coverage.md).
 
 ## Contributing
 
@@ -110,7 +116,7 @@ Questions belong in [GitHub Discussions](https://github.com/AdamEddahmouni/nosog
 
 ## Citation
 
-Cite v0.3.0 with the all-versions concept DOI [10.5281/zenodo.22055279](https://doi.org/10.5281/zenodo.22055279) until a v0.3.0 archive record exists. The historical version DOI [10.5281/zenodo.22062925](https://doi.org/10.5281/zenodo.22062925) identifies v0.2.0 only. Canonical metadata is available through GitHub's citation UI and [`CITATION.cff`](CITATION.cff).
+Cite v0.2.1 with the all-versions concept DOI [10.5281/zenodo.22055279](https://doi.org/10.5281/zenodo.22055279) until a v0.2.1 archive record exists. The historical version DOI [10.5281/zenodo.22062925](https://doi.org/10.5281/zenodo.22062925) identifies v0.2.0 only. Canonical metadata is available through GitHub's citation UI and [`CITATION.cff`](CITATION.cff).
 
 ```bibtex
 @software{nosograph2026,
@@ -118,7 +124,7 @@ Cite v0.3.0 with the all-versions concept DOI [10.5281/zenodo.22055279](https://
   author  = {Eddahmouni, Adam and NosoGraph contributors},
   year    = {2026},
   url     = {https://github.com/AdamEddahmouni/nosograph},
-  version = {0.3.0},
+  version = {0.2.1},
   doi     = {10.5281/zenodo.22055279}
 }
 ```
