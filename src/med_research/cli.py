@@ -2537,10 +2537,15 @@ def cmd_compare(args: Any) -> int:
 def _compare_run(args: Any) -> int:
     """Compute a comparison (preview by default, persisted with ``--save``)."""
     from med_research.biomed.errors import BiomedicalError
+    from med_research.biomed.nosograph_compare.models import (
+        CompareV2PreviewResult,
+        CompareV2Result,
+    )
     from med_research.biomed.nosograph_compare.service import NosoGraphCompareService
 
     repository = _biomed_repository(args)
     service = NosoGraphCompareService(repository)
+    result: CompareV2Result | CompareV2PreviewResult
     try:
         if args.save:
             result = service.compare_many(args.conditions, dimensions=args.dimensions)
@@ -2582,6 +2587,7 @@ def _compare_emit(result: Any, args: Any) -> int:
     """Render a Compare V2 result to stdout or ``--output`` in the requested format."""
     from med_research.biomed.nosograph_compare.models import CompareV2PreviewResult
     from med_research.web.services.nosograph_compare_export import (
+        CompareExportView,
         render_json,
         render_markdown,
     )
@@ -2590,6 +2596,7 @@ def _compare_emit(result: Any, args: Any) -> int:
         to_compare_v2_view,
     )
 
+    view: CompareExportView
     if isinstance(result, CompareV2PreviewResult):
         view = to_compare_preview_view(result)
     else:
