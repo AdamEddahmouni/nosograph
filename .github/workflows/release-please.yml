@@ -28,6 +28,9 @@ concurrency:
 jobs:
   release-please:
     runs-on: ubuntu-latest
+    # A hung action must fail visibly instead of holding the concurrency group
+    # for the default six hours (observed once after the PAT was added).
+    timeout-minutes: 15
     permissions:
       contents: write
       pull-requests: write
