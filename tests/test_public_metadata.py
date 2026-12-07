@@ -455,5 +455,19 @@ def test_documentation_gate_is_strict_and_checks_shipped_site() -> None:
 
 def test_typecheck_is_merge_blocking_via_tests_aggregator() -> None:
     workflow = (ROOT / ".github" / "workflows" / "test.yml").read_text(encoding="utf-8")
-    assert "needs: [lint, security, test, integration-tests, typecheck]" in workflow
+    needs_line = next(
+        line.strip() for line in workflow.splitlines() if line.strip().startswith("needs:")
+    )
+    required = {
+        name.strip() for name in needs_line.removeprefix("needs:").strip().strip("[]").split(",")
+    }
+    # Additional required jobs may be added without weakening the existing gates.
+    assert {
+        "lint",
+        "security",
+        "test",
+        "integration-tests",
+        "typecheck",
+        "compose-validation",
+    } <= required
     assert "continue-on-error" not in workflow.split("typecheck:", 1)[1].split("security:", 1)[0]

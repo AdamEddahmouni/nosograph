@@ -75,11 +75,11 @@ llvmlite==0.48.0
     #   shap
 markupsafe==3.0.3
     # via jinja2
-matplotlib==3.11.1
+matplotlib==3.11.2
     # via
     #   -r requirements.in
     #   gseapy
-meeko==0.7.1
+meeko==0.8.0
     # via -r requirements.in
 narwhals==2.24.0
     # via scikit-learn
@@ -103,7 +103,7 @@ numpy==2.4.6
     #   xgboost
 nvidia-nccl-cu12==2.31.2
     # via xgboost
-orjson==3.11.9
+orjson==3.13.0
     # via -r requirements.in
 packaging==26.2
     # via
