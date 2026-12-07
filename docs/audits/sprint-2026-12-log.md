@@ -155,3 +155,38 @@ stretch items.
 | Demo deployment state | never served | same ("No public URL is live until a hosted smoke test passes") | none |
 | Dependabot policy | weekly Mon; pip 5, actions 3; only dev grouped | same, `rdkit` major ignore and `redis<6.5` guard present | none |
 | Release authority conflict | `next_release.py` says Release Please authoritative; `RELEASING.md` manual primary | same before W1-R2 | resolved by W1-R2 |
+
+## D3 - 2026-12-07 (merge train and release preparation)
+
+Done: every open PR of this sprint merged after owner approval ("review/merge"):
+the ten dependency PRs plus #133/#135/#155/#161, the W1/W3/W4 docs and CI PRs
+(#145-#154, #158, #159), W5-G1 (#162), W6-2 (#169), and all ten exploratory
+agent-lane features (#163-#168, #170-#173; #173 stacked on #164). #160 closed as
+superseded by #145. W2-D4 completed (#111/#112 closed as superseded). CodeQL
+advanced workflow merged (#175) after the owner disabled default setup; a
+timeout was added to Release Please (#176).
+
+Verified:
+- G2 after every dependency merge: both pip-compile dry-runs and
+  `lock_verify --compare-locks` exit 0 each time; the offline suite exits 0
+  (3161 passed, 21 skipped after the full batch).
+- CodeQL with the explicit python + javascript-typescript workflow: green on
+  its PR and on two consecutive master pushes (no rate-limit string).
+- Release Please after the owner added RELEASE_PLEASE_TOKEN: the installation
+  rate-limit error is gone, but the run hangs 13+ min in the Python strategy's
+  repository-wide `version.py` search on this ~21k-file repo (run 47856370633,
+  cancelled by the new 15-minute timeout). Recorded in issue #157.
+- Release preparation (PR #174): public metadata check exit 0 at version
+  0.3.0; goldens regenerated because `software_version` feeds the research-run
+  fingerprint; the README snapshot-date assertion now derives the date instead
+  of hardcoding it.
+
+Discovered: a release version bump changes Compare V2 golden run ids (the
+software version is part of the fingerprint), so goldens must be regenerated
+inside the release PR; Release Please cannot finish on this repository size even
+with a valid token.
+
+Cut/added: W5-G2/G3 not started (stretch). No cuts.
+
+Next: owner approval for the v0.3.0 tag and GitHub Release (PR #174), then G5/G6
+and the D10 review.
