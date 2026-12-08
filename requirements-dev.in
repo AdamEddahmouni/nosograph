@@ -14,4 +14,9 @@ pip-tools>=7.6.1
 responses>=0.25
 playwright>=1.62,<2
 chromadb>=0.5.23,<2.0  # server-mode CVEs (CVE-2026-45829/45830/45831/45833) do not apply to embedded PersistentClient usage
+# Transitive via chromadb: floors pick up the patched OpenTelemetry DoS fixes
+# (GHSA-xcq7-p3pf-p88h affects opentelemetry-api <= 1.45.0,
+#  GHSA-mf5v-w3w3-f6cg affects <= 1.45.1). The otel packages version-lockstep.
+opentelemetry-api>=1.45.2
+opentelemetry-sdk>=1.45.2
 sentence-transformers>=5.7.0,<7
