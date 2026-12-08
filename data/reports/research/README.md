@@ -63,6 +63,24 @@ individual convergences are real. The first run's lower coverage is recorded
 rather than deleted: it is the same question with a weaker query, and it
 reached the same verdict.
 
+### Contradiction scan (discovery item 4)
+
+Three contracts, same design, increasing corpus size (the last is the API's maximum
+page size); all are **refuted** on "at least one contested entity":
+
+| Contract | Corpus | Claims | Contested entities | Positive control |
+|---|---|---|---|---|
+| `hyp_909f5a6c3084` | 0 records (PubMed field tags unsupported by Europe PMC) | 0 | 0 | detected |
+| `hyp_45a63b0ca417` | 75 records | 15 | 0 | detected |
+| `hyp_bfb665ce6c96` | 156 records | 30 | 0 | detected |
+
+The synthetic positive control (an "improved" / "failed to improve" pair for the
+module's first drug) is detected in every run, so the engine works; the SLE PubMed
+corpus simply yields almost no stance-bearing drug/target claims under the
+deterministic rules extractor. The bottleneck is extraction recall, not the
+ranking. The first entry is kept deliberately: it is the same question with a
+broken query translation, and it reached the same verdict.
+
 ## Interpreting the results
 
 Cross-disease transfer ranked held-out Open Targets associations better than
