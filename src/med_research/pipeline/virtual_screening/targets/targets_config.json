@@ -8,19 +8,33 @@
   },
 
   "targets": {
+    "VDR": {
+      "pdb_id": "1DB1",
+      "chain": "A",
+      "method": "X-ray diffraction",
+      "binding_site": "Ligand-binding pocket of the vitamin D receptor ligand-binding domain",
+      "co_crystallized_ligand": "VDX (1-alpha,25-dihydroxyvitamin D3)",
+      "grid_center": [11.5, 23.0, 34.5],
+      "grid_size": [23, 21, 20],
+      "grid_validated": true,
+      "exhaustiveness": 8,
+      "uniprot": "P11473",
+      "notes": "Tuberculosis module target (vitamin D receptor). Grid derived from the centroid and extent of the co-crystallized VDX ligand."
+    },
+
     "BLK": {
       "pdb_id": "3TUD",
       "chain": "A",
       "resolution": 2.05,
       "method": "X-ray diffraction",
       "binding_site": "ATP-binding pocket (kinase hinge region between N-lobe and C-lobe)",
-      "co_crystallized_ligand": "ANP (phosphoaminophosphonic acid-adenylate ester, ATP analog)",
-      "grid_center": [22.5, 8.3, 18.7],
-      "grid_size": [22, 22, 22],
+      "co_crystallized_ligand": "FPX (co-crystallized small-molecule inhibitor)",
+      "grid_center": [-22.4, -3.8, 8.1],
+      "grid_size": [22, 20, 23],
       "grid_validated": true,
       "exhaustiveness": 8,
       "uniprot": "P51451",
-      "notes": "Src-family kinase. Active conformation with DFG-in. The ATP analog occupies the hinge region (residues M85-E91). Grid centered on the adenine ring of ANP."
+      "notes": "Src-family kinase. Grid derived from the centroid and extent of the co-crystallized FPX ligand (the previous center was outside the receptor)."
     },
 
     "IRAK4": {

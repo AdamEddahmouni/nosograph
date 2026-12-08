@@ -185,3 +185,11 @@ data/tmp_test_biomed.sqlite3
 .tmp-demo/
 artifacts/
 .pytest-tmp/
+
+# AutoDock Vina binary (installed locally by virtual_screening/vina_setup.py)
+src/med_research/pipeline/virtual_screening/bin/
+# Generated docking artifacts (receptor derivatives, ligand PDBQT, Vina output)
+src/med_research/pipeline/virtual_screening/targets/receptors/*_clean.pdb
+src/med_research/pipeline/virtual_screening/targets/receptors/*.pdbqt
+src/med_research/pipeline/virtual_screening/targets/ligands/
+src/med_research/pipeline/virtual_screening/targets/docking_output/

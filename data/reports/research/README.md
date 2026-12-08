@@ -105,6 +105,26 @@ The gap engine is descriptive: these are checklist items for domain review, not
 findings. Category presence on fixture-scale evidence is not a corpus-wide
 estimate.
 
+### Docking validation with decoy enrichment (discovery item 7)
+
+AutoDock Vina 1.2.7 was installed locally and two targets were redocked with a
+decoy library (SLE-module approved drugs). These are setup validations, not
+pre-registered claims:
+
+| Target | Context | Native ligand | Native score (kcal/mol) | Rank | AUC | EF 1% |
+|---|---|---|---|---|---|---|
+| BLK (3TUD) | SLE | FPX | -13.19 | 1 / 13 | 1.0 | 13.0 |
+| VDR (1DB1) | tuberculosis | VDX | -11.55 | 1 / 13 | 1.0 | 13.0 |
+
+Both native ligands rank first, and the decoy scores spread plausibly
+(-4.2 to -10.7 kcal/mol for BLK). VDR is a tuberculosis target, so the docking
+run is no longer SLE-only. Known limits: one active per target means the
+permutation p-value cannot go below ~1/13 (reported 0.0878) -- significance at
+p<=0.05 is unreachable by design -- and the decoys are approved drugs, not
+property-matched decoys. On the way, the pre-validated grid boxes in
+`targets_config.json` were found to lie entirely outside their receptors; BLK's
+was corrected from its co-crystallized ligand and VDR's was derived from VDX.
+
 ## Interpreting the results
 
 Cross-disease transfer ranked held-out Open Targets associations better than
