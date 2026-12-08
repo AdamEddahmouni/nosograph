@@ -125,6 +125,11 @@ property-matched decoys. On the way, the pre-validated grid boxes in
 `targets_config.json` were found to lie entirely outside their receptors; BLK's
 was corrected from its co-crystallized ligand and VDR's was derived from VDX.
 
+A third target was then validated **prospectively**: IRAK4 (4YP8, ligand 4GF)
+with contract `hyp_7bbe0781e062` registered before docking. It is **supported**:
+native 4GF ranks 1/12 (-11.0 kcal/mol, ahead of avacopan at -10.6), AUC 1.0,
+12 compounds docked.
+
 ## Interpreting the results
 
 Cross-disease transfer ranked held-out Open Targets associations better than

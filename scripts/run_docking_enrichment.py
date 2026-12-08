@@ -24,6 +24,16 @@ from typing import Any
 
 import requests
 
+from med_research.biomed.research_contract import (
+    Baseline,
+    ClaimsLedger,
+    Controls,
+    HypothesisContract,
+    MetricSpec,
+    Prediction,
+    artifact_ref,
+    pre_register,
+)
 from med_research.pipeline.virtual_screening.docking import DockingEngine, prepare_receptor
 from med_research.pipeline.virtual_screening.enrichment import evaluate_enrichment
 from med_research.pipeline.virtual_screening.screening import build_compound_library
@@ -65,6 +75,93 @@ def fetch_native_smiles(comp_id: str, *, cache_dir: Path) -> str:
     return smiles
 
 
+def build_contract(
+    *,
+    target: str,
+    native_id: str,
+    disease: str,
+    pdb_id: str,
+    docked_estimate: int,
+) -> HypothesisContract:
+    """The prospective claim, registered before any docking score exists."""
+    return HypothesisContract(
+        title=f"Prospective redocking validation for {target}",
+        question=(
+            f"Does AutoDock Vina rank the co-crystallized ligand of {target} "
+            f"({pdb_id}) above a decoy library of approved drugs?"
+        ),
+        rationale=(
+            "A retrospective grid derived from the native ligand could flatter the "
+            "docking setup. Registering the rank and AUC bars before the run makes "
+            "the validation falsifiable; the decoy library is unrelated approved "
+            "drugs so the native ligand has to win on shape complementarity."
+        ),
+        data_sources=[
+            f"RCSB structure {pdb_id} (chain A, ligand {native_id})",
+            f"decoy library: {disease} module approved drugs with published SMILES",
+            "AutoDock Vina 1.2.7 via the project helper",
+            f"expected docked compounds: {docked_estimate}",
+        ],
+        predictions=[
+            Prediction(
+                statement="The native ligand ranks in the top five docked compounds",
+                metric="native_rank",
+                direction="at_most",
+                threshold=5,
+            ),
+            Prediction(
+                statement="The native ligand's AUC against decoys is at least 0.6667",
+                metric="auc",
+                direction="at_least",
+                threshold=0.6667,
+            ),
+            Prediction(
+                statement="At least ten compounds dock successfully",
+                metric="docked",
+                direction="at_least",
+                threshold=10,
+            ),
+        ],
+        baseline=Baseline(
+            name="random decoy ranking",
+            description=(
+                "With one active among N compounds the chance AUC is 0.5 and the "
+                "expected rank is (N+1)/2."
+            ),
+        ),
+        metrics=[
+            MetricSpec(
+                name="native_rank",
+                definition="1-based position of the native ligand in the score ranking.",
+            ),
+            MetricSpec(
+                name="auc",
+                definition="ROC-AUC of the native ligand against the decoy compounds.",
+            ),
+            MetricSpec(
+                name="docked",
+                definition="Number of compounds with a successful Vina score.",
+            ),
+        ],
+        controls=Controls(
+            positive="The native ligand is present in the docked library by construction.",
+            negative="Decoy drugs are unrelated to the target pocket.",
+            confounders=[
+                "one active per target makes AUC and EF coarse",
+                "decoys are approved drugs, not property-matched decoys",
+                "Vina scoring has a limited dynamic range for large ligands",
+                "the grid is derived from the native ligand, which favours redocking",
+            ],
+        ),
+        analysis_plan=(
+            "Dock the native ligand together with the decoy library into the "
+            "ligand-derived grid, rank by best Vina score (more negative first), and "
+            "evaluate native rank, AUC and successful-docking count against the "
+            "pre-registered bars."
+        ),
+    )
+
+
 def run(args: argparse.Namespace) -> dict[str, Any]:
     engine = DockingEngine()
     status = engine.get_status()
@@ -99,6 +196,17 @@ def run(args: argparse.Namespace) -> dict[str, Any]:
     if native_id not in prepared:
         raise SystemExit("native ligand could not be prepared")
 
+    contract: HypothesisContract | None = None
+    if args.claim:
+        contract = build_contract(
+            target=args.target,
+            native_id=native_id,
+            disease=args.disease,
+            pdb_id=str(target_config.get("pdb_id") or ""),
+            docked_estimate=len(prepared),
+        )
+        pre_register(contract, args.output_dir / "contracts")
+
     results = engine.dock_target(
         args.target,
         ligand_ids=list(prepared),
@@ -118,7 +226,7 @@ def run(args: argparse.Namespace) -> dict[str, Any]:
         scores[drug_id] = -float(best)
 
     ranking = sorted(scores, key=lambda key: (-scores[key], key))
-    enrichment = evaluate_enrichment(
+    enrichment: dict[str, Any] = evaluate_enrichment(
         scores,
         {native_id},
         cutoff=args.cutoff,
@@ -148,7 +256,38 @@ def run(args: argparse.Namespace) -> dict[str, Any]:
         encoding="utf-8",
         newline="\n",
     )
+
+    claim_info: dict[str, Any] | None = None
+    if args.claim and contract is not None:
+        observed: dict[str, float] = {
+            "auc": float(enrichment["auc"]),
+            "docked": float(enrichment["docked"]),
+        }
+        if enrichment["native_rank"] is not None:
+            observed["native_rank"] = float(enrichment["native_rank"])
+        record = ClaimsLedger(args.output_dir / "claims_ledger.jsonl").append(
+            contract,
+            observed=observed,
+            summary=(
+                f"{args.target} prospective redocking: native {native_id} rank "
+                f"{enrichment['native_rank']}, AUC {enrichment['auc']}, "
+                f"{enrichment['docked']} compounds docked."
+            ),
+            artifacts=[artifact_ref(_portable_path(output), "docking enrichment report")],
+            limitations=[
+                "one active per target: AUC and EF are coarse",
+                "the grid is derived from the native ligand",
+            ],
+        )
+        claim_info = {
+            "status": record.status,
+            "contract_id": contract.contract_id,
+            "contract_hash": contract.content_hash,
+        }
+
     enrichment["results_path"] = str(_portable_path(output))
+    if claim_info is not None:
+        enrichment["claim"] = claim_info
     return enrichment
 
 
@@ -163,6 +302,11 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--seed", type=int, default=0)
     parser.add_argument("--cache-dir", type=Path, default=DEFAULT_CACHE_DIR)
     parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUTPUT_DIR)
+    parser.add_argument(
+        "--claim",
+        action="store_true",
+        help="pre-register the validation contract before docking and record the outcome",
+    )
     args = parser.parse_args(argv)
     print(json.dumps(run(args), indent=2, sort_keys=True))
     return 0
