@@ -430,9 +430,10 @@ class DuckDBBiomedicalEngine:
                 "total_categories": len(dist),
             }
         except Exception as err:
+            # Log the full error server-side; never echo internals to the client.
             logger.warning("DuckDB get_druggability_distribution error: %s", err)
             return {
                 "disease_curie": disease_curie or "global",
                 "distribution": {},
-                "error": str(err),
+                "error": "analytics query failed",
             }
