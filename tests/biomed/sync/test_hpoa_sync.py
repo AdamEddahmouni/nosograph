@@ -181,6 +181,7 @@ def test_sync_registration_includes_hpoa() -> None:
         "hpoa",
         "mondo",
         "open_targets",
+        "pubmed",
         "reactome",
     ]
     assert list_syncable_sources() == expected

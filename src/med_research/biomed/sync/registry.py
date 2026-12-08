@@ -143,14 +143,14 @@ SOURCE_MATRIX: tuple[SourceMatrixEntry, ...] = (
     SourceMatrixEntry(
         source="pubmed",
         domain="literature",
-        adapter="pipeline/evidence_workspace/sources",
-        access="Entrez API (ENTREZ_EMAIL)",
-        version_mechanism="live retrieval timestamp",
+        adapter="pipeline/evidence_workspace/sources + PubMedCorpusAdapter + PubMedSyncSource",
+        access="operator-supplied corpus snapshot (retrieved upstream via Entrez/Europe PMC)",
+        version_mechanism="corpus release / retrieved_at, operator pin, else mtime token",
         license="NCBI-terms",
-        cache="pipeline cache dir",
-        transforms="EvidenceRecord → Claim (workspace)",
-        provenance="build_provenance() fingerprint",
-        tests="tests/test_evidence_gatherer.py",
+        cache="snapshot checksum + SyncProvenance",
+        transforms="literature gene-disease claims (ASSOCIATED_WITH_GENE) with PMID evidence",
+        provenance="SyncReport + ClaimEvidence.source_record_id",
+        tests="tests/biomed/sync/test_pubmed_sync.py",
     ),
     SourceMatrixEntry(
         source="clinicaltrials_gov",
@@ -199,6 +199,7 @@ SYNCABLE_SOURCES: tuple[str, ...] = (
     "hpoa",
     "mondo",
     "open_targets",
+    "pubmed",
     "reactome",
 )
 

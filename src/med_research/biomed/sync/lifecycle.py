@@ -20,6 +20,7 @@ from med_research.biomed.sync.sources.gwas_catalog import GwasCatalogSyncSource
 from med_research.biomed.sync.sources.hpoa import HpoaSyncSource
 from med_research.biomed.sync.sources.mondo import MondoSyncSource
 from med_research.biomed.sync.sources.opentargets import OpenTargetsSyncSource
+from med_research.biomed.sync.sources.pubmed import PubMedSyncSource
 from med_research.biomed.sync.sources.reactome import ReactomeSyncSource
 from med_research.logging_config import get_logger
 from med_research.timeutil import utc_now
@@ -36,6 +37,7 @@ _SYNC_SOURCES: dict[str, SyncSource] = {
     "hpoa": HpoaSyncSource(),
     "mondo": MondoSyncSource(),
     "open_targets": OpenTargetsSyncSource(),
+    "pubmed": PubMedSyncSource(),
     "reactome": ReactomeSyncSource(),
 }
 
