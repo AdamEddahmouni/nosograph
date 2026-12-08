@@ -14,6 +14,7 @@ from med_research.biomed.sync.models import (
     SyncStatus,
 )
 from med_research.biomed.sync.registry import list_syncable_sources
+from med_research.biomed.sync.sources.clinvar import ClinVarSyncSource
 from med_research.biomed.sync.sources.hpoa import HpoaSyncSource
 from med_research.biomed.sync.sources.mondo import MondoSyncSource
 from med_research.biomed.sync.sources.opentargets import OpenTargetsSyncSource
@@ -26,6 +27,7 @@ if TYPE_CHECKING:
 logger = get_logger(__name__)
 
 _SYNC_SOURCES: dict[str, SyncSource] = {
+    "clinvar": ClinVarSyncSource(),
     "hpoa": HpoaSyncSource(),
     "mondo": MondoSyncSource(),
     "open_targets": OpenTargetsSyncSource(),
