@@ -1,3 +1,12 @@
+function escapeHtml(text) {
+  return String(text == null ? "" : text)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   const matchBtn = document.getElementById("run-matching-btn");
   const synthBtn = document.getElementById("synth-cohort-btn");
@@ -102,8 +111,8 @@ document.addEventListener("DOMContentLoaded", () => {
               <span class="eligible-badge ${m.is_eligible ? 'badge-pass' : 'badge-fail'}">
                 ${m.is_eligible ? 'ELIGIBLE' : 'INELIGIBLE'}
               </span>
-              <span class="match-id">${m.trial_id} (${m.phase})</span>
-              <h4 class="match-title">${m.title}</h4>
+              <span class="match-id">${escapeHtml(m.trial_id)} (${escapeHtml(m.phase)})</span>
+              <h4 class="match-title">${escapeHtml(m.title)}</h4>
             </div>
             <div class="sat-score">
               <div class="score-meter">${Math.round(m.overall_match_score * 100)}%</div>
@@ -115,20 +124,20 @@ document.addEventListener("DOMContentLoaded", () => {
             <div>
               <strong>Inclusion Criteria Met:</strong>
               <ul>
-                ${m.inclusion_reasons && m.inclusion_reasons.length > 0 ? m.inclusion_reasons.map(r => `<li>${r}</li>`).join('') : '<li>Baseline criteria satisfied</li>'}
+                ${m.inclusion_reasons && m.inclusion_reasons.length > 0 ? m.inclusion_reasons.map(r => `<li>${escapeHtml(r)}</li>`).join('') : '<li>Baseline criteria satisfied</li>'}
               </ul>
             </div>
             <div>
               <strong>Violations / Prohibitions:</strong>
               <ul class="${m.exclusion_violations && m.exclusion_violations.length > 0 ? 'violations' : 'clean'}">
-                ${m.exclusion_violations && m.exclusion_violations.length > 0 ? m.exclusion_violations.map(v => `<li>${v}</li>`).join('') : '<li>None (Passed)</li>'}
+                ${m.exclusion_violations && m.exclusion_violations.length > 0 ? m.exclusion_violations.map(v => `<li>${escapeHtml(v)}</li>`).join('') : '<li>None (Passed)</li>'}
               </ul>
             </div>
           </div>
 
           <div class="match-foot">
-            <span>Estimated Site Proximity: <strong>${m.distance_km} km</strong></span>
-            <span>Target Indication: <strong>${payload.disease.toUpperCase()}</strong></span>
+            <span>Estimated Site Proximity: <strong>${escapeHtml(m.distance_km)} km</strong></span>
+            <span>Target Indication: <strong>${escapeHtml(payload.disease.toUpperCase())}</strong></span>
           </div>
         </div>
       `).join("");
