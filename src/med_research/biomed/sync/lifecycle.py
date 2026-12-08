@@ -15,6 +15,7 @@ from med_research.biomed.sync.models import (
 )
 from med_research.biomed.sync.registry import list_syncable_sources
 from med_research.biomed.sync.sources.clinvar import ClinVarSyncSource
+from med_research.biomed.sync.sources.go import GOSyncSource
 from med_research.biomed.sync.sources.gwas_catalog import GwasCatalogSyncSource
 from med_research.biomed.sync.sources.hpoa import HpoaSyncSource
 from med_research.biomed.sync.sources.mondo import MondoSyncSource
@@ -30,6 +31,7 @@ logger = get_logger(__name__)
 
 _SYNC_SOURCES: dict[str, SyncSource] = {
     "clinvar": ClinVarSyncSource(),
+    "go": GOSyncSource(),
     "gwas_catalog": GwasCatalogSyncSource(),
     "hpoa": HpoaSyncSource(),
     "mondo": MondoSyncSource(),

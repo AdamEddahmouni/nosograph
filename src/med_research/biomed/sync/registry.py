@@ -59,14 +59,14 @@ SOURCE_MATRIX: tuple[SourceMatrixEntry, ...] = (
     SourceMatrixEntry(
         source="go",
         domain="gene function ontology",
-        adapter="GOImportAdapter",
-        access="local JSON artifact",
-        version_mechanism="meta.version",
+        adapter="GOImportAdapter + GOSyncSource",
+        access="local JSON/OBO/GAF artifact",
+        version_mechanism="data-version / meta.version / operator pin",
         license="CC-BY-4.0",
-        cache="snapshot checksum",
+        cache="snapshot checksum + SyncProvenance",
         transforms="pathway/function entities",
-        provenance="ResourceSnapshot",
-        tests="tests/biomed/imports/test_go_adapter.py",
+        provenance="SyncReport + ResourceSnapshot",
+        tests="tests/biomed/sync/test_go_sync.py",
     ),
     SourceMatrixEntry(
         source="reactome",
@@ -194,6 +194,7 @@ SOURCE_MATRIX: tuple[SourceMatrixEntry, ...] = (
 # Declared sync inventory; keep in step with ``sync.lifecycle._SYNC_SOURCES``.
 SYNCABLE_SOURCES: tuple[str, ...] = (
     "clinvar",
+    "go",
     "gwas_catalog",
     "hpoa",
     "mondo",
