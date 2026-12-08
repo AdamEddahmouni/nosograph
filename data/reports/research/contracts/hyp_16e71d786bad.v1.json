@@ -1,0 +1,71 @@
+{
+  "analysis_plan": "Merge HPOA by MONDO xref, keep diseases with at least five raw terms, then for up to max_evaluated diseases split the raw terms in half: the case half is ancestor-closed and the other half stays in the candidate profile. Rank all candidates by IC-weighted Jaccard and report top-1, top-5, top-10 and MRR. Separately rank the module gene-derived phenotype profiles and report the true disease's rank.",
+  "baseline": {
+    "description": "Uniform random ranking has expected top-1 = 1 / candidate count.",
+    "name": "random candidate"
+  },
+  "contract_id": "hyp_16e71d786bad",
+  "controls": {
+    "confounders": [
+      "phenotype annotation depth varies enormously between diseases",
+      "HPOA rows are merged per MONDO id, so closely related entities share evidence",
+      "gene-derived module phenotypes include phenotypes annotated to the gene in any disease",
+      "ancestor closure is applied after the split to avoid leakage"
+    ],
+    "negative": "Random-ranking expectation is reported as random_top1 (1 / candidates).",
+    "positive": "Split-half cases must contain the true disease among the candidates."
+  },
+  "created_at": "2026-12-08T01:09:24.127999Z",
+  "data_sources": [
+    "HPO annotations release 2026-09-02 (phenotype.hpoa, genes_to_phenotype.txt)",
+    "hp.obo and mondo.obo from purl.obolibrary.org",
+    "curated disease modules: ad, ibd, ms, ra, sle, ss, ssc, t1d",
+    "genes_to_phenotype.txt sha256:507a17bff9c49e63",
+    "hp.obo sha256:93dace952fcb3ec4",
+    "mondo.obo sha256:925a531c463303ea",
+    "phenotype.hpoa sha256:e89aa39c8f97bf5a",
+    "seed=0; max_evaluated=400; min_terms=10"
+  ],
+  "metrics": [
+    {
+      "definition": "Fraction of half-profile cases whose true disease ranks first.",
+      "name": "loo_top1_accuracy",
+      "unit": ""
+    },
+    {
+      "definition": "Fraction of half-profile cases whose true disease ranks in the top five.",
+      "name": "loo_top5_accuracy",
+      "unit": ""
+    },
+    {
+      "definition": "Fraction of curated modules with a mapped MONDO disease whose gene-derived phenotype profile ranks it in the top ten candidates.",
+      "name": "module_top10_fraction",
+      "unit": ""
+    }
+  ],
+  "predictions": [
+    {
+      "direction": "at_least",
+      "metric": "loo_top1_accuracy",
+      "statement": "Leave-one-out top-1 accuracy is at least 0.50",
+      "threshold": 0.5
+    },
+    {
+      "direction": "at_least",
+      "metric": "loo_top5_accuracy",
+      "statement": "Leave-one-out top-5 accuracy is at least 0.80",
+      "threshold": 0.8
+    },
+    {
+      "direction": "at_least",
+      "metric": "module_top10_fraction",
+      "statement": "At least half of the curated modules rank their own disease in the top 10 candidates",
+      "threshold": 0.5
+    }
+  ],
+  "question": "Given half of a rare disease's HPO phenotypes, does the true disease rank first among thousands of MONDO-merged candidates -- and do gene-derived module phenotypes rank their own disease highly?",
+  "rationale": "Phenotype similarity is a standard differential-diagnosis signal. Splitting each disease's terms before ancestor closure keeps the benchmark honest, and the module application tests whether curated gene sets carry usable phenotype information.",
+  "status": "pre-registered",
+  "title": "HPO phenotype similarity identifies the correct disease",
+  "version": 1
+}
