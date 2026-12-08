@@ -81,6 +81,20 @@ deterministic rules extractor. The bottleneck is extraction recall, not the
 ranking. The first entry is kept deliberately: it is the same question with a
 broken query translation, and it reached the same verdict.
 
+### Signature-inversion repurposing (discovery item 2)
+
+| Contract | Run | Result |
+|---|---|---|
+| `hyp_5468aaf46a17` | first run: Open Targets queried with colon-form ids, no drugs fetched | **refuted** (0 diseases evaluated) |
+| `hyp_6fe620adc102` | 337 drugs, 7 diseases | **refuted** - mean AUC 0.528 (bar 0.60), 5/7 significant at p<=0.05 (bar 0.5), mean precision@5 0.514 (bar 0.40) |
+
+The full run is the meaningful one: two of three pre-registered predictions
+hold. Top-ranked drugs are enriched for known indications (precision@5 0.51 vs
+a 0.18 base rate) and 5/7 permutation tests are significant, but the global
+AUC is only 0.53, so the inversion score ranks the bulk of drugs barely better
+than chance. Tuberculosis was skipped: it has no MONDO id in the registry, so
+no Open Targets drugs were fetched.
+
 ## Interpreting the results
 
 Cross-disease transfer ranked held-out Open Targets associations better than

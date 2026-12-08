@@ -1,0 +1,129 @@
+{
+  "aggregate": {
+    "drugs": 337,
+    "evaluated_diseases": 7,
+    "fraction_significant": 0.7143,
+    "mean_auc": 0.5284,
+    "mean_precision_at_k": 0.5143,
+    "top1_positive_fraction": 0.2857
+  },
+  "contract_hash": "03ac3e6175e3bf3ac0b13f5bef675f6950b20be1e4b39938c8a417577f8af105",
+  "contract_id": "hyp_6fe620adc102",
+  "generated_at": "2026-12-08T03:22:36.749769+00:00",
+  "parameters": {
+    "k": 5,
+    "max_drugs": 60,
+    "permutations": 200,
+    "seed": 0
+  },
+  "per_disease": [
+    {
+      "auc": 0.5167,
+      "disease_id": "ad",
+      "negatives": 277,
+      "nominated": [
+        "CHEMBL103667",
+        "CHEMBL1064"
+      ],
+      "p_value": 0.0348,
+      "positives": 60,
+      "precision_at_k": 0.6,
+      "top_drug": "CHEMBL1743004",
+      "top_drug_known": true,
+      "top_drug_mechanism": "Amyloid-beta A4 protein inhibitor"
+    },
+    {
+      "auc": 0.5195,
+      "disease_id": "ibd",
+      "negatives": 277,
+      "nominated": [
+        "CHEMBL1201572",
+        "CHEMBL1743071"
+      ],
+      "p_value": 0.0448,
+      "positives": 60,
+      "precision_at_k": 0.6,
+      "top_drug": "CHEMBL1201572",
+      "top_drug_known": false,
+      "top_drug_mechanism": "TNF-alpha inhibitor"
+    },
+    {
+      "auc": 0.5581,
+      "disease_id": "ra",
+      "negatives": 277,
+      "nominated": [
+        "CHEMBL1201823",
+        "CHEMBL1742990",
+        "CHEMBL1201581"
+      ],
+      "p_value": 0.005,
+      "positives": 60,
+      "precision_at_k": 0.4,
+      "top_drug": "CHEMBL1201823",
+      "top_drug_known": false,
+      "top_drug_mechanism": "T-lymphocyte activation antigen CD86 inhibitor"
+    },
+    {
+      "auc": 0.5265,
+      "disease_id": "sle",
+      "negatives": 277,
+      "nominated": [
+        "CHEMBL4650245",
+        "CHEMBL1690",
+        "CHEMBL4297995"
+      ],
+      "p_value": 0.0348,
+      "positives": 60,
+      "precision_at_k": 0.4,
+      "top_drug": "CHEMBL4650245",
+      "top_drug_known": false,
+      "top_drug_mechanism": "Inducible T-cell costimulator inhibitor"
+    },
+    {
+      "auc": 0.5171,
+      "disease_id": "ss",
+      "negatives": 277,
+      "nominated": [
+        "CHEMBL1743075",
+        "CHEMBL2107844",
+        "CHEMBL4650245"
+      ],
+      "p_value": 0.1244,
+      "positives": 60,
+      "precision_at_k": 0.4,
+      "top_drug": "CHEMBL1743075",
+      "top_drug_known": false,
+      "top_drug_mechanism": "Tumor necrosis factor ligand superfamily member 13B inhibitor"
+    },
+    {
+      "auc": 0.5448,
+      "disease_id": "ssc",
+      "negatives": 277,
+      "nominated": [
+        "CHEMBL1908391"
+      ],
+      "p_value": 0.005,
+      "positives": 60,
+      "precision_at_k": 0.8,
+      "top_drug": "CHEMBL1743022",
+      "top_drug_known": true,
+      "top_drug_mechanism": "Transforming growth factor beta-1 inhibitor"
+    },
+    {
+      "auc": 0.5159,
+      "disease_id": "t1d",
+      "negatives": 277,
+      "nominated": [
+        "CHEMBL2108459",
+        "CHEMBL2109450",
+        "CHEMBL1201830"
+      ],
+      "p_value": 0.1095,
+      "positives": 60,
+      "precision_at_k": 0.4,
+      "top_drug": "CHEMBL2108459",
+      "top_drug_known": false,
+      "top_drug_mechanism": "Interferon gamma inhibitor"
+    }
+  ]
+}
