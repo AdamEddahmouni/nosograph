@@ -95,6 +95,16 @@ AUC is only 0.53, so the inversion score ranks the bulk of drugs barely better
 than chance. Tuberculosis was skipped: it has no MONDO id in the registry, so
 no Open Targets drugs were fetched.
 
+### Knowledge-gap audit (discovery item 5)
+
+| Contract | Result |
+|---|---|
+| `hyp_2a6c3acc69e8` | **supported** - 8 claims / 10 evidence records imported from ClinVar + GWAS Catalog + PubMed, 5 gaps in 3 categories (`MISSING_TEMPORAL_LINK`, `UNDERSPECIFIED_POPULATION`, `WEAK_REPLICATION`), 100% evidence-backed; the unknown-condition control returns `no_claims` / 0 gaps |
+
+The gap engine is descriptive: these are checklist items for domain review, not
+findings. Category presence on fixture-scale evidence is not a corpus-wide
+estimate.
+
 ## Interpreting the results
 
 Cross-disease transfer ranked held-out Open Targets associations better than
