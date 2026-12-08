@@ -71,14 +71,14 @@ SOURCE_MATRIX: tuple[SourceMatrixEntry, ...] = (
     SourceMatrixEntry(
         source="reactome",
         domain="pathways",
-        adapter="ReactomeImportAdapter",
-        access="local JSON artifact",
-        version_mechanism="release tag in artifact",
+        adapter="ReactomeImportAdapter + ReactomeSyncSource",
+        access="local JSON/TSV artifact",
+        version_mechanism="release tag in artifact / operator pin",
         license="CC-BY-4.0",
-        cache="snapshot checksum",
+        cache="snapshot checksum + SyncProvenance",
         transforms="INVOLVES_PATHWAY claims",
-        provenance="ClaimEvidence",
-        tests="tests/biomed/imports/test_reactome_adapter.py",
+        provenance="SyncReport + ClaimEvidence",
+        tests="tests/biomed/sync/test_reactome_sync.py",
     ),
     SourceMatrixEntry(
         source="uberon",
@@ -192,7 +192,14 @@ SOURCE_MATRIX: tuple[SourceMatrixEntry, ...] = (
 
 
 # Declared sync inventory; keep in step with ``sync.lifecycle._SYNC_SOURCES``.
-SYNCABLE_SOURCES: tuple[str, ...] = ("clinvar", "gwas_catalog", "hpoa", "mondo", "open_targets")
+SYNCABLE_SOURCES: tuple[str, ...] = (
+    "clinvar",
+    "gwas_catalog",
+    "hpoa",
+    "mondo",
+    "open_targets",
+    "reactome",
+)
 
 
 def list_syncable_sources() -> list[str]:
