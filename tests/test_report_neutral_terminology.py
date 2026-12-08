@@ -16,7 +16,7 @@ pytestmark = pytest.mark.unit
 
 def _visible_text(html: str) -> str:
     """Strip tags/scripts so we only inspect user-visible copy."""
-    text = re.sub(r"<script[\s\S]*?</script>", " ", html, flags=re.IGNORECASE)
+    text = re.sub(r"<script\b[^>]*>[\s\S]*?</script\s*>", " ", html, flags=re.IGNORECASE)
     text = re.sub(r"<style[\s\S]*?</style>", " ", text, flags=re.IGNORECASE)
     text = re.sub(r"<[^>]+>", " ", text)
     return re.sub(r"\s+", " ", text)
