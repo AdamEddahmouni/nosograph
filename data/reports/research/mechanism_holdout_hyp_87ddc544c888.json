@@ -1,0 +1,115 @@
+{
+  "aggregate": {
+    "evaluated_diseases": 6,
+    "fraction_significant": 0.3333,
+    "mean_baseline_precision_at_k": 0.2667,
+    "mean_enrichment_factor": 1.6878,
+    "mean_precision_at_k": 0.3,
+    "precision_delta_vs_frequency": 0.0333
+  },
+  "contract_hash": "5e1734fd055539f4e4c57ff4c357515da7a5bc470b4811df7d68c776e366829b",
+  "contract_id": "hyp_87ddc544c888",
+  "generated_at": "2026-12-08T00:41:40.663659+00:00",
+  "parameters": {
+    "k": 10,
+    "max_ot": 200,
+    "permutations": 200,
+    "seed": 0
+  },
+  "per_disease": [
+    {
+      "baseline_precision_at_k": 0.2,
+      "candidates": 130,
+      "disease_id": "ibd",
+      "efo_id": "MONDO_0005265",
+      "enrichment_factor": 0.8387,
+      "expected_precision": 0.2385,
+      "k": 10,
+      "module_ot_overlap": 0.095,
+      "null_p95": 0.4,
+      "null_p_value": 0.6567,
+      "positives": 181,
+      "precision_at_k": 0.2
+    },
+    {
+      "baseline_precision_at_k": 0.0,
+      "candidates": 126,
+      "disease_id": "ms",
+      "efo_id": "EFO_0803536",
+      "enrichment_factor": 0.0,
+      "expected_precision": 0.0159,
+      "k": 10,
+      "module_ot_overlap": 0.075,
+      "null_p95": 0.1,
+      "null_p_value": 1.0,
+      "positives": 185,
+      "precision_at_k": 0.0
+    },
+    {
+      "baseline_precision_at_k": 0.2,
+      "candidates": 128,
+      "disease_id": "ra",
+      "efo_id": "MONDO_0008383",
+      "enrichment_factor": 1.8286,
+      "expected_precision": 0.2188,
+      "k": 10,
+      "module_ot_overlap": 0.14,
+      "null_p95": 0.4,
+      "null_p_value": 0.1144,
+      "positives": 172,
+      "precision_at_k": 0.4
+    },
+    {
+      "baseline_precision_at_k": 0.5,
+      "candidates": 129,
+      "disease_id": "sle",
+      "efo_id": "MONDO_0007915",
+      "enrichment_factor": 2.15,
+      "expected_precision": 0.2326,
+      "k": 10,
+      "module_ot_overlap": 0.1156,
+      "null_p95": 0.4,
+      "null_p_value": 0.0398,
+      "positives": 176,
+      "precision_at_k": 0.5
+    },
+    {
+      "baseline_precision_at_k": 0.5,
+      "candidates": 124,
+      "disease_id": "ssc",
+      "efo_id": "MONDO_0005100",
+      "enrichment_factor": 3.2632,
+      "expected_precision": 0.1532,
+      "k": 10,
+      "module_ot_overlap": 0.125,
+      "null_p95": 0.3,
+      "null_p_value": 0.01,
+      "positives": 175,
+      "precision_at_k": 0.5
+    },
+    {
+      "baseline_precision_at_k": 0.2,
+      "candidates": 133,
+      "disease_id": "t1d",
+      "efo_id": "MONDO_0005147",
+      "enrichment_factor": 2.0462,
+      "expected_precision": 0.0977,
+      "k": 10,
+      "module_ot_overlap": 0.095,
+      "null_p95": 0.3,
+      "null_p_value": 0.2438,
+      "positives": 181,
+      "precision_at_k": 0.2
+    }
+  ],
+  "skipped": [
+    {
+      "disease_id": "ad",
+      "reason": "no candidate genes for target 'ad'"
+    },
+    {
+      "disease_id": "ss",
+      "reason": "no Open Targets data"
+    }
+  ]
+}
