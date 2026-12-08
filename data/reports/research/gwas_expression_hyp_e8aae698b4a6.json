@@ -1,0 +1,238 @@
+{
+  "aggregate": {
+    "evaluated_diseases": 4,
+    "fraction_significant": 0.0,
+    "mean_overlap_ratio": 0.6735,
+    "total_overlap": 26,
+    "universe_genes": 2146
+  },
+  "contract_hash": "81685b1c97bd063686fd213b313d63867d8892675720836e179ce16883bddeb7",
+  "contract_id": "hyp_e8aae698b4a6",
+  "generated_at": "2026-12-08T02:06:27.695943+00:00",
+  "parameters": {
+    "permutations": 500,
+    "seed": 0
+  },
+  "per_disease": [
+    {
+      "disease_id": "ibd",
+      "expected_overlap": 10.514,
+      "expression_genes": 23,
+      "gwas_genes": 981,
+      "overlap": 2,
+      "overlap_ratio": 0.19,
+      "p_value": 1.0,
+      "targets": [
+        {
+          "confidence": 0.88,
+          "expression_direction": "upregulated",
+          "fold_change": 2.3,
+          "gene": "CCL2",
+          "gwas_best_p": 1e-26,
+          "score": 22.88
+        },
+        {
+          "confidence": 0.96,
+          "expression_direction": "upregulated",
+          "fold_change": 3.1,
+          "gene": "TNF",
+          "gwas_best_p": 9.000000000000001e-09,
+          "score": 7.7239
+        }
+      ]
+    },
+    {
+      "disease_id": "ms",
+      "expected_overlap": 10.275,
+      "expression_genes": 30,
+      "gwas_genes": 735,
+      "overlap": 7,
+      "overlap_ratio": 0.681,
+      "p_value": 0.9222,
+      "targets": [
+        {
+          "confidence": 0.92,
+          "expression_direction": "upregulated",
+          "fold_change": 2.5,
+          "gene": "HLA-DRB1",
+          "gwas_best_p": 7e-184,
+          "score": 168.5025
+        },
+        {
+          "confidence": 0.88,
+          "expression_direction": "upregulated",
+          "fold_change": 1.8,
+          "gene": "CD58",
+          "gwas_best_p": 5e-70,
+          "score": 60.9849
+        },
+        {
+          "confidence": 0.83,
+          "expression_direction": "upregulated",
+          "fold_change": 1.6,
+          "gene": "IL2RA",
+          "gwas_best_p": 2e-47,
+          "score": 38.7601
+        },
+        {
+          "confidence": 0.9,
+          "expression_direction": "upregulated",
+          "fold_change": 1.9,
+          "gene": "CD6",
+          "gwas_best_p": 2e-29,
+          "score": 25.8291
+        },
+        {
+          "confidence": 0.93,
+          "expression_direction": "upregulated",
+          "fold_change": 2.1,
+          "gene": "IL7R",
+          "gwas_best_p": 2e-28,
+          "score": 25.76
+        },
+        {
+          "confidence": 0.89,
+          "expression_direction": "upregulated",
+          "fold_change": 2.0,
+          "gene": "STAT3",
+          "gwas_best_p": 2e-28,
+          "score": 24.6521
+        },
+        {
+          "confidence": 0.84,
+          "expression_direction": "upregulated",
+          "fold_change": 1.6,
+          "gene": "CD40",
+          "gwas_best_p": 2e-19,
+          "score": 15.7071
+        }
+      ]
+    },
+    {
+      "disease_id": "ra",
+      "expected_overlap": 6.942,
+      "expression_genes": 26,
+      "gwas_genes": 573,
+      "overlap": 3,
+      "overlap_ratio": 0.432,
+      "p_value": 0.988,
+      "targets": [
+        {
+          "confidence": 0.96,
+          "expression_direction": "upregulated",
+          "fold_change": 2.8,
+          "gene": "TNF",
+          "gwas_best_p": 4e-50,
+          "score": 47.422
+        },
+        {
+          "confidence": 0.84,
+          "expression_direction": "downregulated",
+          "fold_change": 1.8,
+          "gene": "IL10",
+          "gwas_best_p": 5.000000000000001e-15,
+          "score": 12.0129
+        },
+        {
+          "confidence": 0.86,
+          "expression_direction": "upregulated",
+          "fold_change": 2.1,
+          "gene": "PTGS2",
+          "gwas_best_p": 3.0000000000000004e-08,
+          "score": 6.4697
+        }
+      ]
+    },
+    {
+      "disease_id": "sle",
+      "expected_overlap": 10.067,
+      "expression_genes": 57,
+      "gwas_genes": 379,
+      "overlap": 14,
+      "overlap_ratio": 1.391,
+      "p_value": 0.0818,
+      "targets": [
+        {
+          "confidence": 0.95,
+          "expression_direction": "upregulated",
+          "fold_change": 2.5,
+          "gene": "IRF5",
+          "gwas_best_p": 2e-42,
+          "score": 39.614
+        },
+        {
+          "confidence": 0.81,
+          "expression_direction": "upregulated",
+          "fold_change": 1.6,
+          "gene": "TNFSF4",
+          "gwas_best_p": 8e-38,
+          "score": 30.0485
+        },
+        {
+          "confidence": 0.88,
+          "expression_direction": "downregulated",
+          "fold_change": 2.8,
+          "gene": "C2",
+          "gwas_best_p": 8e-33,
+          "score": 28.2453
+        },
+        {
+          "confidence": 0.88,
+          "expression_direction": "downregulated",
+          "fold_change": 2.2,
+          "gene": "ITGAM",
+          "gwas_best_p": 4e-29,
+          "score": 24.9902
+        },
+        {
+          "confidence": 0.86,
+          "expression_direction": "downregulated",
+          "fold_change": 2.0,
+          "gene": "FCGR2A",
+          "gwas_best_p": 1e-24,
+          "score": 20.64
+        },
+        {
+          "confidence": 0.87,
+          "expression_direction": "downregulated",
+          "fold_change": 2.9,
+          "gene": "C4B",
+          "gwas_best_p": 8e-18,
+          "score": 14.8743
+        },
+        {
+          "confidence": 0.86,
+          "expression_direction": "downregulated",
+          "fold_change": 2.1,
+          "gene": "FCGR3A",
+          "gwas_best_p": 5e-16,
+          "score": 13.1589
+        },
+        {
+          "confidence": 0.84,
+          "expression_direction": "downregulated",
+          "fold_change": 1.8,
+          "gene": "ATG5",
+          "gwas_best_p": 4e-15,
+          "score": 12.0943
+        },
+        {
+          "confidence": 0.84,
+          "expression_direction": "upregulated",
+          "fold_change": 1.8,
+          "gene": "PRDM1",
+          "gwas_best_p": 4e-15,
+          "score": 12.0943
+        },
+        {
+          "confidence": 0.8,
+          "expression_direction": "upregulated",
+          "fold_change": 1.4,
+          "gene": "CD80",
+          "gwas_best_p": 1e-15,
+          "score": 12.0
+        }
+      ]
+    }
+  ]
+}

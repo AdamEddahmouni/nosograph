@@ -45,6 +45,24 @@ modules have no MONDO entry in the HPOA pool, and the three that could be judged
 ranked their disease 308th, 684th and 2505th. Gene-derived phenotype profiles
 are very broad (1,280-1,917 terms), which is the likely reason.
 
+### GWAS x expression convergence (discovery item 6)
+
+Two contracts, same design, different data coverage:
+
+| Contract | Coverage | Result |
+|---|---|---|
+| `hyp_e8aae698b4a6` | 4/8 diseases (free-text trait queries missed four names) | **refuted** - mean ratio 0.67x, 0/4 significant, 26 convergent genes |
+| `hyp_e557a0517939` | 8/8 diseases (queried by ontology id) | **refuted** - mean ratio 1.72x, 2/8 significant, 46 convergent genes |
+
+The full-coverage run is the meaningful one: Alzheimer's disease (2.40x,
+p=0.004) and SLE (2.19x, p=0.006) show significant GWAS x expression
+convergence, Sjogren/SSC/T1D trend positive but are not significant, and IBD
+is depleted (0.30x, p=0.998). The pre-registered claim required a mean ratio
+>= 2.0 and half the diseases significant, so it is refuted overall even though
+individual convergences are real. The first run's lower coverage is recorded
+rather than deleted: it is the same question with a weaker query, and it
+reached the same verdict.
+
 ## Interpreting the results
 
 Cross-disease transfer ranked held-out Open Targets associations better than
