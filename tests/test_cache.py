@@ -77,6 +77,25 @@ def test_cache_clear_namespace(mgr):
     assert mgr.get("keep", "a") == 1
 
 
+@pytest.mark.parametrize("namespace", ["../escape", "..", "a/b", "a\\b", "C:", "", "ns.json"])
+def test_cache_rejects_unsafe_namespace(mgr, cache_dir, namespace):
+    """A namespace from the web route is one directory component, never a path."""
+    mgr.set("keep", "a", 1)
+    victim = cache_dir.parent / "victim.json"
+    victim.write_text("{}", encoding="utf-8")
+    with pytest.raises(ValueError):
+        mgr.clear(namespace)
+    assert victim.exists()
+    assert mgr.get("keep", "a") == 1
+
+
+def test_cache_namespace_rejects_traversal_on_write(cache_dir):
+    mgr = CacheManager(cache_dir=cache_dir)
+    with pytest.raises(ValueError):
+        mgr.set("../outside", "k", 1)
+    assert not (cache_dir.parent / "outside").exists()
+
+
 def test_cache_stats(mgr):
     mgr.set("ns1", "a", 1)
     mgr.set("ns2", "b", 2)

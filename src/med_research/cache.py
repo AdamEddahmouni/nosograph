@@ -17,6 +17,19 @@ DEFAULT_CACHE_DIR = Path(__file__).parent.parent / "data" / "cache"
 DEFAULT_TTL_SECONDS = 24 * 3600  # 24 hours
 
 _SAFE_KEY_RE = re.compile(r'[<>:"/\\|?*]')
+# Namespaces name directories, so they get a strict allowlist: no path
+# separators, no dots, no drive letters, no ``..``. Callers may pass a
+# namespace straight from an HTTP route (``DELETE /api/system/cache/{ns}``),
+# so the filesystem sink enforces its own invariant.
+_SAFE_NAMESPACE_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$")
+
+
+def _validate_namespace(namespace: str) -> str:
+    """Return ``namespace`` when it is one safe directory component, else raise."""
+    if not isinstance(namespace, str) or not _SAFE_NAMESPACE_RE.fullmatch(namespace):
+        raise ValueError(f"Invalid cache namespace: {namespace!r}")
+    return namespace
+
 
 _DEFAULT_MANAGER: Optional["CacheManager"] = None
 
@@ -129,7 +142,7 @@ class CacheManager:
         return not self._respect_env_use_cache or env_use_cache()
 
     def _namespace_dir(self, namespace: str) -> Path:
-        ns_dir = self._dir / namespace
+        ns_dir = self._dir / _validate_namespace(namespace)
         ns_dir.mkdir(parents=True, exist_ok=True)
         return ns_dir
 
@@ -185,8 +198,8 @@ class CacheManager:
 
     def clear(self, namespace: Optional[str] = None) -> int:
         removed = 0
-        if namespace:
-            ns_dir = self._dir / namespace
+        if namespace is not None:
+            ns_dir = self._dir / _validate_namespace(namespace)
             if ns_dir.exists():
                 for f in ns_dir.glob("*.json"):
                     f.unlink()
