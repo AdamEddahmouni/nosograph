@@ -105,6 +105,18 @@ SOURCE_MATRIX: tuple[SourceMatrixEntry, ...] = (
         tests="tests/biomed/sync/test_clinvar_sync.py",
     ),
     SourceMatrixEntry(
+        source="gwas_catalog",
+        domain="gene-disease associations",
+        adapter="GwasCatalogImportAdapter + GwasCatalogSyncSource",
+        access="operator-supplied TSV/JSON export (no download automation)",
+        version_mechanism="release in artifact / operator pin, else mtime token",
+        license="EMBL-EBI-ToU",
+        cache="snapshot checksum + SyncProvenance",
+        transforms="ASSOCIATED_WITH_GENE claims + supporting evidence",
+        provenance="SyncReport + ClaimEvidence.source_record_id",
+        tests="tests/biomed/sync/test_gwas_catalog_sync.py",
+    ),
+    SourceMatrixEntry(
         source="openfda",
         domain="drug labels",
         adapter="OpenFDAImportAdapter",
@@ -180,7 +192,7 @@ SOURCE_MATRIX: tuple[SourceMatrixEntry, ...] = (
 
 
 # Declared sync inventory; keep in step with ``sync.lifecycle._SYNC_SOURCES``.
-SYNCABLE_SOURCES: tuple[str, ...] = ("clinvar", "hpoa", "mondo", "open_targets")
+SYNCABLE_SOURCES: tuple[str, ...] = ("clinvar", "gwas_catalog", "hpoa", "mondo", "open_targets")
 
 
 def list_syncable_sources() -> list[str]:

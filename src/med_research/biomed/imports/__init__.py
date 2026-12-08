@@ -4,6 +4,7 @@ from med_research.biomed.imports.chembl_adapter import ChEMBLImportAdapter
 from med_research.biomed.imports.clinvar_adapter import ClinVarImportAdapter
 from med_research.biomed.imports.contracts import ImportAdapter
 from med_research.biomed.imports.go_adapter import GOImportAdapter
+from med_research.biomed.imports.gwas_catalog_adapter import GwasCatalogImportAdapter
 from med_research.biomed.imports.hpo import HpoOntologyAdapter
 from med_research.biomed.imports.hpoa import HpoAnnotationAdapter
 from med_research.biomed.imports.models import (
@@ -23,6 +24,7 @@ __all__ = [
     "ChEMBLImportAdapter",
     "ClinVarImportAdapter",
     "GOImportAdapter",
+    "GwasCatalogImportAdapter",
     "HpoAnnotationAdapter",
     "HpoOntologyAdapter",
     "ImportAdapter",
