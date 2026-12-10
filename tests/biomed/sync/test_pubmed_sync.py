@@ -192,3 +192,34 @@ def test_sync_service_dry_run_completes(repository, tmp_path: Path) -> None:
     assert SyncStage.DIFF in stages
     assert report.provenance is not None
     assert report.provenance.source_id == "pubmed"
+
+
+def test_hybrid_fetcher_retrieves_missing_artifact_once(tmp_path: Path) -> None:
+    calls: list[int] = []
+
+    def fetcher() -> dict:
+        calls.append(1)
+        return {
+            "release": "live-2026-12-10",
+            "diseases": {
+                "sle": {
+                    "mondo_id": "MONDO:0007915",
+                    "disease_name": "Systemic lupus erythematosus",
+                    "articles": [{"pmid": "1", "genes": ["STAT4"]}],
+                }
+            },
+        }
+
+    artifact = tmp_path / "corpus.json"
+    source = PubMedSyncSource(artifact_path=artifact, fetcher=fetcher)
+    assert source.discover_version(staging_root=tmp_path) == "live-2026-12-10"
+    assert artifact.is_file()
+    # The retrieved corpus is pinned: the fetcher must not run a second time.
+    assert source.discover_version(staging_root=tmp_path) == "live-2026-12-10"
+    assert len(calls) == 1
+
+
+def test_without_fetcher_missing_artifact_still_raises(tmp_path: Path) -> None:
+    source = PubMedSyncSource(artifact_path=tmp_path / "absent.json")
+    with pytest.raises(FileNotFoundError, match="PubMed corpus artifact not found"):
+        source.discover_version(staging_root=tmp_path)

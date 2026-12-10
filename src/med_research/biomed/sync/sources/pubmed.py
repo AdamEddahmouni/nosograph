@@ -25,6 +25,7 @@ from __future__ import annotations
 import json
 import shutil
 from pathlib import Path
+from typing import Any, Callable
 
 from med_research.biomed.identifiers import fingerprint_json
 from med_research.biomed.imports.models import ImportBundle, _artifact_checksum
@@ -51,9 +52,32 @@ class PubMedSyncSource:
         *,
         artifact_path: Path | None = None,
         fixtures_root: Path | None = None,
+        fetcher: Callable[[], dict[str, Any]] | None = None,
     ) -> None:
         self._artifact_path = artifact_path
         self._fixtures_root = fixtures_root or Path("tests/fixtures/biomed/pubmed")
+        self._fetcher = fetcher
+
+    def _ensure_artifact(self) -> Path | None:
+        """Hybrid mode: retrieve the corpus once when no snapshot exists, then pin it.
+
+        With a ``fetcher`` configured, a missing artifact is fetched and written
+        to :attr:`artifact_path` exactly once; every later run reads the pin, so
+        the corpus is reproducible after the first retrieval.
+        """
+        artifact = self.artifact_path
+        if artifact.is_file():
+            return artifact
+        if self._fetcher is None:
+            return None
+        payload = self._fetcher()
+        artifact.parent.mkdir(parents=True, exist_ok=True)
+        artifact.write_text(
+            json.dumps(payload, indent=2, sort_keys=True) + "\n",
+            encoding="utf-8",
+            newline="\n",
+        )
+        return artifact
 
     @property
     def artifact_path(self) -> Path:
@@ -78,29 +102,30 @@ class PubMedSyncSource:
     def discover_version(self, *, staging_root: Path) -> str:
         """Return the operator pin, an in-artifact release, or an mtime token."""
         del staging_root
-        artifact = self.artifact_path
+        artifact = self._ensure_artifact()
+        if artifact is None:
+            raise FileNotFoundError(
+                f"PubMed corpus artifact not found at {self.artifact_path}. Persist a corpus "
+                f"snapshot there, configure a fetcher, add a {self.VERSION_PIN_NAME} pin file, "
+                "or pass artifact_path=..."
+            )
         pin = self._version_pin(artifact)
         if pin is not None:
             version = pin.read_text(encoding="utf-8").strip()
             if version:
                 return version
-        if artifact.is_file():
-            release = self._artifact_release(artifact)
-            if release:
-                return release
-            return f"mtime-{artifact.stat().st_mtime_ns}"
-        raise FileNotFoundError(
-            f"PubMed corpus artifact not found at {artifact}. Persist a corpus snapshot "
-            f"there, add a {self.VERSION_PIN_NAME} pin file, or pass artifact_path=..."
-        )
+        release = self._artifact_release(artifact)
+        if release:
+            return release
+        return f"mtime-{artifact.stat().st_mtime_ns}"
 
     def fetch(self, *, staging_root: Path, version: str, dry_run: bool) -> Path:
-        """Stage the operator artifact. PubMed retrieval is never repeated here."""
-        artifact = self.artifact_path
-        if not artifact.is_file():
+        """Stage the pinned corpus. Retrieval happens at most once (hybrid mode)."""
+        artifact = self._ensure_artifact()
+        if artifact is None:
             raise FileNotFoundError(
-                f"PubMed corpus artifact not found at {artifact}; retrieval belongs to "
-                "the literature pipeline and the corpus snapshot is operator-supplied"
+                f"PubMed corpus artifact not found at {self.artifact_path}; retrieval belongs "
+                "to the literature pipeline and the corpus snapshot is operator-supplied"
             )
         if dry_run:
             return artifact.parent
