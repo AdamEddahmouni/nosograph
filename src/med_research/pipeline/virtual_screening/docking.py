@@ -27,6 +27,7 @@ Usage:
 import json
 import logging
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -46,6 +47,17 @@ _RDKIT = False
 _MEEKO = False
 _BIOPYTHON = False
 _VINA_PATH = None
+
+
+def _safe_component(value: str) -> str:
+    """Filesystem-safe name for a compound or target id.
+
+    Compound ids may carry ``:`` or ``/`` (e.g. ``active:CHEMBL123``); on
+    Windows a colon silently creates an NTFS alternate data stream instead of
+    the intended file, so every id used in a path goes through this first.
+    """
+    cleaned = re.sub(r"[^A-Za-z0-9._-]+", "_", str(value)).strip("._")
+    return cleaned or "compound"
 
 
 def _detect_rdkit() -> bool:
@@ -436,7 +448,7 @@ def prepare_ligand(
     ligands_dir = TARGETS_DIR / "ligands"
     ligands_dir.mkdir(parents=True, exist_ok=True)
 
-    pdbqt_path = ligands_dir / f"{drug_id}.pdbqt"
+    pdbqt_path = ligands_dir / f"{_safe_component(drug_id)}.pdbqt"
 
     if pdbqt_path.exists() and not force:
         return str(pdbqt_path)
@@ -788,7 +800,7 @@ class DockingEngine:
         exhaustiveness = tcfg.get("exhaustiveness", 8)
 
         # Run dockings in parallel
-        output_base = TARGETS_DIR / "docking_output" / gene_id
+        output_base = TARGETS_DIR / "docking_output" / _safe_component(gene_id)
         output_base.mkdir(parents=True, exist_ok=True)
 
         results = {}
@@ -809,7 +821,7 @@ class DockingEngine:
                     lid,
                     ligand_paths[lid],
                     str(rec_path),
-                    str(output_base / lid),
+                    str(output_base / _safe_component(lid)),
                     grid_center,
                     grid_size,
                     exhaustiveness,
@@ -831,7 +843,7 @@ class DockingEngine:
                     lid,
                     ligand_paths[lid],
                     str(rec_path),
-                    str(output_base / lid),
+                    str(output_base / _safe_component(lid)),
                     grid_center,
                     grid_size,
                     exhaustiveness,

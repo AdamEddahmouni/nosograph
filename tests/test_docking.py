@@ -22,6 +22,7 @@ from med_research.pipeline.virtual_screening.docking import (
     _detect_rdkit,
     _find_vina_binary,
     _normalize_vina_score,
+    _safe_component,
     compute_real_binding_score,
     get_docking_status,
     get_vina_status_text,
@@ -29,6 +30,16 @@ from med_research.pipeline.virtual_screening.docking import (
 )
 
 # ── Unit: Dependency Detection ────────────────────────────────────────────
+
+
+def test_safe_component_sanitizes_compound_ids():
+    # A colon in a Windows path is an alternate-data-stream separator, so ids
+    # used in file names must never carry one.
+    assert _safe_component("active:CHEMBL123") == "active_CHEMBL123"
+    assert _safe_component("baricitinib") == "baricitinib"
+    assert _safe_component("a/b\\c") == "a_b_c"
+    assert _safe_component("///") == "compound"
+
 
 RDKIT_AVAILABLE = _detect_rdkit()
 MEEKO_AVAILABLE = _detect_meeko()
