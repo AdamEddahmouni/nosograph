@@ -130,6 +130,21 @@ with contract `hyp_7bbe0781e062` registered before docking. It is **supported**:
 native 4GF ranks 1/12 (-11.0 kcal/mol, ahead of avacopan at -10.6), AUC 1.0,
 12 compounds docked.
 
+### Publication-grade docking (item 7, extended)
+
+| Contract | Run | Result |
+|---|---|---|
+| `hyp_974ecc89ab39` | first attempt: ids containing `:` became NTFS streams, 0/146 docked | **refuted** |
+| `hyp_460d1a8505e8` | 25 ChEMBL IRAK4 actives vs 131 property-matched decoys, 146/146 docked | **refuted** - AUC 0.832 (p=0.002), EF 5% 3.48, EF 10% 3.24, but EF 1% 0.0 against the pre-registered 3.0 bar |
+
+The overall ranking is strongly enriched (AUC 0.83 at p=0.002 with decoys matched
+on MW/logP/HBD/HBA/rotB/TPSA and Tanimoto < 0.35 to every active), yet the very
+top of the ranking is not: the best-scoring compound is a decoy. EF at 1% of a
+146-compound library is a single compound, so that metric is high-variance by
+construction -- the pre-registered bar was strict and it failed. The first
+attempt is kept because its failure found a real path bug (ids with `:` were
+silently written as alternate data streams, so nothing reached Vina).
+
 ## Interpreting the results
 
 Cross-disease transfer ranked held-out Open Targets associations better than
