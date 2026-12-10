@@ -273,6 +273,11 @@ def search_pubmed(
 
     resolved_email = resolve_entrez_email(email, live=True)
     Entrez.email = resolved_email  # type: ignore[assignment]
+    from med_research.pipeline.literature_mining.entrez_credentials import get_api_key
+
+    api_key = get_api_key()
+    if api_key:
+        Entrez.api_key = api_key  # type: ignore[attr-defined]
 
     try:
         # Step 1: Search for IDs
