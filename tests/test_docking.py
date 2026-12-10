@@ -158,7 +158,9 @@ def test_engine_config_has_all_fields(engine):
 
 def test_engine_10_validated_targets(engine):
     targets = engine.get_dockable_targets()
-    assert len(targets) == 10
+    # 10 original SLE targets plus VDR (tuberculosis, added for the item-7 run).
+    assert len(targets) == 11
+    assert "VDR" in targets
 
 
 def test_engine_excluded_targets_have_reason(engine):
