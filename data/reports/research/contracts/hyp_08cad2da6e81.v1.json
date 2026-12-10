@@ -1,0 +1,65 @@
+{
+  "analysis_plan": "Exclude the target's own genes from candidates and exclude the target's own module genes from the positives (true hold-out). Report precision@k, the frequency baseline, the permutation p-value and the positive-control overlap for every disease, then evaluate the aggregate metrics against the pre-registered thresholds.",
+  "baseline": {
+    "description": "Rank candidates by how many other diseases contain the gene, ignoring disease similarity.",
+    "name": "unweighted disease frequency"
+  },
+  "contract_id": "hyp_08cad2da6e81",
+  "controls": {
+    "confounders": [
+      "Open Targets association depth differs between diseases",
+      "modules were partly scaffolded from Open Targets, so shared genes may reflect source reuse",
+      "only eight curated diseases are available"
+    ],
+    "negative": "Permutation null: each other disease's gene set is resampled from the module universe with its size preserved, then the ranking is recomputed.",
+    "positive": "Module genes are compared with the full Open Targets association list and the overlap is reported (module_ot_overlap)."
+  },
+  "created_at": "2026-12-08T00:29:32.133517Z",
+  "data_sources": [
+    "curated disease modules: ad, ibd, ms, ra, sle, ss, ssc, t1d",
+    "Open Targets Platform associatedTargets (fetched live, cached under src/data/)",
+    "k=10; permutations=200; seed=0"
+  ],
+  "metrics": [
+    {
+      "definition": "Mean over diseases of |top-10 ranked genes \u2229 held-out Open Targets symbols| / 10",
+      "name": "mean_precision_at_k",
+      "unit": ""
+    },
+    {
+      "definition": "Mean precision@k of the similarity-weighted ranking minus the same quantity for the frequency baseline.",
+      "name": "precision_delta_vs_frequency",
+      "unit": ""
+    },
+    {
+      "definition": "Fraction of diseases whose observed precision@10 beats the 200-permutation null at p<=0.05.",
+      "name": "fraction_significant",
+      "unit": ""
+    }
+  ],
+  "predictions": [
+    {
+      "direction": "at_least",
+      "metric": "mean_precision_at_k",
+      "statement": "Mean precision@10 of the similarity-weighted transfer ranking is at least 0.10",
+      "threshold": 0.1
+    },
+    {
+      "direction": "at_least",
+      "metric": "precision_delta_vs_frequency",
+      "statement": "Similarity-weighted ranking beats the disease-frequency baseline",
+      "threshold": 0.0
+    },
+    {
+      "direction": "at_least",
+      "metric": "fraction_significant",
+      "statement": "At least half of the evaluated diseases beat their permutation null at p<=0.05",
+      "threshold": 0.5
+    }
+  ],
+  "question": "For each curated disease, do genes shared with other curated disease modules rank Open Targets associations (held out from that disease's own module) above chance?",
+  "rationale": "Shared genetic architecture between diseases should carry transferable information. Scoring a target disease only from the other diseases makes the evaluation a genuine hold-out; a permutation null and an unweighted frequency baseline keep a positive result from being trivial.",
+  "status": "pre-registered",
+  "title": "Cross-disease transfer predicts held-out Open Targets associations",
+  "version": 1
+}

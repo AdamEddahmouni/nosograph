@@ -20,22 +20,23 @@ import urllib.request
 from pathlib import Path
 
 logger = logging.getLogger(__name__)
-VINA_VERSION = "1.2.5"
+VINA_VERSION = "1.2.7"
+_VINA_BASE = f"https://github.com/forlilab/AutoDock-Vina/releases/download/v{VINA_VERSION}"
 VINA_DOWNLOADS = {
     "win32": {
-        "url": f"https://github.com/ccsb-scripps/AutoDock-Vina/releases/download/v{VINA_VERSION}/vina_{VINA_VERSION}_win64.exe",
+        "url": f"{_VINA_BASE}/vina_{VINA_VERSION}_win.exe",
         "filename": "vina.exe",
     },
     "cygwin": {
-        "url": f"https://github.com/ccsb-scripps/AutoDock-Vina/releases/download/v{VINA_VERSION}/vina_{VINA_VERSION}_win64.exe",
+        "url": f"{_VINA_BASE}/vina_{VINA_VERSION}_win.exe",
         "filename": "vina.exe",
     },
     "darwin": {
-        "url": f"https://github.com/ccsb-scripps/AutoDock-Vina/releases/download/v{VINA_VERSION}/vina_{VINA_VERSION}_mac_12_64",
+        "url": f"{_VINA_BASE}/vina_{VINA_VERSION}_mac_x86_64",
         "filename": "vina",
     },
     "linux": {
-        "url": f"https://github.com/ccsb-scripps/AutoDock-Vina/releases/download/v{VINA_VERSION}/vina_{VINA_VERSION}_linux_x86_64",
+        "url": f"{_VINA_BASE}/vina_{VINA_VERSION}_linux_x86_64",
         "filename": "vina",
     },
 }

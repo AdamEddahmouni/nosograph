@@ -1,0 +1,294 @@
+{
+  "categories": [
+    "MISSING_TEMPORAL_LINK",
+    "UNDERSPECIFIED_POPULATION",
+    "WEAK_REPLICATION"
+  ],
+  "category_presence": {
+    "MISSING_TEMPORAL_LINK": [
+      "MONDO:0007915",
+      "MONDO:0008383"
+    ],
+    "UNDERSPECIFIED_POPULATION": [
+      "MONDO:0007915",
+      "MONDO:0008383"
+    ],
+    "WEAK_REPLICATION": [
+      "MONDO:0007915"
+    ]
+  },
+  "contract_hash": "75ac949ba862143397e967fdb7fb42214d245df79905ea2c952dfc5460846c2e",
+  "contract_id": "hyp_2a6c3acc69e8",
+  "control_unknown_condition": {
+    "status": "no_claims",
+    "total_gaps": 0
+  },
+  "db_path": "src\\data\\knowledge_gap_audit\\biomedical.sqlite3",
+  "gaps": [
+    {
+      "category": "WEAK_REPLICATION",
+      "claim_ids": [
+        "4dc6e9ac-b5a7-5cfe-8e3b-b8431ff484bf"
+      ],
+      "condition_curie": "MONDO:0007915",
+      "detail": "ASSOCIATED_WITH_GENE MONDO:0007915 -> NCBIGENE:6775 rests on 1 independent source record(s) across 1 snapshot(s).",
+      "evidence_ids": [
+        "be0b230b-93b2-5fb4-ba76-741425b3b34b"
+      ],
+      "gap_id": "96232612-6e0a-5fef-b3b3-4137ddde032f",
+      "metrics": {
+        "claim_count": 1,
+        "contradictory_count": 0,
+        "curated_evidence_count": 0,
+        "dated_evidence_count": 0,
+        "evidence_count": 1,
+        "human_evidence_count": 0,
+        "independent_source_count": 1,
+        "non_human_evidence_count": 0,
+        "population_recorded_count": 0,
+        "snapshot_count": 1,
+        "supporting_count": 1
+      },
+      "object_curie": "NCBIGENE:6775",
+      "predicate": "ASSOCIATED_WITH_GENE",
+      "severity": "medium",
+      "subject_curie": "MONDO:0007915",
+      "suggested_action": "Seek an independent source or study before treating this assertion as replicated.",
+      "title": "Single independent source"
+    },
+    {
+      "category": "UNDERSPECIFIED_POPULATION",
+      "claim_ids": [
+        "24d59e45-705d-558e-bf91-e2732cc5ff34",
+        "4dc6e9ac-b5a7-5cfe-8e3b-b8431ff484bf",
+        "dfd18e95-07ec-5fe1-b359-3f76716b2123",
+        "e2dc7915-8e2e-5ac4-9c22-9f669f651af7"
+      ],
+      "condition_curie": "MONDO:0007915",
+      "detail": "4 claim(s) carry evidence with no study population; 8 record(s) affected.",
+      "evidence_ids": [
+        "51dcac23-4366-5d50-aa4c-27e44f7fa635",
+        "6fbaea36-7bb0-5107-a10f-8491803bc318",
+        "97b74c30-6697-58f7-855c-4e6fce88178d",
+        "af69cc25-c2c9-51f6-84b1-2521634d3943",
+        "b6e5f4ae-cfe4-5524-9b1f-875543052b6f",
+        "be0b230b-93b2-5fb4-ba76-741425b3b34b",
+        "e84d3a7b-d5ec-518d-b1a2-b7d46336cea6",
+        "f145f92a-268a-5b50-a10a-8146b97f29a2"
+      ],
+      "gap_id": "f0c66638-7ea9-5832-a503-5fcaebd027b8",
+      "metrics": {
+        "claim_count": 4,
+        "contradictory_count": 1,
+        "curated_evidence_count": 0,
+        "dated_evidence_count": 0,
+        "evidence_count": 8,
+        "human_evidence_count": 0,
+        "independent_source_count": 7,
+        "non_human_evidence_count": 0,
+        "population_recorded_count": 0,
+        "snapshot_count": 3,
+        "supporting_count": 7
+      },
+      "object_curie": "",
+      "predicate": "",
+      "severity": "low",
+      "subject_curie": "MONDO:0007915",
+      "suggested_action": "Record the study population on the evidence row so species and cohort context can be evaluated.",
+      "title": "Study population not recorded"
+    },
+    {
+      "category": "MISSING_TEMPORAL_LINK",
+      "claim_ids": [
+        "24d59e45-705d-558e-bf91-e2732cc5ff34",
+        "4dc6e9ac-b5a7-5cfe-8e3b-b8431ff484bf",
+        "dfd18e95-07ec-5fe1-b359-3f76716b2123",
+        "e2dc7915-8e2e-5ac4-9c22-9f669f651af7"
+      ],
+      "condition_curie": "MONDO:0007915",
+      "detail": "4 claim(s) carry evidence with no publication date; 8 record(s) affected.",
+      "evidence_ids": [
+        "51dcac23-4366-5d50-aa4c-27e44f7fa635",
+        "6fbaea36-7bb0-5107-a10f-8491803bc318",
+        "97b74c30-6697-58f7-855c-4e6fce88178d",
+        "af69cc25-c2c9-51f6-84b1-2521634d3943",
+        "b6e5f4ae-cfe4-5524-9b1f-875543052b6f",
+        "be0b230b-93b2-5fb4-ba76-741425b3b34b",
+        "e84d3a7b-d5ec-518d-b1a2-b7d46336cea6",
+        "f145f92a-268a-5b50-a10a-8146b97f29a2"
+      ],
+      "gap_id": "5c061695-7288-501c-b145-766bf2914ebc",
+      "metrics": {
+        "claim_count": 4,
+        "contradictory_count": 1,
+        "curated_evidence_count": 0,
+        "dated_evidence_count": 0,
+        "evidence_count": 8,
+        "human_evidence_count": 0,
+        "independent_source_count": 7,
+        "non_human_evidence_count": 0,
+        "population_recorded_count": 0,
+        "snapshot_count": 3,
+        "supporting_count": 7
+      },
+      "object_curie": "",
+      "predicate": "",
+      "severity": "low",
+      "subject_curie": "MONDO:0007915",
+      "suggested_action": "Record the publication date to enable temporal analysis and recency assessment.",
+      "title": "Publication date not recorded"
+    },
+    {
+      "category": "UNDERSPECIFIED_POPULATION",
+      "claim_ids": [
+        "1d0b131e-9679-5203-963b-0d198f20716a"
+      ],
+      "condition_curie": "MONDO:0008383",
+      "detail": "1 claim(s) carry evidence with no study population; 2 record(s) affected.",
+      "evidence_ids": [
+        "3f7f6a29-5d7e-57cc-8954-d5b82f8a8b21",
+        "ce103dec-bdee-5316-a834-5aab666a2329"
+      ],
+      "gap_id": "3605ece8-40db-568f-9aa5-c679b2e79b5c",
+      "metrics": {
+        "claim_count": 1,
+        "contradictory_count": 0,
+        "curated_evidence_count": 0,
+        "dated_evidence_count": 0,
+        "evidence_count": 2,
+        "human_evidence_count": 0,
+        "independent_source_count": 2,
+        "non_human_evidence_count": 0,
+        "population_recorded_count": 0,
+        "snapshot_count": 2,
+        "supporting_count": 2
+      },
+      "object_curie": "",
+      "predicate": "",
+      "severity": "low",
+      "subject_curie": "MONDO:0008383",
+      "suggested_action": "Record the study population on the evidence row so species and cohort context can be evaluated.",
+      "title": "Study population not recorded"
+    },
+    {
+      "category": "MISSING_TEMPORAL_LINK",
+      "claim_ids": [
+        "1d0b131e-9679-5203-963b-0d198f20716a"
+      ],
+      "condition_curie": "MONDO:0008383",
+      "detail": "1 claim(s) carry evidence with no publication date; 2 record(s) affected.",
+      "evidence_ids": [
+        "3f7f6a29-5d7e-57cc-8954-d5b82f8a8b21",
+        "ce103dec-bdee-5316-a834-5aab666a2329"
+      ],
+      "gap_id": "9ab52fa3-5c33-55a9-93f8-194f34bee340",
+      "metrics": {
+        "claim_count": 1,
+        "contradictory_count": 0,
+        "curated_evidence_count": 0,
+        "dated_evidence_count": 0,
+        "evidence_count": 2,
+        "human_evidence_count": 0,
+        "independent_source_count": 2,
+        "non_human_evidence_count": 0,
+        "population_recorded_count": 0,
+        "snapshot_count": 2,
+        "supporting_count": 2
+      },
+      "object_curie": "",
+      "predicate": "",
+      "severity": "low",
+      "subject_curie": "MONDO:0008383",
+      "suggested_action": "Record the publication date to enable temporal analysis and recency assessment.",
+      "title": "Publication date not recorded"
+    }
+  ],
+  "generated_at": "2026-12-08T03:26:26.452409+00:00",
+  "import_counts": {
+    "bundles": 3,
+    "claims": 8,
+    "entities": 8,
+    "evidence": 10
+  },
+  "observed": {
+    "categories_present": 3,
+    "evidence_backed_fraction": 1.0,
+    "total_gaps": 5
+  },
+  "per_condition": [
+    {
+      "condition_curie": "MONDO:0007915",
+      "condition_label": "Systemic lupus erythematosus",
+      "counts_by_category": {
+        "ANIMAL_TO_HUMAN_GAP": 0,
+        "BIOMARKER_VALIDATION_GAP": 0,
+        "CONTRADICTORY_EVIDENCE": 0,
+        "MECHANISM_TO_TREATMENT_GAP": 0,
+        "MISSING_EVIDENCE": 0,
+        "MISSING_TEMPORAL_LINK": 1,
+        "UNDERSPECIFIED_POPULATION": 1,
+        "WEAK_REPLICATION": 1
+      },
+      "counts_by_severity": {
+        "high": 0,
+        "low": 2,
+        "medium": 1
+      },
+      "coverage_source_names": [
+        "clinvar",
+        "gwas_catalog",
+        "pubmed"
+      ],
+      "status": "analyzed",
+      "total_gaps": 3
+    },
+    {
+      "condition_curie": "MONDO:0008383",
+      "condition_label": "Rheumatoid arthritis",
+      "counts_by_category": {
+        "ANIMAL_TO_HUMAN_GAP": 0,
+        "BIOMARKER_VALIDATION_GAP": 0,
+        "CONTRADICTORY_EVIDENCE": 0,
+        "MECHANISM_TO_TREATMENT_GAP": 0,
+        "MISSING_EVIDENCE": 0,
+        "MISSING_TEMPORAL_LINK": 1,
+        "UNDERSPECIFIED_POPULATION": 1,
+        "WEAK_REPLICATION": 0
+      },
+      "counts_by_severity": {
+        "high": 0,
+        "low": 2,
+        "medium": 0
+      },
+      "coverage_source_names": [
+        "gwas_catalog",
+        "pubmed"
+      ],
+      "status": "analyzed",
+      "total_gaps": 2
+    },
+    {
+      "condition_curie": "MONDO:0005147",
+      "condition_label": "",
+      "counts_by_category": {
+        "ANIMAL_TO_HUMAN_GAP": 0,
+        "BIOMARKER_VALIDATION_GAP": 0,
+        "CONTRADICTORY_EVIDENCE": 0,
+        "MECHANISM_TO_TREATMENT_GAP": 0,
+        "MISSING_EVIDENCE": 0,
+        "MISSING_TEMPORAL_LINK": 0,
+        "UNDERSPECIFIED_POPULATION": 0,
+        "WEAK_REPLICATION": 0
+      },
+      "counts_by_severity": {
+        "high": 0,
+        "low": 0,
+        "medium": 0
+      },
+      "coverage_source_names": [],
+      "status": "no_claims",
+      "total_gaps": 0
+    }
+  ],
+  "shared_categories": []
+}

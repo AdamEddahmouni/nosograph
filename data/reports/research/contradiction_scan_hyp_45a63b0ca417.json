@@ -1,0 +1,38 @@
+{
+  "contract_hash": "9e2b03ebc3c6aad073756769785f2203a73feb76b51c03a0b7bf145693d4780d",
+  "contract_id": "hyp_45a63b0ca417",
+  "contradictions": [],
+  "corpus": {
+    "queries": 5,
+    "records": 75,
+    "retrieved_at": "2026-12-08T03:08:07.391344+00:00"
+  },
+  "disease_id": "sle",
+  "extraction": {
+    "claims": 15,
+    "llm_status": "disabled",
+    "warnings": []
+  },
+  "generated_at": "2026-12-08T03:08:07.587564+00:00",
+  "observed": {
+    "contradiction_subjects": 0,
+    "drug_contradictions": 0,
+    "top_contradiction_score": 0.0
+  },
+  "parameters": {
+    "max_per_query": 25
+  },
+  "positive_control": {
+    "contradictions": 1,
+    "detected": true,
+    "drug": "Belimumab (Benlysta)"
+  },
+  "summary": {
+    "by_subject_type": {},
+    "max_score": 0.0,
+    "mean_score": 0.0,
+    "min_weaker_side_sources": 0,
+    "subjects": [],
+    "total": 0
+  }
+}
