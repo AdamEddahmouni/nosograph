@@ -70,6 +70,9 @@ ci-local:  ## Local pre-push gate (lint, locks, licenses, import audit, serial o
 	python scripts/check_public_fonts.py
 	python -m pytest tests/ -m "unit and not network and not slow" -q --tb=short -n 0 --ignore=tests/test_evidence_workspace_browser.py --ignore=tests/test_dashboard_a11y_browser.py
 
+registry-coverage:  ## Aggregate tier/coverage counts across the whole disease registry (slow)
+	python -m med_research.cli disease registry-coverage --output data/reports/registry_coverage.json
+
 typecheck:  ## Run mypy on the expanded type-check scope
 	python -m mypy \
 	src/med_research/__init__.py \
