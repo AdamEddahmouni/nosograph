@@ -63,6 +63,20 @@ individual convergences are real. The first run's lower coverage is recorded
 rather than deleted: it is the same question with a weaker query, and it
 reached the same verdict.
 
+#### Extended disease set (item 6)
+
+| Contract | Disease set | Result |
+|---|---|---|
+| `hyp_234f0a7fe120` | 11 diseases (adds `t2d`, `als`, `melanoma` to the CI set) | **supported** - mean ratio 3.68x, 5/11 significant at p<=0.05, 57 convergent genes |
+| `hyp_39589e05a3f9` | same run after `tuberculosis` was excluded from the registered set (its consensus lives in #191, not on this branch) | **supported** - identical metrics |
+
+This is the first supported discovery claim. Per-disease: `sle` 2.81x
+(p=0.002), `ad` 3.09x (p=0.002), `t1d` 2.35x (p=0.028), `t2d` 4.78x
+(p=0.002), `melanoma` 4.44x (p=0.024), `als` 13.48x (p=0.012) -- but `als`
+(4 consensus genes) and `t2d` (5) are small-set and noisy, `ibd` stays
+depleted (0.39x, p=0.97), and the ratios are against a size-matched
+permutation null, not a clinical benchmark.
+
 ### Contradiction scan (discovery item 4)
 
 Three contracts, same design, increasing corpus size (the last is the API's maximum
