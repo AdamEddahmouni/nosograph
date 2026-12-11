@@ -1,0 +1,67 @@
+{
+  "analysis_plan": "Exclude the target's own genes from candidates and its own module genes from the positives. Rank through pathway weights (similarity-weighted, size-normalized). Report precision@k, frequency baseline, permutation p-value and positive-control overlap per disease, then evaluate the aggregate metrics against the thresholds.",
+  "baseline": {
+    "description": "Rank candidates by how many other diseases contain the gene.",
+    "name": "unweighted disease frequency"
+  },
+  "contract_id": "hyp_8a91be419a39",
+  "controls": {
+    "confounders": [
+      "Open Targets association depth differs between diseases",
+      "modules were partly scaffolded from Open Targets, so shared pathway members may reflect source reuse",
+      "pathway membership is curated text (key_components), not a computed enrichment",
+      "only eight curated diseases are available"
+    ],
+    "negative": "Permutation null: each other disease's gene set is resampled from the module universe with its size preserved, and pathway membership is rebuilt from the shuffled genes, then the ranking is recomputed.",
+    "positive": "Module genes are compared with the full Open Targets list and the overlap is reported (module_ot_overlap)."
+  },
+  "created_at": "2026-12-11T07:02:48.343427Z",
+  "data_sources": [
+    "curated disease modules: ad, ibd, ms, ra, sle, ss, ssc, t1d",
+    "pathway membership from each module's pathways.json key_components",
+    "Open Targets cached snapshot under src/data/mechanism_map (same as hyp_87ddc544c888)",
+    "k=10; permutations=200; seed=0"
+  ],
+  "metrics": [
+    {
+      "definition": "Mean over diseases of precision@10 of the pathway ranking.",
+      "name": "mean_precision_at_k",
+      "unit": ""
+    },
+    {
+      "definition": "Mean pathway precision@k minus the frequency baseline.",
+      "name": "precision_delta_vs_frequency",
+      "unit": ""
+    },
+    {
+      "definition": "Fraction of diseases beating the 200-permutation null at p<=0.05.",
+      "name": "fraction_significant",
+      "unit": ""
+    }
+  ],
+  "predictions": [
+    {
+      "direction": "at_least",
+      "metric": "mean_precision_at_k",
+      "statement": "Mean precision@10 of the pathway transfer ranking is at least 0.10",
+      "threshold": 0.1
+    },
+    {
+      "direction": "at_least",
+      "metric": "precision_delta_vs_frequency",
+      "statement": "Pathway ranking beats the disease-frequency baseline",
+      "threshold": 0.0
+    },
+    {
+      "direction": "at_least",
+      "metric": "fraction_significant",
+      "statement": "At least half of the evaluated diseases beat their permutation null at p<=0.05",
+      "threshold": 0.5
+    }
+  ],
+  "question": "For each curated disease, do genes in pathways shared with other curated disease modules rank Open Targets associations (held out from that disease's own module) above chance, better than per-gene transfer did?",
+  "rationale": "The gene-level transfer was refuted (hyp_87ddc544c888): per-gene sharing is sparse and noisy. Aggregating at pathway level first should denoise the signal, because many genes carry one pathway's evidence together.",
+  "status": "pre-registered",
+  "title": "Pathway-level cross-disease transfer predicts held-out Open Targets associations",
+  "version": 1
+}
