@@ -29,10 +29,10 @@ CURATION_TIER_DEFINITIONS: dict[str, str] = {
     "L1": "Partial KG and/or config gaps; strict validation fails.",
     "L2": "Strict validation pass — pipeline-ready. The public L2=88 figure is an n=500 sample, not a corpus target.",
     "L3": (
-        "Hand-curated literature consensus (CURATED_CONSENSUS_DISEASES, 23 ids): "
+        "Hand-curated literature consensus (CURATED_CONSENSUS_DISEASES): "
         "expert-selected gene lists, not a computed GEO differential-expression "
-        "analysis. Study-level accessions are not recorded. Public L3=2 is an "
-        "n=500 sample."
+        "analysis. Study-level accessions are recorded only where the consensus "
+        "provenance registry provides them. Public L3=2 is an n=500 sample."
     ),
     "ci_validated": (
         "One of eight core modules (sle, ra, ms, ss, ssc, t1d, ibd, ad) validated "

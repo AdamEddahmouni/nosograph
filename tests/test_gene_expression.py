@@ -478,7 +478,7 @@ def test_build_consensus_signature():
     assert entry["effect_size"] == {"metric": "fold_change", "value": entry["fold_change"]}
     assert entry["source"] == "curated_literature_consensus"
     assert entry["study_accessions"] == []
-    assert entry["provenance_status"] == "study_accessions_not_recorded"
+    assert entry["provenance_status"] == "not_derivable"
 
 
 def test_build_consensus_signature_ra():
@@ -793,7 +793,7 @@ def test_every_consensus_gene_carries_provenance(disease_id):
             assert entry["effect_direction"] == direction, gene
             assert entry["source"] == "curated_literature_consensus", gene
             assert entry["study_accessions"] == [], gene
-            assert entry["provenance_status"] == "study_accessions_not_recorded", gene
+            assert entry["provenance_status"] == "not_derivable", gene
             assert entry["effect_size"] == {
                 "metric": "fold_change",
                 "value": entry["fold_change"],

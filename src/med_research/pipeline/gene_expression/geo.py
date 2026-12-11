@@ -371,7 +371,6 @@ CURATED_CONSENSUS_DISEASES = frozenset(
 #: bare fold-change number that a reader could mistake for a computed result.
 CURATED_LITERATURE_CONSENSUS = "curated_literature_consensus"
 CONSENSUS_EFFECT_SIZE_METRIC = "fold_change"
-CONSENSUS_STUDY_ACCESSIONS_RECORDED = False
 CONSENSUS_LIMITATIONS: tuple[str, ...] = (
     "Gene membership, direction, and fold-change values are expert-curated from "
     "the literature; they are not computed from the GEO studies passed to "
@@ -381,6 +380,46 @@ CONSENSUS_LIMITATIONS: tuple[str, ...] = (
     "this repository.",
     "A gene's presence is a curation statement, not a claim that every study reports it.",
 )
+
+#: Per-member provenance for the L3 consensus signatures.
+#:
+#: A member is ``derived`` only when the consensus can be rebuilt from recorded
+#: study accessions; otherwise it is ``not_derivable`` with the reason and the
+#: sources searched. The tuberculosis derivation in #191 is the first intended
+#: ``derived`` entry. Every member of ``DISEASE_CONSENSUS_GENES`` must have an
+#: entry (enforced by tests), so a new member cannot be added silently.
+_NOT_DERIVABLE_REASON = (
+    "No per-gene study accessions, effect sizes or statistics are recorded in this "
+    "repository; deriving them requires a GEO/ArrayExpress differential-expression "
+    "reanalysis of the source studies."
+)
+
+
+def _not_derivable_entry() -> dict[str, object]:
+    return {
+        "status": "not_derivable",
+        "study_accessions": [],
+        "reason": _NOT_DERIVABLE_REASON,
+        "sources_searched": ["GEO", "ArrayExpress"],
+    }
+
+
+CURATED_CONSENSUS_PROVENANCE: dict[str, dict[str, object]] = {
+    disease: _not_derivable_entry() for disease in sorted(CURATED_CONSENSUS_DISEASES)
+}
+
+
+def consensus_provenance(disease: str) -> dict[str, object]:
+    """Return one member's provenance, flagging an unregistered member."""
+    entry = CURATED_CONSENSUS_PROVENANCE.get(disease)
+    if entry is None:
+        return {
+            "status": "unregistered",
+            "study_accessions": [],
+            "reason": "No provenance entry is registered for this consensus member.",
+            "sources_searched": [],
+        }
+    return entry
 
 
 def _proxy_consensus_diseases() -> frozenset[str]:
@@ -1488,22 +1527,25 @@ def fetch_expression_data(accession: str) -> dict:
     }
 
 
-def _consensus_gene_entry(info: dict[str, Any], effect_direction: str) -> dict[str, Any]:
+def _consensus_gene_entry(
+    info: dict[str, Any], effect_direction: str, disease: str
+) -> dict[str, Any]:
     """Return one consensus gene record with explicit provenance metadata.
 
     ``fold_change`` and ``confidence`` remain for backward compatibility. The
     added fields state what the number is (a curated effect size), which
-    direction it applies to, and that no study accessions were recorded.
+    direction it applies to, and whether study accessions support it.
     """
     fold_change = info["fold_change"]
+    provenance = consensus_provenance(disease)
     return {
         "fold_change": fold_change,
         "confidence": info["confidence"],
         "effect_direction": effect_direction,
         "effect_size": {"metric": CONSENSUS_EFFECT_SIZE_METRIC, "value": fold_change},
         "source": CURATED_LITERATURE_CONSENSUS,
-        "study_accessions": [],
-        "provenance_status": "study_accessions_not_recorded",
+        "study_accessions": list(provenance.get("study_accessions") or []),
+        "provenance_status": str(provenance.get("status")),
     }
 
 
@@ -1613,20 +1655,23 @@ def build_consensus_signature(
     up_scaled = {}
     for gene, info in up_genes.items():
         if info["confidence"] >= 0.80:
-            entry = _consensus_gene_entry(info, "upregulated")
+            entry = _consensus_gene_entry(info, "upregulated", disease_key)
             entry["confidence"] = round(min(0.99, info["confidence"] * confidence_scale), 2)
             up_scaled[gene] = entry
 
     down_scaled = {}
     for gene, info in down_genes.items():
         if info["confidence"] >= 0.80:
-            entry = _consensus_gene_entry(info, "downregulated")
+            entry = _consensus_gene_entry(info, "downregulated", disease_key)
             entry["confidence"] = round(min(0.99, info["confidence"] * confidence_scale), 2)
             down_scaled[gene] = entry
 
     requested_accessions = [
         s.get("accession", "") for s in studies[:min_occurrence] if s.get("accession")
     ]
+    provenance = consensus_provenance(disease_key)
+    study_accessions = list(provenance.get("study_accessions") or [])
+    derived = str(provenance.get("status")) == "derived"
 
     return {
         "source": CURATED_LITERATURE_CONSENSUS,
@@ -1643,11 +1688,13 @@ def build_consensus_signature(
         "requested_study_accessions": requested_accessions,
         "provenance": {
             "source": CURATED_LITERATURE_CONSENSUS,
-            "consensus_derived_from_studies": False,
-            "study_accessions_recorded": CONSENSUS_STUDY_ACCESSIONS_RECORDED,
-            "study_accessions": [],
+            "consensus_derived_from_studies": derived,
+            "provenance_status": str(provenance.get("status")),
+            "provenance_reason": str(provenance.get("reason") or ""),
+            "study_accessions_recorded": bool(study_accessions),
+            "study_accessions": study_accessions,
             "effect_size_metric": CONSENSUS_EFFECT_SIZE_METRIC,
-            "reproducible_from_repository": False,
+            "reproducible_from_repository": bool(derived and study_accessions),
             "limitations": list(CONSENSUS_LIMITATIONS),
         },
         "limitations": list(CONSENSUS_LIMITATIONS),
