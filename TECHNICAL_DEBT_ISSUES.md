@@ -1,6 +1,6 @@
 # Technical Debt — Active Backlog & Historical Audit
 
-## Active backlog (prioritized 2026-08-22, v0.2.1)
+## Active backlog (prioritized 2026-08-22; release status reconciled 2026-12-11)
 
 This is the current open work queue. Everything below the divider is the preserved
 2026-07-25 audit plus its dated resolution notes; resolved findings there are
@@ -16,13 +16,18 @@ disease picker now share one formal display-tier model (`curation_tiers`), so
 scaffolds can no longer read as curated modules.
 A2 (httpx2), A3 (SHAP/Matplotlib), A4 (UTC utility), and A6 (PyPI publishing) remain open.
 
+Reconciliation (2026-12-11): `pyproject.toml` is version 0.3.0 and the v0.3.0 GitHub
+release exists (2026-12-07). Neither `med-research` nor `nosograph` is published on
+PyPI (both return 404), so statements below that the published package version is
+0.2.1 are superseded; PyPI publication remains A6.
+
 ### A1. Continue the incremental mypy ratchet across remaining runtime boundaries
 
-> **Resolved on `master` via PR #102; published package version remains 0.2.1.** All 60 pre-existing mypy errors across 46 legacy runtime files have been fixed without new ignores or type suppression. `BasePipelineModule.report()` and all 18 pipeline module adapters are strictly aligned on `provenance: ProvenanceMetadata | None = None`. All pipeline `generate_*_report` and `render_report` helpers accept `ProvenanceMetadata | Mapping[str, Any] | None`. Web routers return typed Pydantic models / TypedDicts matching `pipeline.results`. `python -m mypy <full Makefile list>` exits 0 across the Makefile file-list ratchet. In `.github/workflows/test.yml`, `continue-on-error: true` and `|| true` have been removed, so the standalone `typecheck` job runs `make typecheck` strictly. Phase 2 adds `typecheck` to the Tests aggregator `needs:` list so a red ratchet fails the required `Tests` check. Do not call this a published v0.3.0.
+> **Resolved on `master` via PR #102; the package is not published on PyPI (A6) and the current source release is v0.3.0.** All 60 pre-existing mypy errors across 46 legacy runtime files have been fixed without new ignores or type suppression. `BasePipelineModule.report()` and all 18 pipeline module adapters are strictly aligned on `provenance: ProvenanceMetadata | None = None`. All pipeline `generate_*_report` and `render_report` helpers accept `ProvenanceMetadata | Mapping[str, Any] | None`. Web routers return typed Pydantic models / TypedDicts matching `pipeline.results`. `python -m mypy <full Makefile list>` exits 0 across the Makefile file-list ratchet. In `.github/workflows/test.yml`, `continue-on-error: true` and `|| true` have been removed, so the standalone `typecheck` job runs `make typecheck` strictly. Phase 2 adds `typecheck` to the Tests aggregator `needs:` list so a red ratchet fails the required `Tests` check. v0.3.0 is a GitHub source release, not a PyPI publication.
 
 - **Impact/rationale:** `make typecheck` is an explicit Makefile file-list ratchet. After PR #102 the CI `typecheck` job is strict; after Phase 2 it is also merge-blocking via `required-tests.needs`.
 - **Evidence:** `python -m mypy <full Makefile list>` outputs: `Success: no issues found in 170 source files` (exit code 0). Pre-#102, CI ran `make typecheck || true` and the v0.2.1 tree reported 59 errors in 45 files.
-- **Acceptance criteria:** Met for the ratchet and the standalone CI job. Published package version remains 0.2.1.
+- **Acceptance criteria:** Met for the ratchet and the standalone CI job. PyPI publication remains A6.
 
 ### A2. Plan and test the FastAPI/Starlette TestClient migration to `httpx2`
 
@@ -47,11 +52,11 @@ A2 (httpx2), A3 (SHAP/Matplotlib), A4 (UTC utility), and A6 (PyPI publishing) re
 
 ### A5. Add a reproducible SPDX/SBOM license report to release gates
 
-> **Resolved on `master` via PR #102; published package version remains 0.2.1.** `scripts/check_licenses.py` and `license-policy.toml` gate locked dependency licenses. `make license-check` / `make sbom` exist; `make ci-local` runs the license policy audit. The Tests `security` job runs the license check and uploads an SPDX 2.3 JSON SBOM (`dist/sbom.spdx.json`) plus Markdown summary. Because `security` is in the Tests aggregator `needs:` list, license-check/SBOM is in CI as a required aggregator dependency. Do not call this a published v0.3.0.
+> **Resolved on `master` via PR #102; the package is not published on PyPI (A6) and the current source release is v0.3.0.** `scripts/check_licenses.py` and `license-policy.toml` gate locked dependency licenses. `make license-check` / `make sbom` exist; `make ci-local` runs the license policy audit. The Tests `security` job runs the license check and uploads an SPDX 2.3 JSON SBOM (`dist/sbom.spdx.json`) plus Markdown summary. Because `security` is in the Tests aggregator `needs:` list, license-check/SBOM is in CI as a required aggregator dependency. v0.3.0 is a GitHub source release, not a PyPI publication.
 
 - **Impact/rationale:** License regressions in the lock files are caught by CI and `make ci-local` rather than only by manual review.
 - **Evidence:** `Makefile` (`license-check`, `sbom`, `ci-local`), `.github/workflows/test.yml` security job SPDX step, `docs/legal/third-party-notices.md`. ROADMAP engineering-hygiene: Automated SPDX license report in CI = COMPLETED.
-- **Acceptance criteria:** Met on `master` via PR #102. Published package version remains 0.2.1.
+- **Acceptance criteria:** Met on `master` via PR #102. PyPI publication remains A6.
 
 ### A6. Add trusted PyPI publishing with provenance and a dry-run validation path
 
@@ -62,7 +67,7 @@ A2 (httpx2), A3 (SHAP/Matplotlib), A4 (UTC utility), and A6 (PyPI publishing) re
 
 ### A7. Reduce generated disease-scaffold validation cost and ambiguity while retaining strict curated gates
 
-> **Resolved on `master` (2026-11-30) via commit `fada676cf`; issue #61 closed.** `validate --all` and `validate-batch` now share one tier-filtered engine with deterministic seeded sampling, blocked-slug exclusion, failure grouping, structured output, and shared exit codes. `docs/using/validation.md` documents the semantics; `tests/test_validation_batch.py` covers them. Curated modules keep individual `disease validate <id> --strict` gates with no loosening. Published package version remains 0.2.1.
+> **Resolved on `master` (2026-11-30) via commit `fada676cf`; issue #61 closed.** `validate --all` and `validate-batch` now share one tier-filtered engine with deterministic seeded sampling, blocked-slug exclusion, failure grouping, structured output, and shared exit codes. `docs/using/validation.md` documents the semantics; `tests/test_validation_batch.py` covers them. Curated modules keep individual `disease validate <id> --strict` gates with no loosening. PyPI publication remains A6.
 
 - **Impact/rationale:** `disease validate --all --strict` walks 10,000+ auto-generated scaffolds, takes significant time, and exits non-zero by design, which makes it unusable as a gate and confusing as a signal.
 - **Evidence:** Repository guidance (README/AGENTS/release docs) explicitly warns the command is *expected* to fail on scaffold config gaps; hosted CI validates only the original curated eight individually.
