@@ -14,7 +14,7 @@ Tracking issues #33, #55, #59, #61, #64, #65, #67, and #69 were closed with evid
 Follow-up (2026-12-01): #62 landed via PR #139 — the Atlas browser and the nav
 disease picker now share one formal display-tier model (`curation_tiers`), so
 scaffolds can no longer read as curated modules.
-A2 (httpx2), A3 (SHAP/Matplotlib), A4 (UTC utility), and A6 (PyPI publishing) remain open.
+A2 (httpx2), A4 (UTC utility), and A6 (PyPI publishing) remain open. A3 is a deferred upstream limitation, not a resolved warning: issue #57 was closed on 2026-12-07 with the owner decision documented there, and issue #209 tracks reconciling this record. The current #96 checklist includes #209 and excludes closed #57.
 
 ### A1. Continue the incremental mypy ratchet across remaining runtime boundaries
 
@@ -31,12 +31,13 @@ A2 (httpx2), A3 (SHAP/Matplotlib), A4 (UTC utility), and A6 (PyPI publishing) re
 - **Acceptance criteria:** Dependency-family migration executed behind a tested upgrade: locks regenerated, full offline + integration tiers green, zero TestClient deprecation warnings, no warning filters added to hide it.
 - **Recommended release target:** v0.3.0.
 
-### A3. Resolve SHAP/Matplotlib deprecated color-map usage through a tested dependency upgrade or isolation
+### A3. Deferred: upstream SHAP/Matplotlib color-map deprecations
 
-- **Impact/rationale:** Third-party deprecation warnings from the SHAP/Matplotlib color-map path will become hard failures on future upgrades and currently pollute the warning summary for ML-tier runs.
-- **Evidence:** SHAP/Matplotlib colormap `MatplotlibDeprecationWarning`s observed in the offline-suite warning summary (third-party frames under `shap`/`matplotlib`).
-- **Acceptance criteria:** Either a locked dependency upgrade eliminates the warnings in the exercised ML paths, or the usage is isolated behind an owned adapter with tests; warnings are gone without suppression filters.
-- **Recommended release target:** v0.3.0.
+> **Deferred by owner decision on 2026-12-07; not fixed or suppressed.** Issue #57 is closed as completed because the remaining warning is an upstream compatibility limitation, not a warning caused by NosoGraph code. Issue #209 tracks keeping this status consistent across the backlog and tracker.
+
+- **Impact/rationale:** The warning still pollutes the ML-tier warning summary and may become a hard failure on a future dependency upgrade.
+- **Evidence:** The owner reports the calls originate in SHAP 0.51.0's `shap/plots/colors/_colors.py` (`set_bad`, `set_over`, and `set_under`). SHAP's fix (`cmap.with_extremes`) is available in 0.52+, whose releases require Python 3.12 or newer; this project continues to support Python 3.11. The owner reports no warning is triggered by NosoGraph-owned code. See [issue #57](https://github.com/AdamEddahmouni/nosograph/issues/57).
+- **Status:** Do not describe the warning as eliminated, and do not add a warning filter. Revisit if Python 3.11 support is dropped or a compatible upstream release becomes available.
 
 ### A4. Standardize remaining timestamp creation and serialization behind one UTC utility
 
