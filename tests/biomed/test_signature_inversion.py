@@ -7,9 +7,13 @@ import pytest
 from med_research.biomed.signature_inversion import (
     action_direction,
     auc,
+    direction_coverage,
     evaluate_repurposing,
     inversion_score,
+    inversion_score_structured,
     permutation_p_value,
+    phase_weight,
+    resolve_target_actions,
 )
 
 pytestmark = pytest.mark.unit
@@ -113,3 +117,67 @@ def test_evaluate_repurposing_is_deterministic():
     first = evaluate_repurposing(profiles, {"d1": SIGNATURE}, indications, permutations=50)
     second = evaluate_repurposing(profiles, {"d1": SIGNATURE}, indications, permutations=50)
     assert first == second
+
+
+def test_resolve_target_actions_maps_only_named_targets():
+    assert resolve_target_actions("JAK1 inhibitor; CD20 agonist", ["JAK1", "CD20"]) == {
+        "JAK1": -1,
+        "CD20": 1,
+    }
+    # A target the text never names keeps an unknown action.
+    assert resolve_target_actions("JAK1 inhibitor", ["JAK1", "CD20"]) == {"JAK1": -1}
+    # No target named at all: documented whole-text fallback.
+    assert resolve_target_actions("kinase inhibitor", ["A", "B"]) == {"A": -1, "B": -1}
+    assert resolve_target_actions("binding agent", ["A"]) == {}
+
+
+def test_phase_weight_orders_development_stages():
+    assert phase_weight("APPROVED") == 1.0
+    assert phase_weight("Phase 2") == 0.75
+    assert phase_weight("phase-3") == 0.9
+    assert phase_weight(None) == 1.0
+    assert phase_weight("unknown-stage") == 1.0
+
+
+def test_inversion_score_structured_uses_target_action_and_phase():
+    assert inversion_score_structured(["UP1"], "UP1 inhibitor", SIGNATURE) == pytest.approx(0.9)
+    assert inversion_score_structured(
+        ["UP1"], "UP1 inhibitor", SIGNATURE, phase="PHASE_2"
+    ) == pytest.approx(0.675)
+    # DOWN1 is not named by the text, so it no longer inherits the direction.
+    assert inversion_score_structured(
+        ["UP1", "DOWN1"], "UP1 inhibitor", SIGNATURE
+    ) == pytest.approx(0.9)
+
+
+def test_direction_coverage_counts_resolved_pairs():
+    coverage = direction_coverage(
+        {
+            "A": {"targets": ["UP1"], "mechanism": "UP1 inhibitor"},
+            "B": {"targets": ["X", "Y"], "mechanism": "kinase inhibitor"},
+        }
+    )
+    assert coverage["target_pairs"] == 3
+    assert coverage["resolved_pairs"] == 3
+    assert coverage["resolved_fraction"] == 1.0
+
+
+def test_evaluate_repurposing_accepts_a_custom_scorer():
+    profiles = {
+        "A": {"targets": ["UP1"], "mechanism": "UP1 inhibitor"},
+        "B": {"targets": ["DOWN1"], "mechanism": "DOWN1 agonist"},
+        "C": {"targets": ["UP1"], "mechanism": "UP1 agonist"},
+        "D": {"targets": ["DOWN1"], "mechanism": "DOWN1 inhibitor"},
+    }
+    indications = {"d1": {"A", "B"}}
+    seen: list[str] = []
+
+    def scorer(profile, signature):
+        seen.append(str(profile["mechanism"]))
+        return 1.0 if profile["mechanism"] in {"UP1 inhibitor", "DOWN1 agonist"} else 0.0
+
+    result = evaluate_repurposing(
+        profiles, {"d1": SIGNATURE}, indications, permutations=20, scorer=scorer
+    )
+    assert len(seen) == len(profiles)
+    assert result["per_disease"][0]["auc"] == 1.0

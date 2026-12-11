@@ -1,0 +1,132 @@
+{
+  "aggregate": {
+    "drugs": 337,
+    "evaluated_diseases": 7,
+    "fraction_significant": 0.5714,
+    "mean_auc": 0.5282,
+    "mean_precision_at_k": 0.4571,
+    "resolved_fraction": 0.9152,
+    "resolved_pairs": 745,
+    "target_pairs": 814,
+    "top1_positive_fraction": 0.4286
+  },
+  "contract_hash": "5e4da11741949213e467f2369dd4e3a1e3604c59177f6809bb31db91b49f9dc0",
+  "contract_id": "hyp_19e94ce0124a",
+  "parameters": {
+    "k": 5,
+    "permutations": 200,
+    "seed": 0
+  },
+  "per_disease": [
+    {
+      "auc": 0.5167,
+      "disease_id": "ad",
+      "negatives": 277,
+      "nominated": [
+        "CHEMBL103667",
+        "CHEMBL1064"
+      ],
+      "p_value": 0.0348,
+      "positives": 60,
+      "precision_at_k": 0.6,
+      "top_drug": "CHEMBL1743004",
+      "top_drug_known": true,
+      "top_drug_mechanism": "Amyloid-beta A4 protein inhibitor"
+    },
+    {
+      "auc": 0.5195,
+      "disease_id": "ibd",
+      "negatives": 277,
+      "nominated": [
+        "CHEMBL1201572",
+        "CHEMBL1201830"
+      ],
+      "p_value": 0.0448,
+      "positives": 60,
+      "precision_at_k": 0.6,
+      "top_drug": "CHEMBL1201572",
+      "top_drug_known": false,
+      "top_drug_mechanism": "TNF-alpha inhibitor"
+    },
+    {
+      "auc": 0.5588,
+      "disease_id": "ra",
+      "negatives": 277,
+      "nominated": [
+        "CHEMBL1201581",
+        "CHEMBL1201833",
+        "CHEMBL1200699",
+        "CHEMBL1201830"
+      ],
+      "p_value": 0.005,
+      "positives": 60,
+      "precision_at_k": 0.2,
+      "top_drug": "CHEMBL1201572",
+      "top_drug_known": true,
+      "top_drug_mechanism": "TNF-alpha inhibitor"
+    },
+    {
+      "auc": 0.5251,
+      "disease_id": "sle",
+      "negatives": 277,
+      "nominated": [
+        "CHEMBL1690",
+        "CHEMBL4297995",
+        "CHEMBL4650245"
+      ],
+      "p_value": 0.0846,
+      "positives": 60,
+      "precision_at_k": 0.4,
+      "top_drug": "CHEMBL1690",
+      "top_drug_known": false,
+      "top_drug_mechanism": "Toll-like receptor 7 antagonist"
+    },
+    {
+      "auc": 0.5178,
+      "disease_id": "ss",
+      "negatives": 277,
+      "nominated": [
+        "CHEMBL1201581",
+        "CHEMBL1201833"
+      ],
+      "p_value": 0.0597,
+      "positives": 60,
+      "precision_at_k": 0.6,
+      "top_drug": "CHEMBL1789843",
+      "top_drug_known": true,
+      "top_drug_mechanism": "Tumor necrosis factor ligand superfamily member 13B inhibitor"
+    },
+    {
+      "auc": 0.5439,
+      "disease_id": "ssc",
+      "negatives": 277,
+      "nominated": [
+        "CHEMBL1908391",
+        "CHEMBL3545176",
+        "CHEMBL107367"
+      ],
+      "p_value": 0.01,
+      "positives": 60,
+      "precision_at_k": 0.4,
+      "top_drug": "CHEMBL1908391",
+      "top_drug_known": false,
+      "top_drug_mechanism": "Fibroblast growth factor receptor 3 inhibitor"
+    },
+    {
+      "auc": 0.5159,
+      "disease_id": "t1d",
+      "negatives": 277,
+      "nominated": [
+        "CHEMBL1201830",
+        "CHEMBL1201572",
+        "CHEMBL1201833"
+      ],
+      "p_value": 0.1194,
+      "positives": 60,
+      "precision_at_k": 0.4,
+      "top_drug": "CHEMBL1201830",
+      "top_drug_known": false,
+      "top_drug_mechanism": "Interleukin-1 beta inhibitor"
+    }
+  ]
+}
