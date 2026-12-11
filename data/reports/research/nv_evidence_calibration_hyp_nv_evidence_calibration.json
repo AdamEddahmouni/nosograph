@@ -1,0 +1,63 @@
+{
+  "benchmark": {
+    "adjudicated_scores": {
+      "case_report": 0.3,
+      "observational_cohort": 0.7,
+      "phase3_rct": 0.9,
+      "preprint": 0.4,
+      "regulatory_label": 0.95
+    },
+    "adjudication_rationale": {
+      "case_report": "Single patient, no control, no generalizable effect estimate.",
+      "observational_cohort": "Longitudinal but non-randomized; confounding is possible.",
+      "phase3_rct": "Randomized controlled design with a pre-specified primary analysis.",
+      "preprint": "Not peer reviewed; methods and analysis may change.",
+      "regulatory_label": "Authoritative for approved labeling, not for efficacy beyond its studies."
+    },
+    "cases": 200,
+    "score_protocol": "Mean of the ordinal values of eight existing EvidenceQuality dimensions (study_design, species_context, statistical_quality, sample_size_context, human_review, source_quality, replication, directness). Unknown = 0.6. This is a monotone summary of the existing heuristic, not a new classifier."
+  },
+  "contract_hash": "2a0cbe475da2fa823303a11ba419f51ae09f68d86ffc89604fd07e50ed5ecbe6",
+  "contract_id": "hyp_nv_evidence_calibration",
+  "metrics": {
+    "cases": 200,
+    "discrimination_auc": 0.7741,
+    "false_high_rate": 0.0,
+    "mean_absolute_calibration_error": 0.2106,
+    "negative_control": true,
+    "overconfidence_fraction": 0.335,
+    "per_design": {
+      "case_report": {
+        "adjudicated": 0.3,
+        "mean_score": 0.7188
+      },
+      "observational_cohort": {
+        "adjudicated": 0.7,
+        "mean_score": 0.7361
+      },
+      "phase3_rct": {
+        "adjudicated": 0.9,
+        "mean_score": 0.7711
+      },
+      "preprint": {
+        "adjudicated": 0.4,
+        "mean_score": 0.5985
+      },
+      "regulatory_label": {
+        "adjudicated": 0.95,
+        "mean_score": 0.6794
+      }
+    },
+    "positive_control": true,
+    "score_protocol": "Mean of the ordinal values of eight existing EvidenceQuality dimensions (study_design, species_context, statistical_quality, sample_size_context, human_review, source_quality, replication, directness). Unknown = 0.6. This is a monotone summary of the existing heuristic, not a new classifier."
+  },
+  "observed": {
+    "discrimination_auc": 0.7741,
+    "mean_absolute_calibration_error": 0.2106,
+    "overconfidence_fraction": 0.335
+  },
+  "parameters": {
+    "cases_per_design": 40,
+    "seed": 0
+  }
+}

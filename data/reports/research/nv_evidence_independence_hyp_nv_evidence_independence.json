@@ -1,0 +1,35 @@
+{
+  "contract_hash": "9c2d2c9099b538687d590726d6fe121a9d598d989f2c96365ab74450a09b264b",
+  "contract_id": "hyp_nv_evidence_independence",
+  "observed": {
+    "duplicate_collapse_rate": 1.0,
+    "false_merge_rate": 0.0,
+    "lineage_reduction_fraction": 0.5
+  },
+  "parameters": {
+    "copies": 2,
+    "distinct_pairs": 60,
+    "seed": 0,
+    "studies": 60
+  },
+  "real_store": {
+    "available": true,
+    "path": "data\\biomedical.sqlite3",
+    "readout": {
+      "duplicate_collapse_rate": 0.0,
+      "false_merge_rate": 0.0,
+      "lineage_reduction_fraction": 0.0,
+      "lineage_source_count": 168976,
+      "raw_source_count": 168976,
+      "records": 169653
+    }
+  },
+  "synthetic": {
+    "duplicate_collapse_rate": 1.0,
+    "false_merge_rate": 0.0,
+    "lineage_reduction_fraction": 0.5,
+    "lineage_source_count": 60,
+    "raw_source_count": 120,
+    "records": 120
+  }
+}
