@@ -1,0 +1,57 @@
+{
+  "actives": 25,
+  "attempted": 88,
+  "auc": 0.9095,
+  "auc_p_value": 0.002,
+  "chembl_target": {
+    "pref_name": "Vitamin D3 receptor",
+    "target_chembl_id": "CHEMBL1977"
+  },
+  "cutoff": 10,
+  "decoy_summary": {
+    "actives": 25,
+    "actives_with_decoys": 10,
+    "mean_decoys_per_active": 2.52,
+    "total_decoys": 63
+  },
+  "decoys": 63,
+  "docked": 88,
+  "docked_fraction": 1.0,
+  "enrichment_factors": {
+    "ef_10pct": 3.1289,
+    "ef_1pct": 0.0,
+    "ef_5pct": 2.64
+  },
+  "gene": "VDR",
+  "n_actives": 25,
+  "n_decoys": 63,
+  "n_scored": 88,
+  "precision_at_cutoff": 0.9,
+  "random_auc": 0.5,
+  "raw_vina_scores": {
+    "active:CHEMBL214662": -13.32,
+    "active:CHEMBL214695": -12.76,
+    "active:CHEMBL215199": -12.65,
+    "active:CHEMBL216037": -12.54,
+    "active:CHEMBL383902": -13.01,
+    "active:CHEMBL383910": -12.42,
+    "active:CHEMBL385765": -12.72,
+    "active:CHEMBL386412": -12.67,
+    "active:CHEMBL387473": -13.1,
+    "decoy:CHEMBL269510": -13.34
+  },
+  "score_basis": "vina",
+  "target": "VDR",
+  "top_compounds": [
+    "decoy:CHEMBL269510",
+    "active:CHEMBL214662",
+    "active:CHEMBL387473",
+    "active:CHEMBL383902",
+    "active:CHEMBL214695",
+    "active:CHEMBL385765",
+    "active:CHEMBL386412",
+    "active:CHEMBL215199",
+    "active:CHEMBL216037",
+    "active:CHEMBL383910"
+  ]
+}

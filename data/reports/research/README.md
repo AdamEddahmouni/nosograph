@@ -163,6 +163,12 @@ verdict. The first attempt is kept because its failure found a real path bug
 (ids with `:` were silently written as alternate data streams, so nothing
 reached Vina).
 
+**Replication on a second target:** VDR (tuberculosis), contract
+`hyp_b01121d8dab9` - 25 ChEMBL actives vs 63 matched decoys, 88/88 docked,
+**AUC 0.9095 (p=0.002)**, EF 5% 2.64, EF 10% 3.13, precision@10 0.9. It is
+refuted only on EF 1% (0.0): a single decoy tops the ranking, the same failure
+mode as IRAK4, while the global separation is even stronger.
+
 ## Interpreting the results
 
 Cross-disease transfer ranked held-out Open Targets associations better than
