@@ -16,6 +16,23 @@ disease picker now share one formal display-tier model (`curation_tiers`), so
 scaffolds can no longer read as curated modules.
 A2 (httpx2), A3 (SHAP/Matplotlib), A4 (UTC utility), and A6 (PyPI publishing) remain open.
 
+Reconciliation (2026-12-11, `split/research-discovery-experiments`): live-broken clients
+and latent defects found while running the research program are now fixed. The GWAS
+Catalog client in `pipeline/bioinformatics/gwas.py` and
+`pipeline/evidence_workspace/sources.py` targeted the retired v1 REST API (HTTP 410) and
+now use v2 (`/v2/studies`, `/v2/associations`, `/v2/single-nucleotide-polymorphisms`).
+`search_geo_datasets` no longer discards every result when one esummary entry returns a
+sample list instead of a count. Docking grids in `targets_config.json` are anchored to
+their co-crystallized ligands, and targets without any chain-A holo ligand are explicitly
+marked unvalidated instead of keeping boxes that lay outside the receptor. Compound ids
+containing `:` are sanitized before filesystem use (on Windows they were silently written
+as NTFS alternate data streams, so Vina received no ligands). `vina_setup.py` points at
+the current forlilab release and selects the macOS asset by CPU architecture. New sync
+lifecycles exist for ClinVar, GWAS Catalog, Reactome, GO and PubMed, and tuberculosis is
+the 24th L3 consensus member (GEO-derived, with study accessions). Tracker: #70, #71,
+#73-#77, #79 and #88 were closed with evidence; #72, #78, #87, #91 and #92 carry precise
+partial-status comments. A2, A3, A4 and A6 remain open.
+
 ### A1. Continue the incremental mypy ratchet across remaining runtime boundaries
 
 > **Resolved on `master` via PR #102; published package version remains 0.2.1.** All 60 pre-existing mypy errors across 46 legacy runtime files have been fixed without new ignores or type suppression. `BasePipelineModule.report()` and all 18 pipeline module adapters are strictly aligned on `provenance: ProvenanceMetadata | None = None`. All pipeline `generate_*_report` and `render_report` helpers accept `ProvenanceMetadata | Mapping[str, Any] | None`. Web routers return typed Pydantic models / TypedDicts matching `pipeline.results`. `python -m mypy <full Makefile list>` exits 0 across the Makefile file-list ratchet. In `.github/workflows/test.yml`, `continue-on-error: true` and `|| true` have been removed, so the standalone `typecheck` job runs `make typecheck` strictly. Phase 2 adds `typecheck` to the Tests aggregator `needs:` list so a red ratchet fails the required `Tests` check. Do not call this a published v0.3.0.
