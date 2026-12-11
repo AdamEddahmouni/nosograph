@@ -54,6 +54,20 @@ def _system() -> str:
         return "linux"
 
 
+def _darwin_arch() -> str:
+    """Release asset suffix for the current macOS architecture."""
+    machine = platform.machine().lower()
+    return "aarch64" if machine in {"arm64", "aarch64"} else "x86_64"
+
+
+def download_info(system: str) -> dict[str, str]:
+    """Platform download entry; macOS selects the asset by CPU architecture."""
+    info = dict(VINA_DOWNLOADS[system])
+    if system == "darwin":
+        info["url"] = f"{_VINA_BASE}/vina_{VINA_VERSION}_mac_{_darwin_arch()}"
+    return info
+
+
 def check_vina() -> str | None:
     """Check if Vina binary is available on PATH or in project bin/."""
     candidates = ["vina", "vina.exe"]
@@ -84,7 +98,7 @@ def download_vina(auto: bool = False) -> str | None:
         logger.info(f"❌ Unsupported platform: {sys.platform}")
         return None
 
-    info = VINA_DOWNLOADS[sys_name]
+    info = download_info(sys_name)
     dest = BIN_DIR / info["filename"]
 
     if dest.is_file():

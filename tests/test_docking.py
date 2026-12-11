@@ -364,6 +364,15 @@ def test_vina_setup_system(monkeypatch):
     assert sysname in ("win32", "darwin", "linux")
 
 
+def test_vina_setup_darwin_arch_selects_asset(monkeypatch):
+    from med_research.pipeline.virtual_screening import vina_setup
+
+    monkeypatch.setattr(vina_setup.platform, "machine", lambda: "arm64")
+    assert vina_setup.download_info("darwin")["url"].endswith("mac_aarch64")
+    monkeypatch.setattr(vina_setup.platform, "machine", lambda: "x86_64")
+    assert vina_setup.download_info("darwin")["url"].endswith("mac_x86_64")
+
+
 # ── Unit: Public API Functions ─────────────────────────────────────────────
 
 
