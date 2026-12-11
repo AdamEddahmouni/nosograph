@@ -136,14 +136,17 @@ native 4GF ranks 1/12 (-11.0 kcal/mol, ahead of avacopan at -10.6), AUC 1.0,
 |---|---|---|
 | `hyp_974ecc89ab39` | first attempt: ids containing `:` became NTFS streams, 0/146 docked | **refuted** |
 | `hyp_460d1a8505e8` | 25 ChEMBL IRAK4 actives vs 131 property-matched decoys, 146/146 docked | **refuted** - AUC 0.832 (p=0.002), EF 5% 3.48, EF 10% 3.24, but EF 1% 0.0 against the pre-registered 3.0 bar |
+| `hyp_035842cc317d` | paginated pool: same 25 actives vs 235 matched decoys, 250/250 docked | **refuted** - AUC 0.797 (p=0.002), EF 5% 3.47, EF 10% 2.92, EF 1% 0.0 |
 
-The overall ranking is strongly enriched (AUC 0.83 at p=0.002 with decoys matched
+The overall ranking is strongly enriched (AUC ~0.8 at p=0.002 with decoys matched
 on MW/logP/HBD/HBA/rotB/TPSA and Tanimoto < 0.35 to every active), yet the very
-top of the ranking is not: the best-scoring compound is a decoy. EF at 1% of a
-146-compound library is a single compound, so that metric is high-variance by
-construction -- the pre-registered bar was strict and it failed. The first
-attempt is kept because its failure found a real path bug (ids with `:` were
-silently written as alternate data streams, so nothing reached Vina).
+top of the ranking is not: the best-scoring compounds are decoys in every run.
+EF at 1% of a few hundred compounds is a handful of compounds, so that metric is
+high-variance by construction -- the pre-registered bar was strict and it failed.
+The per-gene results file is overwritten by each run; the ledger keeps every
+verdict. The first attempt is kept because its failure found a real path bug
+(ids with `:` were silently written as alternate data streams, so nothing
+reached Vina).
 
 ## Interpreting the results
 
