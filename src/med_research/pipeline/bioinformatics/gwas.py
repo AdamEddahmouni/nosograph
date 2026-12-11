@@ -1,12 +1,12 @@
 """
 Lupus GWAS Catalog Annotation
 
-Queries the NHGRI-EBI GWAS Catalog REST API for lupus-associated
+Queries the NHGRI-EBI GWAS Catalog REST API v2 for lupus-associated
 (SLE) variants, maps them to genes, and cross-references findings
 with the Lupus Knowledge Graph.
 
-API: https://www.ebi.ac.uk/gwas/rest/api
-No API key required. Rate-limited to ~1 request/second.
+API: https://www.ebi.ac.uk/gwas/rest/api/v2
+No API key required. The API allows 15 requests/second per IP.
 
 Usage:
     python gwas.py                      # Full analysis
@@ -19,7 +19,6 @@ import logging
 import os
 import sys
 from collections import defaultdict
-from functools import partial
 from pathlib import Path
 from typing import Any, cast
 
@@ -51,7 +50,7 @@ except ImportError:
 
 DATA_DIR = Path(__file__).parent / "data"
 
-GWAS_API = "https://www.ebi.ac.uk/gwas/rest/api"
+GWAS_API = "https://www.ebi.ac.uk/gwas/rest/api/v2"
 
 
 def _gwas_http_get(url: str, params: dict[str, Any], timeout: int = 30) -> "requests.Response":
@@ -112,6 +111,24 @@ def gwas_cache_path(disease_id: str = "sle") -> Path:
     return path
 
 
+def _normalize_study(row: dict) -> dict:
+    """Stable study shape for the rest of the pipeline (v1-compatible key names)."""
+    traits = [
+        str(trait.get("efo_id"))
+        for trait in row.get("efo_traits") or []
+        if isinstance(trait, dict) and trait.get("efo_id")
+    ]
+    pubmed = row.get("pubmed_id")
+    return {
+        "accessionId": row.get("accession_id", ""),
+        "title": row.get("disease_trait") or (traits[0] if traits else "Unknown"),
+        "publicationInfo": {"pubmedId": str(pubmed) if pubmed else ""},
+        "diseaseTrait": row.get("disease_trait", ""),
+        "efoTraitIds": traits,
+        "sampleSize": row.get("initial_sample_size", ""),
+    }
+
+
 def search_gwas_studies(
     query: str | None = None,
     max_results: int = 100,
@@ -121,6 +138,8 @@ def search_gwas_studies(
     """
     Search the GWAS Catalog for disease-associated studies.
 
+    Uses REST API v2 (``/studies?disease_trait=``). V2 matches trait names
+    exactly, so a term that is not an exact trait name contributes nothing.
     When ``query`` is omitted, uses the first term from
     :func:`disease_search_terms` for ``disease_id``.
     """
@@ -142,20 +161,20 @@ def search_gwas_studies(
     while len(studies) < max_results:
         try:
             resp = retry_with_backoff(
-                lambda: _gwas_http_get(
-                    f"{GWAS_API}/studies/search/findByDiseaseTrait",
-                    {"diseaseTrait": query, "size": 50},
+                lambda page=page: _gwas_http_get(
+                    f"{GWAS_API}/studies",
+                    {"disease_trait": query, "page": page, "size": 50},
                     timeout=30,
                 ),
                 source="GWAS search",
             )
             data = resp.json()
 
-            page_studies = data.get("_embedded", {}).get("studies", [])
+            page_studies = (data.get("_embedded") or {}).get("studies") or []
             if not page_studies:
                 break
 
-            studies.extend(page_studies)
+            studies.extend(_normalize_study(row) for row in page_studies)
             page += 1
             _tick(
                 progress_callback,
@@ -163,6 +182,10 @@ def search_gwas_studies(
                 min(len(studies), max_results),
                 max_results,
             )
+
+            total_pages = int((data.get("page") or {}).get("totalPages") or 0)
+            if page >= total_pages:
+                break
 
             # Rate limiting
             rate_limited_sleep(0.5)
@@ -184,24 +207,24 @@ def search_gwas_studies(
 
 
 def fetch_study_associations(study_accession: str) -> list:
-    """Fetch raw SNP-trait associations for a GWAS study.
+    """Fetch top associations for a GWAS study (REST API v2).
 
-    Returns raw association dicts with loci containing SNP rsIDs.
-    Gene resolution happens later via _resolve_snp_genes().
+    V2 association records already carry ``mapped_genes`` and ``locations``,
+    so no separate SNP resolution is needed.
     """
     associations: list[Any] = []
 
     try:
         resp = retry_with_backoff(
             lambda: _gwas_http_get(
-                f"{GWAS_API}/studies/{study_accession}/associations",
-                {"size": 100},
+                f"{GWAS_API}/associations",
+                {"accession_id": study_accession, "size": 100},
                 timeout=30,
             ),
             source=f"GWAS associations for {study_accession}",
         )
         data = resp.json()
-        return cast(list, data.get("_embedded", {}).get("associations", []))
+        return cast(list, (data.get("_embedded") or {}).get("associations") or [])
 
     except ExternalAPIError as e:
         logger.info(f"   ⚠️  {e}")
@@ -225,84 +248,34 @@ def fetch_study_associations(study_accession: str) -> list:
     return associations
 
 
-def _resolve_snp_details(
-    rsids: set[str],
-    progress_callback: StandardProgress | None = None,
-) -> dict[str, dict[str, Any]]:
-    """
-    Resolve SNP rsIDs to gene names + genomic locations.
-
-    Each SNP's genomicContexts provides gene names (gene.geneName)
-    and location info (location.chromosomeName, location.chromosomePosition).
-
-    Returns dict: {rsid: {"genes": [...], "chromosome": str, "position": int}}
-    """
-    snp_cache: dict[str, dict[str, Any]] = {}
-
-    unresolved = [r for r in rsids if r and r not in snp_cache]
-
-    if not unresolved:
-        return {r: snp_cache.get(r, {"genes": [], "chromosome": "", "position": 0}) for r in rsids}
-
-    logger.info(f"   🔬 Resolving {len(unresolved)} unique SNPs to genes + locations...")
-    resolved = 0
-
-    for i, rsid in enumerate(unresolved):
+def _association_p_value(assoc: dict) -> float | None:
+    """Best p-value from a v2 association record (direct value or mantissa/exponent)."""
+    value = assoc.get("p_value")
+    if value is not None:
         try:
-            resp = retry_with_backoff(
-                partial(
-                    _gwas_http_get,
-                    f"{GWAS_API}/singleNucleotidePolymorphisms/{rsid}",
-                    {},
-                    timeout=15,
-                ),
-                source=f"SNP resolution for {rsid}",
-            )
-            if resp.ok:
-                data = resp.json()
-                genes = []
-                chromosome = ""
-                position = 0
+            return float(value)
+        except (TypeError, ValueError):
+            pass
+    mantissa = assoc.get("pvalue_mantissa")
+    exponent = assoc.get("pvalue_exponent")
+    if mantissa is not None and exponent is not None:
+        try:
+            return float(mantissa) * (10 ** int(exponent))
+        except (TypeError, ValueError):
+            return None
+    return None
 
-                for ctx in data.get("genomicContexts", []):
-                    gene_info = ctx.get("gene")
-                    if gene_info and gene_info.get("geneName"):
-                        genes.append(gene_info["geneName"])
-                    # Capture location from first context with position data
-                    loc = ctx.get("location", {})
-                    if not chromosome and loc.get("chromosomeName"):
-                        chromosome = str(loc["chromosomeName"])
-                        position = int(loc.get("chromosomePosition", 0))
 
-                snp_cache[rsid] = {
-                    "genes": genes,
-                    "chromosome": chromosome,
-                    "position": position,
-                }
-                if genes:
-                    resolved += 1
-            else:
-                snp_cache[rsid] = {"genes": [], "chromosome": "", "position": 0}
-        except ExternalAPIError as e:
-            logger.info(f"   ⚠️  {e}")
-            snp_cache[rsid] = {"genes": [], "chromosome": "", "position": 0}
-        except json.JSONDecodeError as e:
-            err = classify_api_error(e, f"SNP resolution for {rsid}")
-            logger.info(f"   ⚠️  {err}")
-            snp_cache[rsid] = {"genes": [], "chromosome": "", "position": 0}
-        except requests.exceptions.RequestException as e:
-            err = classify_api_error(e, f"SNP resolution for {rsid}")
-            logger.info(f"   ⚠️  {err}")
-            snp_cache[rsid] = {"genes": [], "chromosome": "", "position": 0}
-
-        if (i + 1) % 20 == 0 or i == len(unresolved) - 1:
-            logger.info(f"      [{i + 1}/{len(unresolved)}] {resolved} SNPs mapped")
-        _tick(progress_callback, "resolving SNPs", i + 1, len(unresolved))
-
-        rate_limited_sleep(0.3)
-
-    logger.info(f"   ✅ Resolved {resolved}/{len(unresolved)} SNPs")
-    return {r: snp_cache.get(r, {"genes": [], "chromosome": "", "position": 0}) for r in rsids}
+def _split_location(location: str) -> tuple[str, int]:
+    """Split a v2 location string (``"6:32591896"``) into chromosome and position."""
+    text = str(location or "").strip()
+    if ":" not in text:
+        return "", 0
+    chromosome, _, position = text.partition(":")
+    try:
+        return chromosome, int(position)
+    except ValueError:
+        return chromosome, 0
 
 
 def extract_gene_associations(
@@ -312,11 +285,11 @@ def extract_gene_associations(
     progress_callback: StandardProgress | None = None,
 ) -> dict:
     """
-    Extract gene-level associations from GWAS studies.
+    Extract gene-level associations from GWAS Catalog v2 studies.
 
-    For each study, fetch SNP associations and map to genes.
-    When resolve_snps=True, follows SNP links to resolve rsIDs to genes
-    via the singleNucleotidePolymorphisms endpoint.
+    V2 association records already carry ``mapped_genes`` and ``locations``,
+    so genes are read directly. ``resolve_snps`` is accepted for API
+    compatibility and has no effect.
 
     Returns:
         {
@@ -324,14 +297,14 @@ def extract_gene_associations(
             "total_studies": n,
             "total_associations": n,
             "study_details": [...],
+            "snp_data": [...],
         }
     """
+    del resolve_snps  # v2 associations are already gene-mapped
     gene_map: defaultdict[str, dict[str, Any]] = defaultdict(lambda: {"studies": [], "best_p": 1.0})
     study_details = []
     total_associations = 0
-    all_rsids = set()
-    # Store (accession, title, pubmed_id, p_val, rsids) per association
-    assoc_records = []
+    snp_data: list[dict[str, Any]] = []
 
     study_limit = min(len(studies), max_studies)
     for i, study in enumerate(studies[:max_studies]):
@@ -353,102 +326,37 @@ def extract_gene_associations(
             }
 
             for assoc in raw_associations:
-                # Compute p-value from mantissa + exponent
-                p_val = None
-                mantissa = assoc.get("pvalueMantissa")
-                exponent = assoc.get("pvalueExponent")
-                if mantissa is not None and exponent is not None:
-                    try:
-                        p_val = float(mantissa) * (10 ** int(exponent))
-                    except (ValueError, TypeError):
-                        logger.info(
-                            f"   ⚠️  Could not parse p-value for association: mantissa={mantissa}, exponent={exponent}"
-                        )
-
-                # Collect rsIDs from all loci
-                rsids = []
-                for locus in assoc.get("loci", []):
-                    # Author-reported genes (immediate, no API call needed)
-                    reported = locus.get("authorReportedGenes", [])
-                    if isinstance(reported, list):
-                        for gene in reported:
-                            gene_name = (
-                                gene.get("geneName", gene) if isinstance(gene, dict) else gene
-                            )
-                            if gene_name:
-                                study_detail["genes"].add(str(gene_name))
-                                gene_map[str(gene_name)]["studies"].append(
-                                    {
-                                        "accession": accession,
-                                        "title": title[:120],
-                                        "pubmed_id": pubmed_id,
-                                        "p_value": p_val,
-                                    }
-                                )
-                                if p_val is not None:
-                                    gene_map[str(gene_name)]["best_p"] = min(
-                                        gene_map[str(gene_name)]["best_p"], float(p_val)
-                                    )
-
-                    # Collect SNP rsIDs for later resolution
-                    for allele in locus.get("strongestRiskAlleles", []):
-                        rs_name = allele.get("riskAlleleName", "")
-                        rsid = rs_name.split("-")[0] if "-" in rs_name else rs_name
-                        if rsid.startswith("rs"):
-                            rsids.append(rsid)
-                            all_rsids.add(rsid)
-
-                assoc_records.append(
-                    {
-                        "accession": accession,
-                        "title": title[:120],
-                        "pubmed_id": pubmed_id,
-                        "p_val": p_val,
-                        "rsids": rsids,
-                    }
-                )
-
-            study_details.append(study_detail)
-            total_associations += len(raw_associations)
-            rate_limited_sleep(0.5)  # Rate limiting between studies
-
-    # ── Resolve SNPs to genes + locations ────────────────────────────
-    snp_details: dict[str, dict[str, Any]] = {}
-    if resolve_snps and all_rsids:
-        logger.info(f"\n   🧬 Collected {len(all_rsids)} unique SNP rsIDs across all studies")
-        snp_details = _resolve_snp_details(all_rsids, progress_callback=progress_callback)
-
-        # Map resolved genes back to study/gene tracking
-        for record in assoc_records:
-            for rsid in record["rsids"]:
-                details = snp_details.get(rsid, {})
-                genes = details.get("genes", [])
-                for gene in genes:
-                    if gene:
-                        gene_map[gene]["studies"].append(
+                p_val = _association_p_value(assoc)
+                for gene_name in assoc.get("mapped_genes") or []:
+                    gene = str(gene_name).strip()
+                    if not gene:
+                        continue
+                    study_detail["genes"].add(gene)
+                    gene_map[gene]["studies"].append(
+                        {
+                            "accession": accession,
+                            "title": title[:120],
+                            "pubmed_id": pubmed_id,
+                            "p_value": p_val,
+                        }
+                    )
+                    if p_val is not None:
+                        gene_map[gene]["best_p"] = min(gene_map[gene]["best_p"], p_val)
+                for location in assoc.get("locations") or []:
+                    chromosome, position = _split_location(location)
+                    if chromosome and position and p_val and p_val > 0:
+                        snp_data.append(
                             {
-                                "accession": record["accession"],
-                                "title": record["title"],
-                                "pubmed_id": record["pubmed_id"],
-                                "p_value": record["p_val"],
+                                "association_id": assoc.get("association_id"),
+                                "chromosome": chromosome,
+                                "position": position,
+                                "p_value": p_val,
                             }
                         )
-                        if record["p_val"] is not None:
-                            gene_map[gene]["best_p"] = min(
-                                gene_map[gene]["best_p"], float(record["p_val"])
-                            )
 
-        # Update study_details with SNP-resolved genes
-        resolved_genes_by_study = defaultdict(set)
-        for record in assoc_records:
-            for rsid in record["rsids"]:
-                for gene in snp_details.get(rsid, {}).get("genes", []):
-                    if gene:
-                        resolved_genes_by_study[record["accession"]].add(gene)
-
-        for sd in study_details:
-            extra = resolved_genes_by_study.get(sd["accession"], set())
-            sd["genes"] = sorted(set(sd["genes"]) | extra)
+            study_details.append({**study_detail, "genes": sorted(study_detail["genes"])})
+            total_associations += len(raw_associations)
+            rate_limited_sleep(0.5)  # Rate limiting between studies
 
     # Sort genes by study count
     gene_associations = {}
@@ -458,22 +366,6 @@ def extract_gene_associations(
             "best_p_value": info["best_p"],
             "studies": info["studies"][:5],
         }
-
-    # Build SNP-level data for Manhattan plot
-    snp_data = []
-    for record in assoc_records:
-        if record["p_val"] is not None and record["p_val"] > 0:
-            for rsid in record["rsids"]:
-                details = snp_details.get(rsid, {})
-                if details.get("chromosome") and details.get("position"):
-                    snp_data.append(
-                        {
-                            "rsid": rsid,
-                            "chromosome": details["chromosome"],
-                            "position": details["position"],
-                            "p_value": record["p_val"],
-                        }
-                    )
 
     return {
         "gene_associations": gene_associations,
@@ -638,14 +530,26 @@ def run_gwas_analysis(
     logger.info("🔄 Searching GWAS Catalog...")
     search_terms = disease_search_terms(disease_id)
     all_studies = []
-    term_count = min(len(search_terms), 2)
-    for idx, term in enumerate(search_terms[:2], 1):
+    successful_terms = 0
+    for term in search_terms:
+        if successful_terms >= 2:
+            break
         studies = search_gwas_studies(
             term,
             max_results=max_studies // 2,
         )
         all_studies.extend(studies)
-        _tick(progress_callback, "searching GWAS catalog", idx, term_count)
+        _tick(
+            progress_callback,
+            "searching GWAS catalog",
+            min(len(all_studies), max_studies),
+            max_studies,
+        )
+        if studies:
+            # V2 matches trait names exactly, so terms that are not exact trait
+            # names return nothing; keep trying until two terms have produced
+            # results (the previous behaviour queried exactly two terms).
+            successful_terms += 1
         rate_limited_sleep(0.5)
 
     seen = set()
