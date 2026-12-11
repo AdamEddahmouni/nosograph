@@ -39,3 +39,49 @@ def test_clinical_trials_failure_isolated_at_source_boundary():
     assert result.records == []
     assert result.status.status == "error"
     assert "offline" in result.status.warning
+
+
+def test_fetch_gwas_live_uses_rest_v2(monkeypatch):
+    import requests
+
+    captured: dict = {}
+
+    class FakeResponse:
+        def raise_for_status(self) -> None:
+            return None
+
+        def json(self) -> dict:
+            return {
+                "_embedded": {
+                    "studies": [
+                        {
+                            "accession_id": "GCST1",
+                            "disease_trait": "systemic lupus erythematosus",
+                            "pubmed_id": 42,
+                            "efo_traits": [{"efo_id": "MONDO_0007915"}],
+                        }
+                    ]
+                }
+            }
+
+    def fake_get(url, params=None, timeout=None):
+        captured["url"] = url
+        captured["params"] = params
+        return FakeResponse()
+
+    monkeypatch.setattr(requests, "get", fake_get)
+    from med_research.pipeline.evidence_workspace.sources import _fetch_gwas_live
+
+    studies = _fetch_gwas_live("lupus", 5)
+
+    assert captured["url"].endswith("/v2/studies")
+    assert captured["params"]["disease_trait"] == "lupus"
+    assert studies == [
+        {
+            "accessionId": "GCST1",
+            "title": "systemic lupus erythematosus",
+            "publicationInfo": {"pubmedId": "42"},
+            "diseaseTrait": "systemic lupus erythematosus",
+            "efoTraitIds": ["MONDO_0007915"],
+        }
+    ]

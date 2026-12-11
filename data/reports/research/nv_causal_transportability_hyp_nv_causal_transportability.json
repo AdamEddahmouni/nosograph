@@ -1,0 +1,28 @@
+{
+  "contract_hash": "419cd0e71be405ef5b716df59dcba8e5c2386ec34fe0f56d23ac1db3d0ddb35a",
+  "contract_id": "hyp_nv_causal_transportability",
+  "observed": {
+    "max_bias_well_posed": 0.1032,
+    "positivity_diagnostic_correct": 1.0,
+    "transport_bias_ratio": 0.0722
+  },
+  "parameters": {
+    "seed": 0,
+    "source_n": 4000,
+    "target_n": 2000
+  },
+  "scenarios": {
+    "broken": {
+      "naive_bias": 2.9816,
+      "positivity_flagged": true,
+      "target_shift": 6.0,
+      "transported_bias": 0.2154
+    },
+    "well_posed": {
+      "naive_bias": 0.1032,
+      "positivity_flagged": false,
+      "target_shift": 0.2,
+      "transported_bias": 0.0095
+    }
+  }
+}

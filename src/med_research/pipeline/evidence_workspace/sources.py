@@ -197,19 +197,43 @@ class PubMedSource:
         return _run_fetcher(self.name, request, terms, self.fetcher)
 
 
+GWAS_API_V2 = "https://www.ebi.ac.uk/gwas/rest/api/v2"
+
+
 def _fetch_gwas_live(query: str, limit: int) -> list[dict[str, Any]]:
-    """Fetch GWAS studies while preserving HTTP failures for source isolation."""
+    """Fetch GWAS studies from REST API v2 (the v1 API was retired).
+
+    Rows are normalized to the shape the workspace record mapper expects
+    (``accessionId`` / ``title`` / ``publicationInfo.pubmedId``). HTTP failures
+    are preserved for source isolation.
+    """
     import requests
 
     response = requests.get(
-        "https://www.ebi.ac.uk/gwas/rest/api/studies/search/findByDiseaseTrait",
-        params=cast(dict[str, str | int], {"diseaseTrait": query, "size": min(limit, 50)}),
+        f"{GWAS_API_V2}/studies",
+        params=cast(dict[str, str | int], {"disease_trait": query, "size": min(limit, 50)}),
         timeout=30,
     )
     response.raise_for_status()
-    return cast(
-        list[dict[str, Any]], response.json().get("_embedded", {}).get("studies", [])[:limit]
-    )
+    rows = ((response.json().get("_embedded") or {}).get("studies") or [])[:limit]
+    studies: list[dict[str, Any]] = []
+    for row in rows:
+        if not isinstance(row, dict):
+            continue
+        studies.append(
+            {
+                "accessionId": row.get("accession_id", ""),
+                "title": row.get("disease_trait") or "Unknown",
+                "publicationInfo": {"pubmedId": str(row.get("pubmed_id") or "")},
+                "diseaseTrait": row.get("disease_trait", ""),
+                "efoTraitIds": [
+                    trait.get("efo_id")
+                    for trait in row.get("efo_traits") or []
+                    if isinstance(trait, dict)
+                ],
+            }
+        )
+    return studies
 
 
 def _fetch_fda_live(query: str, limit: int) -> list[dict[str, Any]]:

@@ -20,22 +20,23 @@ import urllib.request
 from pathlib import Path
 
 logger = logging.getLogger(__name__)
-VINA_VERSION = "1.2.5"
+VINA_VERSION = "1.2.7"
+_VINA_BASE = f"https://github.com/forlilab/AutoDock-Vina/releases/download/v{VINA_VERSION}"
 VINA_DOWNLOADS = {
     "win32": {
-        "url": f"https://github.com/ccsb-scripps/AutoDock-Vina/releases/download/v{VINA_VERSION}/vina_{VINA_VERSION}_win64.exe",
+        "url": f"{_VINA_BASE}/vina_{VINA_VERSION}_win.exe",
         "filename": "vina.exe",
     },
     "cygwin": {
-        "url": f"https://github.com/ccsb-scripps/AutoDock-Vina/releases/download/v{VINA_VERSION}/vina_{VINA_VERSION}_win64.exe",
+        "url": f"{_VINA_BASE}/vina_{VINA_VERSION}_win.exe",
         "filename": "vina.exe",
     },
     "darwin": {
-        "url": f"https://github.com/ccsb-scripps/AutoDock-Vina/releases/download/v{VINA_VERSION}/vina_{VINA_VERSION}_mac_12_64",
+        "url": f"{_VINA_BASE}/vina_{VINA_VERSION}_mac_x86_64",
         "filename": "vina",
     },
     "linux": {
-        "url": f"https://github.com/ccsb-scripps/AutoDock-Vina/releases/download/v{VINA_VERSION}/vina_{VINA_VERSION}_linux_x86_64",
+        "url": f"{_VINA_BASE}/vina_{VINA_VERSION}_linux_x86_64",
         "filename": "vina",
     },
 }
@@ -51,6 +52,20 @@ def _system() -> str:
         return "darwin"
     else:
         return "linux"
+
+
+def _darwin_arch() -> str:
+    """Release asset suffix for the current macOS architecture."""
+    machine = platform.machine().lower()
+    return "aarch64" if machine in {"arm64", "aarch64"} else "x86_64"
+
+
+def download_info(system: str) -> dict[str, str]:
+    """Platform download entry; macOS selects the asset by CPU architecture."""
+    info = dict(VINA_DOWNLOADS[system])
+    if system == "darwin":
+        info["url"] = f"{_VINA_BASE}/vina_{VINA_VERSION}_mac_{_darwin_arch()}"
+    return info
 
 
 def check_vina() -> str | None:
@@ -83,7 +98,7 @@ def download_vina(auto: bool = False) -> str | None:
         logger.info(f"❌ Unsupported platform: {sys.platform}")
         return None
 
-    info = VINA_DOWNLOADS[sys_name]
+    info = download_info(sys_name)
     dest = BIN_DIR / info["filename"]
 
     if dest.is_file():

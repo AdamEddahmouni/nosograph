@@ -1,0 +1,67 @@
+{
+  "analysis_plan": "Select actives (IC50 cutoff), build per-active property windows in ChEMBL, pick exclusive decoys with Tanimoto < 0.35 to all actives, dock everything against the validated grid, and report AUC, EF at 1/5/10% and the permutation p-value.",
+  "baseline": {
+    "description": "Random ranking gives AUC 0.5 and EF 1.0.",
+    "name": "chance enrichment"
+  },
+  "contract_id": "hyp_974ecc89ab39",
+  "controls": {
+    "confounders": [
+      "ChEMBL IC50 values mix assay formats and cell-free/cellular contexts",
+      "matched decoys are not guaranteed to be non-binders",
+      "the validated grid was derived from one co-crystallized ligand",
+      "Vina scoring is a crude approximation of binding free energy"
+    ],
+    "negative": "Decoys are property-matched and topology-dissimilar (Tanimoto < 0.35 to every active).",
+    "positive": "Actives are experimentally characterized inhibitors of the target."
+  },
+  "created_at": "2026-12-10T22:13:35.270764Z",
+  "data_sources": [
+    "ChEMBL target CHEMBL3778 (Homo sapiens IRAK4): IC50-filtered actives",
+    "ChEMBL molecule pool filtered by MW +/-15% and logP +/-0.7 per active",
+    "decoy selection: Tanimoto < 0.35 to every active; 500 permutations",
+    "AutoDock Vina 1.2.7 with the project's validated target grid"
+  ],
+  "metrics": [
+    {
+      "definition": "ROC-AUC of actives vs decoys by Vina score.",
+      "name": "auc",
+      "unit": ""
+    },
+    {
+      "definition": "Enrichment factor in the top 1% of the library.",
+      "name": "ef_1pct",
+      "unit": ""
+    },
+    {
+      "definition": "Docked compounds divided by attempted compounds.",
+      "name": "docked_fraction",
+      "unit": ""
+    }
+  ],
+  "predictions": [
+    {
+      "direction": "at_least",
+      "metric": "auc",
+      "statement": "AUC of actives against matched decoys is at least 0.70",
+      "threshold": 0.7
+    },
+    {
+      "direction": "at_least",
+      "metric": "ef_1pct",
+      "statement": "Enrichment factor at 1% is at least 3.0",
+      "threshold": 3.0
+    },
+    {
+      "direction": "at_least",
+      "metric": "docked_fraction",
+      "statement": "At least 80% of prepared compounds dock successfully",
+      "threshold": 0.8
+    }
+  ],
+  "question": "Do 25 ChEMBL actives for IRAK4 rank above 131 property-matched, topology-dissimilar decoys in AutoDock Vina docking?",
+  "rationale": "A single native ligand cannot estimate enrichment. Many actives with matched decoys remove the size/lipophilicity shortcut, and the AUC / EF bars are fixed before docking.",
+  "status": "pre-registered",
+  "title": "Property-matched decoy benchmark for IRAK4 docking",
+  "version": 1
+}

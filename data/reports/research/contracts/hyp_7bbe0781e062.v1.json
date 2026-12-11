@@ -1,0 +1,67 @@
+{
+  "analysis_plan": "Dock the native ligand together with the decoy library into the ligand-derived grid, rank by best Vina score (more negative first), and evaluate native rank, AUC and successful-docking count against the pre-registered bars.",
+  "baseline": {
+    "description": "With one active among N compounds the chance AUC is 0.5 and the expected rank is (N+1)/2.",
+    "name": "random decoy ranking"
+  },
+  "contract_id": "hyp_7bbe0781e062",
+  "controls": {
+    "confounders": [
+      "one active per target makes AUC and EF coarse",
+      "decoys are approved drugs, not property-matched decoys",
+      "Vina scoring has a limited dynamic range for large ligands",
+      "the grid is derived from the native ligand, which favours redocking"
+    ],
+    "negative": "Decoy drugs are unrelated to the target pocket.",
+    "positive": "The native ligand is present in the docked library by construction."
+  },
+  "created_at": "2026-12-08T05:27:29.392371Z",
+  "data_sources": [
+    "RCSB structure 4YP8 (chain A, ligand native_4GF)",
+    "decoy library: sle module approved drugs with published SMILES",
+    "AutoDock Vina 1.2.7 via the project helper",
+    "expected docked compounds: 16"
+  ],
+  "metrics": [
+    {
+      "definition": "1-based position of the native ligand in the score ranking.",
+      "name": "native_rank",
+      "unit": ""
+    },
+    {
+      "definition": "ROC-AUC of the native ligand against the decoy compounds.",
+      "name": "auc",
+      "unit": ""
+    },
+    {
+      "definition": "Number of compounds with a successful Vina score.",
+      "name": "docked",
+      "unit": ""
+    }
+  ],
+  "predictions": [
+    {
+      "direction": "at_most",
+      "metric": "native_rank",
+      "statement": "The native ligand ranks in the top five docked compounds",
+      "threshold": 5.0
+    },
+    {
+      "direction": "at_least",
+      "metric": "auc",
+      "statement": "The native ligand's AUC against decoys is at least 0.6667",
+      "threshold": 0.6667
+    },
+    {
+      "direction": "at_least",
+      "metric": "docked",
+      "statement": "At least ten compounds dock successfully",
+      "threshold": 10.0
+    }
+  ],
+  "question": "Does AutoDock Vina rank the co-crystallized ligand of IRAK4 (4YP8) above a decoy library of approved drugs?",
+  "rationale": "A retrospective grid derived from the native ligand could flatter the docking setup. Registering the rank and AUC bars before the run makes the validation falsifiable; the decoy library is unrelated approved drugs so the native ligand has to win on shape complementarity.",
+  "status": "pre-registered",
+  "title": "Prospective redocking validation for IRAK4",
+  "version": 1
+}

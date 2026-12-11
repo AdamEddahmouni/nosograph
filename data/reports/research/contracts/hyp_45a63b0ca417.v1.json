@@ -1,0 +1,67 @@
+{
+  "analysis_plan": "Retrieve each configured query, dedupe by PMID, map to evidence records, extract claims with the deterministic rules, group by subject, and rank contested subjects. Report the per-subject sides with citations for hand review.",
+  "baseline": {
+    "description": "A literature with no disagreement yields zero contested entities; any finding must clear the score bar rather than mere existence.",
+    "name": "concordant literature"
+  },
+  "contract_id": "hyp_45a63b0ca417",
+  "controls": {
+    "confounders": [
+      "rule-based polarity is keyword negation: low recall and precision",
+      "Europe PMC snippets are truncated to the abstract/title head",
+      "the query set, not the whole literature, defines the corpus",
+      "a contradiction is not evidence that either study is wrong"
+    ],
+    "negative": "Neutral relationships (associated_with) cannot produce contradictions; a corpus with only neutral claims yields zero.",
+    "positive": "A synthetic pair ('improved' vs 'failed to improve') for the module's first drug must be detected by the same pipeline."
+  },
+  "created_at": "2026-12-08T03:08:07.409288Z",
+  "data_sources": [
+    "Europe PMC PubMed retrieval, 5 configured queries, 75 records, retrieved_at 2026-12-08T03:08:07.391344+00:00",
+    "max results per query: 25",
+    "deterministic rules extraction (no LLM)",
+    "curated disease module: sle"
+  ],
+  "metrics": [
+    {
+      "definition": "Entities with at least one supporting and one contradicting claim.",
+      "name": "contradiction_subjects",
+      "unit": ""
+    },
+    {
+      "definition": "Contested entities whose subject type is 'drug'.",
+      "name": "drug_contradictions",
+      "unit": ""
+    },
+    {
+      "definition": "Score of the top-ranked contradiction: weaker_side_sources * 2 + mean confidence + 0.1 * independent sources.",
+      "name": "top_contradiction_score",
+      "unit": ""
+    }
+  ],
+  "predictions": [
+    {
+      "direction": "at_least",
+      "metric": "contradiction_subjects",
+      "statement": "At least one entity has both supporting and contradicting claims",
+      "threshold": 1.0
+    },
+    {
+      "direction": "at_least",
+      "metric": "drug_contradictions",
+      "statement": "At least one contested entity is a drug",
+      "threshold": 1.0
+    },
+    {
+      "direction": "at_least",
+      "metric": "top_contradiction_score",
+      "statement": "The top contradiction's score is at least 3.0",
+      "threshold": 3.0
+    }
+  ],
+  "question": "For the persistent PubMed corpus of sle, does the extracted evidence contain entities with both supporting and contradicting claims, at least one of them a drug, with a top-ranked disagreement above a minimal provenance bar?",
+  "rationale": "A contradiction engine is only meaningful if the literature actually disagrees about a tracked entity. Pre-registering the minimum bar keeps an empty or single-sided corpus from being reported as a success.",
+  "status": "pre-registered",
+  "title": "Literature contradiction scan for sle",
+  "version": 1
+}

@@ -1,0 +1,57 @@
+{
+  "analysis_plan": "Assemble the labeled benchmark, score every case with the existing heuristic, and compute overconfidence, discrimination and calibration error.",
+  "baseline": {
+    "description": "Every record scored tier 3 at 0.6 regardless of design.",
+    "name": "unknown-preserving baseline"
+  },
+  "contract_id": "hyp_nv_evidence_calibration",
+  "controls": {
+    "confounders": [
+      "adjudicated scores are judgement calls",
+      "metadata design labels can be incomplete"
+    ],
+    "negative": "Unknown-design records must not be scored as if they were strong.",
+    "positive": "A regulatory label or phase 3 RCT must outrank a preprint or case report."
+  },
+  "created_at": "2026-12-11T03:55:02.206413Z",
+  "data_sources": [
+    "evidence records with design labels from source metadata (FDA label, phase 3 RCT, observational cohort, preprint, case report)",
+    "adjudicated quality scores fixed before scoring"
+  ],
+  "metrics": [
+    {
+      "definition": "Fraction scored > adjudicated + 0.2.",
+      "name": "overconfidence_fraction",
+      "unit": ""
+    },
+    {
+      "definition": "AUC separating strong from weak designs.",
+      "name": "discrimination_auc",
+      "unit": ""
+    },
+    {
+      "definition": "Mean |score - adjudicated|.",
+      "name": "mean_absolute_calibration_error",
+      "unit": ""
+    }
+  ],
+  "predictions": [
+    {
+      "direction": "at_most",
+      "metric": "overconfidence_fraction",
+      "statement": "At most 25% of cases are overconfident by more than 0.2",
+      "threshold": 0.25
+    },
+    {
+      "direction": "at_least",
+      "metric": "discrimination_auc",
+      "statement": "The heuristic discriminates strong from weak designs (AUC >= 0.70)",
+      "threshold": 0.7
+    }
+  ],
+  "question": "How overconfident is the existing evidence-quality heuristic on cases whose study design is known from public metadata?",
+  "rationale": "Quality scores drive ranking and gap severity. If the heuristic assigns high scores to weak designs, downstream claims inherit that optimism.",
+  "status": "pre-registered",
+  "title": "Evidence-quality heuristics are calibrated on known-design cases",
+  "version": 1
+}

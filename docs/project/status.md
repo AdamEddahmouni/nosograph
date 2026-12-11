@@ -18,7 +18,7 @@ NosoGraph is open-source research software for connecting biomedical knowledge, 
 | Harvest catalog entries | 10,391 | full-corpus (`disease_registry.json`) |
 | Strict L2-validated modules | 88 | **n=500 sample** |
 | L3 curated literature consensus (sample) | 2 | **n=500 sample** (`ad`, `acute_myeloid_leukemia`); hand-curated gene list, study accessions not recorded |
-| L3 consensus membership | 23 | full-corpus (`CURATED_CONSENSUS_DISEASES`); curated literature consensus |
+| L3 consensus membership | 24 | full-corpus (`CURATED_CONSENSUS_DISEASES`); curated literature consensus plus a GEO-derived tuberculosis consensus (GSE279063) |
 | Reference modules | 6 | full-corpus |
 | CI-validated modules | 8 | full-corpus; hosted CI `--strict` |
 | Registered pipeline adapters | 25 | full-corpus (`list_modules()`) |
@@ -38,7 +38,7 @@ Registry breadth is not curation depth. L2=88 is not “88 of 88 of the whole re
 | Evidence Workspace | `BETA` | Multi-source evidence, claims, and ranked research hypotheses. |
 | NosoGraph Compare | `BETA` | Deterministic 2–5-condition comparison with explicit missingness and exports. |
 | Literature mining | implemented | Adapter + PubMed/Europe PMC connectors; not a separate “intelligence product.” |
-| Open Targets synchronization | `EXPERIMENTAL` | A limited vertical sync slice and dry-run workflow. HPOA and MONDO are also registered sync sources; hosted dry-run proof exists only for Open Targets. |
+| Open Targets synchronization | `EXPERIMENTAL` | A limited vertical sync slice and dry-run workflow. HPOA, MONDO, ClinVar, GWAS Catalog, Reactome, GO and PubMed are also registered sync sources; hosted dry-run proof exists only for Open Targets. |
 | `DEMO_MODE` | implemented, default off | Local opt-in read-only mode with fail-closed safety controls (PR #116). **Not deployed.** |
 | Public hosted demo | `PLANNED` | Not deployed. No public app URL. |
 | Optional LLM enrichment | `EXPERIMENTAL` | Not required for deterministic core workflows. |

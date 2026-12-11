@@ -67,11 +67,11 @@ Backlog reconciliation (2026-11-30, `master` `271bdca73`): PR #134 merged and PR
 | Item | Status |
 |------|--------|
 | Public read-only demo (`DEMO_MODE`, safe dataset) | `DEMO_MODE` + fixture snapshot builder / `nosograph demo` **implemented** for local/self-host (default off), with fail-closed read-only safety controls (PR #116). Compose **`demo`** profile documented. **Not deployed** — no hosted public app (#68). |
-| Source sync expansion (HPOA, MONDO, ClinicalTrials.gov) | HPOA and MONDO are now **registered sync sources** with checksum/diff logic; hosted dry-run proof still exists only for Open Targets. Full lifecycle support (#70, #71) and ClinicalTrials.gov (#72) remain PLANNED |
+| Source sync expansion (HPOA, MONDO, ClinVar, GWAS Catalog, Reactome/GO, PubMed, ClinicalTrials.gov) | **HPOA, MONDO, ClinVar, GWAS Catalog, Reactome, GO and PubMed are registered sync sources** with version discovery, checksum/diff logic and fixture-backed tests (#70, #71, #73–#76). ClinicalTrials.gov (#72) remains PLANNED |
 | Phenopacket export prototype | PLANNED / `NOT_IMPLEMENTED` |
 | Python SDK (OpenAPI-generated) | PLANNED |
 | Literature intelligence foundation | **Implemented** as `literature_mining` + workspace PubMed connectors (tested in unit/integration as applicable). Productized “intelligence layer” still PLANNED. |
-| Deep reference disease curation (L3) | Consensus membership **23** (code). Public L3=2 is an n=500 sample. Full-corpus L3 depth still PLANNED. |
+| Deep reference disease curation (L3) | Consensus membership **24** (code), including a GEO-derived tuberculosis consensus with recorded study accessions (GSE279063). Public L3=2 is an n=500 sample. Full-corpus L3 depth still PLANNED. |
 
 ---
 

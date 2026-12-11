@@ -1,0 +1,63 @@
+{
+  "analysis_plan": "Simulate both scenarios with a fixed seed, estimate the transported effect, compare to the known truth, and run the positivity diagnostic.",
+  "baseline": {
+    "description": "Apply the source-population effect to the target population.",
+    "name": "naive extrapolation"
+  },
+  "contract_id": "hyp_nv_causal_transportability",
+  "controls": {
+    "confounders": [
+      "estimator choice affects the ratio",
+      "synthetic truth is not a biological guarantee"
+    ],
+    "negative": "The broken scenario must be flagged by the diagnostic.",
+    "positive": "The well-posed scenario keeps both estimators close to truth."
+  },
+  "created_at": "2026-12-11T03:55:02.206413Z",
+  "data_sources": [
+    "synthetic source and target populations with a known effect",
+    "one well-posed scenario and one with deliberately violated positivity"
+  ],
+  "metrics": [
+    {
+      "definition": "|bias transport| / |bias naive| in the broken scenario.",
+      "name": "transport_bias_ratio",
+      "unit": ""
+    },
+    {
+      "definition": "max(|bias naive|, |bias transport|) when positivity holds.",
+      "name": "max_bias_well_posed",
+      "unit": ""
+    },
+    {
+      "definition": "1 when the flag matches the scenario, else 0.",
+      "name": "positivity_diagnostic_correct",
+      "unit": ""
+    }
+  ],
+  "predictions": [
+    {
+      "direction": "at_most",
+      "metric": "transport_bias_ratio",
+      "statement": "In the broken scenario the transported estimate is at least 50% less biased",
+      "threshold": 0.5
+    },
+    {
+      "direction": "at_most",
+      "metric": "max_bias_well_posed",
+      "statement": "Both estimators are near-unbiased in the well-posed scenario",
+      "threshold": 0.1
+    },
+    {
+      "direction": "at_least",
+      "metric": "positivity_diagnostic_correct",
+      "statement": "The positivity diagnostic flags exactly the broken scenario",
+      "threshold": 1.0
+    }
+  ],
+  "question": "When the positivity assumption fails, does a transported effect estimate stay closer to the known truth than naive extrapolation?",
+  "rationale": "Extrapolating a source-population effect to a target population is only valid under overlap. A synthetic study with known ground truth can show where naive extrapolation breaks and whether diagnostics catch it before the estimate is trusted.",
+  "status": "pre-registered",
+  "title": "Transport estimators beat naive extrapolation under positivity violations",
+  "version": 1
+}

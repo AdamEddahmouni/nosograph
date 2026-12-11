@@ -1,0 +1,75 @@
+{
+  "analysis_plan": "For each disease, keep GWAS associations annotated to its MONDO trait, collapse to {gene: best p}, intersect with the curated consensus genes, and compare the overlap to 500 permutations of the expression set. Rank convergent genes by -log10(best p) * expression confidence.",
+  "baseline": {
+    "description": "Expression-set size genes sampled from the observed two-axis gene universe, preserving the GWAS set.",
+    "name": "size-matched permutation"
+  },
+  "contract_id": "hyp_e8aae698b4a6",
+  "controls": {
+    "confounders": [
+      "the curated expression consensus is itself literature-curated",
+      "GWAS associations are biased toward well-studied loci and large cohorts",
+      "the two-axis universe is disease-biased and not the whole genome",
+      "a GWAS gene may be the nearest gene rather than the causal one"
+    ],
+    "negative": "Permutation null resamples the expression set from the two-axis gene universe while keeping the GWAS set fixed.",
+    "positive": "A disease with a large expression set must still beat its own size-matched null."
+  },
+  "created_at": "2026-12-08T02:06:26.934002Z",
+  "data_sources": [
+    "GWAS Catalog REST API v2 /v2/associations (cached under src/data/)",
+    "curated GEO expression consensus (pipeline.gene_expression.geo)",
+    "curated disease modules: ad, ibd, ms, ra, sle, ss, ssc, t1d",
+    "ad retrieved_at 2026-12-08T01:52:25.719709+00:00",
+    "ibd retrieved_at 2026-12-08T01:55:12.581992+00:00",
+    "ms retrieved_at 2026-12-08T01:57:56.645853+00:00",
+    "ra retrieved_at 2026-12-08T02:02:57.332171+00:00",
+    "sle retrieved_at 2026-12-08T02:06:22.464916+00:00",
+    "ss retrieved_at 2026-12-08T02:06:24.242253+00:00",
+    "ssc retrieved_at 2026-12-08T02:06:25.308582+00:00",
+    "t1d retrieved_at 2026-12-08T02:06:26.282256+00:00",
+    "permutations=500; seed=0"
+  ],
+  "metrics": [
+    {
+      "definition": "Mean over diseases of observed overlap / expected overlap.",
+      "name": "mean_overlap_ratio",
+      "unit": ""
+    },
+    {
+      "definition": "Fraction of diseases whose permutation p-value is <= 0.05.",
+      "name": "fraction_significant",
+      "unit": ""
+    },
+    {
+      "definition": "Total number of genes present in both axes across diseases.",
+      "name": "total_overlap",
+      "unit": ""
+    }
+  ],
+  "predictions": [
+    {
+      "direction": "at_least",
+      "metric": "mean_overlap_ratio",
+      "statement": "Mean overlap ratio vs the permutation expectation is at least 2.0",
+      "threshold": 2.0
+    },
+    {
+      "direction": "at_least",
+      "metric": "fraction_significant",
+      "statement": "At least half of the diseases have a permutation p-value <= 0.05",
+      "threshold": 0.5
+    },
+    {
+      "direction": "at_least",
+      "metric": "total_overlap",
+      "statement": "At least five genes are nominated by both axes in total",
+      "threshold": 5.0
+    }
+  ],
+  "question": "For each curated disease, do GWAS Catalog-associated genes overlap the curated GEO expression-consensus genes more than a size-matched permutation null, and which genes are nominated by both axes?",
+  "rationale": "Genetic association and differential expression are independent evidence types. A convergent gene is better supported than either axis alone, but only if the overlap exceeds chance -- so the design fixes a permutation null and an overlap-ratio metric up front.",
+  "status": "pre-registered",
+  "title": "GWAS-associated genes converge with expression-consensus genes",
+  "version": 1
+}

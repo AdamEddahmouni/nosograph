@@ -1,0 +1,57 @@
+{
+  "actives": 25,
+  "attempted": 250,
+  "auc": 0.7974,
+  "auc_p_value": 0.002,
+  "chembl_target": {
+    "pref_name": "Interleukin-1 receptor-associated kinase 4",
+    "target_chembl_id": "CHEMBL3778"
+  },
+  "cutoff": 10,
+  "decoy_summary": {
+    "actives": 25,
+    "actives_with_decoys": 25,
+    "mean_decoys_per_active": 9.4,
+    "total_decoys": 235
+  },
+  "decoys": 235,
+  "docked": 250,
+  "docked_fraction": 1.0,
+  "enrichment_factors": {
+    "ef_10pct": 2.9167,
+    "ef_1pct": 0.0,
+    "ef_5pct": 3.4722
+  },
+  "gene": "IRAK4",
+  "n_actives": 24,
+  "n_decoys": 226,
+  "n_scored": 250,
+  "precision_at_cutoff": 0.4,
+  "random_auc": 0.5,
+  "raw_vina_scores": {
+    "active:CHEMBL255445": -9.774,
+    "active:CHEMBL255446": -9.873,
+    "active:CHEMBL255867": -9.98,
+    "active:CHEMBL403358": -9.735,
+    "decoy:CHEMBL266065": -10.49,
+    "decoy:CHEMBL266255": -10.23,
+    "decoy:CHEMBL266266": -10.42,
+    "decoy:CHEMBL266447": -9.836,
+    "decoy:CHEMBL6325": -9.901,
+    "decoy:CHEMBL6775": -10.47
+  },
+  "score_basis": "vina",
+  "target": "IRAK4",
+  "top_compounds": [
+    "decoy:CHEMBL266065",
+    "decoy:CHEMBL6775",
+    "decoy:CHEMBL266266",
+    "decoy:CHEMBL266255",
+    "active:CHEMBL255867",
+    "decoy:CHEMBL6325",
+    "active:CHEMBL255446",
+    "decoy:CHEMBL266447",
+    "active:CHEMBL255445",
+    "active:CHEMBL403358"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "attempted": 16,
+  "auc": 1.0,
+  "auc_p_value": 0.0878,
+  "cutoff": 5,
+  "disease": "sle",
+  "docked": 13,
+  "enrichment_factors": {
+    "ef_10pct": 13.0,
+    "ef_1pct": 13.0,
+    "ef_5pct": 13.0
+  },
+  "grid_center": [
+    -22.4,
+    -3.8,
+    8.1
+  ],
+  "grid_size": [
+    22,
+    20,
+    23
+  ],
+  "n_actives": 1,
+  "n_decoys": 12,
+  "n_scored": 13,
+  "native_ligand": "native_FPX",
+  "native_rank": 1,
+  "pdb_id": "3TUD",
+  "precision_at_cutoff": 0.2,
+  "random_auc": 0.5,
+  "raw_vina_scores": {
+    "acalabrutinib": -9.612,
+    "avacopan": -10.69,
+    "azathioprine": -6.929,
+    "baricitinib": -8.845,
+    "cyclophosphamide": -4.871,
+    "deucravacitinib": -8.722,
+    "dimethyl_fumarate": -4.182,
+    "hydroxychloroquine": -7.208,
+    "iberdomide": -10.08,
+    "mycophenolate": -7.04,
+    "native_FPX": -13.19,
+    "prednisone": -7.594,
+    "tofacitinib": -8.495
+  },
+  "score_basis": "vina",
+  "target": "BLK",
+  "top_compounds": [
+    "native_FPX",
+    "avacopan",
+    "iberdomide",
+    "acalabrutinib",
+    "baricitinib"
+  ]
+}

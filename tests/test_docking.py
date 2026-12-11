@@ -22,6 +22,7 @@ from med_research.pipeline.virtual_screening.docking import (
     _detect_rdkit,
     _find_vina_binary,
     _normalize_vina_score,
+    _safe_component,
     compute_real_binding_score,
     get_docking_status,
     get_vina_status_text,
@@ -29,6 +30,16 @@ from med_research.pipeline.virtual_screening.docking import (
 )
 
 # ── Unit: Dependency Detection ────────────────────────────────────────────
+
+
+def test_safe_component_sanitizes_compound_ids():
+    # A colon in a Windows path is an alternate-data-stream separator, so ids
+    # used in file names must never carry one.
+    assert _safe_component("active:CHEMBL123") == "active_CHEMBL123"
+    assert _safe_component("baricitinib") == "baricitinib"
+    assert _safe_component("a/b\\c") == "a_b_c"
+    assert _safe_component("///") == "compound"
+
 
 RDKIT_AVAILABLE = _detect_rdkit()
 MEEKO_AVAILABLE = _detect_meeko()
@@ -113,7 +124,7 @@ def test_engine_load_config(engine):
 
 def test_engine_get_dockable_targets(engine):
     targets = engine.get_dockable_targets()
-    assert len(targets) >= 10
+    assert len(targets) >= 4
     for cfg in targets.values():
         assert cfg.get("grid_validated") is True
         assert cfg.get("grid_center") is not None
@@ -156,9 +167,12 @@ def test_engine_config_has_all_fields(engine):
             assert field in cfg, f"{gid} missing {field}"
 
 
-def test_engine_10_validated_targets(engine):
+def test_engine_validated_targets_have_derived_grids(engine):
     targets = engine.get_dockable_targets()
-    assert len(targets) == 10
+    # Only targets whose grid is anchored to real structure evidence stay
+    # dockable; apo entries were invalidated instead of keeping boxes that lie
+    # outside the receptor.
+    assert set(targets) == {"VDR", "BLK", "IRAK4", "PTPN22"}
 
 
 def test_engine_excluded_targets_have_reason(engine):
@@ -351,6 +365,15 @@ def test_vina_setup_system(monkeypatch):
     assert sysname in ("win32", "darwin", "linux")
 
 
+def test_vina_setup_darwin_arch_selects_asset(monkeypatch):
+    from med_research.pipeline.virtual_screening import vina_setup
+
+    monkeypatch.setattr(vina_setup.platform, "machine", lambda: "arm64")
+    assert vina_setup.download_info("darwin")["url"].endswith("mac_aarch64")
+    monkeypatch.setattr(vina_setup.platform, "machine", lambda: "x86_64")
+    assert vina_setup.download_info("darwin")["url"].endswith("mac_x86_64")
+
+
 # ── Unit: Public API Functions ─────────────────────────────────────────────
 
 
@@ -444,7 +467,7 @@ def test_docking_possible_false_without_vina():
 def test_engine_prepare_targets_no_force(engine):
     rec_paths = engine.prepare_all_targets(force=False)
     assert isinstance(rec_paths, dict)
-    assert len(rec_paths) >= 10
+    assert len(rec_paths) >= 4
 
 
 def test_vina_setup_cli_help():

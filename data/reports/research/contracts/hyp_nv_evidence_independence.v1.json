@@ -1,0 +1,56 @@
+{
+  "analysis_plan": "Build the lineage graph from stored identifiers, collapse connected components, and compare counts with the raw proxy on both corpora.",
+  "baseline": {
+    "description": "The engine's current independent-source proxy.",
+    "name": "raw source_record_id count"
+  },
+  "contract_id": "hyp_nv_evidence_independence",
+  "controls": {
+    "confounders": [
+      "identifier quality varies by source"
+    ],
+    "negative": "Known-distinct records must never merge.",
+    "positive": "Injected duplicates share PMID/DOI/accession and must merge."
+  },
+  "created_at": "2026-12-11T03:55:02.206413Z",
+  "data_sources": [
+    "synthetic corpus with injected duplicates and known-distinct records",
+    "imported multi-source biomedical store (descriptive read-out)"
+  ],
+  "metrics": [
+    {
+      "definition": "Collapsed injected duplicates / injected duplicates.",
+      "name": "duplicate_collapse_rate",
+      "unit": ""
+    },
+    {
+      "definition": "Merged known-distinct pairs / known-distinct pairs.",
+      "name": "false_merge_rate",
+      "unit": ""
+    },
+    {
+      "definition": "1 - lineage-deduped sources / raw independent sources.",
+      "name": "lineage_reduction_fraction",
+      "unit": ""
+    }
+  ],
+  "predictions": [
+    {
+      "direction": "at_least",
+      "metric": "duplicate_collapse_rate",
+      "statement": "At least 90% of injected duplicate pairs collapse",
+      "threshold": 0.9
+    },
+    {
+      "direction": "at_most",
+      "metric": "false_merge_rate",
+      "statement": "No known-distinct pair is merged",
+      "threshold": 0.0
+    }
+  ],
+  "question": "Does a study-lineage graph over PMIDs, DOIs, trial accessions and variant ids collapse duplicate evidence records that the current independent_source_count (distinct source_record_id) double-counts?",
+  "rationale": "Replication and contradiction counts inherit the engine's source independence proxy. If the same study arrives under two record ids, the engine overcounts independent evidence.",
+  "status": "pre-registered",
+  "title": "Study-lineage deduplication reduces double-counted evidence independence",
+  "version": 1
+}

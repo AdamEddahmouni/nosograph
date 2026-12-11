@@ -1,0 +1,161 @@
+{
+  "aggregate": {
+    "candidates": 5274,
+    "loo_evaluated": 400,
+    "loo_mrr": 0.0322,
+    "loo_top10_accuracy": 0.0775,
+    "loo_top1_accuracy": 0.005,
+    "loo_top5_accuracy": 0.04,
+    "module_top10_fraction": 0.0,
+    "modules_judged": 3,
+    "random_top1": 0.00019
+  },
+  "contract_hash": "b683b9f2c4152b948c4656ed2c41962b969a0c234fff6c07638551300ef97405",
+  "contract_id": "hyp_16e71d786bad",
+  "generated_at": "2026-12-08T01:09:43.656629+00:00",
+  "hpo_release": "2026-09-02",
+  "leave_one_out": {
+    "candidates": 5274,
+    "evaluated": 400,
+    "mrr": 0.0322,
+    "random_top1": 0.00019,
+    "top10_accuracy": 0.0775,
+    "top1_accuracy": 0.005,
+    "top5_accuracy": 0.04
+  },
+  "modules": [
+    {
+      "candidates": 5274,
+      "disease_id": "ad",
+      "genes_with_hpo": 8,
+      "module_genes": 12,
+      "mondo_id": "MONDO:0004975",
+      "phenotype_terms": 892,
+      "rank": null,
+      "top5": [
+        "MONDO:0979867",
+        "MONDO:0859178",
+        "MONDO:0980748",
+        "MONDO:0971174",
+        "MONDO:0010466"
+      ]
+    },
+    {
+      "candidates": 5274,
+      "disease_id": "ibd",
+      "genes_with_hpo": 22,
+      "module_genes": 37,
+      "mondo_id": "MONDO:0005265",
+      "phenotype_terms": 1622,
+      "rank": null,
+      "top5": [
+        "MONDO:0979570",
+        "MONDO:0013426",
+        "MONDO:0032790",
+        "MONDO:0958322",
+        "MONDO:0859185"
+      ]
+    },
+    {
+      "candidates": 5274,
+      "disease_id": "ms",
+      "genes_with_hpo": 21,
+      "module_genes": 41,
+      "mondo_id": "MONDO:0005301",
+      "phenotype_terms": 1645,
+      "rank": null,
+      "top5": [
+        "MONDO:0979570",
+        "MONDO:0032790",
+        "MONDO:0958322",
+        "MONDO:0007843",
+        "MONDO:0859185"
+      ]
+    },
+    {
+      "candidates": 5274,
+      "disease_id": "ra",
+      "genes_with_hpo": 27,
+      "module_genes": 39,
+      "mondo_id": "MONDO:0008383",
+      "phenotype_terms": 1613,
+      "rank": 2505,
+      "top5": [
+        "MONDO:0979570",
+        "MONDO:0032790",
+        "MONDO:0958322",
+        "MONDO:0007843",
+        "MONDO:0859185"
+      ]
+    },
+    {
+      "candidates": 5274,
+      "disease_id": "sle",
+      "genes_with_hpo": 28,
+      "module_genes": 38,
+      "mondo_id": "MONDO:0007915",
+      "phenotype_terms": 1280,
+      "rank": 308,
+      "top5": [
+        "MONDO:0979570",
+        "MONDO:0975761",
+        "MONDO:0976229",
+        "MONDO:0979867",
+        "MONDO:0010518"
+      ]
+    },
+    {
+      "candidates": 5274,
+      "disease_id": "ss",
+      "genes_with_hpo": 25,
+      "module_genes": 36,
+      "mondo_id": "MONDO:0010030",
+      "phenotype_terms": 1452,
+      "rank": 684,
+      "top5": [
+        "MONDO:0979570",
+        "MONDO:0975761",
+        "MONDO:0032790",
+        "MONDO:0007843",
+        "MONDO:0010626"
+      ]
+    },
+    {
+      "candidates": 5274,
+      "disease_id": "ssc",
+      "genes_with_hpo": 30,
+      "module_genes": 43,
+      "mondo_id": "MONDO:0005100",
+      "phenotype_terms": 1917,
+      "rank": null,
+      "top5": [
+        "MONDO:0032790",
+        "MONDO:0958322",
+        "MONDO:0979570",
+        "MONDO:0007843",
+        "MONDO:0859185"
+      ]
+    },
+    {
+      "candidates": 5274,
+      "disease_id": "t1d",
+      "genes_with_hpo": 19,
+      "module_genes": 34,
+      "mondo_id": "MONDO:0005147",
+      "phenotype_terms": 1527,
+      "rank": null,
+      "top5": [
+        "MONDO:0979570",
+        "MONDO:0859185",
+        "MONDO:0032790",
+        "MONDO:0007843",
+        "MONDO:0979867"
+      ]
+    }
+  ],
+  "parameters": {
+    "max_evaluated": 400,
+    "min_terms": 10,
+    "seed": 0
+  }
+}

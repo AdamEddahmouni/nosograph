@@ -561,7 +561,10 @@ class TestVinaStatus:
 
         status = get_vina_status()
         assert isinstance(status, str)
-        assert "available" in status.lower() or "not available" in status.lower()
+        # "active (<path>)" when the binary is installed, otherwise a
+        # "not available" message: both are valid environments.
+        lowered = status.lower()
+        assert "active" in lowered or "available" in lowered
 
 
 # ═══════════════════════════════════════════════════════════════════════

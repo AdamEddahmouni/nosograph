@@ -1,0 +1,77 @@
+{
+  "analysis_plan": "Directional inversion score per (drug, disease): up genes hit by inhibitors and down genes hit by agonists count positive, the opposite negative. Rank all drugs per disease, compute the AUC of known indications vs the rest and a 200-permutation p-value, then evaluate the aggregate metrics against the pre-registered thresholds.",
+  "baseline": {
+    "description": "Permutation null with the same positive/negative class sizes; AUC 0.5.",
+    "name": "random drug ranking"
+  },
+  "contract_id": "hyp_5468aaf46a17",
+  "controls": {
+    "confounders": [
+      "known indications mix approved and investigational drugs",
+      "OT target annotations are incomplete for biologics",
+      "mechanism direction is parsed from free text; ambiguous entries score 0",
+      "the consensus signature is not a patient-level measurement"
+    ],
+    "negative": "Permutation null: drug labels are shuffled while keeping the number of positives per disease.",
+    "positive": "A drug indicated for a disease should score highest on that disease's signature."
+  },
+  "created_at": "2026-12-08T03:21:41.590546Z",
+  "data_sources": [
+    "Open Targets Platform known drugs (targets + mechanism, cached under src/data/)",
+    "curated GEO expression consensus (pipeline.gene_expression.geo)",
+    "disease modules: ad, ibd, ms, ra, sle, ss, ssc, t1d, tuberculosis",
+    "0 unique drugs across the indication sets",
+    "ad retrieved_at 2026-12-08T03:21:39.894010+00:00",
+    "ibd retrieved_at 2026-12-08T03:21:40.117574+00:00",
+    "ms retrieved_at 2026-12-08T03:21:40.332633+00:00",
+    "ra retrieved_at 2026-12-08T03:21:40.578521+00:00",
+    "sle retrieved_at 2026-12-08T03:21:40.820054+00:00",
+    "ss retrieved_at 2026-12-08T03:21:41.057938+00:00",
+    "ssc retrieved_at 2026-12-08T03:21:41.304022+00:00",
+    "t1d retrieved_at 2026-12-08T03:21:41.532768+00:00",
+    "tuberculosis retrieved_at 2026-12-08T03:21:41.532768+00:00",
+    "permutations=200; seed=0; k=5"
+  ],
+  "metrics": [
+    {
+      "definition": "Mean leave-one-out AUC of known-indication drugs vs the rest.",
+      "name": "mean_auc",
+      "unit": ""
+    },
+    {
+      "definition": "Fraction of diseases whose AUC beats the permutation null at p<=0.05.",
+      "name": "fraction_significant",
+      "unit": ""
+    },
+    {
+      "definition": "Mean over diseases of known drugs among the top 5 scored.",
+      "name": "mean_precision_at_k",
+      "unit": ""
+    }
+  ],
+  "predictions": [
+    {
+      "direction": "at_least",
+      "metric": "mean_auc",
+      "statement": "Mean leave-one-out AUC is at least 0.60",
+      "threshold": 0.6
+    },
+    {
+      "direction": "at_least",
+      "metric": "fraction_significant",
+      "statement": "At least half of the diseases beat their permutation null at p<=0.05",
+      "threshold": 0.5
+    },
+    {
+      "direction": "at_least",
+      "metric": "mean_precision_at_k",
+      "statement": "Mean precision@5 is at least 0.40",
+      "threshold": 0.4
+    }
+  ],
+  "question": "For each disease with a curated expression consensus, do drugs with a known indication invert that disease's signature better than drugs indicated for other diseases (leave-one-out AUC)?",
+  "rationale": "A repurposing score is only credible if it recovers indications we already know. The leave-one-out design keeps the evaluated disease's positives out of every other disease's positive set, and the permutation null fixes the class sizes.",
+  "status": "pre-registered",
+  "title": "Signature inversion ranks known indications above other drugs",
+  "version": 1
+}
