@@ -453,7 +453,7 @@ async function streamJob(module, resultEl, params = {}) {
         // PENDING, STARTED, PROGRESS — show elapsed time
         const elapsed = updateElapsed(startTime);
         const progress = msg.progress || {};
-        const pct = progress.percent != null ? ` (${progress.percent}%)` : '';
+        const pct = progress.percent != null ? ` (${escapeHtml(progress.percent)}%)` : '';
         const detail = escapeHtml(progress.message || progress.step || '');
         resultEl.innerHTML = `<span class="spinner"></span> ${escapeHtml(module)} — ${escapeHtml(msg.status)}${pct} (${elapsed})${detail ? `<br><small style=\"color:var(--text-muted);\">${detail}</small>` : ''}`;
     };

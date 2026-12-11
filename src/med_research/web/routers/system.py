@@ -64,7 +64,8 @@ def _check_redis() -> dict[str, str]:
         client.ping()
         return {"status": "ok"}
     except (redis.RedisError, OSError, ConnectionError) as exc:
-        return {"status": "error", "detail": str(exc)}
+        logger.warning("Readiness Redis check failed: %s", exc)
+        return {"status": "error", "detail": "redis unavailable"}
 
 
 def _check_celery() -> dict[str, str]:
@@ -76,7 +77,8 @@ def _check_celery() -> dict[str, str]:
         conn.release()
         return {"status": "ok"}
     except Exception as exc:
-        return {"status": "error", "detail": str(exc)}
+        logger.warning("Readiness Celery check failed: %s", exc)
+        return {"status": "error", "detail": "celery unavailable"}
 
 
 def _check_workspace_db() -> dict[str, str]:
@@ -89,7 +91,8 @@ def _check_workspace_db() -> dict[str, str]:
         db_path.stat()
         return {"status": "ok"}
     except OSError as exc:
-        return {"status": "error", "detail": str(exc)}
+        logger.warning("Readiness workspace DB check failed: %s", exc)
+        return {"status": "error", "detail": "workspace database unreadable"}
 
 
 def _check_knowledge_graph() -> dict[str, str]:
@@ -100,7 +103,7 @@ def _check_knowledge_graph() -> dict[str, str]:
         return {"status": "ok"}
     except Exception as exc:
         logger.warning("Readiness KG check failed: %s", exc)
-        return {"status": "error", "detail": str(exc)}
+        return {"status": "error", "detail": "knowledge graph unavailable"}
 
 
 @router.get("/api/demo_mode", response_model=DemoModeMetadata)

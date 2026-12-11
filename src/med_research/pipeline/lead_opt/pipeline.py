@@ -48,7 +48,9 @@ except Exception:
 def _estimate_mw_from_smiles(smi: str) -> float:
     """Estimate molecular weight from SMILES string atomic counts."""
     # Strip stereochemistry and charges
-    clean = re.sub(r"\[.*?\]", "", smi)
+    # Linear-time bracket-atom stripper: `[^\]]*` cannot backtrack across the
+    # string the way `.*?` can, so user-supplied SMILES stays O(n).
+    clean = re.sub(r"\[[^\]]*\]", "", smi)
     c_count = clean.count("C") + clean.count("c")
     n_count = clean.count("N") + clean.count("n")
     o_count = clean.count("O") + clean.count("o")

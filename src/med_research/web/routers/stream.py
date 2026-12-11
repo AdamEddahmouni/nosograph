@@ -60,9 +60,12 @@ async def _event_generator(job_id: str) -> AsyncGenerator[str, None]:
         except asyncio.CancelledError:
             logger.info("SSE client disconnected for job %s", job_id)
             break
-        except Exception as exc:
-            logger.error("Error in SSE event stream for job %s: %s", job_id, exc)
-            err_payload = json.dumps({"job_id": job_id, "status": "ERROR", "error": str(exc)})
+        except Exception:
+            logger.exception("Error in SSE event stream for job %s", job_id)
+            # Generic message only: exception text can leak paths/internals.
+            err_payload = json.dumps(
+                {"job_id": job_id, "status": "ERROR", "error": "stream failed; see server logs"}
+            )
             yield f"event: error\ndata: {err_payload}\n\n"
             break
 

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import logging
 from pathlib import Path
 from typing import Any, Optional, cast
 
@@ -15,6 +16,8 @@ from med_research.timeutil import utc_now
 ROOT = Path(__file__).resolve().parents[3]
 DEFAULT_STATUS_PATH = ROOT / "data" / "reports" / "disease_batch_status.json"
 DEFAULT_BASELINE_PATH = ROOT / "data" / "reports" / "corpus_baseline.json"
+
+logger = logging.getLogger(__name__)
 
 
 def _entity_counts(disease_id: str) -> dict[str, int]:
@@ -81,7 +84,10 @@ def build_corpus_status(
                 row["symptom_source"] = "none"
             per_disease.append(row)
         except Exception as exc:
-            per_disease.append({"disease_id": did, "tier": "blocked", "error": str(exc)})
+            logger.warning("Could not compute corpus status for %s: %s", did, exc)
+            per_disease.append(
+                {"disease_id": did, "tier": "blocked", "error": "status unavailable"}
+            )
 
     aggregate = aggregate_tiers(per_disease)
     aggregate["total"] = len(per_disease)

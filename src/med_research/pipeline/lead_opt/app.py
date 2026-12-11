@@ -88,4 +88,7 @@ def results(job_id):
 
 if __name__ == "__main__":
     # Local-only dev helper; production uses the FastAPI dashboard/API.
-    app.run(host="0.0.0.0", port=5000, debug=True)  # nosec
+    # Never enable the Werkzeug debugger on a network interface: it allows
+    # arbitrary code execution. It stays off here, and the server binds to
+    # loopback only. Use `flask --app ... run --debug` for local debugging.
+    app.run(host="127.0.0.1", port=5000, debug=False)
