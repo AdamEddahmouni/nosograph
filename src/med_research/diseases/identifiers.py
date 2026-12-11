@@ -92,10 +92,37 @@ def _load_registry_indexes() -> tuple[dict[str, str], dict[str, str], frozenset[
 
 def invalidate_identifier_cache() -> None:
     """Clear cached registry indexes (e.g. after scaffold generation)."""
-    global _registry_slug_by_mondo, _registry_slug_by_efo, _known_slugs
+    global _registry_slug_by_mondo, _registry_slug_by_efo, _known_slugs, _slug_to_mondo
     _registry_slug_by_mondo = None
     _registry_slug_by_efo = None
     _known_slugs = None
+    _slug_to_mondo = None
+
+
+_slug_to_mondo: dict[str, str] | None = None
+
+
+def disease_mondo_id(disease_id: str) -> str | None:
+    """Return the MONDO CURIE registered for a disease slug (``None`` if unmapped).
+
+    The registry stores ``mondo_id``/``efo_id`` per entry; this inverts it so
+    callers (corpus builders, exports) can attach a canonical identifier to a
+    slug without re-reading the registry themselves.
+    """
+    global _slug_to_mondo
+    if _slug_to_mondo is None:
+        mapping: dict[str, str] = {}
+        for entry in load_disease_registry():
+            slug = sanitize_id(entry.get("id", ""))
+            if not slug:
+                continue
+            for field in ("mondo_id", "efo_id"):
+                value = str(entry.get(field) or "").strip().upper().replace("_", ":")
+                if value.startswith("MONDO:"):
+                    mapping.setdefault(slug, value)
+                    break
+        _slug_to_mondo = mapping
+    return _slug_to_mondo.get(disease_id)
 
 
 def resolve_disease_identifier(raw: str) -> str:

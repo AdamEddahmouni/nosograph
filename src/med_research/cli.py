@@ -769,7 +769,17 @@ def _build_parser() -> argparse.ArgumentParser:
     biomed_import = biomed_sub.add_parser("import", help="Import a pinned ontology artifact")
     biomed_import.add_argument(
         "biomed_import_resource",
-        choices=("mondo", "hp", "hpoa", "clinvar", "openfda", "go", "reactome", "uberon"),
+        choices=(
+            "mondo",
+            "hp",
+            "hpoa",
+            "clinvar",
+            "openfda",
+            "go",
+            "reactome",
+            "uberon",
+            "gwas_catalog",
+        ),
         help="Ontology or evidence resource to import",
     )
     biomed_import.add_argument("--artifact", type=Path, required=True, help="Local artifact path")
@@ -2251,6 +2261,7 @@ def cmd_biomed_import(args: Any) -> int:
     """Import a pinned ontology artifact into the biomedical store."""
     from med_research.biomed.imports.clinvar_adapter import ClinVarImportAdapter
     from med_research.biomed.imports.go_adapter import GOImportAdapter
+    from med_research.biomed.imports.gwas_catalog_adapter import GwasCatalogImportAdapter
     from med_research.biomed.imports.hpo import HpoOntologyAdapter
     from med_research.biomed.imports.hpoa import HpoAnnotationAdapter
     from med_research.biomed.imports.mondo import MondoAdapter
@@ -2310,6 +2321,12 @@ def cmd_biomed_import(args: Any) -> int:
             license_url="http://uberon.org",
             redistribution_policy="permitted",
         ),
+        "gwas_catalog": ResourcePolicy(
+            resource_name="gwas_catalog",
+            license_id="EMBL-EBI-ToU",
+            license_url="https://www.ebi.ac.uk/about/terms-of-use",
+            redistribution_policy="user_supplied",
+        ),
     }
     adapters: dict[str, Any] = {
         "mondo": MondoAdapter(),
@@ -2320,12 +2337,13 @@ def cmd_biomed_import(args: Any) -> int:
         "go": GOImportAdapter(),
         "reactome": ReactomeImportAdapter(),
         "uberon": UberonImportAdapter(),
+        "gwas_catalog": GwasCatalogImportAdapter(),
     }
     repository = _biomed_repository(args)
     adapter = adapters[resource]
     policy = policies[resource]
     parse_kwargs: dict[str, Any] = {}
-    if resource == "hpoa":
+    if resource in {"hpoa", "gwas_catalog"}:
         mondo_snapshot = repository.get_active_snapshot("mondo")
         mondo_mappings: dict[str, str] = {}
         if mondo_snapshot is not None:

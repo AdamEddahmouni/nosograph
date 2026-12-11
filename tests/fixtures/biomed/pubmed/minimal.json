@@ -1,0 +1,45 @@
+{
+  "release": "2026-11-01",
+  "diseases": {
+    "sle": {
+      "mondo_id": "MONDO:0007915",
+      "disease_name": "Systemic lupus erythematosus",
+      "articles": [
+        {
+          "pmid": "26502338",
+          "title": "STAT4 and IRF5 in systemic lupus erythematosus",
+          "journal": "Nature Genetics",
+          "year": 2015,
+          "genes": ["STAT4", "IRF5"]
+        },
+        {
+          "pmid": "28714469",
+          "title": "IRF5 risk haplotype in lupus",
+          "journal": "Arthritis & Rheumatology",
+          "year": 2017,
+          "genes": ["IRF5"]
+        },
+        {
+          "pmid": "99999999",
+          "title": "Review without extracted gene mentions",
+          "journal": "Journal of Reviews",
+          "year": 2020,
+          "genes": []
+        }
+      ]
+    },
+    "ra": {
+      "mondo_id": "EFO_0000685",
+      "disease_name": "Rheumatoid arthritis",
+      "articles": [
+        {
+          "pmid": "11111111",
+          "title": "PTPN22 association in rheumatoid arthritis",
+          "journal": "Nature",
+          "year": 2010,
+          "genes": ["PTPN22"]
+        }
+      ]
+    }
+  }
+}

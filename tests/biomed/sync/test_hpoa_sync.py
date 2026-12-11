@@ -174,8 +174,18 @@ def test_diff_detects_checksum_change(artifact: Path) -> None:
 
 
 def test_sync_registration_includes_hpoa() -> None:
-    assert list_syncable_sources() == ["hpoa", "mondo", "open_targets"]
-    assert list_sources() == ["hpoa", "mondo", "open_targets"]
+    expected = [
+        "clinvar",
+        "go",
+        "gwas_catalog",
+        "hpoa",
+        "mondo",
+        "open_targets",
+        "pubmed",
+        "reactome",
+    ]
+    assert list_syncable_sources() == expected
+    assert list_sources() == expected
     assert get_sync_source("hpoa").source_id == "hpoa"
 
     row = next(entry for entry in SOURCE_MATRIX if entry.source == "hpoa")
