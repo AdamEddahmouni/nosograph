@@ -4,9 +4,14 @@ from __future__ import annotations
 
 import pytest
 
+from med_research.biomed.signature_inversion import auc
 from med_research.pipeline.virtual_screening.enrichment import (
+    bootstrap_auc_ci,
+    cut_size,
     enrichment_factor,
     evaluate_enrichment,
+    metric_power,
+    top_k_precision,
 )
 
 pytestmark = pytest.mark.unit
@@ -61,3 +66,49 @@ def test_evaluate_enrichment_is_deterministic():
     first = evaluate_enrichment(scores, {"d1", "d5"}, permutations=100, seed=3)
     second = evaluate_enrichment(scores, {"d1", "d5"}, permutations=100, seed=3)
     assert first == second
+
+
+def test_cut_size_matches_existing_rounding_and_rejects_bad_input():
+    assert cut_size(250, 0.01) == 2  # round(2.5) is banker's rounding
+    assert cut_size(88, 0.01) == 1
+    assert cut_size(100, 0.5) == 50
+    with pytest.raises(ValueError):
+        cut_size(10, 0.0)
+    with pytest.raises(ValueError):
+        cut_size(-1, 0.5)
+
+
+def test_top_k_precision_counts_actives_in_the_top_k():
+    scores = {"a": 4.0, "b": 3.0, "c": 2.0, "d": 1.0}
+    assert top_k_precision(scores, {"a", "c"}, 2) == 0.5
+    assert top_k_precision(scores, {"a", "c"}, 4) == 0.5
+    assert top_k_precision(scores, {"a"}, 0) == 0.0
+
+
+def test_bootstrap_auc_ci_is_deterministic_and_brackets_the_auc():
+    scores = {f"d{i}": float(i % 5) for i in range(40)}
+    actives = {"d1", "d5", "d11", "d17"}
+    low, high = bootstrap_auc_ci(scores, actives, resamples=200, seed=4)
+    assert (low, high) == bootstrap_auc_ci(scores, actives, resamples=200, seed=4)
+    assert low <= auc(scores, actives) <= high
+
+
+def test_bootstrap_auc_ci_is_chance_with_one_class():
+    scores = {"a": 1.0, "b": 2.0}
+    assert bootstrap_auc_ci(scores, {"a", "b"}) == (0.5, 0.5)
+    assert bootstrap_auc_ci(scores, set()) == (0.5, 0.5)
+
+
+def test_evaluate_enrichment_flags_underpowered_factors():
+    scores = {f"d{i}": float(i) for i in range(88)}
+    report = evaluate_enrichment(scores, {"d87"}, permutations=20, seed=0)
+    assert report["enrichment_cut_sizes"]["ef_1pct"] == 1
+    assert "ef_1pct" in report["underpowered_enrichment_factors"]
+    assert len(report["auc_ci95"]) == 2
+    assert report["top_k_precision"] >= 0.0
+
+
+def test_metric_power_shows_ef1_is_noisier_than_top_k_precision():
+    power = metric_power(replicates=100, seed=0)
+    assert power["ef_1pct"]["cv"] > power["precision_at_cutoff"]["cv"]
+    assert power["ef_1pct"]["zero_fraction"] > 0.5

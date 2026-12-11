@@ -367,8 +367,8 @@ def run(args: argparse.Namespace) -> dict[str, Any]:
             "docked": len(scores),
             "docked_fraction": round(len(scores) / len(prepared), 4) if prepared else 0.0,
             "decoy_summary": summarize_selection(selection),
-            "top_compounds": sorted(scores, key=lambda key: (-scores[key], key))[:10],
-            "raw_vina_scores": dict(sorted(raw_scores.items(), key=lambda kv: kv[1])[:10]),
+            "top_compounds": sorted(scores, key=lambda key: (-scores[key], key)),
+            "raw_vina_scores": dict(sorted(raw_scores.items(), key=lambda kv: kv[1])),
         }
     )
 
