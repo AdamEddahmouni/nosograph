@@ -360,7 +360,7 @@ CURATED_CONSENSUS_DISEASES = frozenset(
         "t2d",
         "als",
     }
-)
+) | frozenset(path.stem for path in (Path(__file__).parent / "consensus").glob("*.json"))
 
 #: Provenance vocabulary for the hand-curated consensus gene lists.
 #:
@@ -1025,6 +1025,47 @@ DISEASE_CONSENSUS_GENES: dict[str, dict[str, dict]] = {
     "als": ALS_CONSENSUS_GENES,
 }
 
+_DERIVED_CONSENSUS_DIR = Path(__file__).parent / "consensus"
+
+
+def _register_derived_consensus() -> None:
+    """Merge data-derived consensus signatures published under ``consensus/``.
+
+    Each JSON artifact carries its own provenance (GEO accession, contrast,
+    method parameters); per-gene records keep the source and study accession
+    so reports can distinguish them from the hand-curated lists.
+    """
+    for path in sorted(_DERIVED_CONSENSUS_DIR.glob("*.json")):
+        try:
+            payload = json.loads(path.read_text(encoding="utf-8"))
+        except (json.JSONDecodeError, OSError) as exc:
+            logger.warning("Skipping unreadable derived consensus %s: %s", path, exc)
+            continue
+        disease_id = str(payload.get("disease_id") or path.stem)
+        provenance = payload.get("provenance") or {}
+        accessions = [str(provenance["geo_accession"])] if provenance.get("geo_accession") else []
+        signature: dict[str, dict] = {}
+        for direction in ("upregulated", "downregulated"):
+            entries = payload.get(direction) or {}
+            signature[direction] = {
+                gene: {
+                    **entry,
+                    "source": payload.get("source") or "geo_derived_consensus",
+                    "study_accessions": accessions,
+                }
+                for gene, entry in entries.items()
+            }
+        DISEASE_CONSENSUS_GENES[disease_id] = signature
+        _DERIVED_CONSENSUS_META[disease_id] = {
+            "source": payload.get("source") or "geo_derived_consensus",
+            "accessions": accessions,
+            "limitations": [str(item) for item in (provenance.get("limitations") or [])],
+        }
+
+
+_DERIVED_CONSENSUS_META: dict[str, dict] = {}
+_register_derived_consensus()
+
 DISEASE_TISSUE_SPECIFIC_GENES: dict[str, dict[str, dict[str, list[str]]]] = {
     "sle": {
         "pbmc_blood": {
@@ -1349,33 +1390,46 @@ def search_geo_datasets(
 
         for uid in uids:
             study = result.get(uid, {})
-            gse = study.get("gse", study.get("accession", uid))
-            title = study.get("title", "")
-            summary = study.get("summary", "")
-            organism = study.get("taxon", "")
-            gds_type = study.get("gdsType", "")
-            sample_count = study.get("samples", "0")
-            pubmed_ids = study.get("pubmedIds", [])
+            try:
+                gse = study.get("gse", study.get("accession", uid))
+                title = study.get("title", "")
+                summary = study.get("summary", "")
+                organism = study.get("taxon", "")
+                gds_type = study.get("gdsType", "")
+                samples = study.get("samples", "0")
+                # EBI occasionally returns a list of sample records instead of
+                # a count; one malformed entry must not abort the whole search.
+                if isinstance(samples, list):
+                    sample_count = len(samples)
+                else:
+                    try:
+                        sample_count = int(samples) if samples else 0
+                    except (TypeError, ValueError):
+                        sample_count = 0
+                pubmed_ids = study.get("pubmedIds", [])
 
-            platforms = study.get("PTechType", "")
-            gpl_list = study.get("suppFile", "")
-            if isinstance(gpl_list, list):
-                platforms = "; ".join([str(p) for p in gpl_list])
+                platforms = study.get("PTechType", "")
+                gpl_list = study.get("suppFile", "")
+                if isinstance(gpl_list, list):
+                    platforms = "; ".join([str(p) for p in gpl_list])
 
-            studies.append(
-                {
-                    "accession": gse,
-                    "gds_id": uid,
-                    "title": title,
-                    "summary": summary[:500] if summary else "",
-                    "platform": platforms,
-                    "gds_type": gds_type,
-                    "samples": int(sample_count) if sample_count else 0,
-                    "pubmed_ids": pubmed_ids if isinstance(pubmed_ids, list) else [],
-                    "organism": organism,
-                    "tissue_category": category,
-                }
-            )
+                studies.append(
+                    {
+                        "accession": gse,
+                        "gds_id": uid,
+                        "title": title,
+                        "summary": summary[:500] if summary else "",
+                        "platform": platforms,
+                        "gds_type": gds_type,
+                        "samples": sample_count,
+                        "pubmed_ids": pubmed_ids if isinstance(pubmed_ids, list) else [],
+                        "organism": organism,
+                        "tissue_category": category,
+                    }
+                )
+            except (KeyError, TypeError, ValueError) as exc:
+                logger.warning("Skipping malformed GEO summary entry %s: %s", uid, exc)
+                continue
     except (
         requests.exceptions.RequestException,
         ExternalAPIError,
@@ -1496,14 +1550,17 @@ def _consensus_gene_entry(info: dict[str, Any], effect_direction: str) -> dict[s
     direction it applies to, and that no study accessions were recorded.
     """
     fold_change = info["fold_change"]
+    accessions = list(info.get("study_accessions") or [])
     return {
         "fold_change": fold_change,
         "confidence": info["confidence"],
         "effect_direction": effect_direction,
         "effect_size": {"metric": CONSENSUS_EFFECT_SIZE_METRIC, "value": fold_change},
-        "source": CURATED_LITERATURE_CONSENSUS,
-        "study_accessions": [],
-        "provenance_status": "study_accessions_not_recorded",
+        "source": info.get("source") or CURATED_LITERATURE_CONSENSUS,
+        "study_accessions": accessions,
+        "provenance_status": (
+            "study_accessions_recorded" if accessions else "study_accessions_not_recorded"
+        ),
     }
 
 
@@ -1628,9 +1685,36 @@ def build_consensus_signature(
         s.get("accession", "") for s in studies[:min_occurrence] if s.get("accession")
     ]
 
+    # What are the surviving gene records, really: hand-curated, data-derived,
+    # or a mix? The provenance block below must say which.
+    entry_sources = {
+        info.get("source") or CURATED_LITERATURE_CONSENSUS
+        for info in (*up_genes.values(), *down_genes.values())
+    }
+    if len(entry_sources) == 1:
+        consensus_source = next(iter(entry_sources))
+    elif entry_sources:
+        consensus_source = "mixed_consensus_sources"
+    else:
+        consensus_source = CURATED_LITERATURE_CONSENSUS
+    recorded_accessions = sorted(
+        {
+            accession
+            for info in (*up_genes.values(), *down_genes.values())
+            for accession in (info.get("study_accessions") or [])
+        }
+    )
+    consensus_limitations = list(
+        (_DERIVED_CONSENSUS_META.get(disease_key) or {}).get("limitations") or CONSENSUS_LIMITATIONS
+    )
+
     return {
-        "source": CURATED_LITERATURE_CONSENSUS,
-        "evidence_basis": "expert_curated_literature_consensus",
+        "source": consensus_source,
+        "evidence_basis": (
+            "geo_derived_consensus"
+            if consensus_source == "geo_derived_consensus"
+            else "expert_curated_literature_consensus"
+        ),
         "num_studies_used": num_studies,
         "tissue_category": tissue or "broad",
         "disease": disease_key,
@@ -1642,15 +1726,15 @@ def build_consensus_signature(
         "study_ids": [],
         "requested_study_accessions": requested_accessions,
         "provenance": {
-            "source": CURATED_LITERATURE_CONSENSUS,
-            "consensus_derived_from_studies": False,
-            "study_accessions_recorded": CONSENSUS_STUDY_ACCESSIONS_RECORDED,
-            "study_accessions": [],
+            "source": consensus_source,
+            "consensus_derived_from_studies": bool(recorded_accessions),
+            "study_accessions_recorded": bool(recorded_accessions),
+            "study_accessions": recorded_accessions,
             "effect_size_metric": CONSENSUS_EFFECT_SIZE_METRIC,
-            "reproducible_from_repository": False,
-            "limitations": list(CONSENSUS_LIMITATIONS),
+            "reproducible_from_repository": bool(recorded_accessions),
+            "limitations": consensus_limitations,
         },
-        "limitations": list(CONSENSUS_LIMITATIONS),
+        "limitations": consensus_limitations,
     }
 
 
