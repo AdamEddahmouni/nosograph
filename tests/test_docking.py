@@ -124,7 +124,7 @@ def test_engine_load_config(engine):
 
 def test_engine_get_dockable_targets(engine):
     targets = engine.get_dockable_targets()
-    assert len(targets) >= 10
+    assert len(targets) >= 4
     for cfg in targets.values():
         assert cfg.get("grid_validated") is True
         assert cfg.get("grid_center") is not None
@@ -167,11 +167,12 @@ def test_engine_config_has_all_fields(engine):
             assert field in cfg, f"{gid} missing {field}"
 
 
-def test_engine_10_validated_targets(engine):
+def test_engine_validated_targets_have_derived_grids(engine):
     targets = engine.get_dockable_targets()
-    # 10 original SLE targets plus VDR (tuberculosis, added for the item-7 run).
-    assert len(targets) == 11
-    assert "VDR" in targets
+    # Only targets whose grid is anchored to real structure evidence stay
+    # dockable; apo entries were invalidated instead of keeping boxes that lie
+    # outside the receptor.
+    assert set(targets) == {"VDR", "BLK", "IRAK4", "PTPN22"}
 
 
 def test_engine_excluded_targets_have_reason(engine):
@@ -466,7 +467,7 @@ def test_docking_possible_false_without_vina():
 def test_engine_prepare_targets_no_force(engine):
     rec_paths = engine.prepare_all_targets(force=False)
     assert isinstance(rec_paths, dict)
-    assert len(rec_paths) >= 10
+    assert len(rec_paths) >= 4
 
 
 def test_vina_setup_cli_help():
