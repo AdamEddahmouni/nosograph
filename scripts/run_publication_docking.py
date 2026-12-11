@@ -149,8 +149,14 @@ def fetch_decoy_pool(
     cache_path: Path,
     offline: bool,
     per_query_limit: int = 1000,
+    max_pages: int = 3,
 ) -> dict[str, str]:
-    """ChEMBL molecules inside each active's MW/logP window (id -> SMILES)."""
+    """ChEMBL molecules inside each active's MW/logP window (id -> SMILES).
+
+    Pages through each property window (``max_pages`` pages of
+    ``per_query_limit``) so the pool is large enough for the requested number
+    of decoys per active instead of one page.
+    """
     if cache_path.exists():
         return json.loads(cache_path.read_text(encoding="utf-8"))["pool"]
     if offline:
@@ -160,21 +166,26 @@ def fetch_decoy_pool(
         props = molecule_properties(actives[active_id])
         if props is None:
             continue
-        data = _get_json(
-            f"{CHEMBL}/molecule.json",
-            {
-                "min_full_mwt": round(props["mw"] * 0.85, 1),
-                "max_full_mwt": round(props["mw"] * 1.15, 1),
-                "min_alogp": round(props["logp"] - 0.7, 1),
-                "max_alogp": round(props["logp"] + 0.7, 1),
-                "limit": per_query_limit,
-            },
-        )
-        for molecule in data.get("molecules", []):
-            molecule_id = molecule.get("molecule_chembl_id")
-            smiles = _smiles_of(molecule)
-            if molecule_id and smiles and molecule_id not in actives:
-                pool[molecule_id] = smiles
+        for page in range(max_pages):
+            data = _get_json(
+                f"{CHEMBL}/molecule.json",
+                {
+                    "min_full_mwt": round(props["mw"] * 0.85, 1),
+                    "max_full_mwt": round(props["mw"] * 1.15, 1),
+                    "min_alogp": round(props["logp"] - 0.7, 1),
+                    "max_alogp": round(props["logp"] + 0.7, 1),
+                    "limit": per_query_limit,
+                    "offset": page * per_query_limit,
+                },
+            )
+            molecules = data.get("molecules") or []
+            for molecule in molecules:
+                molecule_id = molecule.get("molecule_chembl_id")
+                smiles = _smiles_of(molecule)
+                if molecule_id and smiles and molecule_id not in actives:
+                    pool[molecule_id] = smiles
+            if not molecules or not (data.get("page_meta") or {}).get("next"):
+                break
     cache_path.write_text(
         json.dumps({"retrieved_at": iso_utc(), "pool": pool}, indent=2, sort_keys=True) + "\n",
         "utf-8",
