@@ -63,19 +63,18 @@ def _portable_path(path: Path) -> Path:
 
 
 def registry_mondo_ids() -> dict[str, str]:
-    """Map each curated module slug to a MONDO CURIE from the disease registry."""
-    from med_research.diseases.identifiers import CI_VALIDATED_DISEASES
+    """Map every registry slug to its MONDO CURIE (first one wins per slug)."""
     from med_research.diseases.scaffold import load_disease_registry
 
     mapping: dict[str, str] = {}
     for entry in load_disease_registry():
         slug = entry.get("id")
-        if slug not in CI_VALIDATED_DISEASES:
+        if not slug:
             continue
         for field in ("mondo_id", "efo_id"):
             value = str(entry.get(field) or "").strip().upper().replace("_", ":")
             if value.startswith("MONDO:"):
-                mapping[str(slug)] = value
+                mapping.setdefault(str(slug), value)
                 break
     return mapping
 
@@ -127,40 +126,56 @@ def fetch_gwas_associations(
             f"at {cache_path}"
         )
 
-    records: list[dict[str, Any]] = []
-    query = {"efo_id": mondo_id.replace(":", "_")} if mondo_id else {"efo_trait": disease_name}
-    for page in range(max_pages):
-        response = _get_with_retry(
-            f"{GWAS_API}/associations",
-            params={**query, "page": page, "size": page_size},
-        )
-        body = response.json()
-        associations = (body.get("_embedded") or {}).get("associations") or []
-        if not associations:
-            break
-        for association in associations:
-            records.append(
-                {
-                    "accession_id": association.get("accession_id"),
-                    "p_value": association.get("p_value"),
-                    "mapped_genes": association.get("mapped_genes") or [],
-                    "efo_ids": [
-                        _normalize_trait_id(trait.get("efo_id"))
-                        for trait in association.get("efo_traits") or []
-                    ],
-                    "reported_trait": association.get("reported_trait") or [],
-                }
+    def _fetch(query: dict[str, str]) -> list[dict[str, Any]]:
+        collected: list[dict[str, Any]] = []
+        for page in range(max_pages):
+            response = _get_with_retry(
+                f"{GWAS_API}/associations",
+                params={**query, "page": page, "size": page_size},
             )
-        total_pages = int((body.get("page") or {}).get("totalPages") or 0)
-        if page + 1 >= total_pages:
+            body = response.json()
+            associations = (body.get("_embedded") or {}).get("associations") or []
+            if not associations:
+                break
+            for association in associations:
+                collected.append(
+                    {
+                        "accession_id": association.get("accession_id"),
+                        "p_value": association.get("p_value"),
+                        "mapped_genes": association.get("mapped_genes") or [],
+                        "efo_ids": [
+                            _normalize_trait_id(trait.get("efo_id"))
+                            for trait in association.get("efo_traits") or []
+                        ],
+                        "reported_trait": association.get("reported_trait") or [],
+                    }
+                )
+            total_pages = int((body.get("page") or {}).get("totalPages") or 0)
+            if page + 1 >= total_pages:
+                break
+            time.sleep(0.2)
+        return collected
+
+    # The registry's MONDO term is not always the Catalog's annotation (e.g.
+    # tuberculosis: registry MONDO:0005919, Catalog MONDO:0018076), so an empty
+    # ontology query falls back to the exact trait name.
+    queries: list[dict[str, str]] = []
+    if mondo_id:
+        queries.append({"efo_id": mondo_id.replace(":", "_")})
+    queries.append({"efo_trait": disease_name})
+    attempted: list[dict[str, str]] = []
+    records: list[dict[str, Any]] = []
+    for query in queries:
+        attempted.append(query)
+        records = _fetch(query)
+        if records:
             break
-        time.sleep(0.2)
 
     payload = {
         "disease_id": disease_id,
         "disease_name": disease_name,
         "mondo_id": mondo_id,
-        "query": query,
+        "queries": attempted,
         "retrieved_at": iso_utc(),
         "records": records,
     }
@@ -290,8 +305,14 @@ def build_contract(
 
 def run(args: argparse.Namespace) -> dict[str, Any]:
     diseases = curated_disease_ids()
+    for extra in args.include:
+        if extra not in diseases:
+            diseases.append(extra)
     mondo_ids = registry_mondo_ids()
     expression = load_expression_consensus(diseases)
+    # A disease without an expression consensus cannot be evaluated; the
+    # registered contract must not claim more than the run can cover.
+    diseases = [disease_id for disease_id in diseases if expression.get(disease_id)]
 
     payloads: dict[str, dict[str, Any]] = {}
     for disease_id in diseases:
@@ -379,6 +400,15 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--permutations", type=int, default=500)
     parser.add_argument("--seed", type=int, default=0)
+    parser.add_argument(
+        "--include",
+        nargs="+",
+        default=["tuberculosis"],
+        help=(
+            "additional disease slugs beyond the CI-validated modules "
+            "(default: tuberculosis, which has a derived consensus and a MONDO id)"
+        ),
+    )
     parser.add_argument("--cache-dir", type=Path, default=DEFAULT_CACHE_DIR)
     parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUTPUT_DIR)
     parser.add_argument("--offline", action="store_true", help="use cached GWAS data only")
