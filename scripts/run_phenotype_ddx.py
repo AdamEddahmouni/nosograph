@@ -111,19 +111,18 @@ def gene_to_hpo(path: Path) -> dict[str, set[str]]:
 
 
 def registry_mondo_ids() -> dict[str, str]:
-    """Map each curated module slug to a MONDO CURIE from the disease registry."""
-    from med_research.diseases.identifiers import CI_VALIDATED_DISEASES
+    """Map every registry slug to its MONDO CURIE (first one wins per slug)."""
     from med_research.diseases.scaffold import load_disease_registry
 
     mapping: dict[str, str] = {}
     for entry in load_disease_registry():
         slug = entry.get("id")
-        if slug not in CI_VALIDATED_DISEASES:
+        if not slug:
             continue
         for field in ("mondo_id", "efo_id"):
             value = str(entry.get(field) or "").strip().upper().replace("_", ":")
             if value.startswith("MONDO:"):
-                mapping[str(slug)] = value
+                mapping.setdefault(str(slug), value)
                 break
     return mapping
 
@@ -136,6 +135,7 @@ def build_contract(
     seed: int,
     max_evaluated: int,
     min_terms: int,
+    diseases: list[str],
 ) -> HypothesisContract:
     """The pre-registered question, predictions, metrics and controls."""
     strict = protocol == "strict"
@@ -173,7 +173,7 @@ def build_contract(
         data_sources=[
             f"HPO annotations release {hpo_version} (phenotype.hpoa, genes_to_phenotype.txt)",
             "hp.obo and mondo.obo from purl.obolibrary.org",
-            "curated disease modules: " + ", ".join(curated_disease_ids()),
+            "curated disease modules: " + ", ".join(diseases),
             *[f"{name} sha256:{digest}" for name, digest in sorted(digests.items())],
             f"protocol={protocol}; seed={seed}; max_evaluated={max_evaluated}; "
             f"min_terms={min_terms}",
@@ -261,6 +261,11 @@ def run(args: argparse.Namespace) -> dict[str, Any]:
     if len(pool) < 100:
         raise SystemExit(f"candidate pool too small ({len(pool)}); check the artifacts")
 
+    diseases = curated_disease_ids()
+    for extra in args.include:
+        if extra not in diseases:
+            diseases.append(extra)
+
     contract = build_contract(
         protocol=args.protocol,
         hpo_version=hpo_version,
@@ -268,6 +273,7 @@ def run(args: argparse.Namespace) -> dict[str, Any]:
         seed=args.seed,
         max_evaluated=args.max_evaluated,
         min_terms=args.min_terms,
+        diseases=diseases,
     )
     contract_path = pre_register(contract, args.output_dir / "contracts")
 
@@ -280,7 +286,7 @@ def run(args: argparse.Namespace) -> dict[str, Any]:
         hold_out_case=args.protocol == "strict",
     )
 
-    gene_sets = load_gene_sets()
+    gene_sets = load_gene_sets(diseases)
     gene_hpo = gene_to_hpo(paths["genes_to_phenotype.txt"])
     slug_mondo = registry_mondo_ids()
 
@@ -413,6 +419,12 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--cache-dir", type=Path, default=DEFAULT_CACHE_DIR)
     parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUTPUT_DIR)
     parser.add_argument("--offline", action="store_true", help="use cached artifacts only")
+    parser.add_argument(
+        "--include",
+        nargs="+",
+        default=[],
+        help="additional disease slugs beyond the CI-validated modules",
+    )
     args = parser.parse_args(argv)
     print(json.dumps(run(args), indent=2, sort_keys=True))
     return 0

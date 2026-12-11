@@ -37,6 +37,7 @@ edited after its run:
 |---|---|---|
 | `hyp_16e71d786bad` | strict: the case half is removed from the true disease's profile | **refuted** - top-1 = 0.005, top-5 = 0.04, MRR = 0.03 |
 | `hyp_d4eedcaaf0f4` | candidate: standard differential diagnosis, full profiles are candidates | **refuted** - top-1 = 0.9825, top-5 = 1.0, MRR = 0.99, but only 0/3 judgeable modules rank their own disease in the top 10 |
+| `hyp_d9a09f8bf3e0` | candidate, 12 modules (adds `t2d`, `als`, `melanoma`, `tuberculosis`) | **refuted** - identical LOO metrics; 9/12 modules have no MONDO entry in the HPOA pool, and the 3 judgeable ones still rank 308th/684th/2505th |
 
 The method itself is strong under the standard protocol (98% top-1 over 5,274
 MONDO candidates, against a random top-1 of 0.02%). The overall claim is still
