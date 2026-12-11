@@ -1,0 +1,72 @@
+{
+  "analysis_plan": "Open the canonical store read-only, fingerprint its active snapshots, analyze the anchored-module cohort with KnowledgeGapEngine, and count gaps, categories, evidence linkage and gaps per 1000 claims. The unknown condition is analyzed as the negative control.",
+  "baseline": {
+    "description": "An unknown condition yields a no_claims report with zero gaps.",
+    "name": "no imported evidence"
+  },
+  "contract_id": "hyp_65d54a93a8e9",
+  "controls": {
+    "confounders": [
+      "the store is HPOA-dominated, so phenotype metadata gaps dominate",
+      "metadata gaps aggregate per condition and may carry no claim id",
+      "the gap engine is descriptive; a gap is a checklist item, not a finding"
+    ],
+    "negative": "MONDO:9999999 is absent from the store and must report 'no_claims' with zero gaps.",
+    "positive": "Every analyzed condition's claims must appear in the report coverage."
+  },
+  "created_at": "2026-12-11T07:29:31.082101Z",
+  "data_sources": [
+    "canonical store data\\biomedical.sqlite3",
+    "active resources: hp, hpoa, legacy-curated, mondo",
+    "active snapshot fingerprint: sha256:eeb0062eed169fc6...",
+    "cohort: MONDO:0005147, MONDO:0007915, MONDO:0008383, MONDO:0010030",
+    "unknown-condition control: MONDO:9999999"
+  ],
+  "metrics": [
+    {
+      "definition": "Sum of gaps across the cohort's per-condition reports.",
+      "name": "total_gaps",
+      "unit": ""
+    },
+    {
+      "definition": "Distinct gap categories across the cohort.",
+      "name": "categories_present",
+      "unit": ""
+    },
+    {
+      "definition": "Fraction of gaps with at least one claim id or evidence id.",
+      "name": "evidence_backed_fraction",
+      "unit": ""
+    },
+    {
+      "definition": "Total gaps divided by analyzed claims, times 1000 (descriptive).",
+      "name": "gaps_per_1000_claims",
+      "unit": "gaps/1000 claims"
+    }
+  ],
+  "predictions": [
+    {
+      "direction": "at_least",
+      "metric": "total_gaps",
+      "statement": "The cohort produces at least one gap",
+      "threshold": 1.0
+    },
+    {
+      "direction": "at_least",
+      "metric": "categories_present",
+      "statement": "At least two distinct gap categories are represented",
+      "threshold": 2.0
+    },
+    {
+      "direction": "at_least",
+      "metric": "evidence_backed_fraction",
+      "statement": "At least half of the gaps name a claim or evidence record",
+      "threshold": 0.5
+    }
+  ],
+  "question": "On the real imported store (not a fixture), does the gap engine still produce evidence-backed gaps in more than one category for the HPOA-anchored curated modules, and at what rate per claim?",
+  "rationale": "The first audit was supported on 8 claims / 10 evidence records. If category breadth disappears at 100x scale, the fixture result was an artifact; if it grows, the engine is at least stable on real data. Denominators keep category presence from becoming a prevalence claim.",
+  "status": "pre-registered",
+  "title": "Knowledge-gap categories persist on the full imported multi-source store",
+  "version": 1
+}
