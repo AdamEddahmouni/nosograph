@@ -74,3 +74,12 @@ def test_build_registry_report_dedupes_and_records_failures():
     assert report["registry_size"] == 3
     assert report["analyzed"] == 2
     assert report["failed"] == [{"disease_id": "bad", "error": "ValueError: module did not load"}]
+
+
+@pytest.mark.parametrize("disease_id", ["as", "atopic_dermatitis", "gout", "psa", "pso"])
+def test_repaired_curated_modules_load(disease_id: str):
+    """Regression: these modules had schema-invalid drugs/relationships files."""
+    from med_research.diseases.coverage_report import build_coverage_report
+
+    report = build_coverage_report(disease_id)
+    assert report["disease_id"] == disease_id
