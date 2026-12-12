@@ -1,0 +1,66 @@
+{
+  "analysis_plan": "Load the SBML, run CVODE at tight tolerances as the reference, repeat at loose tolerances and with RK4, then run the altered-initial-condition control. Compare on the SED-ML time grid with atol + rtol * |reference|.",
+  "baseline": {
+    "description": "RoadRunner defaults with no declared tolerance or comparison.",
+    "name": "manual default run"
+  },
+  "contract_id": "hyp_fc69b6afb059",
+  "controls": {
+    "confounders": [
+      "the published figure was not digitized, so the reference is a tight numerical solution",
+      "SED-ML is reconstructed when the archive publishes none",
+      "solver agreement is numerical validity, not biological validity"
+    ],
+    "negative": "One species' initial concentration is scaled by 1.5 before the control run.",
+    "positive": "The reference is the tight-tolerance CVODE trajectory of the same model."
+  },
+  "created_at": "2026-12-12T19:46:39.165688Z",
+  "data_sources": [
+    "BIOMD0000000005_url from BioModels (https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000005?filename=BIOMD0000000005_url.xml)",
+    "SBML sha256:5a4f44b5a0bc8f32d3206f460f748236539de593be0fb016da2ed7cddd098e36",
+    "SED-ML time course initial=0.0 end=100.0 points=101 (reconstructed (archive publishes no SED-ML))",
+    "RoadRunner engine (version recorded in the artifact)"
+  ],
+  "metrics": [
+    {
+      "definition": "Max relative difference between tight and loose CVODE runs.",
+      "name": "solver_max_rel_difference",
+      "unit": ""
+    },
+    {
+      "definition": "Max absolute difference between reference and altered-init run.",
+      "name": "negative_control_max_abs_difference",
+      "unit": ""
+    },
+    {
+      "definition": "1.0 when every reference value is finite, else 0.0.",
+      "name": "reference_finite_fraction",
+      "unit": ""
+    }
+  ],
+  "predictions": [
+    {
+      "direction": "at_most",
+      "metric": "solver_max_rel_difference",
+      "statement": "Loose CVODE stays within 1% of the tight reference",
+      "threshold": 0.01
+    },
+    {
+      "direction": "at_least",
+      "metric": "negative_control_max_abs_difference",
+      "statement": "The altered-initial-condition control is detected",
+      "threshold": 1.0
+    },
+    {
+      "direction": "at_least",
+      "metric": "reference_finite_fraction",
+      "statement": "The reference trajectory is entirely finite",
+      "threshold": 1.0
+    }
+  ],
+  "question": "Does an independently configured RoadRunner run reproduce the model's tight-tolerance reference trajectory within declared tolerances, with a detectable negative control?",
+  "rationale": "A solver that merely exits successfully proves nothing. A reference trajectory, an explicit tolerance, a second configuration and a deliberately altered run separate numerical validity from biological validity.",
+  "status": "pre-registered",
+  "title": "Numerical reproduction of BIOMD0000000005_url",
+  "version": 1
+}

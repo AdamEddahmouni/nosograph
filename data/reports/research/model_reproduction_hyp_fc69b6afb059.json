@@ -1,0 +1,93 @@
+{
+  "contract_hash": "09eaf79824513b270471999737ae71d62e2d627677702c024689ee5846cea769",
+  "contract_id": "hyp_fc69b6afb059",
+  "engine": {
+    "name": "libroadrunner",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.13",
+    "version": "2.12.0"
+  },
+  "model": {
+    "conserved_moieties": [],
+    "id": "BIOMD0000000005",
+    "name": "Tyson1991 - Cell Cycle 6 var",
+    "reactions": [
+      "Reaction1",
+      "Reaction2",
+      "Reaction3",
+      "Reaction4",
+      "Reaction5",
+      "Reaction6",
+      "Reaction7",
+      "Reaction8",
+      "Reaction9"
+    ],
+    "sbml": {
+      "path": "C:\\Users\\adame\\AppData\\Local\\Temp\\opencode\\biomd5\\BIOMD0000000005_url.xml",
+      "sha256": "5a4f44b5a0bc8f32d3206f460f748236539de593be0fb016da2ed7cddd098e36",
+      "source_url": "https://www.ebi.ac.uk/biomodels/model/download/BIOMD0000000005?filename=BIOMD0000000005_url.xml"
+    },
+    "species": [
+      "C2",
+      "CP",
+      "M",
+      "pM",
+      "Y",
+      "YP"
+    ]
+  },
+  "observed": {
+    "negative_control_max_abs_difference": 0.42267,
+    "reference_finite_fraction": 1.0,
+    "solver_max_rel_difference": 0.002221
+  },
+  "runs": {
+    "loose": {
+      "atol": 1e-09,
+      "integrator": "cvode",
+      "rtol": 1e-06
+    },
+    "negative_control": {
+      "columns": 7,
+      "finite": true,
+      "max_abs_difference": 0.422670137694023,
+      "max_rel_difference": 82.34325812665536,
+      "passed": false,
+      "rows": 101,
+      "scale": 1.5
+    },
+    "reference": {
+      "atol": 1e-12,
+      "integrator": "cvode",
+      "rtol": 1e-10
+    },
+    "rk4": {
+      "columns": 7,
+      "finite": false,
+      "max_abs_difference": 6.968594002022241e+28,
+      "max_rel_difference": 6.840051167604711e+32,
+      "passed": false,
+      "rows": 101,
+      "step_size": 0.01
+    },
+    "solver_comparison": {
+      "columns": 7,
+      "finite": true,
+      "max_abs_difference": 9.480529264366266e-05,
+      "max_rel_difference": 0.002220996300486701,
+      "passed": false,
+      "rows": 101
+    }
+  },
+  "sedml": {
+    "path": "data\\reports\\research\\hyp_fc69b6afb059_reconstructed.sedml",
+    "provenance": "reconstructed (archive publishes no SED-ML)",
+    "sha256": "ad629106df5a40ab7a5c80733d5524d51e39bf17ad9011c7b794321ce260dc6c",
+    "time_course": {
+      "end_time": 100.0,
+      "initial_time": 0.0,
+      "number_of_points": 101,
+      "output_start_time": 0.0
+    }
+  }
+}
