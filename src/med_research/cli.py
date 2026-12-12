@@ -519,6 +519,12 @@ def _build_parser() -> argparse.ArgumentParser:
     )
     dcoverage.add_argument("disease_id", help="Disease ID")
     dcoverage.add_argument("--json", dest="json_path", help="Write the complete report as JSON")
+    dregistry = disease_sub.add_parser(
+        "registry-coverage",
+        help="Aggregate coverage and tier counts across the whole disease registry",
+    )
+    dregistry.add_argument("--output", type=Path, help="Write the aggregate report as JSON")
+    dregistry.add_argument("--limit", type=int, help="Only the first N modules (debugging)")
     dbatch = disease_sub.add_parser(
         "batch-add", help="Scaffold multiple diseases from the curated registry"
     )
@@ -1293,6 +1299,27 @@ def cmd_disease(args):
             Path(args.json_path).write_text(
                 json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8"
             )
+        return 0
+
+    if args.disease_action == "registry-coverage":
+        import json
+
+        from med_research.diseases.registry_report import build_registry_report
+
+        ids = Disease.list_all()[: args.limit] if args.limit else None
+        logger.info("Sweeping the disease registry; this can take several minutes...")
+        report = build_registry_report(ids)
+        text = json.dumps(report, indent=2, sort_keys=True)
+        if args.output:
+            Path(args.output).parent.mkdir(parents=True, exist_ok=True)
+            Path(args.output).write_text(text + "\n", encoding="utf-8")
+            logger.info(f"Registry coverage report written to {args.output}")
+        logger.info(
+            f"Registry: {report['registry_size']} modules, {report['analyzed']} analyzed, "
+            f"{len(report['failed'])} failed; fingerprint {report['fingerprint'][:16]}"
+        )
+        for tier, count in report["tier_counts"].items():
+            logger.info(f"  {tier:14s} {count}")
         return 0
 
     if args.disease_action == "validate":

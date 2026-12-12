@@ -43,24 +43,95 @@ def _find_entities(
     return found
 
 
+_CATALOG_KEY = {"drug": "drugs", "target": "genes", "pathway": "pathways"}
+
+
+def _entity_aliases(
+    catalog: dict[str, dict[str, dict[str, Any]]], subject_type: str, entity_id: str
+) -> set[str]:
+    item = catalog.get(_CATALOG_KEY.get(subject_type, ""), {}).get(entity_id, {})
+    return _aliases(item, entity_id)
+
+
 _VARIANT_PATTERN = re.compile(r"\brs\d{4,}\b", re.IGNORECASE)
 _OUTCOME_PATTERN = re.compile(
     r"\b(?:SRI[- ]?4|BICLA|remission|response|flare|relapse|disease activity)\b",
     re.IGNORECASE,
 )
 
+#: The original cue list, kept so the benchmark can report a before/after.
+LEGACY_CONTRADICTION_TERMS: tuple[str, ...] = (
+    "failed",
+    "did not meet",
+    "no significant",
+    "negative trial",
+    "ineffective",
+    "not improve",
+)
+
+#: Expanded stance cues: explicit null results, failure-to-benefit and worsening.
+CONTRADICTION_TERMS: tuple[str, ...] = (
+    *LEGACY_CONTRADICTION_TERMS,
+    "did not achieve",
+    "did not reduce",
+    "did not show",
+    "failed to reduce",
+    "lack of efficacy",
+    "no association",
+    "no benefit",
+    "no difference",
+    "no effect",
+    "no improvement",
+    "non-significant",
+    "nonsignificant",
+    "not associated",
+    "not significant",
+    "not superior",
+    "null result",
+    "was not superior",
+    "worsened",
+    "worse",
+    "increased disease activity",
+)
+
+_SENTENCE_SPLIT = re.compile(r"(?<=[.!?])\s+")
+
+
+def stance_of(text: str, cues: tuple[str, ...] = CONTRADICTION_TERMS) -> str:
+    """Return ``contradicts`` when a negative cue is present, else ``supports``."""
+    lowered = text.lower()
+    return "contradicts" if any(cue in lowered for cue in cues) else "supports"
+
 
 def _polarity(text: str) -> str:
+    """Backward-compatible alias for :func:`stance_of`."""
+    return stance_of(text)
+
+
+def _sentences(text: str) -> list[str]:
+    return [part for part in _SENTENCE_SPLIT.split(text) if part.strip()]
+
+
+def _mentions(text: str, aliases: set[str]) -> bool:
     lowered = text.lower()
-    contradiction_terms = (
-        "failed",
-        "did not meet",
-        "no significant",
-        "negative trial",
-        "ineffective",
-        "not improve",
-    )
-    return "contradicts" if any(term in lowered for term in contradiction_terms) else "supports"
+    return any(re.search(rf"(?<![\w-]){re.escape(alias)}(?![\w-])", lowered) for alias in aliases)
+
+
+def entity_stance(
+    text: str,
+    aliases: set[str],
+    cues: tuple[str, ...] = CONTRADICTION_TERMS,
+) -> str:
+    """Stance of the sentence mentioning the entity, falling back to the whole text.
+
+    Document-level polarity mislabels a paper that reports one positive and one
+    negative finding; scoping the stance to the mentioning sentence keeps each
+    entity's claim attached to its own context.
+    """
+    for sentence in _sentences(text):
+        if _mentions(sentence, aliases):
+            return stance_of(sentence, cues)
+    return stance_of(text, cues)
 
 
 def _evidence_type(record: EvidenceRecord) -> str:
@@ -113,8 +184,8 @@ def extract_deterministic(records: list[EvidenceRecord], disease_id: str) -> "Ex
     claims: list[Claim] = []
     for record in records:
         text = f"{record.title}. {record.snippet}"
-        polarity = _polarity(text)
         for entity_id, subject_type, subject_name in _find_entities(text, catalog):
+            polarity = entity_stance(text, _entity_aliases(catalog, subject_type, entity_id))
             if subject_type == "drug":
                 relationship = (
                     polarity if polarity in ("supports", "contradicts") else "associated_with"

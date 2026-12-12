@@ -1,0 +1,57 @@
+{
+  "contract_hash": "7c77b3e4e709fe77bc64e46cf81c320c93dd782b6b54b4cfeac9eb0dedfb3727",
+  "contract_id": "hyp_5b7f424328e1",
+  "mean_single_auc": 0.8048,
+  "observed": {
+    "mean_consensus_auc": 0.8086,
+    "mean_consensus_auc_gain": 0.0038,
+    "min_top10_precision_lift": 2.4752
+  },
+  "parameters": {
+    "decoys_per_active": 3,
+    "replicates": 2,
+    "seed": 0,
+    "workers": 8
+  },
+  "per_target": {
+    "IRAK4": {
+      "base_rate": 0.2424,
+      "consensus_auc": 0.8086,
+      "consensus_auc_ci95": [
+        0.7051,
+        0.8912
+      ],
+      "consensus_ef": {
+        "ef_10pct": 2.475,
+        "ef_1pct": 4.125,
+        "ef_5pct": 4.125
+      },
+      "consensus_ef_cut_sizes": {
+        "ef_10pct": 10,
+        "ef_1pct": 1,
+        "ef_5pct": 5
+      },
+      "consensus_top10_precision": 0.6,
+      "consensus_underpowered": [
+        "ef_1pct",
+        "ef_5pct"
+      ],
+      "decoy_summary": {
+        "actives_with_decoys": 25,
+        "total_decoys": 75
+      },
+      "decoys": 75,
+      "docked": 99,
+      "elapsed_seconds": 1334.0,
+      "library": 100,
+      "single_aucs": [
+        0.8039,
+        0.8058
+      ],
+      "single_ef_1pct": [
+        4.125,
+        4.125
+      ]
+    }
+  }
+}

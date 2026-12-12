@@ -107,14 +107,14 @@ SOURCE_MATRIX: tuple[SourceMatrixEntry, ...] = (
     SourceMatrixEntry(
         source="openfda",
         domain="drug labels",
-        adapter="OpenFDAImportAdapter",
-        access="local JSON artifact",
-        version_mechanism="operator pin",
+        adapter="OpenFDAImportAdapter + OpenFDASyncSource",
+        access="operator-supplied local JSON artifact (no download automation)",
+        version_mechanism="meta.last_updated in artifact, else content token",
         license="US-public-domain",
-        cache="snapshot checksum",
+        cache="snapshot checksum + SyncProvenance",
         transforms="TREATED_BY intervention claims",
-        provenance="ClaimEvidence",
-        tests="tests/biomed/imports/test_clinvar_openfda_cli.py",
+        provenance="SyncReport + ClaimEvidence",
+        tests="tests/biomed/sync/test_json_sources_sync.py",
     ),
     SourceMatrixEntry(
         source="open_targets",
@@ -153,16 +153,28 @@ SOURCE_MATRIX: tuple[SourceMatrixEntry, ...] = (
         tests="tests/test_pipeline_contracts.py",
     ),
     SourceMatrixEntry(
-        source="chembl / pubchem",
+        source="chembl",
         domain="compounds",
-        adapter="ChEMBLImportAdapter / PubChemImportAdapter",
-        access="local JSON or live API",
-        version_mechanism="release / operator pin",
-        license="EBI-ChEMBL / NCBI-PubChem",
-        cache="snapshot or live cache",
-        transforms="intervention entities",
-        provenance="ResourceSnapshot",
-        tests="tests/biomed/test_live_api_adapters.py",
+        adapter="ChEMBLImportAdapter + ChEMBLSyncSource",
+        access="operator-supplied local JSON artifact (no download automation)",
+        version_mechanism="chembl_release in artifact, else content token",
+        license="EBI-ChEMBL",
+        cache="snapshot checksum + SyncProvenance",
+        transforms="intervention/gene entities + TREATED_BY claims",
+        provenance="SyncReport + ClaimEvidence",
+        tests="tests/biomed/sync/test_json_sources_sync.py",
+    ),
+    SourceMatrixEntry(
+        source="pubchem",
+        domain="compounds",
+        adapter="PubChemImportAdapter + PubChemSyncSource",
+        access="operator-supplied local JSON artifact (no download automation)",
+        version_mechanism="Release in artifact, else content token",
+        license="NCBI-PubChem",
+        cache="snapshot checksum + SyncProvenance",
+        transforms="intervention/gene entities + TREATED_BY claims",
+        provenance="SyncReport + ClaimEvidence",
+        tests="tests/biomed/sync/test_json_sources_sync.py",
     ),
     SourceMatrixEntry(
         source="legacy curated modules",
@@ -180,7 +192,14 @@ SOURCE_MATRIX: tuple[SourceMatrixEntry, ...] = (
 
 
 # Declared sync inventory; keep in step with ``sync.lifecycle._SYNC_SOURCES``.
-SYNCABLE_SOURCES: tuple[str, ...] = ("hpoa", "mondo", "open_targets")
+SYNCABLE_SOURCES: tuple[str, ...] = (
+    "chembl",
+    "hpoa",
+    "mondo",
+    "open_targets",
+    "openfda",
+    "pubchem",
+)
 
 
 def list_syncable_sources() -> list[str]:

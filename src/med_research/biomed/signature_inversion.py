@@ -23,15 +23,19 @@ from __future__ import annotations
 import random
 import re
 from dataclasses import asdict, dataclass, field
-from typing import Any, Iterable, Mapping, Sequence
+from typing import Any, Callable, Iterable, Mapping, Sequence
 
 __all__ = [
     "DiseaseRepurposingResult",
     "action_direction",
     "auc",
+    "direction_coverage",
     "evaluate_repurposing",
     "inversion_score",
+    "inversion_score_structured",
     "permutation_p_value",
+    "phase_weight",
+    "resolve_target_actions",
 ]
 
 _INHIBITORY = re.compile(
@@ -61,6 +65,50 @@ def action_direction(mechanism: str) -> int:
     return 0
 
 
+_PHASE_WEIGHTS: dict[str, float] = {
+    "APPROVED": 1.0,
+    "PHASE_4": 1.0,
+    "PHASE_3": 0.9,
+    "PHASE_2": 0.75,
+    "PHASE_1": 0.6,
+}
+
+_CLAUSE_SPLIT = re.compile(r"[;,]|\band\b", re.IGNORECASE)
+_PHASE_SEPARATOR = re.compile(r"[\s-]+")
+
+
+def phase_weight(phase: str | None) -> float:
+    """Development-phase discount in [0.6, 1.0]; an unknown phase is neutral."""
+    key = _PHASE_SEPARATOR.sub("_", (phase or "").strip().upper())
+    return _PHASE_WEIGHTS.get(key, 1.0)
+
+
+def resolve_target_actions(mechanism: str, targets: Iterable[str]) -> dict[str, int]:
+    """Attribute a direction to each target that the mechanism text names.
+
+    The text is split into clauses; a clause's direction applies to the targets
+    whose symbol occurs in that clause. A target never named keeps an unknown
+    action instead of inheriting another target's direction. When no target is
+    named at all, the whole-text direction is applied to every target as a
+    documented fallback (the pre-existing behavior).
+    """
+    target_set = {str(target).upper() for target in targets if str(target).strip()}
+    actions: dict[str, int] = {}
+    for clause in _CLAUSE_SPLIT.split(mechanism or ""):
+        direction = action_direction(clause)
+        if direction == 0:
+            continue
+        upper = clause.upper()
+        for target in target_set:
+            if target in upper:
+                actions.setdefault(target, direction)
+    if not actions:
+        fallback = action_direction(mechanism)
+        if fallback:
+            actions = {target: fallback for target in target_set}
+    return actions
+
+
 def inversion_score(
     targets: Iterable[str],
     mechanism: str,
@@ -86,6 +134,52 @@ def inversion_score(
         else:
             score += direction * confidence
     return round(score, 4)
+
+
+def inversion_score_structured(
+    targets: Iterable[str],
+    mechanism: str,
+    signature: Mapping[str, Mapping[str, Any]],
+    *,
+    phase: str | None = None,
+) -> float:
+    """Inversion score with per-target actions and a development-phase weight.
+
+    Same sign convention as :func:`inversion_score`; confidence is multiplied by
+    :func:`phase_weight` so an early-phase mechanism counts less than an
+    approved one, and only targets with a resolved action contribute.
+    """
+    actions = resolve_target_actions(mechanism, targets)
+    if not actions:
+        return 0.0
+    weight = phase_weight(phase)
+    score = 0.0
+    for target, direction in actions.items():
+        entry = signature.get(target)
+        if not entry:
+            continue
+        confidence = float(entry.get("confidence") or 0.0) * weight
+        if str(entry.get("direction") or "") == "upregulated":
+            score += -direction * confidence
+        else:
+            score += direction * confidence
+    return round(score, 4)
+
+
+def direction_coverage(drug_profiles: Mapping[str, Mapping[str, Any]]) -> dict[str, float]:
+    """Fraction of drug-target pairs whose action is explicitly resolved."""
+    pairs = 0
+    resolved = 0
+    for profile in drug_profiles.values():
+        targets = [str(t).upper() for t in profile.get("targets") or []]
+        actions = resolve_target_actions(str(profile.get("mechanism") or ""), targets)
+        pairs += len(targets)
+        resolved += sum(1 for target in targets if target in actions)
+    return {
+        "target_pairs": pairs,
+        "resolved_pairs": resolved,
+        "resolved_fraction": round(resolved / pairs, 4) if pairs else 0.0,
+    }
 
 
 def _average_ranks(values: Sequence[float]) -> list[float]:
@@ -172,21 +266,28 @@ def evaluate_repurposing(
     permutations: int = 500,
     seed: int = 0,
     k: int = 5,
+    scorer: Callable[[Mapping[str, Any], Mapping[str, Mapping[str, Any]]], float] | None = None,
 ) -> dict[str, Any]:
     """Leave-one-out evaluation of signature inversion against known indications.
 
     ``drug_profiles`` maps drug id -> ``{"targets": [...], "mechanism": str}``;
     ``signatures`` maps disease -> consensus signature; ``indications`` maps
     disease -> drug ids known for it. Diseases need at least two positives and
-    two negatives to be evaluated.
+    two negatives to be evaluated. ``scorer`` overrides the per-drug score
+    (default: :func:`inversion_score`) so a structured variant can be evaluated
+    under the identical leave-one-out design.
     """
     scores: dict[str, dict[str, float]] = {}
     for disease_id, signature in signatures.items():
         scores[disease_id] = {
-            drug_id: inversion_score(
-                profile.get("targets") or [],
-                str(profile.get("mechanism") or ""),
-                signature,
+            drug_id: (
+                scorer(profile, signature)
+                if scorer is not None
+                else inversion_score(
+                    profile.get("targets") or [],
+                    str(profile.get("mechanism") or ""),
+                    signature,
+                )
             )
             for drug_id, profile in drug_profiles.items()
         }

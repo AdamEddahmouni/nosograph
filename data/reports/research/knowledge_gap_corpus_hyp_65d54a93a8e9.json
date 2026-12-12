@@ -1,0 +1,183 @@
+{
+  "categories": [
+    "ANIMAL_TO_HUMAN_GAP",
+    "BIOMARKER_VALIDATION_GAP",
+    "MISSING_TEMPORAL_LINK",
+    "UNDERSPECIFIED_POPULATION",
+    "WEAK_REPLICATION"
+  ],
+  "category_presence": {
+    "ANIMAL_TO_HUMAN_GAP": [
+      "MONDO:0007915"
+    ],
+    "BIOMARKER_VALIDATION_GAP": [
+      "MONDO:0005147",
+      "MONDO:0007915"
+    ],
+    "MISSING_TEMPORAL_LINK": [
+      "MONDO:0005147",
+      "MONDO:0007915",
+      "MONDO:0008383",
+      "MONDO:0010030"
+    ],
+    "UNDERSPECIFIED_POPULATION": [
+      "MONDO:0005147",
+      "MONDO:0007915",
+      "MONDO:0008383",
+      "MONDO:0010030"
+    ],
+    "WEAK_REPLICATION": [
+      "MONDO:0005147",
+      "MONDO:0007915",
+      "MONDO:0008383",
+      "MONDO:0010030"
+    ]
+  },
+  "contract_hash": "e93618ce7a419541926dda5b2d1fd4809c6833360311892671a3fb9c162cd78b",
+  "contract_id": "hyp_65d54a93a8e9",
+  "control_unknown_condition": {
+    "status": "no_claims",
+    "total_gaps": 0
+  },
+  "denominators": {
+    "cohort_claims": 167,
+    "cohort_evidence": 167,
+    "gaps_by_category": {
+      "ANIMAL_TO_HUMAN_GAP": 2,
+      "BIOMARKER_VALIDATION_GAP": 11,
+      "MISSING_TEMPORAL_LINK": 4,
+      "UNDERSPECIFIED_POPULATION": 4,
+      "WEAK_REPLICATION": 166
+    },
+    "gaps_per_1000_claims": 1119.7605
+  },
+  "generated_at": "2026-12-11T07:29:37.239232+00:00",
+  "observed": {
+    "categories_present": 5,
+    "evidence_backed_fraction": 1.0,
+    "total_gaps": 187
+  },
+  "per_condition": [
+    {
+      "claim_count": 61,
+      "condition_curie": "MONDO:0005147",
+      "condition_label": "type 1 diabetes mellitus",
+      "counts_by_category": {
+        "ANIMAL_TO_HUMAN_GAP": 0,
+        "BIOMARKER_VALIDATION_GAP": 6,
+        "CONTRADICTORY_EVIDENCE": 0,
+        "MECHANISM_TO_TREATMENT_GAP": 0,
+        "MISSING_EVIDENCE": 0,
+        "MISSING_TEMPORAL_LINK": 1,
+        "UNDERSPECIFIED_POPULATION": 1,
+        "WEAK_REPLICATION": 61
+      },
+      "counts_by_severity": {
+        "high": 6,
+        "low": 2,
+        "medium": 61
+      },
+      "evidence_count": 61,
+      "source_names": [
+        "hpoa",
+        "legacy-curated"
+      ],
+      "status": "analyzed",
+      "total_gaps": 69
+    },
+    {
+      "claim_count": 72,
+      "condition_curie": "MONDO:0007915",
+      "condition_label": "systemic lupus erythematosus",
+      "counts_by_category": {
+        "ANIMAL_TO_HUMAN_GAP": 2,
+        "BIOMARKER_VALIDATION_GAP": 5,
+        "CONTRADICTORY_EVIDENCE": 0,
+        "MECHANISM_TO_TREATMENT_GAP": 0,
+        "MISSING_EVIDENCE": 0,
+        "MISSING_TEMPORAL_LINK": 1,
+        "UNDERSPECIFIED_POPULATION": 1,
+        "WEAK_REPLICATION": 71
+      },
+      "counts_by_severity": {
+        "high": 5,
+        "low": 2,
+        "medium": 73
+      },
+      "evidence_count": 72,
+      "source_names": [
+        "hpoa",
+        "legacy-curated"
+      ],
+      "status": "analyzed",
+      "total_gaps": 80
+    },
+    {
+      "claim_count": 16,
+      "condition_curie": "MONDO:0008383",
+      "condition_label": "rheumatoid arthritis",
+      "counts_by_category": {
+        "ANIMAL_TO_HUMAN_GAP": 0,
+        "BIOMARKER_VALIDATION_GAP": 0,
+        "CONTRADICTORY_EVIDENCE": 0,
+        "MECHANISM_TO_TREATMENT_GAP": 0,
+        "MISSING_EVIDENCE": 0,
+        "MISSING_TEMPORAL_LINK": 1,
+        "UNDERSPECIFIED_POPULATION": 1,
+        "WEAK_REPLICATION": 16
+      },
+      "counts_by_severity": {
+        "high": 0,
+        "low": 2,
+        "medium": 16
+      },
+      "evidence_count": 16,
+      "source_names": [
+        "hpoa"
+      ],
+      "status": "analyzed",
+      "total_gaps": 18
+    },
+    {
+      "claim_count": 18,
+      "condition_curie": "MONDO:0010030",
+      "condition_label": "Sjogren syndrome",
+      "counts_by_category": {
+        "ANIMAL_TO_HUMAN_GAP": 0,
+        "BIOMARKER_VALIDATION_GAP": 0,
+        "CONTRADICTORY_EVIDENCE": 0,
+        "MECHANISM_TO_TREATMENT_GAP": 0,
+        "MISSING_EVIDENCE": 0,
+        "MISSING_TEMPORAL_LINK": 1,
+        "UNDERSPECIFIED_POPULATION": 1,
+        "WEAK_REPLICATION": 18
+      },
+      "counts_by_severity": {
+        "high": 0,
+        "low": 2,
+        "medium": 18
+      },
+      "evidence_count": 18,
+      "source_names": [
+        "hpoa"
+      ],
+      "status": "analyzed",
+      "total_gaps": 20
+    }
+  ],
+  "shared_categories": [
+    "MISSING_TEMPORAL_LINK",
+    "UNDERSPECIFIED_POPULATION",
+    "WEAK_REPLICATION"
+  ],
+  "store_fingerprint": {
+    "active_snapshots": 4,
+    "resources": [
+      "hp",
+      "hpoa",
+      "legacy-curated",
+      "mondo"
+    ],
+    "sha256": "eeb0062eed169fc6fedf0fcf491d2516fab47a61c62e3a5af16474238e5ce573"
+  }
+}

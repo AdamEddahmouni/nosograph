@@ -6,11 +6,15 @@ import pytest
 
 from med_research.biomed.mechanism_map import (
     build_mechanism_map,
+    curated_disease_ids,
     evaluate_holdout,
+    evaluate_pathway_holdout,
     jaccard,
+    load_pathway_sets,
     precision_at_k,
     rank_by_frequency,
     rank_transfer_candidates,
+    rank_transfer_candidates_pathway,
 )
 
 pytestmark = pytest.mark.unit
@@ -111,3 +115,71 @@ def test_evaluate_holdout_is_deterministic_for_a_seed():
     first = evaluate_holdout("t", gene_sets, {"X", "Z"}, k=2, seed=7, n_permutations=20)
     second = evaluate_holdout("t", gene_sets, {"X", "Z"}, k=2, seed=7, n_permutations=20)
     assert first.to_dict() == second.to_dict()
+
+
+def test_rank_transfer_candidates_pathway_excludes_seeds_and_weights_similarity():
+    gene_sets = {"t": {"A"}, "d1": {"A", "X"}, "d2": {"Y"}}
+    pathway_sets = {
+        "t": {"p1": {"A"}},
+        "d1": {"p1": {"A", "X"}},
+        "d2": {"p2": {"Y"}},
+    }
+    scores = dict(rank_transfer_candidates_pathway("t", pathway_sets, gene_sets))
+    assert "A" not in scores
+    assert "X" in scores
+    # d2 shares nothing with the target, so its pathway contributes no weight.
+    assert "Y" not in scores
+
+
+def test_rank_transfer_candidates_pathway_normalizes_by_pathway_size():
+    gene_sets = {"t": {"A"}, "d1": {"A", "SMALL", "BIG"}}
+    pathway_sets = {
+        "t": {},
+        "d1": {
+            "small": {"A", "SMALL"},
+            "big": {"BIG", "G1", "G2", "G3", "G4"},
+        },
+    }
+    scores = dict(rank_transfer_candidates_pathway("t", pathway_sets, gene_sets))
+    assert scores["SMALL"] > scores["BIG"]
+
+
+def test_evaluate_pathway_holdout_planted_signal_is_enriched():
+    gene_sets = {"t": {"A"}, "d1": {"A", "S1"}, "d2": {"A", "B1", "B2"}}
+    pathway_sets = {
+        "t": {},
+        "d1": {"p1": {"A", "S1"}},
+        "d2": {"p2": {"A", "B1", "B2"}},
+    }
+    result = evaluate_pathway_holdout(
+        "t", pathway_sets, gene_sets, {"S1"}, k=1, n_permutations=100, seed=0
+    )
+    assert result.precision_at_k == 1.0
+    assert result.enrichment_factor > 1.0
+    assert 0.0 < result.null_p_value <= 1.0
+
+
+def test_evaluate_pathway_holdout_is_deterministic_for_a_seed():
+    gene_sets = {"t": {"A"}, "d1": {"A", "S1"}, "d2": {"A", "B1"}}
+    pathway_sets = {"t": {}, "d1": {"p1": {"A", "S1"}}, "d2": {"p2": {"A", "B1"}}}
+    first = evaluate_pathway_holdout(
+        "t", pathway_sets, gene_sets, {"S1"}, k=1, seed=3, n_permutations=20
+    )
+    second = evaluate_pathway_holdout(
+        "t", pathway_sets, gene_sets, {"S1"}, k=1, seed=3, n_permutations=20
+    )
+    assert first.to_dict() == second.to_dict()
+
+
+def test_evaluate_pathway_holdout_requires_candidates():
+    with pytest.raises(ValueError, match="no pathway candidate genes"):
+        evaluate_pathway_holdout("t", {"t": {}}, {"t": {"A"}}, {"B"}, k=5, n_permutations=5)
+
+
+def test_load_pathway_sets_covers_every_curated_disease():
+    pathway_sets = load_pathway_sets(curated_disease_ids())
+    assert pathway_sets
+    for disease_id, pathways in pathway_sets.items():
+        assert pathways, f"{disease_id} has no pathway membership"
+        for genes in pathways.values():
+            assert all(gene == gene.upper() for gene in genes)

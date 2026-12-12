@@ -1,0 +1,72 @@
+{
+  "analysis_plan": "Score every drug against every disease signature with per-target actions and a phase discount, then run the identical leave-one-out AUC, permutation p-value and precision@k as the original. Report direction coverage so a gain cannot come from silently dropping unresolved targets.",
+  "baseline": {
+    "description": "One direction per drug, applied to every target (hyp_6fe620adc102).",
+    "name": "global free-text direction"
+  },
+  "contract_id": "hyp_19e94ce0124a",
+  "controls": {
+    "confounders": [
+      "drug indications in the cache come from the same Open Targets source",
+      "expression consensus is literature-curated, not a differential-expression result",
+      "phase is missing for many drugs, so its discount is neutral there"
+    ],
+    "negative": "Permutation null: drug labels are resampled with the class sizes fixed, so an AUC is only significant when the ranking beats a random label.",
+    "positive": "Known indications are the positive class in every disease."
+  },
+  "created_at": "2026-12-11T07:09:39.082847Z",
+  "data_sources": [
+    "Open Targets known drugs cached under src/data/repurposing_inversion",
+    "curated expression consensus (pipeline.gene_expression.geo)",
+    "disease modules: ad, ibd, ra, sle, ss, ssc, t1d",
+    "337 unique drugs across the indication sets",
+    "permutations=200; seed=0; k=5"
+  ],
+  "metrics": [
+    {
+      "definition": "Mean leave-one-out AUC of inversion scores against known indications.",
+      "name": "mean_auc",
+      "unit": ""
+    },
+    {
+      "definition": "Fraction of diseases whose AUC beats the permutation null at p<=0.05.",
+      "name": "fraction_significant",
+      "unit": ""
+    },
+    {
+      "definition": "Mean fraction of the top 5 drugs that are known indications.",
+      "name": "mean_precision_at_k",
+      "unit": ""
+    },
+    {
+      "definition": "Fraction of drug-target pairs with an explicit resolved action.",
+      "name": "resolved_target_fraction",
+      "unit": ""
+    }
+  ],
+  "predictions": [
+    {
+      "direction": "at_least",
+      "metric": "mean_auc",
+      "statement": "Mean leave-one-out AUC is at least 0.60",
+      "threshold": 0.6
+    },
+    {
+      "direction": "at_least",
+      "metric": "fraction_significant",
+      "statement": "At least half of the evaluated diseases beat their permutation null",
+      "threshold": 0.5
+    },
+    {
+      "direction": "at_least",
+      "metric": "mean_precision_at_k",
+      "statement": "Mean precision@5 is at least 0.40",
+      "threshold": 0.4
+    }
+  ],
+  "question": "For each disease with a curated expression consensus, does per-target mechanism direction plus a development-phase discount rank known indications above other drugs better than one global direction per drug?",
+  "rationale": "The original inversion (hyp_6fe620adc102) applied one parsed direction to every target of a drug. A multi-target drug often inhibits one target and activates another, so the global direction is wrong for part of its target set. Resolving a direction per named target, and discounting early phases, should reduce that noise.",
+  "status": "pre-registered",
+  "title": "Structured mechanism directions improve signature-inversion ranking",
+  "version": 1
+}

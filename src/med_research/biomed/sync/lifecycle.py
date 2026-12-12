@@ -14,9 +14,12 @@ from med_research.biomed.sync.models import (
     SyncStatus,
 )
 from med_research.biomed.sync.registry import list_syncable_sources
+from med_research.biomed.sync.sources.chembl import ChEMBLSyncSource
 from med_research.biomed.sync.sources.hpoa import HpoaSyncSource
 from med_research.biomed.sync.sources.mondo import MondoSyncSource
+from med_research.biomed.sync.sources.openfda import OpenFDASyncSource
 from med_research.biomed.sync.sources.opentargets import OpenTargetsSyncSource
+from med_research.biomed.sync.sources.pubchem import PubChemSyncSource
 from med_research.logging_config import get_logger
 from med_research.timeutil import utc_now
 
@@ -26,9 +29,12 @@ if TYPE_CHECKING:
 logger = get_logger(__name__)
 
 _SYNC_SOURCES: dict[str, SyncSource] = {
+    "chembl": ChEMBLSyncSource(),
     "hpoa": HpoaSyncSource(),
     "mondo": MondoSyncSource(),
     "open_targets": OpenTargetsSyncSource(),
+    "openfda": OpenFDASyncSource(),
+    "pubchem": PubChemSyncSource(),
 }
 
 

@@ -70,6 +70,9 @@ ci-local:  ## Local pre-push gate (lint, locks, licenses, import audit, serial o
 	python scripts/check_public_fonts.py
 	python -m pytest tests/ -m "unit and not network and not slow" -q --tb=short -n 0 --ignore=tests/test_evidence_workspace_browser.py --ignore=tests/test_dashboard_a11y_browser.py
 
+registry-coverage:  ## Aggregate tier/coverage counts across the whole disease registry (slow)
+	python -m med_research.cli disease registry-coverage --output data/reports/registry_coverage.json
+
 typecheck:  ## Run mypy on the expanded type-check scope
 	python -m mypy \
 	src/med_research/__init__.py \
@@ -84,6 +87,8 @@ typecheck:  ## Run mypy on the expanded type-check scope
 	src/med_research/biomed/comparison/service.py \
 	src/med_research/biomed/database.py \
 	src/med_research/biomed/errors.py \
+	src/med_research/biomed/evidence_calibration.py \
+	src/med_research/biomed/evidence_lineage.py \
 	src/med_research/biomed/evidence_quality.py \
 	src/med_research/biomed/graph.py \
 	src/med_research/biomed/graph_analytics.py \
@@ -111,6 +116,7 @@ typecheck:  ## Run mypy on the expanded type-check scope
 	src/med_research/biomed/legacy/manifest.py \
 	src/med_research/biomed/legacy/projector.py \
 	src/med_research/biomed/legacy/report.py \
+	src/med_research/biomed/model_reproduction.py \
 	src/med_research/biomed/models.py \
 	src/med_research/biomed/nosograph_compare/__init__.py \
 	src/med_research/biomed/nosograph_compare/dimensions.py \
@@ -120,7 +126,9 @@ typecheck:  ## Run mypy on the expanded type-check scope
 	src/med_research/biomed/phenopacket/__init__.py \
 	src/med_research/biomed/phenopacket/export.py \
 	src/med_research/biomed/phenopacket/models.py \
+	src/med_research/biomed/phenotype_anchor.py \
 	src/med_research/biomed/repository.py \
+	src/med_research/biomed/research_review.py \
 	src/med_research/biomed/schema.py \
 	src/med_research/biomed/sync/__init__.py \
 	src/med_research/biomed/sync/contracts.py \
@@ -138,6 +146,7 @@ typecheck:  ## Run mypy on the expanded type-check scope
 	src/med_research/diseases/curation_state.py \
 	src/med_research/diseases/evidence_coverage.py \
 	src/med_research/diseases/harvest_registry.py \
+	src/med_research/diseases/registry_report.py \
 	src/med_research/diseases/schemas.py \
 	src/med_research/diseases/validation_batch.py \
 	src/med_research/exceptions.py \
