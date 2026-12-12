@@ -1527,6 +1527,14 @@ def fetch_expression_data(accession: str) -> dict:
     }
 
 
+def _study_accessions(provenance: dict[str, object]) -> list[str]:
+    """Study accessions from a provenance entry, or an empty list when unrecorded."""
+    raw = provenance.get("study_accessions")
+    if isinstance(raw, (list, tuple)):
+        return [str(item) for item in raw]
+    return []
+
+
 def _consensus_gene_entry(
     info: dict[str, Any], effect_direction: str, disease: str
 ) -> dict[str, Any]:
@@ -1544,7 +1552,7 @@ def _consensus_gene_entry(
         "effect_direction": effect_direction,
         "effect_size": {"metric": CONSENSUS_EFFECT_SIZE_METRIC, "value": fold_change},
         "source": CURATED_LITERATURE_CONSENSUS,
-        "study_accessions": list(provenance.get("study_accessions") or []),
+        "study_accessions": _study_accessions(provenance),
         "provenance_status": str(provenance.get("status")),
     }
 
@@ -1670,7 +1678,7 @@ def build_consensus_signature(
         s.get("accession", "") for s in studies[:min_occurrence] if s.get("accession")
     ]
     provenance = consensus_provenance(disease_key)
-    study_accessions = list(provenance.get("study_accessions") or [])
+    study_accessions = _study_accessions(provenance)
     derived = str(provenance.get("status")) == "derived"
 
     return {

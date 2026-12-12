@@ -156,18 +156,18 @@ def search_gwas_studies(
     studies: list[Any] = []
     page = 0
 
+    def _fetch_page(page_number: int) -> Any:
+        return _gwas_http_get(
+            f"{GWAS_API}/studies",
+            {"disease_trait": query, "page": page_number, "size": 50},
+            timeout=30,
+        )
+
     logger.info(f"\n🔄 Searching GWAS Catalog for: {query}")
 
     while len(studies) < max_results:
         try:
-            resp = retry_with_backoff(
-                lambda page=page: _gwas_http_get(
-                    f"{GWAS_API}/studies",
-                    {"disease_trait": query, "page": page, "size": 50},
-                    timeout=30,
-                ),
-                source="GWAS search",
-            )
+            resp = retry_with_backoff(lambda: _fetch_page(page), source="GWAS search")
             data = resp.json()
 
             page_studies = (data.get("_embedded") or {}).get("studies") or []
@@ -260,7 +260,7 @@ def _association_p_value(assoc: dict) -> float | None:
     exponent = assoc.get("pvalue_exponent")
     if mantissa is not None and exponent is not None:
         try:
-            return float(mantissa) * (10 ** int(exponent))
+            return float(mantissa) * (10.0 ** int(exponent))
         except (TypeError, ValueError):
             return None
     return None
