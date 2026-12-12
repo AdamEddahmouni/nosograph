@@ -11,11 +11,14 @@ the absence, so a module can never silently drift out of both sets.
 from __future__ import annotations
 
 from dataclasses import dataclass
-from typing import Iterable
+from typing import TYPE_CHECKING, Iterable
 
 from med_research.biomed.models import Predicate
 from med_research.diseases.identifiers import CI_VALIDATED_DISEASES
 from med_research.diseases.scaffold import load_disease_registry
+
+if TYPE_CHECKING:
+    from med_research.biomed.repository import BiomedicalRepository
 
 __all__ = [
     "HPOA_ABSENCE_REGISTRY",
@@ -99,7 +102,7 @@ class PhenotypeAnchorStatus:
 
 
 def check_phenotype_anchors(
-    repository, disease_ids: Iterable[str] | None = None
+    repository: BiomedicalRepository, disease_ids: Iterable[str] | None = None
 ) -> list[PhenotypeAnchorStatus]:
     """Query the store for each curated module's HPOA phenotype claims."""
     statuses: list[PhenotypeAnchorStatus] = []

@@ -94,9 +94,13 @@ def record_identifiers(record: Mapping[str, object]) -> set[str]:
     if record_id:
         identifiers.add(normalize_identifier(record_id))
 
-    citations = record.get("citation_ids") or ()
-    if isinstance(citations, str):
-        citations = [citations]
+    raw_citations = record.get("citation_ids") or ()
+    if isinstance(raw_citations, str):
+        citations: tuple[object, ...] = (raw_citations,)
+    elif isinstance(raw_citations, (list, tuple, set)):
+        citations = tuple(raw_citations)
+    else:
+        citations = ()
     for citation in citations:
         token = normalize_identifier(citation)
         if token:
