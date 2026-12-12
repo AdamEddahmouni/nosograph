@@ -1,0 +1,61 @@
+{
+  "analysis_plan": "Rebuild the same active/decoy sets from cache, dock each library in N independent runs, aggregate by mean rank, and compare AUC, top-10 precision lift and supported-cut EF between the consensus and the run average. Reduced scope, pre-declared: IRAK4 only. All 25 ChEMBL actives are retained and decoys are cut to 3 per active (100 compounds) to fit one compute window; measured Vina cost is ~75 s per ligand, so the full two-target 676-docking run is ~2 hours. The consensus estimator is target-agnostic, AUC is prevalence-independent, and top-k lift normalizes precision, so the reduced base rate (0.25) does not change the ranking question. VDR replication is a follow-up.",
+  "baseline": {
+    "description": "The best-score ranking of one stochastic run, as in the original benchmark.",
+    "name": "single Vina run"
+  },
+  "contract_id": "hyp_5b7f424328e1",
+  "controls": {
+    "confounders": [
+      "replicate runs share the same receptor, grid and ligand conformers",
+      "rank consensus can only reduce noise that is independent across runs",
+      "Vina scoring is a crude approximation of binding free energy"
+    ],
+    "negative": "Decoys remain property-matched and topology-dissimilar (Tanimoto < 0.35).",
+    "positive": "Actives are experimentally characterized inhibitors of the target."
+  },
+  "created_at": "2026-12-12T20:12:32.221437Z",
+  "data_sources": [
+    "cached ChEMBL actives and property-matched decoy pools under src/data/publication_docking",
+    "AutoDock Vina 1.2.7 with the project's validated target grids",
+    "targets: IRAK4; libraries: {'IRAK4': 100}",
+    "replicates=2; seed=0 (replicate runs are independent Vina searches)",
+    "Scope: Reduced scope, pre-declared: IRAK4 only. All 25 ChEMBL actives are retained and decoys are cut to 3 per active (100 compounds) to fit one compute window; measured Vina cost is ~75 s per ligand, so the full two-target 676-docking run is ~2 hours. The consensus estimator is target-agnostic, AUC is prevalence-independent, and top-k lift normalizes precision, so the reduced base rate (0.25) does not change the ranking question. VDR replication is a follow-up."
+  ],
+  "metrics": [
+    {
+      "definition": "Mean AUC of the consensus ranking.",
+      "name": "mean_consensus_auc",
+      "unit": ""
+    },
+    {
+      "definition": "Mean consensus AUC minus mean single-run AUC.",
+      "name": "mean_consensus_auc_gain",
+      "unit": ""
+    },
+    {
+      "definition": "Minimum over targets of top-10 precision divided by its base rate.",
+      "name": "min_top10_precision_lift",
+      "unit": ""
+    }
+  ],
+  "predictions": [
+    {
+      "direction": "at_least",
+      "metric": "mean_consensus_auc",
+      "statement": "Mean consensus AUC across targets is at least 0.70",
+      "threshold": 0.7
+    },
+    {
+      "direction": "at_least",
+      "metric": "mean_consensus_auc_gain",
+      "statement": "Consensus improves mean AUC by at least 0.02 over the single-run average",
+      "threshold": 0.02
+    }
+  ],
+  "question": "Averaging independent Vina replicates by rank, instead of trusting one stochastic run, keeps the AUC and improves it over the single-run average?",
+  "rationale": "The earlier runs were strong globally (AUC 0.80-0.91) but the pre-registered 1% enrichment bar was decided by 2-3 compounds. Rank consensus targets the noise that makes such a cut unstable, without changing the decoy sets.",
+  "status": "pre-registered",
+  "title": "Mean-rank docking consensus improves the enrichment ranking",
+  "version": 1
+}

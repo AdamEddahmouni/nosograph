@@ -101,8 +101,14 @@ def consensus_scores(replicates: list[dict[str, float]]) -> dict[str, float]:
 
 
 def build_contract(
-    *, targets: tuple[str, ...], library_sizes: dict[str, int], replicates: int, seed: int
+    *,
+    targets: tuple[str, ...],
+    library_sizes: dict[str, int],
+    replicates: int,
+    seed: int,
+    scope_note: str = "",
 ) -> HypothesisContract:
+    scope_line = f"Scope: {scope_note}" if scope_note else ""
     return HypothesisContract(
         title="Mean-rank docking consensus improves the enrichment ranking",
         question=(
@@ -119,6 +125,7 @@ def build_contract(
             "AutoDock Vina 1.2.7 with the project's validated target grids",
             f"targets: {', '.join(targets)}; libraries: {library_sizes}",
             f"replicates={replicates}; seed={seed} (replicate runs are independent Vina searches)",
+            *([scope_line] if scope_line else []),
         ],
         predictions=[
             Prediction(
@@ -162,6 +169,7 @@ def build_contract(
             "Rebuild the same active/decoy sets from cache, dock each library in N "
             "independent runs, aggregate by mean rank, and compare AUC, top-10 precision "
             "lift and supported-cut EF between the consensus and the run average."
+            + (f" {scope_note}" if scope_note else "")
         ),
     )
 
@@ -175,7 +183,7 @@ def run(args: argparse.Namespace) -> dict[str, Any]:
         str, tuple[list[dict[str, str]], set[str], dict[str, str], dict[str, list[str]]]
     ] = {}
     library_sizes: dict[str, int] = {}
-    for gene in TARGETS:
+    for gene in args.targets:
         actives, pool = load_cached(args.cache_dir, gene)
         library, active_ids, decoys, selection = build_library(
             actives, pool, decoys_per_active=args.decoys_per_active
@@ -186,15 +194,16 @@ def run(args: argparse.Namespace) -> dict[str, Any]:
         library_sizes[gene] = len(library)
 
     contract = build_contract(
-        targets=TARGETS,
+        targets=args.targets,
         library_sizes=library_sizes,
         replicates=args.replicates,
         seed=args.seed,
+        scope_note=args.scope_note,
     )
     contract_path = pre_register(contract, args.output_dir / "contracts")
 
     per_target: dict[str, Any] = {}
-    for gene in TARGETS:
+    for gene in args.targets:
         library, active_ids, decoys, selection = plans[gene]
         target_config = engine.get_dockable_targets()[gene]
         receptor = prepare_receptor(gene, target_config)
@@ -265,10 +274,12 @@ def run(args: argparse.Namespace) -> dict[str, Any]:
             },
         }
 
-    mean_consensus_auc = sum(row["consensus_auc"] for row in per_target.values()) / len(TARGETS)
+    mean_consensus_auc = sum(row["consensus_auc"] for row in per_target.values()) / len(
+        args.targets
+    )
     mean_single_auc = sum(
         sum(row["single_aucs"]) / len(row["single_aucs"]) for row in per_target.values()
-    ) / len(TARGETS)
+    ) / len(args.targets)
     mean_gain = mean_consensus_auc - mean_single_auc
     min_lift = min(
         row["consensus_top10_precision"] / row["base_rate"] if row["base_rate"] else 0.0
@@ -331,6 +342,12 @@ def run(args: argparse.Namespace) -> dict[str, Any]:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--replicates", type=int, default=2)
+    parser.add_argument("--targets", default="IRAK4,VDR", help="Comma-separated target genes")
+    parser.add_argument(
+        "--scope-note",
+        default="",
+        help="Pre-declared justification when the cached library scope is reduced",
+    )
     parser.add_argument("--decoys-per-active", type=int, default=10)
     parser.add_argument("--workers", type=int, default=8)
     parser.add_argument("--permutations", type=int, default=200)
@@ -339,6 +356,11 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--cache-dir", type=Path, default=DEFAULT_CACHE_DIR)
     parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUTPUT_DIR)
     args = parser.parse_args(argv)
+    args.targets = tuple(
+        target.strip().upper() for target in str(args.targets).split(",") if target.strip()
+    )
+    if not args.targets:
+        parser.error("--targets must name at least one target")
     print(json.dumps(run(args), indent=2, sort_keys=True))
     return 0
 
