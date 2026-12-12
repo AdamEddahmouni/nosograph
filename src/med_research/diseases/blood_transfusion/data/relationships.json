@@ -1,0 +1,28 @@
+{
+  "relationships": [
+    {
+      "source": "SRSF2",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "SRSF2 is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "TET2",
+      "target": "blood transfusion (BLOOD_TRANSFUSION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TET2 is associated with blood transfusion (BLOOD_TRANSFUSION). Open Targets association score 0.27"
+    },
+    {
+      "source": "SRSF2",
+      "target": "blood transfusion (BLOOD_TRANSFUSION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SRSF2 is associated with blood transfusion (BLOOD_TRANSFUSION). Open Targets association score 0.17"
+    },
+    {
+      "source": "ASXL1",
+      "target": "blood transfusion (BLOOD_TRANSFUSION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ASXL1 is associated with blood transfusion (BLOOD_TRANSFUSION). Open Targets association score 0.10"
+    }
+  ]
+}

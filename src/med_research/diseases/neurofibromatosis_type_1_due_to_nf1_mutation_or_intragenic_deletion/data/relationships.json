@@ -1,0 +1,526 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL2105684",
+      "target": "MAP2K1",
+      "type": "TARGETS",
+      "description": "SELUMETINIB SULFATE targets MAP2K1."
+    },
+    {
+      "source": "CHEMBL2105684",
+      "target": "MAP2K2",
+      "type": "TARGETS",
+      "description": "SELUMETINIB SULFATE targets MAP2K2."
+    },
+    {
+      "source": "CHEMBL413",
+      "target": "FKBP1A",
+      "type": "TARGETS",
+      "description": "SIROLIMUS targets FKBP1A."
+    },
+    {
+      "source": "CHEMBL2105684",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "TREATS",
+      "description": "SELUMETINIB SULFATE is phase 4 / marketed for neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)."
+    },
+    {
+      "source": "CHEMBL2105684",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "TREATS",
+      "description": "SELUMETINIB SULFATE is phase 4 / marketed for neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)."
+    },
+    {
+      "source": "CDKN2A",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "CDKN2A is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "F9",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "F9 is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "NF2",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "NF2 is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "MLH1",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "MLH1 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "MSH6",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "MSH6 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "TP53",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "TP53 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "TP53BP2",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "TP53BP2 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "APOE",
+      "target": "lipid-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "APOE is a component of the Lipid Metabolism pathway."
+    },
+    {
+      "source": "BRAF",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "BRAF is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "EGFR",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "EGFR is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "KRAS",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "KRAS is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "MAP2K1",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "MAP2K1 is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "MAP2K2",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "MAP2K2 is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "MAP2K7",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "MAP2K7 is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "RAF1",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "RAF1 is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "KIT",
+      "target": "mast-cell",
+      "type": "PARTICIPATES_IN",
+      "description": "KIT is a component of the Mast Cell / IgE Signaling pathway."
+    },
+    {
+      "source": "AKT1",
+      "target": "pi3k-akt-mtor",
+      "type": "PARTICIPATES_IN",
+      "description": "AKT1 is a component of the PI3K / AKT / mTOR Signaling pathway."
+    },
+    {
+      "source": "MTOR",
+      "target": "pi3k-akt-mtor",
+      "type": "PARTICIPATES_IN",
+      "description": "MTOR is a component of the PI3K / AKT / mTOR Signaling pathway."
+    },
+    {
+      "source": "PTEN",
+      "target": "pi3k-akt-mtor",
+      "type": "PARTICIPATES_IN",
+      "description": "PTEN is a component of the PI3K / AKT / mTOR Signaling pathway."
+    },
+    {
+      "source": "CD44",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD44 is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "NFASC",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "NFASC is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "SLCO6A1",
+      "target": "xenobiotic-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "SLCO6A1 is a component of the Xenobiotic Metabolism pathway."
+    },
+    {
+      "source": "NF1",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NF1 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.83"
+    },
+    {
+      "source": "NF2",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NF2 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.54"
+    },
+    {
+      "source": "MAP2K1",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MAP2K1 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.37"
+    },
+    {
+      "source": "MAP2K2",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MAP2K2 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.37"
+    },
+    {
+      "source": "ASCC2",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ASCC2 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.35"
+    },
+    {
+      "source": "FKBP1A",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FKBP1A is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.26"
+    },
+    {
+      "source": "APOL3",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "APOL3 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.24"
+    },
+    {
+      "source": "RFPL3",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RFPL3 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.20"
+    },
+    {
+      "source": "SYN3",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SYN3 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.09"
+    },
+    {
+      "source": "CACNG2",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CACNG2 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.09"
+    },
+    {
+      "source": "TP53",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TP53 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.07"
+    },
+    {
+      "source": "CDKN2A",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CDKN2A is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.06"
+    },
+    {
+      "source": "SMARCB1",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SMARCB1 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.05"
+    },
+    {
+      "source": "MET",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MET is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.04"
+    },
+    {
+      "source": "TP53BP2",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TP53BP2 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.04"
+    },
+    {
+      "source": "TP73",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TP73 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.04"
+    },
+    {
+      "source": "KRAS",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KRAS is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.04"
+    },
+    {
+      "source": "TNK1",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNK1 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.04"
+    },
+    {
+      "source": "BUB1",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BUB1 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.04"
+    },
+    {
+      "source": "CHD7",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CHD7 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.03"
+    },
+    {
+      "source": "NTRK2",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NTRK2 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.03"
+    },
+    {
+      "source": "SLC5A4",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLC5A4 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.03"
+    },
+    {
+      "source": "APOL4",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "APOL4 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.02"
+    },
+    {
+      "source": "BRAF",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BRAF is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.02"
+    },
+    {
+      "source": "RET",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RET is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.02"
+    },
+    {
+      "source": "MAP2K7",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MAP2K7 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.02"
+    },
+    {
+      "source": "GH1",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GH1 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.02"
+    },
+    {
+      "source": "ENPP3",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ENPP3 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "ENPP1",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ENPP1 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "NGF",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NGF is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "P2RY14",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "P2RY14 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "APOE",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "APOE is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "F9",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "F9 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "NFASC",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NFASC is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "KIT",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KIT is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "EGFR",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EGFR is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "LZTR1",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LZTR1 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "SST",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SST is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "MTOR",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MTOR is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "SPRED1",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SPRED1 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "PTPN11",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PTPN11 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "SGCG",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SGCG is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "DUSP4",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DUSP4 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "S100B",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "S100B is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "AKT1",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "AKT1 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "MLH1",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MLH1 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "RAF1",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RAF1 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "ERBB2",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ERBB2 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "EGF",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EGF is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "MSH6",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MSH6 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "PDGFRA",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PDGFRA is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "PTEN",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PTEN is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "MOG",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MOG is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "KIF5C",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KIF5C is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "NTRK1",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NTRK1 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "CD44",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD44 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "FOLH1",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FOLH1 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "GPLD1",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GPLD1 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "SLCO6A1",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLCO6A1 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    },
+    {
+      "source": "FN1",
+      "target": "neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FN1 is associated with neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATION_OR_INTRAGENIC_DELETION). Open Targets association score 0.01"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "relationships": [
+    {
+      "source": "MMP21",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "MMP21 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "MMP23B",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "MMP23B is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "MMP23B",
+      "target": "Colorectal Squamous Cell Carcinoma (COLORECTAL_SQUAMOUS_CELL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MMP23B is associated with Colorectal Squamous Cell Carcinoma (COLORECTAL_SQUAMOUS_CELL_CARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "MMP21",
+      "target": "Colorectal Squamous Cell Carcinoma (COLORECTAL_SQUAMOUS_CELL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MMP21 is associated with Colorectal Squamous Cell Carcinoma (COLORECTAL_SQUAMOUS_CELL_CARCINOMA). Open Targets association score 0.01"
+    }
+  ]
+}

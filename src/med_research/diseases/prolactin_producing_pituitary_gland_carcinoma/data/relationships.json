@@ -1,0 +1,28 @@
+{
+  "relationships": [
+    {
+      "source": "CD274",
+      "target": "immune-checkpoint",
+      "type": "PARTICIPATES_IN",
+      "description": "CD274 is a component of the Immune Checkpoint Signaling pathway."
+    },
+    {
+      "source": "HRAS",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "HRAS is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "HRAS",
+      "target": "Prolactin-Producing Pituitary Gland Carcinoma (PROLACTIN_PRODUCING_PITUITARY_GLAND_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HRAS is associated with Prolactin-Producing Pituitary Gland Carcinoma (PROLACTIN_PRODUCING_PITUITARY_GLAND_CARCINOMA). Open Targets association score 0.18"
+    },
+    {
+      "source": "CD274",
+      "target": "Prolactin-Producing Pituitary Gland Carcinoma (PROLACTIN_PRODUCING_PITUITARY_GLAND_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD274 is associated with Prolactin-Producing Pituitary Gland Carcinoma (PROLACTIN_PRODUCING_PITUITARY_GLAND_CARCINOMA). Open Targets association score 0.00"
+    }
+  ]
+}

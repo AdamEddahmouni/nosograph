@@ -1,0 +1,22 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL3301581",
+      "target": "PTH1R",
+      "type": "TARGETS",
+      "description": "ABALOPARATIDE targets PTH1R."
+    },
+    {
+      "source": "PTH1R",
+      "target": "serotonin-dopamine",
+      "type": "PARTICIPATES_IN",
+      "description": "PTH1R is a component of the Serotonin / Dopamine Signaling pathway."
+    },
+    {
+      "source": "PTH1R",
+      "target": "fracture of pelvis (FRACTURE_OF_PELVIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PTH1R is associated with fracture of pelvis (FRACTURE_OF_PELVIS). Open Targets association score 0.07"
+    }
+  ]
+}

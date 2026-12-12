@@ -1,0 +1,40 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL2108081",
+      "target": "FGFR2",
+      "type": "TARGETS",
+      "description": "TRAFERMIN targets FGFR2."
+    },
+    {
+      "source": "CHEMBL2108081",
+      "target": "skin wound (SKIN_WOUND)",
+      "type": "TREATS",
+      "description": "TRAFERMIN is phase 3 for skin wound (SKIN_WOUND)."
+    },
+    {
+      "source": "FGF2",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "FGF2 is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "FGFR2",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "FGFR2 is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "FGFR2",
+      "target": "skin wound (SKIN_WOUND)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FGFR2 is associated with skin wound (SKIN_WOUND). Open Targets association score 0.26"
+    },
+    {
+      "source": "FGF2",
+      "target": "skin wound (SKIN_WOUND)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FGF2 is associated with skin wound (SKIN_WOUND). Open Targets association score 0.00"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "relationships": [
+    {
+      "source": "TP53",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "TP53 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "FABP4",
+      "target": "lipid-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "FABP4 is a component of the Lipid Metabolism pathway."
+    },
+    {
+      "source": "FABP4",
+      "target": "Cerebellar Liponeurocytoma (CEREBELLAR_LIPONEUROCYTOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FABP4 is associated with Cerebellar Liponeurocytoma (CEREBELLAR_LIPONEUROCYTOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "TP53",
+      "target": "Cerebellar Liponeurocytoma (CEREBELLAR_LIPONEUROCYTOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TP53 is associated with Cerebellar Liponeurocytoma (CEREBELLAR_LIPONEUROCYTOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "GFAP",
+      "target": "Cerebellar Liponeurocytoma (CEREBELLAR_LIPONEUROCYTOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GFAP is associated with Cerebellar Liponeurocytoma (CEREBELLAR_LIPONEUROCYTOMA). Open Targets association score 0.00"
+    }
+  ]
+}

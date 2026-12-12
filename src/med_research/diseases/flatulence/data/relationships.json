@@ -1,0 +1,22 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL1592101",
+      "target": "F12",
+      "type": "TARGETS",
+      "description": "BISMUTH SUBGALLATE targets F12."
+    },
+    {
+      "source": "CHEMBL1592101",
+      "target": "flatulence (FLATULENCE)",
+      "type": "TREATS",
+      "description": "BISMUTH SUBGALLATE is phase 4 / marketed for flatulence (FLATULENCE)."
+    },
+    {
+      "source": "F12",
+      "target": "flatulence (FLATULENCE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "F12 is associated with flatulence (FLATULENCE). Open Targets association score 0.37"
+    }
+  ]
+}

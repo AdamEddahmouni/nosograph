@@ -1,0 +1,34 @@
+{
+  "relationships": [
+    {
+      "source": "CHEK2",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "CHEK2 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "BRAF",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "BRAF is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "CHEK2",
+      "target": "iatrogenic Kaposi's sarcoma (IATROGENIC_KAPOSIS_SARCOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CHEK2 is associated with iatrogenic Kaposi's sarcoma (IATROGENIC_KAPOSIS_SARCOMA). Open Targets association score 0.18"
+    },
+    {
+      "source": "BRAF",
+      "target": "iatrogenic Kaposi's sarcoma (IATROGENIC_KAPOSIS_SARCOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BRAF is associated with iatrogenic Kaposi's sarcoma (IATROGENIC_KAPOSIS_SARCOMA). Open Targets association score 0.18"
+    },
+    {
+      "source": "BCLAF1",
+      "target": "iatrogenic Kaposi's sarcoma (IATROGENIC_KAPOSIS_SARCOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BCLAF1 is associated with iatrogenic Kaposi's sarcoma (IATROGENIC_KAPOSIS_SARCOMA). Open Targets association score 0.09"
+    }
+  ]
+}

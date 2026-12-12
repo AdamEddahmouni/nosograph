@@ -1,0 +1,22 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL1064",
+      "target": "HMGCR",
+      "type": "TARGETS",
+      "description": "SIMVASTATIN targets HMGCR."
+    },
+    {
+      "source": "HMGCR",
+      "target": "lipid-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "HMGCR is a component of the Lipid Metabolism pathway."
+    },
+    {
+      "source": "HMGCR",
+      "target": "dental pulp exposure (DENTAL_PULP_EXPOSURE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HMGCR is associated with dental pulp exposure (DENTAL_PULP_EXPOSURE). Open Targets association score 0.02"
+    }
+  ]
+}

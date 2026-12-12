@@ -1,0 +1,76 @@
+{
+  "relationships": [
+    {
+      "source": "TP53",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "TP53 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "BRAF",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "BRAF is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "KRAS",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "KRAS is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "APC",
+      "target": "wnt-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "APC is a component of the Wnt Signaling pathway."
+    },
+    {
+      "source": "CTNNB1",
+      "target": "wnt-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CTNNB1 is a component of the Wnt Signaling pathway."
+    },
+    {
+      "source": "KRAS",
+      "target": "Rectal Traditional Serrated Adenoma (RECTAL_TRADITIONAL_SERRATED_ADENOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KRAS is associated with Rectal Traditional Serrated Adenoma (RECTAL_TRADITIONAL_SERRATED_ADENOMA). Open Targets association score 0.37"
+    },
+    {
+      "source": "GNAS",
+      "target": "Rectal Traditional Serrated Adenoma (RECTAL_TRADITIONAL_SERRATED_ADENOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GNAS is associated with Rectal Traditional Serrated Adenoma (RECTAL_TRADITIONAL_SERRATED_ADENOMA). Open Targets association score 0.28"
+    },
+    {
+      "source": "APC",
+      "target": "Rectal Traditional Serrated Adenoma (RECTAL_TRADITIONAL_SERRATED_ADENOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "APC is associated with Rectal Traditional Serrated Adenoma (RECTAL_TRADITIONAL_SERRATED_ADENOMA). Open Targets association score 0.28"
+    },
+    {
+      "source": "CTNNB1",
+      "target": "Rectal Traditional Serrated Adenoma (RECTAL_TRADITIONAL_SERRATED_ADENOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CTNNB1 is associated with Rectal Traditional Serrated Adenoma (RECTAL_TRADITIONAL_SERRATED_ADENOMA). Open Targets association score 0.28"
+    },
+    {
+      "source": "RNF43",
+      "target": "Rectal Traditional Serrated Adenoma (RECTAL_TRADITIONAL_SERRATED_ADENOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RNF43 is associated with Rectal Traditional Serrated Adenoma (RECTAL_TRADITIONAL_SERRATED_ADENOMA). Open Targets association score 0.28"
+    },
+    {
+      "source": "TP53",
+      "target": "Rectal Traditional Serrated Adenoma (RECTAL_TRADITIONAL_SERRATED_ADENOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TP53 is associated with Rectal Traditional Serrated Adenoma (RECTAL_TRADITIONAL_SERRATED_ADENOMA). Open Targets association score 0.28"
+    },
+    {
+      "source": "BRAF",
+      "target": "Rectal Traditional Serrated Adenoma (RECTAL_TRADITIONAL_SERRATED_ADENOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BRAF is associated with Rectal Traditional Serrated Adenoma (RECTAL_TRADITIONAL_SERRATED_ADENOMA). Open Targets association score 0.28"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL3833373",
+      "target": "CD274",
+      "type": "TARGETS",
+      "description": "AVELUMAB targets CD274."
+    },
+    {
+      "source": "CD274",
+      "target": "immune-checkpoint",
+      "type": "PARTICIPATES_IN",
+      "description": "CD274 is a component of the Immune Checkpoint Signaling pathway."
+    },
+    {
+      "source": "CD274",
+      "target": "HPV-associated cervical carcinoma (HPV_ASSOCIATED_CERVICAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD274 is associated with HPV-associated cervical carcinoma (HPV_ASSOCIATED_CERVICAL_CARCINOMA). Open Targets association score 0.04"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "relationships": [
+    {
+      "source": "MSH2",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "MSH2 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "CD4",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD4 is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "APC",
+      "target": "wnt-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "APC is a component of the Wnt Signaling pathway."
+    },
+    {
+      "source": "APC",
+      "target": "Colon Inflammatory Polyp (COLON_INFLAMMATORY_POLYP)",
+      "type": "ASSOCIATED_WITH",
+      "description": "APC is associated with Colon Inflammatory Polyp (COLON_INFLAMMATORY_POLYP). Open Targets association score 0.17"
+    },
+    {
+      "source": "MSH2",
+      "target": "Colon Inflammatory Polyp (COLON_INFLAMMATORY_POLYP)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MSH2 is associated with Colon Inflammatory Polyp (COLON_INFLAMMATORY_POLYP). Open Targets association score 0.13"
+    },
+    {
+      "source": "PDGFRA",
+      "target": "Colon Inflammatory Polyp (COLON_INFLAMMATORY_POLYP)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PDGFRA is associated with Colon Inflammatory Polyp (COLON_INFLAMMATORY_POLYP). Open Targets association score 0.09"
+    },
+    {
+      "source": "RACK1",
+      "target": "Colon Inflammatory Polyp (COLON_INFLAMMATORY_POLYP)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RACK1 is associated with Colon Inflammatory Polyp (COLON_INFLAMMATORY_POLYP). Open Targets association score 0.01"
+    },
+    {
+      "source": "CD4",
+      "target": "Colon Inflammatory Polyp (COLON_INFLAMMATORY_POLYP)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD4 is associated with Colon Inflammatory Polyp (COLON_INFLAMMATORY_POLYP). Open Targets association score 0.00"
+    }
+  ]
+}

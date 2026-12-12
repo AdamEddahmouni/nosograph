@@ -1,0 +1,40 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL521",
+      "target": "PTGS1",
+      "type": "TARGETS",
+      "description": "IBUPROFEN targets PTGS1."
+    },
+    {
+      "source": "CHEMBL521",
+      "target": "PTGS2",
+      "type": "TARGETS",
+      "description": "IBUPROFEN targets PTGS2."
+    },
+    {
+      "source": "PTGS1",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "PTGS1 is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "PTGS2",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "PTGS2 is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "PTGS1",
+      "target": "chemotherapy-induced oral mucositis (CHEMOTHERAPY_INDUCED_ORAL_MUCOSITIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PTGS1 is associated with chemotherapy-induced oral mucositis (CHEMOTHERAPY_INDUCED_ORAL_MUCOSITIS). Open Targets association score 0.07"
+    },
+    {
+      "source": "PTGS2",
+      "target": "chemotherapy-induced oral mucositis (CHEMOTHERAPY_INDUCED_ORAL_MUCOSITIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PTGS2 is associated with chemotherapy-induced oral mucositis (CHEMOTHERAPY_INDUCED_ORAL_MUCOSITIS). Open Targets association score 0.07"
+    }
+  ]
+}

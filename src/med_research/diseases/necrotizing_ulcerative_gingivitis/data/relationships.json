@@ -1,0 +1,34 @@
+{
+  "relationships": [
+    {
+      "source": "CD4",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD4 is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "CD40LG",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD40LG is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "CD40LG",
+      "target": "necrotizing ulcerative gingivitis (NECROTIZING_ULCERATIVE_GINGIVITIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD40LG is associated with necrotizing ulcerative gingivitis (NECROTIZING_ULCERATIVE_GINGIVITIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "CD4",
+      "target": "necrotizing ulcerative gingivitis (NECROTIZING_ULCERATIVE_GINGIVITIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD4 is associated with necrotizing ulcerative gingivitis (NECROTIZING_ULCERATIVE_GINGIVITIS). Open Targets association score 0.00"
+    },
+    {
+      "source": "CAT",
+      "target": "necrotizing ulcerative gingivitis (NECROTIZING_ULCERATIVE_GINGIVITIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CAT is associated with necrotizing ulcerative gingivitis (NECROTIZING_ULCERATIVE_GINGIVITIS). Open Targets association score 0.00"
+    }
+  ]
+}

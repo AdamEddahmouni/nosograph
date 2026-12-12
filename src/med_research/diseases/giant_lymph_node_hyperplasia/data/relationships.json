@@ -1,0 +1,28 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL1743070",
+      "target": "IL6",
+      "type": "TARGETS",
+      "description": "SILTUXIMAB targets IL6."
+    },
+    {
+      "source": "CHEMBL1743070",
+      "target": "Giant Lymph Node Hyperplasia (GIANT_LYMPH_NODE_HYPERPLASIA)",
+      "type": "TREATS",
+      "description": "SILTUXIMAB is phase 4 / marketed for Giant Lymph Node Hyperplasia (GIANT_LYMPH_NODE_HYPERPLASIA)."
+    },
+    {
+      "source": "IL6",
+      "target": "il6-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "IL6 is a component of the IL-6 Signaling pathway."
+    },
+    {
+      "source": "IL6",
+      "target": "Giant Lymph Node Hyperplasia (GIANT_LYMPH_NODE_HYPERPLASIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL6 is associated with Giant Lymph Node Hyperplasia (GIANT_LYMPH_NODE_HYPERPLASIA). Open Targets association score 0.46"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "relationships": [
+    {
+      "source": "RAD51B",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "RAD51B is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "TP53",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "TP53 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "TP53",
+      "target": "parp inhibitor response (PARP_INHIBITOR_RESPONSE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TP53 is associated with parp inhibitor response (PARP_INHIBITOR_RESPONSE). Open Targets association score 0.47"
+    },
+    {
+      "source": "RAD51B",
+      "target": "parp inhibitor response (PARP_INHIBITOR_RESPONSE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RAD51B is associated with parp inhibitor response (PARP_INHIBITOR_RESPONSE). Open Targets association score 0.42"
+    },
+    {
+      "source": "DDX3X",
+      "target": "parp inhibitor response (PARP_INHIBITOR_RESPONSE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DDX3X is associated with parp inhibitor response (PARP_INHIBITOR_RESPONSE). Open Targets association score 0.33"
+    },
+    {
+      "source": "ZFP36L1",
+      "target": "parp inhibitor response (PARP_INHIBITOR_RESPONSE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ZFP36L1 is associated with parp inhibitor response (PARP_INHIBITOR_RESPONSE). Open Targets association score 0.33"
+    }
+  ]
+}

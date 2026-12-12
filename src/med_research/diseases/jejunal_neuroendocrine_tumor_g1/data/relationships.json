@@ -1,0 +1,28 @@
+{
+  "relationships": [
+    {
+      "source": "TP53",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "TP53 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "BRAF",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "BRAF is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "TP53",
+      "target": "Jejunal Neuroendocrine Tumor G1 (JEJUNAL_NEUROENDOCRINE_TUMOR_G1)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TP53 is associated with Jejunal Neuroendocrine Tumor G1 (JEJUNAL_NEUROENDOCRINE_TUMOR_G1). Open Targets association score 0.28"
+    },
+    {
+      "source": "BRAF",
+      "target": "Jejunal Neuroendocrine Tumor G1 (JEJUNAL_NEUROENDOCRINE_TUMOR_G1)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BRAF is associated with Jejunal Neuroendocrine Tumor G1 (JEJUNAL_NEUROENDOCRINE_TUMOR_G1). Open Targets association score 0.18"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "relationships": [
+    {
+      "source": "TP53",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "TP53 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "KRAS",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "KRAS is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "MAPK1",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "MAPK1 is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "PTEN",
+      "target": "pi3k-akt-mtor",
+      "type": "PARTICIPATES_IN",
+      "description": "PTEN is a component of the PI3K / AKT / mTOR Signaling pathway."
+    },
+    {
+      "source": "PTEN",
+      "target": "Cervical Endometrioid Adenocarcinoma (CERVICAL_ENDOMETRIOID_ADENOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PTEN is associated with Cervical Endometrioid Adenocarcinoma (CERVICAL_ENDOMETRIOID_ADENOCARCINOMA). Open Targets association score 0.28"
+    },
+    {
+      "source": "KRAS",
+      "target": "Cervical Endometrioid Adenocarcinoma (CERVICAL_ENDOMETRIOID_ADENOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KRAS is associated with Cervical Endometrioid Adenocarcinoma (CERVICAL_ENDOMETRIOID_ADENOCARCINOMA). Open Targets association score 0.28"
+    },
+    {
+      "source": "TP53",
+      "target": "Cervical Endometrioid Adenocarcinoma (CERVICAL_ENDOMETRIOID_ADENOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TP53 is associated with Cervical Endometrioid Adenocarcinoma (CERVICAL_ENDOMETRIOID_ADENOCARCINOMA). Open Targets association score 0.18"
+    },
+    {
+      "source": "MAPK1",
+      "target": "Cervical Endometrioid Adenocarcinoma (CERVICAL_ENDOMETRIOID_ADENOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MAPK1 is associated with Cervical Endometrioid Adenocarcinoma (CERVICAL_ENDOMETRIOID_ADENOCARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "MUC5AC",
+      "target": "Cervical Endometrioid Adenocarcinoma (CERVICAL_ENDOMETRIOID_ADENOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MUC5AC is associated with Cervical Endometrioid Adenocarcinoma (CERVICAL_ENDOMETRIOID_ADENOCARCINOMA). Open Targets association score 0.00"
+    }
+  ]
+}

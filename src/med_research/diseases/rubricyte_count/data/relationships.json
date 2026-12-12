@@ -1,0 +1,40 @@
+{
+  "relationships": [
+    {
+      "source": "CD40LG",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD40LG is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "TGFB1",
+      "target": "tgf-beta",
+      "type": "PARTICIPATES_IN",
+      "description": "TGFB1 is a component of the TGF-β Signaling pathway."
+    },
+    {
+      "source": "TGFB1",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "TGFB1 is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "CAST",
+      "target": "Rubricyte Count (RUBRICYTE_COUNT)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CAST is associated with Rubricyte Count (RUBRICYTE_COUNT). Open Targets association score 0.01"
+    },
+    {
+      "source": "CD40LG",
+      "target": "Rubricyte Count (RUBRICYTE_COUNT)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD40LG is associated with Rubricyte Count (RUBRICYTE_COUNT). Open Targets association score 0.00"
+    },
+    {
+      "source": "TGFB1",
+      "target": "Rubricyte Count (RUBRICYTE_COUNT)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TGFB1 is associated with Rubricyte Count (RUBRICYTE_COUNT). Open Targets association score 0.00"
+    }
+  ]
+}

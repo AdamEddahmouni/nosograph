@@ -1,0 +1,46 @@
+{
+  "relationships": [
+    {
+      "source": "PLAT",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "PLAT is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "BRAF",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "BRAF is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "PLAT",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "PLAT is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "BRAF",
+      "target": "Thyroid Gland Squamous Cell Carcinoma (THYROID_GLAND_SQUAMOUS_CELL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BRAF is associated with Thyroid Gland Squamous Cell Carcinoma (THYROID_GLAND_SQUAMOUS_CELL_CARCINOMA). Open Targets association score 0.18"
+    },
+    {
+      "source": "PROX1",
+      "target": "Thyroid Gland Squamous Cell Carcinoma (THYROID_GLAND_SQUAMOUS_CELL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PROX1 is associated with Thyroid Gland Squamous Cell Carcinoma (THYROID_GLAND_SQUAMOUS_CELL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "TCIM",
+      "target": "Thyroid Gland Squamous Cell Carcinoma (THYROID_GLAND_SQUAMOUS_CELL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TCIM is associated with Thyroid Gland Squamous Cell Carcinoma (THYROID_GLAND_SQUAMOUS_CELL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "PLAT",
+      "target": "Thyroid Gland Squamous Cell Carcinoma (THYROID_GLAND_SQUAMOUS_CELL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PLAT is associated with Thyroid Gland Squamous Cell Carcinoma (THYROID_GLAND_SQUAMOUS_CELL_CARCINOMA). Open Targets association score 0.00"
+    }
+  ]
+}

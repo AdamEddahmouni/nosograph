@@ -1,0 +1,484 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL467",
+      "target": "RRM2",
+      "type": "TARGETS",
+      "description": "HYDROXYUREA targets RRM2."
+    },
+    {
+      "source": "SLC33A1",
+      "target": "autophagy",
+      "type": "PARTICIPATES_IN",
+      "description": "SLC33A1 is a component of the Autophagy pathway."
+    },
+    {
+      "source": "TP53",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "TP53 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "INS",
+      "target": "glucose-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "INS is a component of the Glucose Metabolism / Insulin Secretion pathway."
+    },
+    {
+      "source": "BMP2",
+      "target": "hepcidin-iron",
+      "type": "PARTICIPATES_IN",
+      "description": "BMP2 is a component of the Hepcidin / Iron Homeostasis pathway."
+    },
+    {
+      "source": "BMP4",
+      "target": "hepcidin-iron",
+      "type": "PARTICIPATES_IN",
+      "description": "BMP4 is a component of the Hepcidin / Iron Homeostasis pathway."
+    },
+    {
+      "source": "BMP6",
+      "target": "hepcidin-iron",
+      "type": "PARTICIPATES_IN",
+      "description": "BMP6 is a component of the Hepcidin / Iron Homeostasis pathway."
+    },
+    {
+      "source": "HAMP",
+      "target": "hepcidin-iron",
+      "type": "PARTICIPATES_IN",
+      "description": "HAMP is a component of the Hepcidin / Iron Homeostasis pathway."
+    },
+    {
+      "source": "HFE",
+      "target": "hepcidin-iron",
+      "type": "PARTICIPATES_IN",
+      "description": "HFE is a component of the Hepcidin / Iron Homeostasis pathway."
+    },
+    {
+      "source": "HJV",
+      "target": "hepcidin-iron",
+      "type": "PARTICIPATES_IN",
+      "description": "HJV is a component of the Hepcidin / Iron Homeostasis pathway."
+    },
+    {
+      "source": "SLC40A1",
+      "target": "hepcidin-iron",
+      "type": "PARTICIPATES_IN",
+      "description": "SLC40A1 is a component of the Hepcidin / Iron Homeostasis pathway."
+    },
+    {
+      "source": "TFR2",
+      "target": "hepcidin-iron",
+      "type": "PARTICIPATES_IN",
+      "description": "TFR2 is a component of the Hepcidin / Iron Homeostasis pathway."
+    },
+    {
+      "source": "TFRC",
+      "target": "hepcidin-iron",
+      "type": "PARTICIPATES_IN",
+      "description": "TFRC is a component of the Hepcidin / Iron Homeostasis pathway."
+    },
+    {
+      "source": "APOE",
+      "target": "lipid-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "APOE is a component of the Lipid Metabolism pathway."
+    },
+    {
+      "source": "COMT",
+      "target": "serotonin-dopamine",
+      "type": "PARTICIPATES_IN",
+      "description": "COMT is a component of the Serotonin / Dopamine Signaling pathway."
+    },
+    {
+      "source": "CD4",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD4 is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "CD8A",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD8A is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "TNF",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TNF is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "IFNG",
+      "target": "type1-ifn",
+      "type": "PARTICIPATES_IN",
+      "description": "IFNG is a component of the Type I Interferon Pathway pathway."
+    },
+    {
+      "source": "HIF1A",
+      "target": "vegf-angiogenesis",
+      "type": "PARTICIPATES_IN",
+      "description": "HIF1A is a component of the VEGF / Angiogenesis pathway."
+    },
+    {
+      "source": "HFE",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HFE is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.57"
+    },
+    {
+      "source": "SLC33A1",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLC33A1 is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.37"
+    },
+    {
+      "source": "SLC26A4",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLC26A4 is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.37"
+    },
+    {
+      "source": "RRM2",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RRM2 is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.13"
+    },
+    {
+      "source": "HLA-A",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HLA-A is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.04"
+    },
+    {
+      "source": "TF",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TF is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.04"
+    },
+    {
+      "source": "TNF",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNF is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.04"
+    },
+    {
+      "source": "TFRC",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TFRC is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.04"
+    },
+    {
+      "source": "SLC40A1",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLC40A1 is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.03"
+    },
+    {
+      "source": "BMP4",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BMP4 is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.03"
+    },
+    {
+      "source": "HAMP",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HAMP is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.03"
+    },
+    {
+      "source": "TFR2",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TFR2 is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.02"
+    },
+    {
+      "source": "SERPINA1",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SERPINA1 is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.02"
+    },
+    {
+      "source": "INS",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "INS is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.02"
+    },
+    {
+      "source": "CD8A",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD8A is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.02"
+    },
+    {
+      "source": "HJV",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HJV is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.02"
+    },
+    {
+      "source": "SLC46A1",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLC46A1 is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.02"
+    },
+    {
+      "source": "GAST",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GAST is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.02"
+    },
+    {
+      "source": "SLC11A2",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLC11A2 is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.02"
+    },
+    {
+      "source": "COMT",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "COMT is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.02"
+    },
+    {
+      "source": "TMPRSS6",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TMPRSS6 is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.02"
+    },
+    {
+      "source": "APOE",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "APOE is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.02"
+    },
+    {
+      "source": "BMP6",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BMP6 is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.02"
+    },
+    {
+      "source": "GNPAT",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GNPAT is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "SUGP2",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SUGP2 is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "B2M",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "B2M is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "FBXL5",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FBXL5 is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "PRKCA",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PRKCA is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "F5",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "F5 is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "TP53",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TP53 is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "UROD",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "UROD is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "PRKCB",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PRKCB is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "PRKCG",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PRKCG is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "PRRT2",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PRRT2 is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "IFNG",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IFNG is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "DMRT1",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DMRT1 is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "CHMP2B",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CHMP2B is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "CBS",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CBS is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "HIF1A",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HIF1A is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "EPO",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EPO is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "HEPH",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HEPH is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "SUCNR1",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SUCNR1 is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "NCOA4",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NCOA4 is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "GCG",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GCG is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "PRMT1",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PRMT1 is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "PDE7A",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PDE7A is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "CENPF",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CENPF is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "CALR",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CALR is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "UBE2D1",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "UBE2D1 is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "HLA-F",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HLA-F is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "BMP2",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BMP2 is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "PSMA6",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PSMA6 is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "HLA-G",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HLA-G is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "CD4",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD4 is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "ATP12A",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ATP12A is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "ATP4A",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ATP4A is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "PCSK7",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PCSK7 is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "MT-CYB",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MT-CYB is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "LCN2",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LCN2 is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    },
+    {
+      "source": "CP",
+      "target": "hemochromatosis (HEMOCHROMATOSIS_EFO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CP is associated with hemochromatosis (HEMOCHROMATOSIS_EFO). Open Targets association score 0.01"
+    }
+  ]
+}

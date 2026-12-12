@@ -1,0 +1,58 @@
+{
+  "relationships": [
+    {
+      "source": "CD4",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD4 is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "CD8A",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD8A is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "IFNG",
+      "target": "type1-ifn",
+      "type": "PARTICIPATES_IN",
+      "description": "IFNG is a component of the Type I Interferon Pathway pathway."
+    },
+    {
+      "source": "IFNG",
+      "target": "recurrent pneumonia (RECURRENT_PNEUMONIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IFNG is associated with recurrent pneumonia (RECURRENT_PNEUMONIA). Open Targets association score 0.00"
+    },
+    {
+      "source": "CD4",
+      "target": "recurrent pneumonia (RECURRENT_PNEUMONIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD4 is associated with recurrent pneumonia (RECURRENT_PNEUMONIA). Open Targets association score 0.00"
+    },
+    {
+      "source": "GATA2",
+      "target": "recurrent pneumonia (RECURRENT_PNEUMONIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GATA2 is associated with recurrent pneumonia (RECURRENT_PNEUMONIA). Open Targets association score 0.00"
+    },
+    {
+      "source": "CCDC40",
+      "target": "recurrent pneumonia (RECURRENT_PNEUMONIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CCDC40 is associated with recurrent pneumonia (RECURRENT_PNEUMONIA). Open Targets association score 0.00"
+    },
+    {
+      "source": "CD8A",
+      "target": "recurrent pneumonia (RECURRENT_PNEUMONIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD8A is associated with recurrent pneumonia (RECURRENT_PNEUMONIA). Open Targets association score 0.00"
+    },
+    {
+      "source": "IDUA",
+      "target": "recurrent pneumonia (RECURRENT_PNEUMONIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IDUA is associated with recurrent pneumonia (RECURRENT_PNEUMONIA). Open Targets association score 0.00"
+    }
+  ]
+}

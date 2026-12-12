@@ -1,0 +1,40 @@
+{
+  "relationships": [
+    {
+      "source": "CFH",
+      "target": "complement",
+      "type": "PARTICIPATES_IN",
+      "description": "CFH is a component of the Complement Cascade pathway."
+    },
+    {
+      "source": "CFHR3",
+      "target": "complement",
+      "type": "PARTICIPATES_IN",
+      "description": "CFHR3 is a component of the Complement Cascade pathway."
+    },
+    {
+      "source": "CFHR4",
+      "target": "complement",
+      "type": "PARTICIPATES_IN",
+      "description": "CFHR4 is a component of the Complement Cascade pathway."
+    },
+    {
+      "source": "CFH",
+      "target": "c3d:C3 ratio (C3D_C3_RATIO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CFH is associated with c3d:C3 ratio (C3D_C3_RATIO). Open Targets association score 0.18"
+    },
+    {
+      "source": "CFHR3",
+      "target": "c3d:C3 ratio (C3D_C3_RATIO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CFHR3 is associated with c3d:C3 ratio (C3D_C3_RATIO). Open Targets association score 0.08"
+    },
+    {
+      "source": "CFHR4",
+      "target": "c3d:C3 ratio (C3D_C3_RATIO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CFHR4 is associated with c3d:C3 ratio (C3D_C3_RATIO). Open Targets association score 0.04"
+    }
+  ]
+}
