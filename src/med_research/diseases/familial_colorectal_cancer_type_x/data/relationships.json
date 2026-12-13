@@ -1,0 +1,460 @@
+{
+  "relationships": [
+    {
+      "source": "KIF24",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "KIF24 is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "ATM",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "ATM is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "ATR",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "ATR is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "BRCA1",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "BRCA1 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "BRCA2",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "BRCA2 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "CHEK2",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "CHEK2 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "MLH1",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "MLH1 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "MSH2",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "MSH2 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "MSH6",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "MSH6 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "TP53",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "TP53 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "BMP4",
+      "target": "hepcidin-iron",
+      "type": "PARTICIPATES_IN",
+      "description": "BMP4 is a component of the Hepcidin / Iron Homeostasis pathway."
+    },
+    {
+      "source": "BMPR1A",
+      "target": "hepcidin-iron",
+      "type": "PARTICIPATES_IN",
+      "description": "BMPR1A is a component of the Hepcidin / Iron Homeostasis pathway."
+    },
+    {
+      "source": "CD274",
+      "target": "immune-checkpoint",
+      "type": "PARTICIPATES_IN",
+      "description": "CD274 is a component of the Immune Checkpoint Signaling pathway."
+    },
+    {
+      "source": "BRAF",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "BRAF is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "RASL10B",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "RASL10B is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "SMAD4",
+      "target": "tgf-beta",
+      "type": "PARTICIPATES_IN",
+      "description": "SMAD4 is a component of the TGF-β Signaling pathway."
+    },
+    {
+      "source": "PTGER1",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "PTGER1 is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "APC",
+      "target": "wnt-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "APC is a component of the Wnt Signaling pathway."
+    },
+    {
+      "source": "AXIN2",
+      "target": "wnt-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "AXIN2 is a component of the Wnt Signaling pathway."
+    },
+    {
+      "source": "ATM",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ATM is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.64"
+    },
+    {
+      "source": "BRCA2",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BRCA2 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.55"
+    },
+    {
+      "source": "C11orf65",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "C11orf65 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.53"
+    },
+    {
+      "source": "POLE",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "POLE is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.51"
+    },
+    {
+      "source": "MUTYH",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MUTYH is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.49"
+    },
+    {
+      "source": "BMPR1A",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BMPR1A is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.46"
+    },
+    {
+      "source": "POLD1",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "POLD1 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.42"
+    },
+    {
+      "source": "CHEK2",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CHEK2 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.41"
+    },
+    {
+      "source": "RPS20",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RPS20 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.40"
+    },
+    {
+      "source": "NPAT",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NPAT is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.40"
+    },
+    {
+      "source": "SEMA4A",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SEMA4A is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.37"
+    },
+    {
+      "source": "EXOC4",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EXOC4 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.16"
+    },
+    {
+      "source": "MEN1",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MEN1 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.04"
+    },
+    {
+      "source": "MUC2",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MUC2 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.01"
+    },
+    {
+      "source": "KRT7",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KRT7 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.01"
+    },
+    {
+      "source": "MLH1",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MLH1 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.01"
+    },
+    {
+      "source": "MSH2",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MSH2 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.01"
+    },
+    {
+      "source": "MSH6",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MSH6 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.01"
+    },
+    {
+      "source": "SETD6",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SETD6 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.01"
+    },
+    {
+      "source": "GALNT12",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GALNT12 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.01"
+    },
+    {
+      "source": "MYC",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MYC is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.01"
+    },
+    {
+      "source": "BRIP1",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BRIP1 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.01"
+    },
+    {
+      "source": "AXIN2",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "AXIN2 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.01"
+    },
+    {
+      "source": "NDUFA9",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NDUFA9 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.01"
+    },
+    {
+      "source": "MUC6",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MUC6 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.01"
+    },
+    {
+      "source": "MUC5AC",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MUC5AC is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.01"
+    },
+    {
+      "source": "BRAF",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BRAF is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "APC",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "APC is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "B2M",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "B2M is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "CD274",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD274 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "MC1R",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MC1R is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "GNAS",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GNAS is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "CDH1",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CDH1 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "ATR",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ATR is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "BRCA1",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BRCA1 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "MRC1",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MRC1 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "BARD1",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BARD1 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "TREX1",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TREX1 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "PRKN",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PRKN is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "NTS",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NTS is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "TP53",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TP53 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "RASL10B",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RASL10B is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "HABP4",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HABP4 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "FAN1",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FAN1 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "SLX4",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLX4 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "ZNF367",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ZNF367 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "PTGER1",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PTGER1 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "SMAD4",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SMAD4 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "CDH18",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CDH18 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "ASXL1",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ASXL1 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "KIF24",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KIF24 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "RNF43",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RNF43 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "BCR",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BCR is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "GABBR2",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GABBR2 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "GREM1",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GREM1 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "OGG1",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "OGG1 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    },
+    {
+      "source": "BMP4",
+      "target": "familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BMP4 is associated with familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_TYPE_X). Open Targets association score 0.00"
+    }
+  ]
+}

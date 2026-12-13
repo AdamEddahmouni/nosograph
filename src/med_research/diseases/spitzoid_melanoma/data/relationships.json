@@ -1,0 +1,424 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL189963",
+      "target": "CCND1",
+      "type": "TARGETS",
+      "description": "PALBOCICLIB targets CCND1."
+    },
+    {
+      "source": "CHEMBL2028663",
+      "target": "BRAF",
+      "type": "TARGETS",
+      "description": "DABRAFENIB targets BRAF."
+    },
+    {
+      "source": "CHEMBL3545307",
+      "target": "MET",
+      "type": "TARGETS",
+      "description": "MERESTINIB targets MET."
+    },
+    {
+      "source": "CHEMBL2107832",
+      "target": "MAP2K1",
+      "type": "TARGETS",
+      "description": "PIMASERTIB targets MAP2K1."
+    },
+    {
+      "source": "CHEMBL3187723",
+      "target": "MAP2K1",
+      "type": "TARGETS",
+      "description": "BINIMETINIB targets MAP2K1."
+    },
+    {
+      "source": "CHEMBL3301612",
+      "target": "BRAF",
+      "type": "TARGETS",
+      "description": "ENCORAFENIB targets BRAF."
+    },
+    {
+      "source": "CHEMBL3186011",
+      "target": "TP53",
+      "type": "TARGETS",
+      "description": "EPRENETAPOPT targets TP53."
+    },
+    {
+      "source": "CHEMBL4583691",
+      "target": "BRAF",
+      "type": "TARGETS",
+      "description": "NAPORAFENIB targets BRAF."
+    },
+    {
+      "source": "CHEMBL1230020",
+      "target": "BRAF",
+      "type": "TARGETS",
+      "description": "PLX-4720 targets BRAF."
+    },
+    {
+      "source": "CCND1",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "CCND1 is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "CDKN2A",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "CDKN2A is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "CDKN2B",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "CDKN2B is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "MKI67",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "MKI67 is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "CHEK2",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "CHEK2 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "TP53",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "TP53 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "BRAF",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "BRAF is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "HRAS",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "HRAS is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "MAP2K1",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "MAP2K1 is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "MAP2K7",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "MAP2K7 is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "NRAS",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "NRAS is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "RASA2",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "RASA2 is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "PTEN",
+      "target": "pi3k-akt-mtor",
+      "type": "PARTICIPATES_IN",
+      "description": "PTEN is a component of the PI3K / AKT / mTOR Signaling pathway."
+    },
+    {
+      "source": "CD8A",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD8A is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "BRAF",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BRAF is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.04"
+    },
+    {
+      "source": "HRAS",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HRAS is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.03"
+    },
+    {
+      "source": "ALK",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ALK is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "TERT",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TERT is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "NRAS",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NRAS is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "DNMT3A",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DNMT3A is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "NF1",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NF1 is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "CDKN2A",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CDKN2A is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "MAP2K7",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MAP2K7 is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "MAP3K8",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MAP3K8 is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "TP53",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TP53 is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "CD99",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD99 is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.01 | Open Targets association score 0.01"
+    },
+    {
+      "source": "PRAME",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PRAME is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "IDH1",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IDH1 is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "ARID2",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ARID2 is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "MEN1",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MEN1 is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "PRKAR1A",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PRKAR1A is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "SEC62",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SEC62 is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "NTRK1",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NTRK1 is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "BGLAP",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BGLAP is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "ZKSCAN1",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ZKSCAN1 is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "PTEN",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PTEN is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "MAP2K1",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MAP2K1 is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "MC1R",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MC1R is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "RAC1",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RAC1 is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "RASA2",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RASA2 is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "S100B",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "S100B is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "PTPN11",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PTPN11 is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "SEC23B",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SEC23B is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "AGAP3",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "AGAP3 is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "BUB1B",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BUB1B is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "BAP1",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BAP1 is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "MET",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MET is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "CTSG",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CTSG is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "CCND1",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CCND1 is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "MYO1D",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MYO1D is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "MYB",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MYB is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "NRP2",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NRP2 is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "MLANA",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MLANA is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "RREB1",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RREB1 is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "BAIAP2L1",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BAIAP2L1 is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "PMF1",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PMF1 is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "CDKN2B",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CDKN2B is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "CHEK2",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CHEK2 is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "DIP2C",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DIP2C is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "MKI67",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MKI67 is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "CD8A",
+      "target": "spitzoid melanoma (SPITZOID_MELANOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD8A is associated with spitzoid melanoma (SPITZOID_MELANOMA). Open Targets association score 0.00"
+    }
+  ]
+}

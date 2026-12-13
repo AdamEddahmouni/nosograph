@@ -1,0 +1,586 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL1201583",
+      "target": "VEGFA",
+      "type": "TARGETS",
+      "description": "BEVACIZUMAB targets VEGFA."
+    },
+    {
+      "source": "CHEMBL1289926",
+      "target": "FLT1",
+      "type": "TARGETS",
+      "description": "AXITINIB targets FLT1."
+    },
+    {
+      "source": "CHEMBL1908360",
+      "target": "FKBP1A",
+      "type": "TARGETS",
+      "description": "EVEROLIMUS targets FKBP1A."
+    },
+    {
+      "source": "CHEMBL25",
+      "target": "PTGS1",
+      "type": "TARGETS",
+      "description": "ASPIRIN targets PTGS1."
+    },
+    {
+      "source": "CHEMBL255863",
+      "target": "ABL1",
+      "type": "TARGETS",
+      "description": "NILOTINIB targets ABL1."
+    },
+    {
+      "source": "CHEMBL601719",
+      "target": "MET",
+      "type": "TARGETS",
+      "description": "CRIZOTINIB targets MET."
+    },
+    {
+      "source": "CHEMBL1614701",
+      "target": "MAP2K1",
+      "type": "TARGETS",
+      "description": "SELUMETINIB targets MAP2K1."
+    },
+    {
+      "source": "CHEMBL180022",
+      "target": "EGFR",
+      "type": "TARGETS",
+      "description": "NERATINIB targets EGFR."
+    },
+    {
+      "source": "CHEMBL3545311",
+      "target": "ALK",
+      "type": "TARGETS",
+      "description": "BRIGATINIB targets ALK."
+    },
+    {
+      "source": "CHEMBL4298037",
+      "target": "PDCD1",
+      "type": "TARGETS",
+      "description": "RETIFANLIMAB targets PDCD1."
+    },
+    {
+      "source": "CCND1",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "CCND1 is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "CDK2",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "CDK2 is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "CDKN1A",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "CDKN1A is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "CDKN2A",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "CDKN2A is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "CDKN2B",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "CDKN2B is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "RB1",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "RB1 is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "CXCR4",
+      "target": "chemokine-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CXCR4 is a component of the Chemokine Signaling pathway."
+    },
+    {
+      "source": "FGF2",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "FGF2 is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "NF2",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "NF2 is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "TP53",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "TP53 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "MMP2",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "MMP2 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "MMP9",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "MMP9 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "CD274",
+      "target": "immune-checkpoint",
+      "type": "PARTICIPATES_IN",
+      "description": "CD274 is a component of the Immune Checkpoint Signaling pathway."
+    },
+    {
+      "source": "PDCD1",
+      "target": "immune-checkpoint",
+      "type": "PARTICIPATES_IN",
+      "description": "PDCD1 is a component of the Immune Checkpoint Signaling pathway."
+    },
+    {
+      "source": "EGFR",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "EGFR is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "MAP2K1",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "MAP2K1 is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "MAP2K2",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "MAP2K2 is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "PTEN",
+      "target": "pi3k-akt-mtor",
+      "type": "PARTICIPATES_IN",
+      "description": "PTEN is a component of the PI3K / AKT / mTOR Signaling pathway."
+    },
+    {
+      "source": "CD44",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD44 is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "TGFB1",
+      "target": "tgf-beta",
+      "type": "PARTICIPATES_IN",
+      "description": "TGFB1 is a component of the TGF-β Signaling pathway."
+    },
+    {
+      "source": "PTGS1",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "PTGS1 is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "PTGS2",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "PTGS2 is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "TGFB1",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "TGFB1 is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "TNF",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TNF is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "FLT1",
+      "target": "vegf-angiogenesis",
+      "type": "PARTICIPATES_IN",
+      "description": "FLT1 is a component of the VEGF / Angiogenesis pathway."
+    },
+    {
+      "source": "KDR",
+      "target": "vegf-angiogenesis",
+      "type": "PARTICIPATES_IN",
+      "description": "KDR is a component of the VEGF / Angiogenesis pathway."
+    },
+    {
+      "source": "VEGFA",
+      "target": "vegf-angiogenesis",
+      "type": "PARTICIPATES_IN",
+      "description": "VEGFA is a component of the VEGF / Angiogenesis pathway."
+    },
+    {
+      "source": "NF2",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NF2 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.62"
+    },
+    {
+      "source": "CDKN2B",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CDKN2B is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.17"
+    },
+    {
+      "source": "VEGFA",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "VEGFA is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.11"
+    },
+    {
+      "source": "CDKN2A",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CDKN2A is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.11"
+    },
+    {
+      "source": "DMRTA1",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DMRTA1 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.11"
+    },
+    {
+      "source": "EGFR",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EGFR is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.10"
+    },
+    {
+      "source": "ALK",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ALK is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.09"
+    },
+    {
+      "source": "FKBP1A",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FKBP1A is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.09"
+    },
+    {
+      "source": "PTGS2",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PTGS2 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.09"
+    },
+    {
+      "source": "ERBB2",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ERBB2 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.08"
+    },
+    {
+      "source": "FLT1",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FLT1 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.08"
+    },
+    {
+      "source": "MET",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MET is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.08"
+    },
+    {
+      "source": "KDR",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KDR is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.08"
+    },
+    {
+      "source": "MAP2K1",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MAP2K1 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.08"
+    },
+    {
+      "source": "BCR",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BCR is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.07"
+    },
+    {
+      "source": "ABL1",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ABL1 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.07"
+    },
+    {
+      "source": "PTGS1",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PTGS1 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.07"
+    },
+    {
+      "source": "FLT4",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FLT4 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.07"
+    },
+    {
+      "source": "EML4",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EML4 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.07"
+    },
+    {
+      "source": "ROS1",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ROS1 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.07"
+    },
+    {
+      "source": "MAP2K2",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MAP2K2 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.07"
+    },
+    {
+      "source": "PDCD1",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PDCD1 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.07"
+    },
+    {
+      "source": "ERBB4",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ERBB4 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.07"
+    },
+    {
+      "source": "NPM1",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NPM1 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.07"
+    },
+    {
+      "source": "MST1R",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MST1R is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.07"
+    },
+    {
+      "source": "CXCR4",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CXCR4 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.06"
+    },
+    {
+      "source": "CD274",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD274 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.05"
+    },
+    {
+      "source": "PGR",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PGR is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.05"
+    },
+    {
+      "source": "MYO7A",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MYO7A is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.04"
+    },
+    {
+      "source": "AQP4",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "AQP4 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.03"
+    },
+    {
+      "source": "IGF1",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IGF1 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.03"
+    },
+    {
+      "source": "CD163",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD163 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.03"
+    },
+    {
+      "source": "AQP1",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "AQP1 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.03"
+    },
+    {
+      "source": "GDNF",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GDNF is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.03"
+    },
+    {
+      "source": "EPO",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EPO is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.03"
+    },
+    {
+      "source": "MMP9",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MMP9 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "TGFB1",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TGFB1 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "BDNF",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BDNF is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "RB1",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RB1 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "LZTR1",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LZTR1 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "TNF",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNF is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "CCND1",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CCND1 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "PTEN",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PTEN is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "CD44",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD44 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "AQP6",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "AQP6 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "EPOR",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EPOR is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "NPY",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NPY is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "MTAP",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MTAP is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "SMARCB1",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SMARCB1 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "FGF2",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FGF2 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "TP53",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TP53 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "IL34",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL34 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "CDKN1A",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CDKN1A is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "PCNA",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PCNA is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "CDK2",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CDK2 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "ESR1",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ESR1 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "ENG",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ENG is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "ELK4",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ELK4 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "NF1",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NF1 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "MMP2",
+      "target": "acoustic neuroma (ACOUSTIC_NEUROMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MMP2 is associated with acoustic neuroma (ACOUSTIC_NEUROMA). Open Targets association score 0.02"
+    }
+  ]
+}

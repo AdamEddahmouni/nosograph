@@ -1,0 +1,484 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL1201585",
+      "target": "ERBB2",
+      "type": "TARGETS",
+      "description": "TRASTUZUMAB targets ERBB2."
+    },
+    {
+      "source": "CHEMBL409",
+      "target": "AR",
+      "type": "TARGETS",
+      "description": "BICALUTAMIDE targets AR."
+    },
+    {
+      "source": "CHEMBL806",
+      "target": "AR",
+      "type": "TARGETS",
+      "description": "FLUTAMIDE targets AR."
+    },
+    {
+      "source": "CCND1",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "CCND1 is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "CDK4",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "CDK4 is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "E2F1",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "E2F1 is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "RB1",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "RB1 is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "TP53",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "TP53 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "COL11A1",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "COL11A1 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "GATA3",
+      "target": "il4-il13",
+      "type": "PARTICIPATES_IN",
+      "description": "GATA3 is a component of the IL-4 / IL-13 (Th2) Pathway pathway."
+    },
+    {
+      "source": "STAT3",
+      "target": "il6-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "STAT3 is a component of the IL-6 Signaling pathway."
+    },
+    {
+      "source": "STAT3",
+      "target": "jak-stat",
+      "type": "PARTICIPATES_IN",
+      "description": "STAT3 is a component of the JAK-STAT Signaling pathway."
+    },
+    {
+      "source": "HRAS",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "HRAS is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "MAML2",
+      "target": "notch-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "MAML2 is a component of the Notch Signaling pathway."
+    },
+    {
+      "source": "PIK3CA",
+      "target": "pi3k-akt-mtor",
+      "type": "PARTICIPATES_IN",
+      "description": "PIK3CA is a component of the PI3K / AKT / mTOR Signaling pathway."
+    },
+    {
+      "source": "TGFBR3",
+      "target": "tgf-beta",
+      "type": "PARTICIPATES_IN",
+      "description": "TGFBR3 is a component of the TGF-β Signaling pathway."
+    },
+    {
+      "source": "TGFBR3",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "TGFBR3 is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "TPO",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "TPO is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "FASN",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "FASN is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "CTNNB1",
+      "target": "wnt-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CTNNB1 is a component of the Wnt Signaling pathway."
+    },
+    {
+      "source": "HRAS",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HRAS is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "TP53",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TP53 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "SOX10",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SOX10 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "PLAG1",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PLAG1 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "CTNNB1",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CTNNB1 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "HMGA2",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HMGA2 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "FBXW7",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FBXW7 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "KLK3",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KLK3 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "TACSTD2",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TACSTD2 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "ARID1A",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ARID1A is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "SMARCB1",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SMARCB1 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "MAML2",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MAML2 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "CRTC1",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CRTC1 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "MYB",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MYB is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "CA6",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CA6 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "CDK4",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CDK4 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "STAT3",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "STAT3 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "MUC1",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MUC1 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "GATA3",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GATA3 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "KRT5",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KRT5 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "CIC",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CIC is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "COL11A1",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "COL11A1 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "TGFBR3",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TGFBR3 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "ACTA1",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ACTA1 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "TRPS1",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TRPS1 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "NR4A3",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NR4A3 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "KRT7",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KRT7 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "SMN1",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SMN1 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "EN1",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EN1 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "CDH1",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CDH1 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "VIM",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "VIM is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "ERBB2",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ERBB2 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "ETV6",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ETV6 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "MUC5AC",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MUC5AC is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "BAP1",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BAP1 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "RPA1",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RPA1 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "PCNA",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PCNA is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "AVP",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "AVP is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "NES",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NES is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "LYZ",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LYZ is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "CCND1",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CCND1 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "PIK3CA",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PIK3CA is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "GFAP",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GFAP is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "CHGA",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CHGA is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "FASN",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FASN is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "SYP",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SYP is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "MME",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MME is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "RB1",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RB1 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "NTRK3",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NTRK3 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "E2F1",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "E2F1 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "ANO1",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ANO1 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "SOX11",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SOX11 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "CALCA",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CALCA is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "EWSR1",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EWSR1 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "ATF1",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ATF1 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "TPO",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TPO is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "SERPINB5",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SERPINB5 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "DCHS1",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DCHS1 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "SSX2",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SSX2 is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "AR",
+      "target": "epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "AR is associated with epithelial-myoepithelial carcinoma (EPITHELIAL_MYOEPITHELIAL_CARCINOMA). Open Targets association score 0.00"
+    }
+  ]
+}

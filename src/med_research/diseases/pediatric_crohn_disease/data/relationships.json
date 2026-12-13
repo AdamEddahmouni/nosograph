@@ -1,0 +1,34 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL1201580",
+      "target": "TNF",
+      "type": "TARGETS",
+      "description": "ADALIMUMAB targets TNF."
+    },
+    {
+      "source": "CHEMBL1201581",
+      "target": "TNF",
+      "type": "TARGETS",
+      "description": "INFLIXIMAB targets TNF."
+    },
+    {
+      "source": "CHEMBL1201831",
+      "target": "TNF",
+      "type": "TARGETS",
+      "description": "CERTOLIZUMAB PEGOL targets TNF."
+    },
+    {
+      "source": "TNF",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TNF is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "TNF",
+      "target": "pediatric Crohn disease (PEDIATRIC_CROHN_DISEASE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNF is associated with pediatric Crohn disease (PEDIATRIC_CROHN_DISEASE). Open Targets association score 0.00"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "relationships": [
+    {
+      "source": "TNFSF8",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "TNFSF8 is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "TNFSF8",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TNFSF8 is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "TNC",
+      "target": "anti-topoisomerase I antibody positivity (ANTI_TOPOISOMERASE_I_ANTIBODY_POSITIVITY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNC is associated with anti-topoisomerase I antibody positivity (ANTI_TOPOISOMERASE_I_ANTIBODY_POSITIVITY). Open Targets association score 0.26"
+    },
+    {
+      "source": "TNFSF8",
+      "target": "anti-topoisomerase I antibody positivity (ANTI_TOPOISOMERASE_I_ANTIBODY_POSITIVITY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNFSF8 is associated with anti-topoisomerase I antibody positivity (ANTI_TOPOISOMERASE_I_ANTIBODY_POSITIVITY). Open Targets association score 0.06"
+    }
+  ]
+}

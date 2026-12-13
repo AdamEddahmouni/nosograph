@@ -1,0 +1,34 @@
+{
+  "relationships": [
+    {
+      "source": "RELN",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "RELN is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "RELN",
+      "target": "nfkb",
+      "type": "PARTICIPATES_IN",
+      "description": "RELN is a component of the NF-κB Pathway pathway."
+    },
+    {
+      "source": "RELN",
+      "target": "epilepsy with auditory features (EPILEPSY_WITH_AUDITORY_FEATURES)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RELN is associated with epilepsy with auditory features (EPILEPSY_WITH_AUDITORY_FEATURES). Open Targets association score 0.37"
+    },
+    {
+      "source": "LGI1",
+      "target": "epilepsy with auditory features (EPILEPSY_WITH_AUDITORY_FEATURES)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LGI1 is associated with epilepsy with auditory features (EPILEPSY_WITH_AUDITORY_FEATURES). Open Targets association score 0.37"
+    },
+    {
+      "source": "MICAL1",
+      "target": "epilepsy with auditory features (EPILEPSY_WITH_AUDITORY_FEATURES)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MICAL1 is associated with epilepsy with auditory features (EPILEPSY_WITH_AUDITORY_FEATURES). Open Targets association score 0.37"
+    }
+  ]
+}

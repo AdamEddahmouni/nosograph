@@ -1,0 +1,484 @@
+{
+  "relationships": [
+    {
+      "source": "KCNA1",
+      "target": "cardiac-ion-channel",
+      "type": "PARTICIPATES_IN",
+      "description": "KCNA1 is a component of the Cardiac Ion Channel / Conduction pathway."
+    },
+    {
+      "source": "KCNH2",
+      "target": "cardiac-ion-channel",
+      "type": "PARTICIPATES_IN",
+      "description": "KCNH2 is a component of the Cardiac Ion Channel / Conduction pathway."
+    },
+    {
+      "source": "FGF23",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "FGF23 is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "DPP4",
+      "target": "glucose-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "DPP4 is a component of the Glucose Metabolism / Insulin Secretion pathway."
+    },
+    {
+      "source": "GLP1R",
+      "target": "glucose-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "GLP1R is a component of the Glucose Metabolism / Insulin Secretion pathway."
+    },
+    {
+      "source": "HNF1B",
+      "target": "glucose-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "HNF1B is a component of the Glucose Metabolism / Insulin Secretion pathway."
+    },
+    {
+      "source": "INS",
+      "target": "glucose-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "INS is a component of the Glucose Metabolism / Insulin Secretion pathway."
+    },
+    {
+      "source": "GATA3",
+      "target": "il4-il13",
+      "type": "PARTICIPATES_IN",
+      "description": "GATA3 is a component of the IL-4 / IL-13 (Th2) Pathway pathway."
+    },
+    {
+      "source": "IL6",
+      "target": "il6-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "IL6 is a component of the IL-6 Signaling pathway."
+    },
+    {
+      "source": "EGFR",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "EGFR is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "POMC",
+      "target": "opioid-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "POMC is a component of the Opioid Signaling pathway."
+    },
+    {
+      "source": "MAGT1",
+      "target": "renin-angiotensin",
+      "type": "PARTICIPATES_IN",
+      "description": "MAGT1 is a component of the Renin-Angiotensin System pathway."
+    },
+    {
+      "source": "NR3C2",
+      "target": "renin-angiotensin",
+      "type": "PARTICIPATES_IN",
+      "description": "NR3C2 is a component of the Renin-Angiotensin System pathway."
+    },
+    {
+      "source": "REN",
+      "target": "renin-angiotensin",
+      "type": "PARTICIPATES_IN",
+      "description": "REN is a component of the Renin-Angiotensin System pathway."
+    },
+    {
+      "source": "COMT",
+      "target": "serotonin-dopamine",
+      "type": "PARTICIPATES_IN",
+      "description": "COMT is a component of the Serotonin / Dopamine Signaling pathway."
+    },
+    {
+      "source": "PTH",
+      "target": "serotonin-dopamine",
+      "type": "PARTICIPATES_IN",
+      "description": "PTH is a component of the Serotonin / Dopamine Signaling pathway."
+    },
+    {
+      "source": "TNF",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TNF is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "VEGFA",
+      "target": "vegf-angiogenesis",
+      "type": "PARTICIPATES_IN",
+      "description": "VEGFA is a component of the VEGF / Angiogenesis pathway."
+    },
+    {
+      "source": "CYP27B1",
+      "target": "xenobiotic-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "CYP27B1 is a component of the Xenobiotic Metabolism pathway."
+    },
+    {
+      "source": "CYP3A5",
+      "target": "xenobiotic-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "CYP3A5 is a component of the Xenobiotic Metabolism pathway."
+    },
+    {
+      "source": "RRAGD",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RRAGD is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.52"
+    },
+    {
+      "source": "ATP1A1",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ATP1A1 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.47"
+    },
+    {
+      "source": "PTH",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PTH is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "HNF1B",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HNF1B is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "CNNM2",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CNNM2 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.03"
+    },
+    {
+      "source": "SLC5A2",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLC5A2 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.03"
+    },
+    {
+      "source": "SLC12A3",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLC12A3 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.03"
+    },
+    {
+      "source": "TRPM6",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TRPM6 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.03"
+    },
+    {
+      "source": "FGF23",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FGF23 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.03"
+    },
+    {
+      "source": "EGFR",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EGFR is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.02"
+    },
+    {
+      "source": "CLDN16",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CLDN16 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.02"
+    },
+    {
+      "source": "TRPM7",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TRPM7 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.02"
+    },
+    {
+      "source": "KCNA1",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KCNA1 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.02"
+    },
+    {
+      "source": "CRP",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CRP is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.02"
+    },
+    {
+      "source": "EGF",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EGF is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.02"
+    },
+    {
+      "source": "GLP1R",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GLP1R is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.02"
+    },
+    {
+      "source": "GCG",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GCG is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.02"
+    },
+    {
+      "source": "CLDN19",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CLDN19 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.02"
+    },
+    {
+      "source": "VEGFA",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "VEGFA is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.02"
+    },
+    {
+      "source": "KCTD1",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KCTD1 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.02"
+    },
+    {
+      "source": "FAM111A",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FAM111A is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.02"
+    },
+    {
+      "source": "CLCNKB",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CLCNKB is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.02"
+    },
+    {
+      "source": "ARL3",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ARL3 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "PKD1",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PKD1 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "SLC41A3",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLC41A3 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "PCBD1",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PCBD1 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "INS",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "INS is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "CNNM4",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CNNM4 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "ALB",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ALB is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "DPP4",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DPP4 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "COMT",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "COMT is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "ATP12A",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ATP12A is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "GPT",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GPT is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "KCNJ10",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KCNJ10 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "MEN1",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MEN1 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "FXYD2",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FXYD2 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "IL6",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL6 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "TAC1",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TAC1 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "PPP3R1",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PPP3R1 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "KCNH2",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KCNH2 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "CASR",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CASR is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "SLC12A1",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLC12A1 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "REN",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "REN is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "ALPP",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ALPP is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "MAGT1",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MAGT1 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "TNF",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNF is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "NR3C2",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NR3C2 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "CP",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CP is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "TBCE",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TBCE is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "CYP3A5",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CYP3A5 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "GATA3",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GATA3 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "IRS4",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IRS4 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "CYP27B1",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CYP27B1 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "CLCN5",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CLCN5 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "DCT",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DCT is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "NPPB",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NPPB is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "POMC",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "POMC is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "IGF1",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IGF1 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "HRH2",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HRH2 is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    },
+    {
+      "source": "AVP",
+      "target": "familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "AVP is associated with familial primary hypomagnesemia (FAMILIAL_PRIMARY_HYPOMAGNESEMIA). Open Targets association score 0.01"
+    }
+  ]
+}

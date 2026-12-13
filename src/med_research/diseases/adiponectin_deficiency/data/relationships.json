@@ -1,0 +1,532 @@
+{
+  "relationships": [
+    {
+      "source": "CDK5",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "CDK5 is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "FGF21",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "FGF21 is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "SERPINE1",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "SERPINE1 is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "MATR3",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "MATR3 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "MMP2",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "MMP2 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "TIMP2",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "TIMP2 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "INS",
+      "target": "glucose-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "INS is a component of the Glucose Metabolism / Insulin Secretion pathway."
+    },
+    {
+      "source": "IL18",
+      "target": "il1-inflammasome",
+      "type": "PARTICIPATES_IN",
+      "description": "IL18 is a component of the IL-1 / Inflammasome Pathway pathway."
+    },
+    {
+      "source": "NLRP3",
+      "target": "il1-inflammasome",
+      "type": "PARTICIPATES_IN",
+      "description": "NLRP3 is a component of the IL-1 / Inflammasome Pathway pathway."
+    },
+    {
+      "source": "IL6",
+      "target": "il6-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "IL6 is a component of the IL-6 Signaling pathway."
+    },
+    {
+      "source": "SELENOP",
+      "target": "integrin-adhesion",
+      "type": "PARTICIPATES_IN",
+      "description": "SELENOP is a component of the Integrin / Cell Adhesion pathway."
+    },
+    {
+      "source": "APOB",
+      "target": "lipid-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "APOB is a component of the Lipid Metabolism pathway."
+    },
+    {
+      "source": "LPL",
+      "target": "lipid-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "LPL is a component of the Lipid Metabolism pathway."
+    },
+    {
+      "source": "PPARG",
+      "target": "lipid-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "PPARG is a component of the Lipid Metabolism pathway."
+    },
+    {
+      "source": "PPARGC1A",
+      "target": "lipid-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "PPARGC1A is a component of the Lipid Metabolism pathway."
+    },
+    {
+      "source": "MAP2K4",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "MAP2K4 is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "MAPK8",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "MAPK8 is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "AGT",
+      "target": "renin-angiotensin",
+      "type": "PARTICIPATES_IN",
+      "description": "AGT is a component of the Renin-Angiotensin System pathway."
+    },
+    {
+      "source": "LTBP1",
+      "target": "tgf-beta",
+      "type": "PARTICIPATES_IN",
+      "description": "LTBP1 is a component of the TGF-β Signaling pathway."
+    },
+    {
+      "source": "TGFBR1",
+      "target": "tgf-beta",
+      "type": "PARTICIPATES_IN",
+      "description": "TGFBR1 is a component of the TGF-β Signaling pathway."
+    },
+    {
+      "source": "TGFBR2",
+      "target": "tgf-beta",
+      "type": "PARTICIPATES_IN",
+      "description": "TGFBR2 is a component of the TGF-β Signaling pathway."
+    },
+    {
+      "source": "TGFBR1",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "TGFBR1 is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "TGFBR2",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "TGFBR2 is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "LTA",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "LTA is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "LTBP1",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "LTBP1 is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "TNF",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TNF is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "NLRP3",
+      "target": "wnt-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "NLRP3 is a component of the Wnt Signaling pathway."
+    },
+    {
+      "source": "SLCO2A1",
+      "target": "xenobiotic-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "SLCO2A1 is a component of the Xenobiotic Metabolism pathway."
+    },
+    {
+      "source": "ADIPOQ",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ADIPOQ is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.44"
+    },
+    {
+      "source": "GJA1",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GJA1 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.07"
+    },
+    {
+      "source": "HECTD1",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HECTD1 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.05"
+    },
+    {
+      "source": "TMEM174",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TMEM174 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.05"
+    },
+    {
+      "source": "HEXIM1",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HEXIM1 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.05"
+    },
+    {
+      "source": "PDGFRB",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PDGFRB is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.05"
+    },
+    {
+      "source": "MATR3",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MATR3 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.04"
+    },
+    {
+      "source": "LTBP1",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LTBP1 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.04"
+    },
+    {
+      "source": "TGFBR2",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TGFBR2 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.04"
+    },
+    {
+      "source": "SLC15A2",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLC15A2 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.04"
+    },
+    {
+      "source": "SMARCA4",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SMARCA4 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.04"
+    },
+    {
+      "source": "AGXT",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "AGXT is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.04"
+    },
+    {
+      "source": "CLDN2",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CLDN2 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.04"
+    },
+    {
+      "source": "SLC12A1",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLC12A1 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.04"
+    },
+    {
+      "source": "PLXND1",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PLXND1 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.04"
+    },
+    {
+      "source": "TFAP2B",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TFAP2B is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.04"
+    },
+    {
+      "source": "TGFBR1",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TGFBR1 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.04"
+    },
+    {
+      "source": "GPC3",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GPC3 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.04"
+    },
+    {
+      "source": "SLCO2A1",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLCO2A1 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.04"
+    },
+    {
+      "source": "SUFU",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SUFU is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.03"
+    },
+    {
+      "source": "PLEKHG5",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PLEKHG5 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.03"
+    },
+    {
+      "source": "ADM",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ADM is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.03"
+    },
+    {
+      "source": "PDPN",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PDPN is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.03"
+    },
+    {
+      "source": "SELENOP",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SELENOP is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.03"
+    },
+    {
+      "source": "ERN1",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ERN1 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.03"
+    },
+    {
+      "source": "LPL",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LPL is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.02"
+    },
+    {
+      "source": "MMP2",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MMP2 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.02"
+    },
+    {
+      "source": "AGT",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "AGT is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.02"
+    },
+    {
+      "source": "EDN1",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EDN1 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.02"
+    },
+    {
+      "source": "SERPINE1",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SERPINE1 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.02"
+    },
+    {
+      "source": "INS",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "INS is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.01"
+    },
+    {
+      "source": "CRP",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CRP is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.01"
+    },
+    {
+      "source": "FGF21",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FGF21 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.01"
+    },
+    {
+      "source": "LEP",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LEP is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.01"
+    },
+    {
+      "source": "SHBG",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SHBG is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.01"
+    },
+    {
+      "source": "APPL1",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "APPL1 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.01"
+    },
+    {
+      "source": "GPT",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GPT is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.01"
+    },
+    {
+      "source": "TNF",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNF is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.01"
+    },
+    {
+      "source": "IL6",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL6 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.01"
+    },
+    {
+      "source": "TIMP2",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TIMP2 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.01"
+    },
+    {
+      "source": "ALB",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ALB is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.01"
+    },
+    {
+      "source": "ANPEP",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ANPEP is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.01"
+    },
+    {
+      "source": "IL18",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL18 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.01"
+    },
+    {
+      "source": "CNR1",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CNR1 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.01"
+    },
+    {
+      "source": "SLC25A51",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLC25A51 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.01"
+    },
+    {
+      "source": "CDK5",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CDK5 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.01"
+    },
+    {
+      "source": "MAP2K4",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MAP2K4 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.01"
+    },
+    {
+      "source": "CST3",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CST3 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.01"
+    },
+    {
+      "source": "PPARG",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PPARG is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.01"
+    },
+    {
+      "source": "APOB",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "APOB is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.01"
+    },
+    {
+      "source": "CDH13",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CDH13 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.01"
+    },
+    {
+      "source": "ADIPOR1",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ADIPOR1 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.01"
+    },
+    {
+      "source": "NLRP3",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NLRP3 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.00"
+    },
+    {
+      "source": "MAPK8",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MAPK8 is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.00"
+    },
+    {
+      "source": "LTA",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LTA is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.00"
+    },
+    {
+      "source": "PPARGC1A",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PPARGC1A is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.00"
+    },
+    {
+      "source": "CHDH",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CHDH is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.00"
+    },
+    {
+      "source": "PRL",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PRL is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.00"
+    },
+    {
+      "source": "LMNA",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LMNA is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.00"
+    },
+    {
+      "source": "MC3R",
+      "target": "adiponectin deficiency (ADIPONECTIN_DEFICIENCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MC3R is associated with adiponectin deficiency (ADIPONECTIN_DEFICIENCY). Open Targets association score 0.00"
+    }
+  ]
+}

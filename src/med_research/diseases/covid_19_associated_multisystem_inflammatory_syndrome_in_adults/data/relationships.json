@@ -1,0 +1,28 @@
+{
+  "relationships": [
+    {
+      "source": "TLR2",
+      "target": "tlr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TLR2 is a component of the TLR / Innate Sensing pathway."
+    },
+    {
+      "source": "TLR2",
+      "target": "COVID-19–associated multisystem inflammatory syndrome in adults (COVID_19_ASSOCIATED_MULTISYSTEM_INFLAMMATORY_SYNDROME_IN_ADULTS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TLR2 is associated with COVID-19–associated multisystem inflammatory syndrome in adults (COVID_19_ASSOCIATED_MULTISYSTEM_INFLAMMATORY_SYNDROME_IN_ADULTS). Open Targets association score 0.14"
+    },
+    {
+      "source": "CRP",
+      "target": "COVID-19–associated multisystem inflammatory syndrome in adults (COVID_19_ASSOCIATED_MULTISYSTEM_INFLAMMATORY_SYNDROME_IN_ADULTS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CRP is associated with COVID-19–associated multisystem inflammatory syndrome in adults (COVID_19_ASSOCIATED_MULTISYSTEM_INFLAMMATORY_SYNDROME_IN_ADULTS). Open Targets association score 0.00"
+    },
+    {
+      "source": "ALB",
+      "target": "COVID-19–associated multisystem inflammatory syndrome in adults (COVID_19_ASSOCIATED_MULTISYSTEM_INFLAMMATORY_SYNDROME_IN_ADULTS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ALB is associated with COVID-19–associated multisystem inflammatory syndrome in adults (COVID_19_ASSOCIATED_MULTISYSTEM_INFLAMMATORY_SYNDROME_IN_ADULTS). Open Targets association score 0.00"
+    }
+  ]
+}

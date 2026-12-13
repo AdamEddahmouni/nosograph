@@ -1,0 +1,54 @@
+{
+  "pathways": [
+    {
+      "id": "complement",
+      "name": "Complement Cascade",
+      "description": "Classical, lectin, and alternative complement pathways for opsonization, lysis, and immune complex clearance.",
+      "key_components": [
+        "CX3CR1"
+      ],
+      "therapeutic_targets": [
+        "CX3CR1"
+      ],
+      "references": []
+    },
+    {
+      "id": "il1-inflammasome",
+      "name": "IL-1 / Inflammasome Pathway",
+      "description": "NLRP3 inflammasome assembly and IL-1β/IL-18 maturation; a driver of sterile inflammation.",
+      "key_components": [
+        "IL18"
+      ],
+      "therapeutic_targets": [
+        "IL18"
+      ],
+      "references": []
+    },
+    {
+      "id": "th17-il17",
+      "name": "Th17 / IL-17 Pathway",
+      "description": "Th17 differentiation and IL-17 family cytokine signaling driving neutrophil recruitment and autoimmunity.",
+      "key_components": [
+        "IL22"
+      ],
+      "therapeutic_targets": [
+        "IL22"
+      ],
+      "references": []
+    },
+    {
+      "id": "tlr-signaling",
+      "name": "TLR / Innate Sensing",
+      "description": "Endosomal and surface Toll-like receptor signaling driving innate immune activation.",
+      "key_components": [
+        "TLR2",
+        "TLR4"
+      ],
+      "therapeutic_targets": [
+        "TLR2",
+        "TLR4"
+      ],
+      "references": []
+    }
+  ]
+}

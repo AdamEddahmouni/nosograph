@@ -1,0 +1,22 @@
+{
+  "relationships": [
+    {
+      "source": "SQSTM1",
+      "target": "autophagy",
+      "type": "PARTICIPATES_IN",
+      "description": "SQSTM1 is a component of the Autophagy pathway."
+    },
+    {
+      "source": "SQSTM1",
+      "target": "SQSTM1-related multisystem proteinopathy (SQSTM1_RELATED_MULTISYSTEM_PROTEINOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SQSTM1 is associated with SQSTM1-related multisystem proteinopathy (SQSTM1_RELATED_MULTISYSTEM_PROTEINOPATHY). Open Targets association score 0.30"
+    },
+    {
+      "source": "MRNIP",
+      "target": "SQSTM1-related multisystem proteinopathy (SQSTM1_RELATED_MULTISYSTEM_PROTEINOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MRNIP is associated with SQSTM1-related multisystem proteinopathy (SQSTM1_RELATED_MULTISYSTEM_PROTEINOPATHY). Open Targets association score 0.12"
+    }
+  ]
+}

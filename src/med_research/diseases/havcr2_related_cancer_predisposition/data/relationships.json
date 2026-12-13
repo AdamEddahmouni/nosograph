@@ -1,0 +1,22 @@
+{
+  "relationships": [
+    {
+      "source": "HAVCR2",
+      "target": "complement",
+      "type": "PARTICIPATES_IN",
+      "description": "HAVCR2 is a component of the Complement Cascade pathway."
+    },
+    {
+      "source": "HAVCR2",
+      "target": "immune-checkpoint",
+      "type": "PARTICIPATES_IN",
+      "description": "HAVCR2 is a component of the Immune Checkpoint Signaling pathway."
+    },
+    {
+      "source": "HAVCR2",
+      "target": "HAVCR2-related cancer predisposition (HAVCR2_RELATED_CANCER_PREDISPOSITION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HAVCR2 is associated with HAVCR2-related cancer predisposition (HAVCR2_RELATED_CANCER_PREDISPOSITION). Open Targets association score 0.19"
+    }
+  ]
+}

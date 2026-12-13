@@ -1,0 +1,28 @@
+{
+  "relationships": [
+    {
+      "source": "TSC1",
+      "target": "pi3k-akt-mtor",
+      "type": "PARTICIPATES_IN",
+      "description": "TSC1 is a component of the PI3K / AKT / mTOR Signaling pathway."
+    },
+    {
+      "source": "TSC2",
+      "target": "pi3k-akt-mtor",
+      "type": "PARTICIPATES_IN",
+      "description": "TSC2 is a component of the PI3K / AKT / mTOR Signaling pathway."
+    },
+    {
+      "source": "TSC1",
+      "target": "benign neoplasm of myocardium (BENIGN_NEOPLASM_OF_MYOCARDIUM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TSC1 is associated with benign neoplasm of myocardium (BENIGN_NEOPLASM_OF_MYOCARDIUM). Open Targets association score 0.00"
+    },
+    {
+      "source": "TSC2",
+      "target": "benign neoplasm of myocardium (BENIGN_NEOPLASM_OF_MYOCARDIUM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TSC2 is associated with benign neoplasm of myocardium (BENIGN_NEOPLASM_OF_MYOCARDIUM). Open Targets association score 0.00"
+    }
+  ]
+}

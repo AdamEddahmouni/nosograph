@@ -1,0 +1,424 @@
+{
+  "relationships": [
+    {
+      "source": "EIF2B2",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "EIF2B2 is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "RASGRF2",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "RASGRF2 is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "HEATR5B",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "HEATR5B is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "MLH3",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "MLH3 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "MSH2",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "MSH2 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "MSH3",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "MSH3 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "PARP1",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "PARP1 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "RASGRF2",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "RASGRF2 is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "THBS4",
+      "target": "serotonin-dopamine",
+      "type": "PARTICIPATES_IN",
+      "description": "THBS4 is a component of the Serotonin / Dopamine Signaling pathway."
+    },
+    {
+      "source": "CD300A",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD300A is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "MSH2",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MSH2 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.56"
+    },
+    {
+      "source": "RUNX1",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RUNX1 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.45"
+    },
+    {
+      "source": "PMS1",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PMS1 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.45"
+    },
+    {
+      "source": "PARP1",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PARP1 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.43"
+    },
+    {
+      "source": "DHFR",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DHFR is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.38"
+    },
+    {
+      "source": "PALMD",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PALMD is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.37"
+    },
+    {
+      "source": "SH3BP4",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SH3BP4 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.37"
+    },
+    {
+      "source": "TRIM44",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TRIM44 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.36"
+    },
+    {
+      "source": "ZFYVE16",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ZFYVE16 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.35"
+    },
+    {
+      "source": "DCC",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DCC is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.35"
+    },
+    {
+      "source": "EIF2B2",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EIF2B2 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.35"
+    },
+    {
+      "source": "PMS2",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PMS2 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.34"
+    },
+    {
+      "source": "TCF4",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TCF4 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.34"
+    },
+    {
+      "source": "SETBP1",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SETBP1 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.33"
+    },
+    {
+      "source": "SYNDIG1L",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SYNDIG1L is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.33"
+    },
+    {
+      "source": "MCFD2",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MCFD2 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.33"
+    },
+    {
+      "source": "RPN1",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RPN1 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.32"
+    },
+    {
+      "source": "POT1",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "POT1 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.32"
+    },
+    {
+      "source": "WDR7",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "WDR7 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.32"
+    },
+    {
+      "source": "ADGRE2",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ADGRE2 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.31"
+    },
+    {
+      "source": "NEIL2",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NEIL2 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.31"
+    },
+    {
+      "source": "CCDC68",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CCDC68 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.31"
+    },
+    {
+      "source": "MSH3",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MSH3 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.30"
+    },
+    {
+      "source": "ALPG",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ALPG is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.30"
+    },
+    {
+      "source": "OTX1",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "OTX1 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.30"
+    },
+    {
+      "source": "FBXO11",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FBXO11 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.30"
+    },
+    {
+      "source": "CMYA5",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CMYA5 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.29"
+    },
+    {
+      "source": "AIMP2",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "AIMP2 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.29"
+    },
+    {
+      "source": "GRAMD1B",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GRAMD1B is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.28"
+    },
+    {
+      "source": "TMEM43",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TMEM43 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.28"
+    },
+    {
+      "source": "SHISAL1",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SHISAL1 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.28"
+    },
+    {
+      "source": "FAN1",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FAN1 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.28"
+    },
+    {
+      "source": "MLH3",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MLH3 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.27"
+    },
+    {
+      "source": "THBS4",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "THBS4 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.26"
+    },
+    {
+      "source": "SMARCAD1",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SMARCAD1 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.26"
+    },
+    {
+      "source": "TXNL1",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TXNL1 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.25"
+    },
+    {
+      "source": "MELK",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MELK is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.25"
+    },
+    {
+      "source": "LINGO1",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LINGO1 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.24"
+    },
+    {
+      "source": "SEPTIN9",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SEPTIN9 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.24"
+    },
+    {
+      "source": "LSM3",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LSM3 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.24"
+    },
+    {
+      "source": "TLL1",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TLL1 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.24"
+    },
+    {
+      "source": "CD164",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD164 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.24"
+    },
+    {
+      "source": "ANKRD34B",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ANKRD34B is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.23"
+    },
+    {
+      "source": "ALPI",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ALPI is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.22"
+    },
+    {
+      "source": "ZNF333",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ZNF333 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.22"
+    },
+    {
+      "source": "TMEM17",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TMEM17 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.22"
+    },
+    {
+      "source": "BCAS3",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BCAS3 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.22"
+    },
+    {
+      "source": "HEATR5B",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HEATR5B is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.22"
+    },
+    {
+      "source": "CD300A",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD300A is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.22"
+    },
+    {
+      "source": "RASGRF2",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RASGRF2 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.21"
+    },
+    {
+      "source": "SERINC5",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SERINC5 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.21"
+    },
+    {
+      "source": "ALG1",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ALG1 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.21"
+    },
+    {
+      "source": "FGF14",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FGF14 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.21"
+    },
+    {
+      "source": "STON1",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "STON1 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.21"
+    },
+    {
+      "source": "ADAP2",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ADAP2 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.21"
+    },
+    {
+      "source": "SPOCK3",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SPOCK3 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.21"
+    },
+    {
+      "source": "SSBP2",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SSBP2 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.21"
+    },
+    {
+      "source": "RERE",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RERE is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.20"
+    },
+    {
+      "source": "MAL2",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MAL2 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.20"
+    },
+    {
+      "source": "TOM1L1",
+      "target": "somatic genotype (SOMATIC_GENOTYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TOM1L1 is associated with somatic genotype (SOMATIC_GENOTYPE). Open Targets association score 0.20"
+    }
+  ]
+}

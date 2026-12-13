@@ -1,0 +1,28 @@
+{
+  "relationships": [
+    {
+      "source": "STAT3",
+      "target": "il6-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "STAT3 is a component of the IL-6 Signaling pathway."
+    },
+    {
+      "source": "STAT3",
+      "target": "jak-stat",
+      "type": "PARTICIPATES_IN",
+      "description": "STAT3 is a component of the JAK-STAT Signaling pathway."
+    },
+    {
+      "source": "STAT3",
+      "target": "autoimmune disease, multisystem, infantile-onset (AUTOIMMUNE_DISEASE_MULTISYSTEM_INFANTILE_ONSET)",
+      "type": "ASSOCIATED_WITH",
+      "description": "STAT3 is associated with autoimmune disease, multisystem, infantile-onset (AUTOIMMUNE_DISEASE_MULTISYSTEM_INFANTILE_ONSET). Open Targets association score 0.46"
+    },
+    {
+      "source": "IGF1",
+      "target": "autoimmune disease, multisystem, infantile-onset (AUTOIMMUNE_DISEASE_MULTISYSTEM_INFANTILE_ONSET)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IGF1 is associated with autoimmune disease, multisystem, infantile-onset (AUTOIMMUNE_DISEASE_MULTISYSTEM_INFANTILE_ONSET). Open Targets association score 0.00"
+    }
+  ]
+}

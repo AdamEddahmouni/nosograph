@@ -1,0 +1,40 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL641",
+      "target": "SLC6A2",
+      "type": "TARGETS",
+      "description": "ATOMOXETINE targets SLC6A2."
+    },
+    {
+      "source": "CHEMBL796",
+      "target": "SLC6A3",
+      "type": "TARGETS",
+      "description": "METHYLPHENIDATE targets SLC6A3."
+    },
+    {
+      "source": "CHEMBL894",
+      "target": "SLC6A3",
+      "type": "TARGETS",
+      "description": "BUPROPION targets SLC6A3."
+    },
+    {
+      "source": "SLC6A3",
+      "target": "serotonin-dopamine",
+      "type": "PARTICIPATES_IN",
+      "description": "SLC6A3 is a component of the Serotonin / Dopamine Signaling pathway."
+    },
+    {
+      "source": "SLC6A2",
+      "target": "attention deficit hyperactivity disorder, inattentive type (ATTENTION_DEFICIT_HYPERACTIVITY_DISORDER_INATTENTIVE_TYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLC6A2 is associated with attention deficit hyperactivity disorder, inattentive type (ATTENTION_DEFICIT_HYPERACTIVITY_DISORDER_INATTENTIVE_TYPE). Open Targets association score 0.28"
+    },
+    {
+      "source": "SLC6A3",
+      "target": "attention deficit hyperactivity disorder, inattentive type (ATTENTION_DEFICIT_HYPERACTIVITY_DISORDER_INATTENTIVE_TYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLC6A3 is associated with attention deficit hyperactivity disorder, inattentive type (ATTENTION_DEFICIT_HYPERACTIVITY_DISORDER_INATTENTIVE_TYPE). Open Targets association score 0.26"
+    }
+  ]
+}

@@ -1,0 +1,490 @@
+{
+  "relationships": [
+    {
+      "source": "CXCL8",
+      "target": "chemokine-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CXCL8 is a component of the Chemokine Signaling pathway."
+    },
+    {
+      "source": "F2",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "F2 is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "CFHR5",
+      "target": "complement",
+      "type": "PARTICIPATES_IN",
+      "description": "CFHR5 is a component of the Complement Cascade pathway."
+    },
+    {
+      "source": "SLC4A1",
+      "target": "complement",
+      "type": "PARTICIPATES_IN",
+      "description": "SLC4A1 is a component of the Complement Cascade pathway."
+    },
+    {
+      "source": "INS",
+      "target": "glucose-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "INS is a component of the Glucose Metabolism / Insulin Secretion pathway."
+    },
+    {
+      "source": "SLC40A1",
+      "target": "hepcidin-iron",
+      "type": "PARTICIPATES_IN",
+      "description": "SLC40A1 is a component of the Hepcidin / Iron Homeostasis pathway."
+    },
+    {
+      "source": "IL1B",
+      "target": "il1-inflammasome",
+      "type": "PARTICIPATES_IN",
+      "description": "IL1B is a component of the IL-1 / Inflammasome Pathway pathway."
+    },
+    {
+      "source": "IL6",
+      "target": "il6-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "IL6 is a component of the IL-6 Signaling pathway."
+    },
+    {
+      "source": "ITGB2",
+      "target": "integrin-adhesion",
+      "type": "PARTICIPATES_IN",
+      "description": "ITGB2 is a component of the Integrin / Cell Adhesion pathway."
+    },
+    {
+      "source": "IKBKG",
+      "target": "nfkb",
+      "type": "PARTICIPATES_IN",
+      "description": "IKBKG is a component of the NF-κB Pathway pathway."
+    },
+    {
+      "source": "NFKB1",
+      "target": "nfkb",
+      "type": "PARTICIPATES_IN",
+      "description": "NFKB1 is a component of the NF-κB Pathway pathway."
+    },
+    {
+      "source": "ACE",
+      "target": "renin-angiotensin",
+      "type": "PARTICIPATES_IN",
+      "description": "ACE is a component of the Renin-Angiotensin System pathway."
+    },
+    {
+      "source": "IL23R",
+      "target": "th17-il17",
+      "type": "PARTICIPATES_IN",
+      "description": "IL23R is a component of the Th17 / IL-17 Pathway pathway."
+    },
+    {
+      "source": "ITGB2",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "ITGB2 is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "TNF",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TNF is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "IFNL4",
+      "target": "type1-ifn",
+      "type": "PARTICIPATES_IN",
+      "description": "IFNL4 is a component of the Type I Interferon Pathway pathway."
+    },
+    {
+      "source": "CYP2D6",
+      "target": "xenobiotic-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "CYP2D6 is a component of the Xenobiotic Metabolism pathway."
+    },
+    {
+      "source": "CYP4F3",
+      "target": "xenobiotic-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "CYP4F3 is a component of the Xenobiotic Metabolism pathway."
+    },
+    {
+      "source": "GSTM1",
+      "target": "xenobiotic-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "GSTM1 is a component of the Xenobiotic Metabolism pathway."
+    },
+    {
+      "source": "SLCO1B1",
+      "target": "xenobiotic-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "SLCO1B1 is a component of the Xenobiotic Metabolism pathway."
+    },
+    {
+      "source": "UGT1A1",
+      "target": "xenobiotic-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "UGT1A1 is a component of the Xenobiotic Metabolism pathway."
+    },
+    {
+      "source": "G6PD",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "G6PD is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.74"
+    },
+    {
+      "source": "IKBKG",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IKBKG is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.40"
+    },
+    {
+      "source": "GSTM1",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GSTM1 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.05"
+    },
+    {
+      "source": "UGT1A1",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "UGT1A1 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.05"
+    },
+    {
+      "source": "CYP2D6",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CYP2D6 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.04"
+    },
+    {
+      "source": "HP",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HP is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.04"
+    },
+    {
+      "source": "SPTB",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SPTB is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.04"
+    },
+    {
+      "source": "NFKB1",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NFKB1 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.03"
+    },
+    {
+      "source": "CXCL8",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CXCL8 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.03"
+    },
+    {
+      "source": "HBE1",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HBE1 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.03"
+    },
+    {
+      "source": "HMOX1",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HMOX1 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.02"
+    },
+    {
+      "source": "PON1",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PON1 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.02"
+    },
+    {
+      "source": "IFNL4",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IFNL4 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.02"
+    },
+    {
+      "source": "DIAPH1",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DIAPH1 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "IL6",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL6 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "FYN",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FYN is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "ABO",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ABO is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "F2",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "F2 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "PRDX2",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PRDX2 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "GSR",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GSR is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "IL23R",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL23R is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "GALT",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GALT is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "SLCO1B1",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLCO1B1 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "PPOX",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PPOX is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "SLC4A1",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLC4A1 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "GJB2",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GJB2 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "CYP4F3",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CYP4F3 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "C3",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "C3 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "SMN1",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SMN1 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "NOD2",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NOD2 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "CYGB",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CYGB is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "MRTFA",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MRTFA is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "FLG",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FLG is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "JUN",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "JUN is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "ITGB2",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ITGB2 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "FOS",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FOS is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "CFHR5",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CFHR5 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "CFTR",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CFTR is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "HBG2",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HBG2 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "MPO",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MPO is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "ACE",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ACE is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "TNF",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNF is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "SGCB",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SGCB is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "INS",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "INS is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "SLC40A1",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLC40A1 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "HELB",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HELB is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "F5",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "F5 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "IL1B",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL1B is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "HBA2",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HBA2 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "NOS2",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NOS2 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "SLC29A1",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLC29A1 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "CRP",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CRP is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.01"
+    },
+    {
+      "source": "CAT",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CAT is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.00"
+    },
+    {
+      "source": "DUOX2",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DUOX2 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.00"
+    },
+    {
+      "source": "EPO",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EPO is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.00"
+    },
+    {
+      "source": "HBB",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HBB is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.00"
+    },
+    {
+      "source": "ATP2B4",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ATP2B4 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.00"
+    },
+    {
+      "source": "XDH",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "XDH is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.00"
+    },
+    {
+      "source": "SEC14L4",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SEC14L4 is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.00"
+    },
+    {
+      "source": "PTS",
+      "target": "G6PD deficiency (G6PD_DEFICIENCY_MONDO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PTS is associated with G6PD deficiency (G6PD_DEFICIENCY_MONDO). Open Targets association score 0.00"
+    }
+  ]
+}

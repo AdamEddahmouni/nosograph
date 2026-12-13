@@ -1,0 +1,22 @@
+{
+  "relationships": [
+    {
+      "source": "TP53",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "TP53 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "MUC1",
+      "target": "non-invasive bladder papillary urothelial neoplasm (NON_INVASIVE_BLADDER_PAPILLARY_UROTHELIAL_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MUC1 is associated with non-invasive bladder papillary urothelial neoplasm (NON_INVASIVE_BLADDER_PAPILLARY_UROTHELIAL_NEOPLASM). Open Targets association score 0.01"
+    },
+    {
+      "source": "TP53",
+      "target": "non-invasive bladder papillary urothelial neoplasm (NON_INVASIVE_BLADDER_PAPILLARY_UROTHELIAL_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TP53 is associated with non-invasive bladder papillary urothelial neoplasm (NON_INVASIVE_BLADDER_PAPILLARY_UROTHELIAL_NEOPLASM). Open Targets association score 0.01"
+    }
+  ]
+}

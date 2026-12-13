@@ -1,0 +1,610 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL160",
+      "target": "PPIA",
+      "type": "TARGETS",
+      "description": "CYCLOSPORINE targets PPIA."
+    },
+    {
+      "source": "CHEMBL635",
+      "target": "NR3C1",
+      "type": "TARGETS",
+      "description": "PREDNISONE targets NR3C1."
+    },
+    {
+      "source": "CHEMBL650",
+      "target": "NR3C1",
+      "type": "TARGETS",
+      "description": "METHYLPREDNISOLONE targets NR3C1."
+    },
+    {
+      "source": "CHEMBL1742991",
+      "target": "IL5RA",
+      "type": "TARGETS",
+      "description": "BENRALIZUMAB targets IL5RA."
+    },
+    {
+      "source": "HLA-DRB1",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "HLA-DRB1 is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "CCL1",
+      "target": "chemokine-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CCL1 is a component of the Chemokine Signaling pathway."
+    },
+    {
+      "source": "CCL17",
+      "target": "chemokine-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CCL17 is a component of the Chemokine Signaling pathway."
+    },
+    {
+      "source": "CCL4L2",
+      "target": "chemokine-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CCL4L2 is a component of the Chemokine Signaling pathway."
+    },
+    {
+      "source": "CCR7",
+      "target": "chemokine-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CCR7 is a component of the Chemokine Signaling pathway."
+    },
+    {
+      "source": "CCR8",
+      "target": "chemokine-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CCR8 is a component of the Chemokine Signaling pathway."
+    },
+    {
+      "source": "CXCL10",
+      "target": "chemokine-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CXCL10 is a component of the Chemokine Signaling pathway."
+    },
+    {
+      "source": "CXCR3",
+      "target": "chemokine-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CXCR3 is a component of the Chemokine Signaling pathway."
+    },
+    {
+      "source": "XCL1",
+      "target": "chemokine-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "XCL1 is a component of the Chemokine Signaling pathway."
+    },
+    {
+      "source": "COL4A1",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "COL4A1 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "IL10",
+      "target": "il1-inflammasome",
+      "type": "PARTICIPATES_IN",
+      "description": "IL10 is a component of the IL-1 / Inflammasome Pathway pathway."
+    },
+    {
+      "source": "NLRP1",
+      "target": "il1-inflammasome",
+      "type": "PARTICIPATES_IN",
+      "description": "NLRP1 is a component of the IL-1 / Inflammasome Pathway pathway."
+    },
+    {
+      "source": "IL4",
+      "target": "il4-il13",
+      "type": "PARTICIPATES_IN",
+      "description": "IL4 is a component of the IL-4 / IL-13 (Th2) Pathway pathway."
+    },
+    {
+      "source": "IL5",
+      "target": "il4-il13",
+      "type": "PARTICIPATES_IN",
+      "description": "IL5 is a component of the IL-4 / IL-13 (Th2) Pathway pathway."
+    },
+    {
+      "source": "IL5RA",
+      "target": "il4-il13",
+      "type": "PARTICIPATES_IN",
+      "description": "IL5RA is a component of the IL-4 / IL-13 (Th2) Pathway pathway."
+    },
+    {
+      "source": "IL6",
+      "target": "il6-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "IL6 is a component of the IL-6 Signaling pathway."
+    },
+    {
+      "source": "CD274",
+      "target": "immune-checkpoint",
+      "type": "PARTICIPATES_IN",
+      "description": "CD274 is a component of the Immune Checkpoint Signaling pathway."
+    },
+    {
+      "source": "CTLA4",
+      "target": "immune-checkpoint",
+      "type": "PARTICIPATES_IN",
+      "description": "CTLA4 is a component of the Immune Checkpoint Signaling pathway."
+    },
+    {
+      "source": "LAG3",
+      "target": "immune-checkpoint",
+      "type": "PARTICIPATES_IN",
+      "description": "LAG3 is a component of the Immune Checkpoint Signaling pathway."
+    },
+    {
+      "source": "JAK1",
+      "target": "jak-stat",
+      "type": "PARTICIPATES_IN",
+      "description": "JAK1 is a component of the JAK-STAT Signaling pathway."
+    },
+    {
+      "source": "STAT1",
+      "target": "jak-stat",
+      "type": "PARTICIPATES_IN",
+      "description": "STAT1 is a component of the JAK-STAT Signaling pathway."
+    },
+    {
+      "source": "BRAF",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "BRAF is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "FGFR3",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "FGFR3 is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "TSC22D3",
+      "target": "pi3k-akt-mtor",
+      "type": "PARTICIPATES_IN",
+      "description": "TSC22D3 is a component of the PI3K / AKT / mTOR Signaling pathway."
+    },
+    {
+      "source": "ACE",
+      "target": "renin-angiotensin",
+      "type": "PARTICIPATES_IN",
+      "description": "ACE is a component of the Renin-Angiotensin System pathway."
+    },
+    {
+      "source": "CD4",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD4 is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "CD8A",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD8A is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "CTLA4",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CTLA4 is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "BTG3",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "BTG3 is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "FASLG",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "FASLG is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "TNF",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TNF is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "TNFRSF4",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TNFRSF4 is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "IFNG",
+      "target": "type1-ifn",
+      "type": "PARTICIPATES_IN",
+      "description": "IFNG is a component of the Type I Interferon Pathway pathway."
+    },
+    {
+      "source": "STAT1",
+      "target": "type1-ifn",
+      "type": "PARTICIPATES_IN",
+      "description": "STAT1 is a component of the Type I Interferon Pathway pathway."
+    },
+    {
+      "source": "NLRP1",
+      "target": "wnt-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "NLRP1 is a component of the Wnt Signaling pathway."
+    },
+    {
+      "source": "CYP2C19",
+      "target": "xenobiotic-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "CYP2C19 is a component of the Xenobiotic Metabolism pathway."
+    },
+    {
+      "source": "CYP2C9",
+      "target": "xenobiotic-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "CYP2C9 is a component of the Xenobiotic Metabolism pathway."
+    },
+    {
+      "source": "HLA-B",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HLA-B is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.10"
+    },
+    {
+      "source": "HLA-A",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HLA-A is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.09"
+    },
+    {
+      "source": "CD4",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD4 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.08"
+    },
+    {
+      "source": "IL5RA",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL5RA is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.08"
+    },
+    {
+      "source": "NCAM1",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NCAM1 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.07"
+    },
+    {
+      "source": "XCL1",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "XCL1 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.07"
+    },
+    {
+      "source": "IL5",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL5 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.05"
+    },
+    {
+      "source": "HLA-DRB1",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HLA-DRB1 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.05"
+    },
+    {
+      "source": "TNF",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNF is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.05"
+    },
+    {
+      "source": "FOXP3",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FOXP3 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.05"
+    },
+    {
+      "source": "COL4A1",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "COL4A1 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.04"
+    },
+    {
+      "source": "CXCL10",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CXCL10 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.04"
+    },
+    {
+      "source": "TREX1",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TREX1 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.04"
+    },
+    {
+      "source": "CD151",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD151 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.04"
+    },
+    {
+      "source": "CRIM1",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CRIM1 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.04"
+    },
+    {
+      "source": "CD8A",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD8A is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.03"
+    },
+    {
+      "source": "CHD2",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CHD2 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.03"
+    },
+    {
+      "source": "LPO",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LPO is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.03"
+    },
+    {
+      "source": "TNS1",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNS1 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.03"
+    },
+    {
+      "source": "MAGI2",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MAGI2 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.03"
+    },
+    {
+      "source": "AIRE",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "AIRE is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.03"
+    },
+    {
+      "source": "NLRP1",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NLRP1 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.03"
+    },
+    {
+      "source": "TSC22D3",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TSC22D3 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.03"
+    },
+    {
+      "source": "CRP",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CRP is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.03"
+    },
+    {
+      "source": "HLA-C",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HLA-C is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.03"
+    },
+    {
+      "source": "NR3C1",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NR3C1 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.02"
+    },
+    {
+      "source": "GZMB",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GZMB is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.02"
+    },
+    {
+      "source": "CXCR3",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CXCR3 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.02"
+    },
+    {
+      "source": "PPIA",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PPIA is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.02"
+    },
+    {
+      "source": "GNLY",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GNLY is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.02"
+    },
+    {
+      "source": "CCL17",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CCL17 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.02"
+    },
+    {
+      "source": "IFNG",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IFNG is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.02"
+    },
+    {
+      "source": "FASLG",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FASLG is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.02"
+    },
+    {
+      "source": "CYP2C9",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CYP2C9 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    },
+    {
+      "source": "CCL1",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CCL1 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    },
+    {
+      "source": "PIP",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PIP is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    },
+    {
+      "source": "BRAF",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BRAF is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    },
+    {
+      "source": "CSF3",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CSF3 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    },
+    {
+      "source": "CYP2C19",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CYP2C19 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    },
+    {
+      "source": "CCR8",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CCR8 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    },
+    {
+      "source": "BTG3",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BTG3 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    },
+    {
+      "source": "CTLA4",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CTLA4 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    },
+    {
+      "source": "PRF1",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PRF1 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    },
+    {
+      "source": "GPT",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GPT is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    },
+    {
+      "source": "CD274",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD274 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    },
+    {
+      "source": "JAK1",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "JAK1 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    },
+    {
+      "source": "IL4",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL4 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    },
+    {
+      "source": "ACE",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ACE is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    },
+    {
+      "source": "TNFRSF4",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNFRSF4 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    },
+    {
+      "source": "SOAT1",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SOAT1 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    },
+    {
+      "source": "HMGB1",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HMGB1 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    },
+    {
+      "source": "SPP1",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SPP1 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    },
+    {
+      "source": "CCL4L2",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CCL4L2 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    },
+    {
+      "source": "IL6",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL6 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    },
+    {
+      "source": "IL2",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL2 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    },
+    {
+      "source": "LAG3",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LAG3 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    },
+    {
+      "source": "FGFR3",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FGFR3 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    },
+    {
+      "source": "CCR7",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CCR7 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    },
+    {
+      "source": "STAT1",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "STAT1 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    },
+    {
+      "source": "IL10",
+      "target": "drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL10 is associated with drug rash with eosinophilia and systemic symptoms (DRUG_RASH_WITH_EOSINOPHILIA_AND_SYSTEMIC_SYMPTOMS). Open Targets association score 0.01"
+    }
+  ]
+}

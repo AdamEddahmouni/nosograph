@@ -1,0 +1,430 @@
+{
+  "relationships": [
+    {
+      "source": "CDC25A",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "CDC25A is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "CDK1",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "CDK1 is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "CDKN1A",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "CDKN1A is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "WEE1",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "WEE1 is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "F9",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "F9 is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "IGF2",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "IGF2 is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "TP53",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "TP53 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "SOCS3",
+      "target": "jak-stat",
+      "type": "PARTICIPATES_IN",
+      "description": "SOCS3 is a component of the JAK-STAT Signaling pathway."
+    },
+    {
+      "source": "CD40LG",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD40LG is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "PTGS2",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "PTGS2 is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "LRPAP1",
+      "target": "wnt-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "LRPAP1 is a component of the Wnt Signaling pathway."
+    },
+    {
+      "source": "DAB2",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DAB2 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.12"
+    },
+    {
+      "source": "POU5F1",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "POU5F1 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.04"
+    },
+    {
+      "source": "TP53",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TP53 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.04"
+    },
+    {
+      "source": "FN1",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FN1 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.04"
+    },
+    {
+      "source": "EPOR",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EPOR is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.03"
+    },
+    {
+      "source": "AFP",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "AFP is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.03"
+    },
+    {
+      "source": "RBM46",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RBM46 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.03"
+    },
+    {
+      "source": "PKNOX1",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PKNOX1 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "DNMT3B",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DNMT3B is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "MYB",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MYB is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "CEACAM5",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CEACAM5 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "NGF",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NGF is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "LAMB2",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LAMB2 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "B2M",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "B2M is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "DHTKD1",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DHTKD1 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "EGF",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EGF is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "HOXC8",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HOXC8 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "JUN",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "JUN is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "FUT4",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FUT4 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "SERPINH1",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SERPINH1 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "MYC",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MYC is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "IGF2",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IGF2 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "APRT",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "APRT is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "RARG",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RARG is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "VIM",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "VIM is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "VCL",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "VCL is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "CDK1",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CDK1 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "LRPAP1",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LRPAP1 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "MOS",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MOS is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "SOX2",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SOX2 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "SUCLG1",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SUCLG1 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "CDKN1A",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CDKN1A is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "LSM2",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LSM2 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "LAMB1",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LAMB1 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "SOCS3",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SOCS3 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "F9",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "F9 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "CRIPTO",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CRIPTO is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "ABCG2",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ABCG2 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "TF",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TF is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "DHFR",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DHFR is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "HDAC1",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HDAC1 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "VDR",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "VDR is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "HBB",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HBB is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "PTGS2",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PTGS2 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "HK2",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HK2 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "RIF1",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RIF1 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "PRC1",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PRC1 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "RARA",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RARA is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "OC90",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "OC90 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "TUBA1B",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TUBA1B is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "FOS",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FOS is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "WEE1",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "WEE1 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "MYCN",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MYCN is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "LBX1",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LBX1 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "HES1",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HES1 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "KDM1A",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KDM1A is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "CD40LG",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD40LG is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "CDC25A",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CDC25A is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "ZNF423",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ZNF423 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "DICER1",
+      "target": "teratocarcinoma (TERATOCARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DICER1 is associated with teratocarcinoma (TERATOCARCINOMA). Open Targets association score 0.01"
+    }
+  ]
+}

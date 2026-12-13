@@ -1,0 +1,466 @@
+{
+  "relationships": [
+    {
+      "source": "ADAM17",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "ADAM17 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "ADAMTSL2",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "ADAMTSL2 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "TIMP3",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "TIMP3 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "DPP4",
+      "target": "glucose-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "DPP4 is a component of the Glucose Metabolism / Insulin Secretion pathway."
+    },
+    {
+      "source": "MAPK8IP3",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "MAPK8IP3 is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "TRAF4",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "TRAF4 is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "FBN1",
+      "target": "tgf-beta",
+      "type": "PARTICIPATES_IN",
+      "description": "FBN1 is a component of the TGF-β Signaling pathway."
+    },
+    {
+      "source": "LTBP4",
+      "target": "tgf-beta",
+      "type": "PARTICIPATES_IN",
+      "description": "LTBP4 is a component of the TGF-β Signaling pathway."
+    },
+    {
+      "source": "TGFB3",
+      "target": "tgf-beta",
+      "type": "PARTICIPATES_IN",
+      "description": "TGFB3 is a component of the TGF-β Signaling pathway."
+    },
+    {
+      "source": "PTGER4",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "PTGER4 is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "PTGES3",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "PTGES3 is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "TGFB3",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "TGFB3 is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "LTBP4",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "LTBP4 is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "TRAF4",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TRAF4 is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "EPAS1",
+      "target": "vegf-angiogenesis",
+      "type": "PARTICIPATES_IN",
+      "description": "EPAS1 is a component of the VEGF / Angiogenesis pathway."
+    },
+    {
+      "source": "WNT2",
+      "target": "wnt-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "WNT2 is a component of the Wnt Signaling pathway."
+    },
+    {
+      "source": "WNT7B",
+      "target": "wnt-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "WNT7B is a component of the Wnt Signaling pathway."
+    },
+    {
+      "source": "SYVN1",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SYVN1 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.15"
+    },
+    {
+      "source": "AVP",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "AVP is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.06"
+    },
+    {
+      "source": "LTBP4",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LTBP4 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.06"
+    },
+    {
+      "source": "ABCA3",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ABCA3 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.06"
+    },
+    {
+      "source": "FBN1",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FBN1 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.05"
+    },
+    {
+      "source": "FSTL1",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FSTL1 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.05"
+    },
+    {
+      "source": "HOXA5",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HOXA5 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.05"
+    },
+    {
+      "source": "TGFB3",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TGFB3 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.05"
+    },
+    {
+      "source": "ADAMTSL2",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ADAMTSL2 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.05"
+    },
+    {
+      "source": "SFTPC",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SFTPC is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.05"
+    },
+    {
+      "source": "WFDC2",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "WFDC2 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.05"
+    },
+    {
+      "source": "ZSWIM8",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ZSWIM8 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.05"
+    },
+    {
+      "source": "NPAS3",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NPAS3 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.05"
+    },
+    {
+      "source": "NFIB",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NFIB is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.05"
+    },
+    {
+      "source": "FBLN5",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FBLN5 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "SFTPD",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SFTPD is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "NR3C1",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NR3C1 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "TRAF4",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TRAF4 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "TMTC3",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TMTC3 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "ADGRF5",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ADGRF5 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "FBLN1",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FBLN1 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "NDST1",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NDST1 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "SLIT3",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLIT3 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "CRB3",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CRB3 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "HEY2",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HEY2 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "TBC1D32",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TBC1D32 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "TMEM38B",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TMEM38B is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "ADAM17",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ADAM17 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "PALD1",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PALD1 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "FOXF1",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FOXF1 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "DPP4",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DPP4 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "ADRA2B",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ADRA2B is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "NKX2-1",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NKX2-1 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "PTGES3",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PTGES3 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "ZFPM2",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ZFPM2 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "EFEMP2",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EFEMP2 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "EPAS1",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EPAS1 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "SOX2",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SOX2 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "RARB",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RARB is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "WNT2",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "WNT2 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "MAN1A2",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MAN1A2 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "ROBO1",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ROBO1 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "ATP7A",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ATP7A is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "PDGFA",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PDGFA is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "GPR4",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GPR4 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "WNT7B",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "WNT7B is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "TIMP3",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TIMP3 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "DYNC2H1",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DYNC2H1 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "CFTR",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CFTR is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "GIT1",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GIT1 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "RSPO2",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RSPO2 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "MAPK8IP3",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MAPK8IP3 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "RCN3",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RCN3 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "PAX3",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PAX3 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "PTGER4",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PTGER4 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "FUT8",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FUT8 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "WWTR1",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "WWTR1 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "FNIP1",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FNIP1 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "EP300",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EP300 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    },
+    {
+      "source": "LPCAT1",
+      "target": "congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LPCAT1 is associated with congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA). Open Targets association score 0.04"
+    }
+  ]
+}
