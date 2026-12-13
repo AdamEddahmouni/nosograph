@@ -311,30 +311,43 @@ class OpenTargetsBulkStore:
         assoc_cols = self._glob_column_names(assoc_glob)
         target_glob = self._parquet_glob("target")
         legacy = "approvedSymbol" in assoc_cols
+        # 26.12 renamed the association score column.
+        score_column = (
+            "score"
+            if "score" in assoc_cols
+            else "associationScore"
+            if "associationScore" in assoc_cols
+            else "1.0"
+        )
 
         for candidate_id in self._association_disease_ids(disease_id):
             if legacy:
                 sql = _duckdb_parquet_sql(
                     assoc_glob,
-                    "SELECT diseaseId, score, approvedSymbol, approvedName, biotype "
-                    "FROM read_parquet('{glob}') WHERE diseaseId = ? ORDER BY score DESC LIMIT ?",
+                    f"SELECT diseaseId, {score_column} AS score, approvedSymbol, "
+                    "approvedName, biotype "
+                    f"FROM read_parquet('{{glob}}') WHERE diseaseId = ? "
+                    f"ORDER BY {score_column} DESC LIMIT ?",
                 )
                 rows = self._query(sql, [candidate_id, limit * 2])
             elif target_glob:
                 sql = _duckdb_parquet_sql(
                     assoc_glob,
-                    "SELECT a.score, t.approvedSymbol, t.approvedName, t.biotype "
+                    f"SELECT a.{score_column} AS score, t.approvedSymbol, t.approvedName, "
+                    "t.biotype "
                     "FROM read_parquet('{glob}') a "
                     "LEFT JOIN read_parquet('{target_glob}') t ON a.targetId = t.id "
-                    "WHERE a.diseaseId = ? ORDER BY a.score DESC LIMIT ?",
+                    f"WHERE a.diseaseId = ? ORDER BY a.{score_column} DESC LIMIT ?",
                     target_glob=target_glob,
                 )
                 rows = self._query(sql, [candidate_id, limit * 2])
             else:
                 sql = _duckdb_parquet_sql(
                     assoc_glob,
-                    "SELECT score, targetId AS approvedSymbol, targetId AS approvedName, '' AS biotype "
-                    "FROM read_parquet('{glob}') WHERE diseaseId = ? ORDER BY score DESC LIMIT ?",
+                    f"SELECT {score_column} AS score, targetId AS approvedSymbol, "
+                    "targetId AS approvedName, '' AS biotype "
+                    f"FROM read_parquet('{{glob}}') WHERE diseaseId = ? "
+                    f"ORDER BY {score_column} DESC LIMIT ?",
                 )
                 rows = self._query(sql, [candidate_id, limit * 2])
 

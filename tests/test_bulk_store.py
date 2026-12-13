@@ -109,9 +109,17 @@ def indications_bulk_root(tmp_path_factory) -> Path:
         "select ['CHEMBL1'] as chemblIds, 'TNF inhibitor' as mechanismOfAction, "
         "['ENSG000001'] as targets",
     )
-    write("target", "select 'ENSG000001' as id, 'TNF' as approvedSymbol")
+    write(
+        "target",
+        "select 'ENSG000001' as id, 'TNF' as approvedSymbol, "
+        "'Tumor necrosis factor' as approvedName, 'protein_coding' as biotype",
+    )
     write("disease", "select 'EFO_0001370' as id, 'Rheumatoid arthritis' as name")
-    write("association_overall_direct", "select 'EFO_0001370' as diseaseId")
+    write(
+        "association_overall_direct",
+        "select 'EFO_0001370' as diseaseId, 'ENSG000001' as targetId, "
+        "CAST(0.8 AS DOUBLE) as associationScore",
+    )
     manifest = {
         "version": "26.12",
         "source": "test_fixtures",
@@ -149,3 +157,8 @@ def test_indications_schema_returns_drugs(indications_store: OpenTargetsBulkStor
 
 def test_indications_schema_counts_drugs(indications_store: OpenTargetsBulkStore) -> None:
     assert indications_store.count_drugs("EFO:0001370") == 1
+
+
+def test_indications_schema_returns_targets(indications_store: OpenTargetsBulkStore) -> None:
+    targets = indications_store.get_targets("EFO:0001370")
+    assert targets == [{"symbol": "TNF", "name": "Tumor necrosis factor", "score": 0.8}]
