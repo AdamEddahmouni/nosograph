@@ -63,6 +63,7 @@ class OpenTargetsBulkStore:
         self._glob_cache: dict[str, Optional[str]] = {}
         self._cols_cache: dict[str, set[str]] = {}
         self._table_cache: dict[str, list[dict]] = {}
+        self._symbol_cache: Optional[dict[str, str]] = None
 
     def _load_manifest(self) -> dict:
         path = manifest_path(self.bulk_root)
@@ -78,8 +79,35 @@ class OpenTargetsBulkStore:
         """True when manifest + required parquet tables exist."""
         if not self._manifest.get("version"):
             return False
-        required = ("disease", "association_overall_direct", "known_drug")
-        return all(self._parquet_glob(table) for table in required)
+        required = ("disease", "association_overall_direct")
+        if not all(self._parquet_glob(table) for table in required):
+            return False
+        return self._drug_table() is not None
+
+    def _drug_table(self) -> Optional[str]:
+        """Drug-indication table for this release: ``known_drug`` (<=25.03) or ``clinical_indication`` (26.12+)."""
+        for table in ("known_drug", "clinical_indication"):
+            if self._parquet_glob(table):
+                return table
+        return None
+
+    def _target_symbols(self) -> dict[str, str]:
+        """ENSG id -> approved gene symbol, loaded once from the target table."""
+        if self._symbol_cache is None:
+            self._symbol_cache = {}
+            glob = self._parquet_glob("target")
+            if glob:
+                rows = self._query(
+                    _duckdb_parquet_sql(
+                        glob, "SELECT id, approvedSymbol FROM read_parquet('{glob}')"
+                    )
+                )
+                self._symbol_cache = {
+                    str(row["id"]): str(row["approvedSymbol"])
+                    for row in rows
+                    if row.get("id") and row.get("approvedSymbol")
+                }
+        return self._symbol_cache
 
     def _parquet_glob(self, table: str) -> Optional[str]:
         if table in self._glob_cache:
@@ -370,6 +398,8 @@ class OpenTargetsBulkStore:
 
     def get_drugs(self, disease_id: str, limit: int = 60) -> list[dict]:
         """Return known drugs as scaffold-compatible dicts."""
+        if self._drug_table() == "clinical_indication":
+            return self._get_drugs_from_indications(disease_id, limit)
         glob = self._parquet_glob("known_drug")
         if not glob:
             return []
@@ -402,6 +432,58 @@ class OpenTargetsBulkStore:
                 )
             if drugs:
                 drugs.sort(key=lambda d: (not d["targets"], d.get("phase") is None))
+                return drugs[:limit]
+        return []
+
+    def _get_drugs_from_indications(self, disease_id: str, limit: int) -> list[dict]:
+        """26.12+ path: ``clinical_indication`` joined to molecule and mechanism tables."""
+        indication = self._parquet_glob("clinical_indication")
+        molecule = self._parquet_glob("drug_molecule")
+        if not indication or not molecule:
+            return []
+        mechanism = self._parquet_glob("drug_mechanism_of_action")
+        if mechanism:
+            mechanism_join = (
+                f"LEFT JOIN read_parquet('{mechanism}') moa "
+                "ON list_contains(moa.chemblIds, ci.drugId) "
+            )
+            mechanism_columns = "moa.mechanismOfAction AS mechanismOfAction, moa.targets AS targets"
+        else:
+            mechanism_join = ""
+            mechanism_columns = "'' AS mechanismOfAction, [] AS targets"
+        sql = (
+            "SELECT ci.drugId, ci.maxClinicalStage, dm.name, dm.drugType, "
+            f"{mechanism_columns} "
+            f"FROM read_parquet('{indication}') ci "
+            f"LEFT JOIN read_parquet('{molecule}') dm ON dm.id = ci.drugId "
+            f"{mechanism_join}"
+            "WHERE ci.diseaseId = ? LIMIT ?"
+        )
+        symbols = self._target_symbols()
+        for candidate_id in self._association_disease_ids(disease_id):
+            rows = self._query(sql, [candidate_id, limit * 4])
+            drugs: list[dict] = []
+            seen: set[str] = set()
+            for row in rows:
+                drug_id = str(row.get("drugId") or "")
+                if not drug_id or drug_id in seen:
+                    continue
+                seen.add(drug_id)
+                targets = [
+                    symbols.get(str(target), str(target)) for target in (row.get("targets") or [])
+                ]
+                drugs.append(
+                    {
+                        "id": drug_id,
+                        "name": row.get("name") or drug_id,
+                        "type": row.get("drugType") or "",
+                        "phase": row.get("maxClinicalStage"),
+                        "status": "",
+                        "targets": sorted(set(targets)),
+                        "mechanism": row.get("mechanismOfAction") or "",
+                    }
+                )
+            if drugs:
                 return drugs[:limit]
         return []
 
@@ -450,17 +532,22 @@ class OpenTargetsBulkStore:
         return int(rows[0]["n"]) if rows else 0
 
     def count_drugs(self, efo_id: str) -> int:
-        glob = self._parquet_glob("known_drug")
+        table = self._drug_table()
+        glob = self._parquet_glob(table) if table else None
         if not glob:
             return 0
-        rows = self._query(
-            _duckdb_parquet_sql(
-                glob,
-                "SELECT COUNT(*) AS n FROM read_parquet('{glob}') WHERE diseaseId = ?",
-            ),
-            [efo_id],
-        )
-        return int(rows[0]["n"]) if rows else 0
+        for candidate_id in self._association_disease_ids(efo_id):
+            rows = self._query(
+                _duckdb_parquet_sql(
+                    glob,
+                    "SELECT COUNT(*) AS n FROM read_parquet('{glob}') WHERE diseaseId = ?",
+                ),
+                [candidate_id],
+            )
+            count = int(rows[0]["n"]) if rows else 0
+            if count:
+                return count
+        return 0
 
     def list_diseases(self, min_targets: int = 0, limit: int = 10000) -> list[dict]:
         """List diseases with optional minimum target association count."""
@@ -477,7 +564,8 @@ class OpenTargetsBulkStore:
             counts = {r["diseaseId"]: int(r["n"]) for r in count_rows}
 
         drug_counts: dict[str, int] = {}
-        drug_glob = self._parquet_glob("known_drug")
+        drug_table = self._drug_table()
+        drug_glob = self._parquet_glob(drug_table) if drug_table else None
         if drug_glob:
             drug_rows = self._query(
                 _duckdb_parquet_sql(
