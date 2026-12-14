@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'metabolic disease (SANDHOFF_DISEASE_INFANTILE_FORM)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of metabolic disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Axial hypotonia",
+    "Developmental regression",
+    "Hyperreflexia",
+    "Neurodevelopmental delay",
+    "Seizure",
+    "Abnormal thalamic MRI signal intensity",
+    "Bilateral tonic-clonic seizure",
+    "Cerebral cortical atrophy",
+    "Cherry red spot of the macula",
+    "CNS hypomyelination",
+    "Exaggerated startle response",
+    "Hyperactive patellar reflex",
+    "Myoclonic seizure",
+    "Myoclonus",
+    "Progressive macrocephaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

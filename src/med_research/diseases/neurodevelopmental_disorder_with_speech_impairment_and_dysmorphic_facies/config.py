@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Neurodevelopmental disorder (NEURODEVELOPMENTAL_DISORDER_WITH_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Neurodevelopmental disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0033630.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Delayed speech and language development",
+    "Global developmental delay",
+    "Motor delay",
+    "Intellectual disability",
+    "Generalized hypotonia",
+    "Sleep disturbance",
+    "Joint hypermobility",
+    "Epicanthus",
+    "High forehead",
+    "Recurrent infections",
+    "Downslanted palpebral fissures",
+    "Hypertelorism",
+    "Visual impairment",
+    "Wide nose",
+    "Chronic constipation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

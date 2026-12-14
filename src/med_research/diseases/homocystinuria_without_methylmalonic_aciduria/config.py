@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'nutritional disorder (HOMOCYSTINURIA_WITHOUT_METHYLMALONIC_ACI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nutritional disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Homocystinuria",
+    "Cerebral cortical atrophy",
+    "Drowsiness",
+    "Encephalopathy",
+    "Failure to thrive",
+    "Feeding difficulties",
+    "Global developmental delay",
+    "Hyperhomocystinemia",
+    "Hypotonia",
+    "Intellectual disability",
+    "Macrocytic anemia",
+    "Nystagmus",
+    "Psychosis",
+    "Retinopathy",
+    "Seizure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

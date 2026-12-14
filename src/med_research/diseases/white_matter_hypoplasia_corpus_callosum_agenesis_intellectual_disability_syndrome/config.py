@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'phenotype (WHITE_MATTER_HYPOPLASIA_CORPUS_CALLOSUM_AGENESIS_IN
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Aplasia/Hypoplasia of the corpus callosum",
+    "Cerebral cortical atrophy",
+    "Cerebral white matter hypoplasia",
+    "Frontal bossing",
+    "Hyperreflexia",
+    "Hypertelorism",
+    "Hypotonia",
+    "Intellectual disability",
+    "Microcephaly",
+    "Micrognathia",
+    "Short stature",
+    "Wide nasal bridge",
+    "Aplasia/Hypoplasia of the cerebellum",
+    "Downslanted palpebral fissures",
+    "Synophrys",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

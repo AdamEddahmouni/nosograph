@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'skeletal system disease (PFEIFFER_SYNDROME_TYPE_2)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of skeletal system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Broad hallux phalanx",
+    "Broad thumb",
+    "Chiari malformation",
+    "Cloverleaf skull",
+    "Depressed nasal bridge",
+    "Deviation of the thumb",
+    "Hallux varus",
+    "High forehead",
+    "High palate",
+    "Hypertelorism",
+    "Limitation of joint mobility",
+    "Malar flattening",
+    "Proptosis",
+    "Respiratory distress",
+    "Short hallux",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,23 @@ PIPELINE_LABEL = "MHC class II deficiency (MHC_CLASS_II_DEFICIENCY)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of MHC class II deficiency
-SYMPTOMS = []
+SYMPTOMS = [
+    "Cutaneous anergy",
+    "Recurrent upper respiratory tract infections",
+    "MONDO_0004789",
+    "Colitis",
+    "Recurrent fungal infections",
+    "Malabsorption",
+    "Failure to thrive",
+    "Autosomal recessive inheritance",
+    "Recurrent mucocutaneous candidiasis",
+    "Panhypogammaglobulinemia",
+    "Biliary tract abnormality",
+    "MONDO_0020067",
+    "Protracted diarrhea",
+    "MONDO_0001475",
+    "Recurrent lower respiratory tract infections",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

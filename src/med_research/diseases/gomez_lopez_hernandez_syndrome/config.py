@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'nervous system disease (GOMEZ_LOPEZ_HERNANDEZ_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011157.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Alopecia",
+    "Rhombencephalosynapsis",
+    "Malar flattening",
+    "Low-set ears",
+    "Brachycephaly",
+    "Downslanted palpebral fissures",
+    "Strabismus",
+    "Global developmental delay",
+    "Trigeminal anesthesia",
+    "Ataxia",
+    "Agenesis of cerebellar vermis",
+    "Anteverted nares",
+    "Bipolar affective disorder",
+    "Cerebellar vermis hypoplasia",
+    "Cognitive impairment",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

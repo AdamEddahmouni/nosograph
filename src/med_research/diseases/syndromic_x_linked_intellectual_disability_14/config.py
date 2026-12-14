@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'syndromic X-linked intellectual disability 14 (SYNDROMIC_X_LIN
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of syndromic X-linked intellectual disability 14
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010398.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Mild intellectual disability",
+    "Intellectual disability",
+    "Narrow face",
+    "Slender build",
+    "High palate",
+    "Long face",
+    "Prominent nasal bridge",
+    "Autistic behavior",
+    "Hypernasal speech",
+    "Hypoplasia of the maxilla",
+    "Mandibular prognathia",
+    "Hypotonia",
+    "Long palm",
+    "Scoliosis",
+    "Chronic constipation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

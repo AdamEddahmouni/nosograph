@@ -8,8 +8,26 @@ PIPELINE_LABEL = '11p15.4 microduplication syndrome (11P15_4_MICRODUPLICATION_SY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of 11p15.4 microduplication syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal facial shape",
+    "Aggressive behavior",
+    "Atypical behavior",
+    "Delayed speech and language development",
+    "Global developmental delay",
+    "Intellectual disability",
+    "Anteverted nares",
+    "Appendicular hypotonia",
+    "Highly arched eyebrow",
+    "Large hands",
+    "Long philtrum",
+    "Macrotia",
+    "Obesity",
+    "Overbite",
+    "Posteriorly rotated ears",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

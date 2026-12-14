@@ -8,8 +8,26 @@ PIPELINE_LABEL = "genetic disorder (15Q11_2_MICRODELETION_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "High forehead",
+    "Intrauterine growth retardation",
+    "Abnormality of the ear",
+    "Abnormality of the eye",
+    "Atypical behavior",
+    "Brainstem dysplasia",
+    "Camptodactyly",
+    "Finger clinodactyly",
+    "Frontal bossing",
+    "Hearing impairment",
+    "Hypertelorism",
+    "Hypotonia",
+    "Midface retrusion",
+    "Short philtrum",
+    "Talipes calcaneovalgus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

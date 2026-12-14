@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'ectodermal dysplasia-syndactyly syndrome 1 (ECTODERMAL_DYSPLAS
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of ectodermal dysplasia-syndactyly syndrome 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0024565.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "2-3 toe cutaneous syndactyly",
+    "Alopecia",
+    "Pili torti",
+    "2-4 finger cutaneous syndactyly",
+    "4-5 toe syndactyly",
+    "Absent facial hair",
+    "Coarse hair",
+    "Conical tooth",
+    "Cutaneous finger syndactyly",
+    "Ectodermal dysplasia",
+    "Enamel hypoplasia",
+    "Heat intolerance",
+    "Hypoplastic toenails",
+    "Palmar hyperkeratosis",
+    "Patchy alopecia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

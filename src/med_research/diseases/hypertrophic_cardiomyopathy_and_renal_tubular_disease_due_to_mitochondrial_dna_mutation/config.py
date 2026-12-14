@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (HYPERTROPHIC_CARDIOMYOPATHY_AND_RENAL_TUBULA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cardiomyopathy",
+    "Cerebral atrophy",
+    "Chronic kidney disease",
+    "Decreased activity of mitochondrial complex I",
+    "Elevated circulating creatine kinase concentration",
+    "Failure to thrive",
+    "Feeding difficulties in infancy",
+    "Floppy infant",
+    "Global developmental delay",
+    "Increased circulating lactate concentration",
+    "Intrauterine growth retardation",
+    "Respiratory insufficiency",
+    "3-Methylglutaconic aciduria",
+    "Decreased activity of mitochondrial complex III",
+    "Hyperalaninemia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

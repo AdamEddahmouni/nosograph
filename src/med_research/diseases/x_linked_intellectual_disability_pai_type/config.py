@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (X_LINKED_INTELLECTUAL_DISABILITY_PAI_TYPE)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Global developmental delay",
+    "Intellectual disability, severe",
+    "Recurrent respiratory infections",
+    "Seizure",
+    "Delayed speech and language development",
+    "Intrauterine growth retardation",
+    "Cryptorchidism",
+    "Delayed skeletal maturation",
+    "Epicanthus",
+    "Gait disturbance",
+    "Hydrocele testis",
+    "Hypertonia",
+    "Inguinal hernia",
+    "Narrow mouth",
+    "Prominent nasal bridge",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

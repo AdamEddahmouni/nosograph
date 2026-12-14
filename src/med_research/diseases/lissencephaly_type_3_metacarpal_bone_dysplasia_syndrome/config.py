@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'nervous system disease (LISSENCEPHALY_TYPE_3_METACARPAL_BONE_D
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal basal ganglia morphology",
+    "Abnormal bone structure",
+    "Abnormal cartilage matrix",
+    "Arthrogryposis multiplex congenita",
+    "Atrophy of the spinal cord",
+    "Cerebellar hypoplasia",
+    "Cerebral hypoplasia",
+    "Diffuse axonal swelling",
+    "Epiphyseal stippling",
+    "Facial edema",
+    "Hypoplasia of the brainstem",
+    "Lissencephaly",
+    "Microcephaly",
+    "Neuronal loss in the cerebral cortex",
+    "Pachygyria",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

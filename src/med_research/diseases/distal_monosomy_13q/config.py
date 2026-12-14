@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (DISTAL_MONOSOMY_13Q)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal cardiac septum morphology",
+    "Abnormal form of the vertebral bodies",
+    "Abnormal metacarpal morphology",
+    "Abnormality of the hand",
+    "Ambiguous genitalia",
+    "Anal atresia",
+    "Anencephaly",
+    "Aplasia/Hypoplasia affecting the eye",
+    "Aplasia/Hypoplasia of the corpus callosum",
+    "Aplasia/Hypoplasia of the thumb",
+    "Cognitive impairment",
+    "Encephalocele",
+    "Holoprosencephaly",
+    "Hypertelorism",
+    "Hypertonia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

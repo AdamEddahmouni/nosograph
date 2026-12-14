@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Marbach-Rustad progeroid syndrome (MARBACH_RUSTAD_PROGEROID_SY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Marbach-Rustad progeroid syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859147.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Delayed eruption of primary teeth",
+    "Eruption failure",
+    "Growth delay",
+    "Hypodontia",
+    "Intention tremor",
+    "Microcephaly",
+    "Prominent superficial veins",
+    "Proptosis",
+    "Shallow orbits",
+    "CNS hypomyelination",
+    "Complete right bundle branch block",
+    "Convex nasal ridge",
+    "Femur fracture",
+    "Hyperintensity of cerebral white matter on MRI",
+    "Insulin resistance",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

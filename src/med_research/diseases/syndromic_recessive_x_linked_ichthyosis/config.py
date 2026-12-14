@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'eye disease (SYNDROMIC_RECESSIVE_X_LINKED_ICHTHYOSIS)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of eye disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Hyperkeratosis",
+    "Hypohidrosis",
+    "Ichthyosis",
+    "Aphasia",
+    "Attention deficit hyperactivity disorder",
+    "Corneal opacity",
+    "Global developmental delay",
+    "Intellectual disability",
+    "Abdominal wall defect",
+    "Abnormal stomach morphology",
+    "Abnormality of the abdominal wall",
+    "Acute leukemia",
+    "Autism",
+    "Cryptorchidism",
+    "Hypogonadism",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

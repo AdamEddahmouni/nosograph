@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'syringomyelia, isolated (SYRINGOMYELIA_ISOLATED)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of syringomyelia, isolated
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0008525.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal foramen magnum morphology",
+    "Areflexia of upper limbs",
+    "Babinski sign",
+    "Chiari type I malformation",
+    "Dysarthria",
+    "Enlarged sagittal diameter of the cervical canal",
+    "Gait ataxia",
+    "Horner syndrome",
+    "Limb muscle weakness",
+    "Lower limb hyperreflexia",
+    "Lower limb spasticity",
+    "Neck pain",
+    "Nystagmus",
+    "Paresthesia",
+    "Scoliosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

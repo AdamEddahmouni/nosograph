@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'FG syndrome 3 (FG_SYNDROME_3)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of FG syndrome 3
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010316.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Broad hallux",
+    "Broad thumb",
+    "Chronic constipation",
+    "Fine hair",
+    "Frontal upsweep of hair",
+    "Hyperactivity",
+    "Hypotonia",
+    "Intellectual disability",
+    "Prominent forehead",
+    "Relative macrocephaly",
+    "Sparse hair",
+    "Feeding difficulties",
+    "Joint contracture",
+    "Death in infancy",
+    "Cryptorchidism",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

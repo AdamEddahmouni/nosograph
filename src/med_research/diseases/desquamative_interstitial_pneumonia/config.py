@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'desquamative interstitial pneumonia (DESQUAMATIVE_INTERSTITIAL
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of desquamative interstitial pneumonia
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009887.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormality of metabolism/homeostasis",
+    "Cor pulmonale",
+    "Cough",
+    "Cyanosis",
+    "Desquamative interstitial pneumonitis",
+    "Failure to thrive",
+    "Recurrent upper respiratory tract infections",
+    "Respiratory distress",
+    "Respiratory failure",
+    "Tachypnea",
+    "Tubulointerstitial fibrosis",
+    "Type II pneumocyte hypertrophy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'hereditary thrombocytopenia with normal platelets (HEREDITARY_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hereditary thrombocytopenia with normal platelets
-SYMPTOMS = []
+SYMPTOMS = [
+    "Dermal atrophy",
+    "Fragile skin",
+    "Diffuse skin atrophy",
+    "Cutaneous photosensitivity",
+    "Ridged nail",
+    "Poikiloderma",
+    "Corneal erosion",
+    "Palmoplantar hyperkeratosis",
+    "MONDO_0004844",
+    "Spotty hypopigmentation",
+    "Esophageal stenosis",
+    "Phimosis",
+    "Anal stenosis",
+    "Periodontitis",
+    "Symblepharon",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'dilated cardiomyopathy 1D (DILATED_CARDIOMYOPATHY_1D)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of dilated cardiomyopathy 1D
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011095.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Increased circulating brain natriuretic peptide concentration",
+    "Increased left ventricular end-diastolic volume",
+    "Left ventricular noncompaction",
+    "Dilated cardiomyopathy",
+    "Reduced left ventricular ejection fraction",
+    "Congestive heart failure",
+    "Sudden cardiac death",
+    "Prolonged QT interval",
+    "Incomplete right bundle branch block",
+    "Sinus bradycardia",
+    "Left ventricular hypertrophy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

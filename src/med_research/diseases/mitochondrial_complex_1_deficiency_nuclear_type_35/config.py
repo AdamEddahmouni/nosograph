@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (MITOCHONDRIAL_COMPLEX_1_DEFICIENCY_NUCLEAR_T
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0033560.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cardiomyopathy",
+    "Decreased activity of mitochondrial complex I",
+    "Elevated lactate:pyruvate ratio",
+    "Elevated urinary 4-hydroxybutyric acid",
+    "Hyperalaninemia",
+    "Hyperprolinemia",
+    "Intrauterine growth retardation",
+    "Lactic acidosis",
+    "Lacticaciduria",
+    "Metabolic acidosis",
+    "Neonatal death",
+    "Neonatal respiratory distress",
+    "Nonimmune hydrops fetalis",
+    "Pulmonary arterial hypertension",
+    "Pulmonary hypoplasia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

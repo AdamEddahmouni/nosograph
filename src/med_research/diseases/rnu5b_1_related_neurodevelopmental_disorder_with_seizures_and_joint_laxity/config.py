@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'RNU5B-1 related neurodevelopmental disorder with seizures and 
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of RNU5B-1 related neurodevelopmental disorder with seizures and joint laxity
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:1060179.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "2-3 toe cutaneous syndactyly",
+    "Arachnoid cyst",
+    "Atrial septal defect",
+    "Autism",
+    "Bilateral sensorineural hearing impairment",
+    "Bilateral superior vena cava",
+    "Bruising susceptibility",
+    "Coarse facial features",
+    "Conductive hearing impairment",
+    "Decreased fetal movement",
+    "Deeply set eye",
+    "Delayed ability to roll over",
+    "Delayed ability to sit",
+    "Dysplastic corpus callosum",
+    "Ectropion of lower eyelids",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

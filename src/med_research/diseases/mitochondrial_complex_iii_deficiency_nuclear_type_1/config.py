@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'metabolic disease (MITOCHONDRIAL_COMPLEX_III_DEFICIENCY_NUCLEA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of metabolic disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0007415.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Decreased activity of mitochondrial complex III",
+    "Decreased liver function",
+    "Elevated circulating hepatic transaminase concentration",
+    "Elevated lactate:pyruvate ratio",
+    "Failure to thrive",
+    "Global developmental delay",
+    "Hypoglycemia",
+    "Lactic acidosis",
+    "Metabolic acidosis",
+    "Microvesicular hepatic steatosis",
+    "Periportal fibrosis",
+    "Recurrent hypoglycemia",
+    "Aminoaciduria",
+    "Axial hypotonia",
+    "Cerebellar atrophy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

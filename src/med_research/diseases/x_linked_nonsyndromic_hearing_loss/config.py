@@ -8,8 +8,17 @@ PIPELINE_LABEL = 'auditory system disease (X_LINKED_NONSYNDROMIC_HEARING_LOSS)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of auditory system disease
-SYMPTOMS = []
+SYMPTOMS = [
+    "X-linked recessive inheritance",
+    "High-frequency hearing impairment",
+    "Childhood onset",
+    "Bilateral sensorineural hearing impairment",
+    "Congenital sensorineural hearing impairment",
+    "X-linked dominant inheritance",
+    "Incomplete partition of the cochlea",
+    "MONDO_0020678",
+    "Congenital onset",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

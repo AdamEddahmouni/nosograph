@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'phenotype (TRIGONOCEPHALY_SHORT_STATURE_DEVELOPMENTAL_DELAY_SY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010749.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Trigonocephaly",
+    "Broad alveolar ridges",
+    "Clinodactyly of the 5th finger",
+    "Convex nasal ridge",
+    "Epicanthus",
+    "Global developmental delay",
+    "High palate",
+    "Hypotelorism",
+    "Inguinal hernia",
+    "Intellectual disability",
+    "Lambdoidal craniosynostosis",
+    "Low-set ears",
+    "Narrow forehead",
+    "Posteriorly rotated ears",
+    "Premature posterior fontanelle closure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'craniodiaphyseal dysplasia, autosomal dominant (CRANIODIAPHYSE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of craniodiaphyseal dysplasia, autosomal dominant
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0021021.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Choanal stenosis",
+    "Concave nasal ridge",
+    "Cortical sclerosis",
+    "Craniofacial hyperostosis",
+    "Craniofacial osteosclerosis",
+    "Death in adolescence",
+    "Depressed nasal bridge",
+    "Elevated circulating alkaline phosphatase concentration",
+    "Elevated circulating parathyroid hormone level",
+    "Headache",
+    "Mandibular prognathia",
+    "Papilledema",
+    "Diaphyseal sclerosis",
+    "Facial diplegia",
+    "Hearing impairment",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

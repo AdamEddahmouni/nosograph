@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'hematologic disease (FAMILIAL_MYELOFIBROSIS)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hematologic disease
-SYMPTOMS = []
+SYMPTOMS = [
+    "Abdominal pain",
+    "Congenital onset",
+    "Pallor",
+    "Middle age onset",
+    "Heinz bodies",
+    "Young adult onset",
+    "Splenomegaly",
+    "Anisocytosis",
+    "Fever",
+    "Poikilocytosis",
+    "Decreased circulating glucose-6-phosphate dehydrogenase activity",
+    "Hemoglobinuria",
+    "Unconjugated hyperbilirubinemia",
+    "Nonspherocytic hemolytic anemia",
+    "X-linked dominant inheritance",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

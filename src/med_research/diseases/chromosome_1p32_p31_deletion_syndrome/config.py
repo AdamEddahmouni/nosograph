@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (CHROMOSOME_1P32_P31_DELETION_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Aplasia/Hypoplasia of the corpus callosum",
+    "Global developmental delay",
+    "Ventriculomegaly",
+    "Abnormality of the urinary system",
+    "Attention deficit hyperactivity disorder",
+    "Chiari type I malformation",
+    "Compulsive behaviors",
+    "Frontal bossing",
+    "Hypotonia",
+    "Intellectual disability",
+    "Intraventricular hemorrhage",
+    "Macrocephaly",
+    "Seizure",
+    "Tethered cord",
+    "Craniosynostosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

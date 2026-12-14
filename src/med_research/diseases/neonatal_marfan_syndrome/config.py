@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'cardiovascular disease (NEONATAL_MARFAN_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of cardiovascular disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal cardiac ventricle morphology",
+    "Abnormality of the cardiovascular system",
+    "Adducted thumb",
+    "Arachnodactyly",
+    "Ascending tubular aorta aneurysm",
+    "Cutis laxa",
+    "Decreased testicular size",
+    "Dolichocephaly",
+    "Ectopia lentis",
+    "Enlarged thorax",
+    "Feeding difficulties",
+    "Flexion contracture",
+    "Heart murmur",
+    "High myopia",
+    "Hypoxemia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

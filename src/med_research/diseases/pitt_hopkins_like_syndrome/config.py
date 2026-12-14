@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'genetic disorder (PITT_HOPKINS_LIKE_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+SYMPTOMS = [
+    "Wide mouth",
+    "Bulbous nose",
+    "MONDO_0002203",
+    "Smooth philtrum",
+    "Narrow forehead",
+    "Infantile spasms",
+    "Thick vermilion border",
+    "Sparse eyebrow",
+    "Diminished deep tendon reflex",
+    "Juvenile onset",
+    "Broad forehead",
+    "Gastroesophageal reflux",
+    "Schizophrenia",
+    "Delayed gross motor development",
+    "Generalized convulsive status epilepticus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

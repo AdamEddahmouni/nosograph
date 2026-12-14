@@ -8,8 +8,21 @@ PIPELINE_LABEL = 'immunodeficiency 128 (IMMUNODEFICIENCY_128)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of immunodeficiency 128
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0975834.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Decreased anti-CD3/28-induced T-cell proliferation",
+    "Decreased total CD4+ T cell proportion",
+    "Decreased total T cell count",
+    "Impaired phytohemagglutinin-induced T lymphocyte transformation",
+    "Decreased total B cell count",
+    "Decreased total CD8+ T cell proportion",
+    "Reduced total natural killer cell count",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

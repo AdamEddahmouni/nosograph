@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neurodevelopmental disorder with microcephaly, seizures, and n
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurodevelopmental disorder with microcephaly, seizures, and neonatal cholestasis
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859216.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Elevated circulating alanine aminotransferase concentration",
+    "Elevated circulating aspartate aminotransferase concentration",
+    "Feeding difficulties",
+    "Hyperbilirubinemia",
+    "Hypoplasia of the corpus callosum",
+    "Irritability",
+    "Opisthotonus",
+    "Poor head control",
+    "Severe global developmental delay",
+    "Bilateral cryptorchidism",
+    "Cerebellar atrophy",
+    "Death in childhood",
+    "Esodeviation",
+    "Generalized tonic seizure",
+    "High myopia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

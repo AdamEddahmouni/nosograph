@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'ciliopathy (LETHAL_FETAL_CEREBRORENOGENITOURINARY_AGENESIS_HYP
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of ciliopathy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014552.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Arthrogryposis multiplex congenita",
+    "Cerebellar hypoplasia",
+    "Cerebral hypoplasia",
+    "Hypoplasia of the uterus",
+    "Intrauterine growth retardation",
+    "Microcephaly",
+    "Agenesis of cerebellar vermis",
+    "Agenesis of corpus callosum",
+    "Antecubital pterygium",
+    "Anteverted nares",
+    "Arrhinencephaly",
+    "Bifid uvula",
+    "Bilateral renal agenesis",
+    "Low-set ears",
+    "Micrognathia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (SPINOCEREBELLAR_ATAXIA_DYSMORPHISM_SYNDROME)
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Anteverted nares",
+    "Aplasia/Hypoplasia of the cerebellum",
+    "Broad forehead",
+    "Coarse hair",
+    "Cubitus valgus",
+    "Dolichocephaly",
+    "Downturned corners of mouth",
+    "EMG abnormality",
+    "Epicanthus",
+    "Genu recurvatum",
+    "Global developmental delay",
+    "Hyperextensible skin",
+    "Hypotonia",
+    "Joint hypermobility",
+    "Nystagmus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

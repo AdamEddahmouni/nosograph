@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'myopathy (PROGRESSIVE_EXTERNAL_OPHTHALMOPLEGIA_WITH_MITOCHONDR
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of myopathy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0020845.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Arrhythmia",
+    "Ataxia",
+    "Broad-based gait",
+    "Cerebellar atrophy",
+    "Diplopia",
+    "Dysarthria",
+    "Dysmetria",
+    "Dysphagia",
+    "Elevated circulating creatine kinase activity",
+    "Exercise intolerance",
+    "Mildly reduced left ventricular ejection fraction",
+    "Nasal regurgitation",
+    "Neck flexor weakness",
+    "Progressive external ophthalmoplegia",
+    "Proximal muscle weakness",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

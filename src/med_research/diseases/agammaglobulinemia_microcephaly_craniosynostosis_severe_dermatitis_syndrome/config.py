@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'hematologic disease (AGAMMAGLOBULINEMIA_MICROCEPHALY_CRANIOSYN
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hematologic disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Decreased total B cell count",
+    "Arachnodactyly",
+    "Blepharophimosis",
+    "Choanal stenosis",
+    "Cleft palate",
+    "Coronal craniosynostosis",
+    "Decreased circulating total IgM",
+    "Epidermal acanthosis",
+    "Failure to thrive",
+    "Gastrostomy tube feeding in infancy",
+    "Global developmental delay",
+    "Low-set ears",
+    "Microcephaly",
+    "Micrognathia",
+    "Parakeratosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

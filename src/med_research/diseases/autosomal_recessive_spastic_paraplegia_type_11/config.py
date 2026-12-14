@@ -8,8 +8,23 @@ PIPELINE_LABEL = "central nervous system disease (AUTOSOMAL_RECESSIVE_SPASTIC_PA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of central nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal myelination",
+    "Abnormality of movement",
+    "Babinski sign",
+    "Global developmental delay",
+    "Hand tremor",
+    "Hyperreflexia",
+    "Hypoplasia of the corpus callosum",
+    "Intellectual disability, mild",
+    "Lower limb spasticity",
+    "Peripheral neuropathy",
+    "Progressive spastic paraplegia",
+    "Spastic gait",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

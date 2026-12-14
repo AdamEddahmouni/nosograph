@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'Papillary Tumor of the Pineal Region (PAPILLARY_TUMOR_OF_THE_P
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Papillary Tumor of the Pineal Region
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Diplopia",
+    "Headache",
+    "Hydrocephalus",
+    "Increased intracranial pressure",
+    "Memory impairment",
+    "Nausea and vomiting",
+    "Abnormal eyelid morphology",
+    "Altitudinal visual field defect",
+    "Cognitive impairment",
+    "Episodic ataxia",
+    "Increased CSF protein concentration",
+    "Nystagmus",
+    "Gait disturbance",
+    "Hearing abnormality",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'neuropathy (CHARCOT_MARIE_TOOTH_DISEASE_AXONAL_TYPE_2DD)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neuropathy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0054833.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Areflexia",
+    "Distal amyotrophy",
+    "Distal muscle weakness",
+    "Foot dorsiflexor weakness",
+    "Hyporeflexia",
+    "Impaired distal vibration sensation",
+    "Muscle spasm",
+    "Pes cavus",
+    "Sensorimotor neuropathy",
+    "Slowly progressive",
+    "Steppage gait",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

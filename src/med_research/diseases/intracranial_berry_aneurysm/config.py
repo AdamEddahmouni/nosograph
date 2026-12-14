@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'intracranial arterial disease (INTRACRANIAL_BERRY_ANEURYSM)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of intracranial arterial disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal brainstem morphology",
+    "Abnormality of circle of Willis",
+    "Atherosclerosis",
+    "Hemiparesis",
+    "Hypertension",
+    "Seizure",
+    "Transient ischemic attack",
+    "Visual field defect",
+    "Aortic dissection",
+    "Aortic root aneurysm",
+    "Encephalomalacia",
+    "Intracranial hemorrhage",
+    "Oculomotor nerve palsy",
+    "Subarachnoid hemorrhage",
+    "Cerebral berry aneurysm",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

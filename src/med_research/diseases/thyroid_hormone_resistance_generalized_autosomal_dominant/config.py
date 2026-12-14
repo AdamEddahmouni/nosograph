@@ -8,8 +8,21 @@ PIPELINE_LABEL = 'thyroid hormone resistance, generalized, autosomal dominant (T
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of thyroid hormone resistance, generalized, autosomal dominant
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0008569.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Delayed speech and language development",
+    "Elevated circulating thyroglobulin concentration",
+    "Goiter",
+    "Impaired sensitivity to thyroid hormone",
+    "Increased circulating free T3",
+    "Increased circulating free T4 concentration",
+    "Attention deficit hyperactivity disorder",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

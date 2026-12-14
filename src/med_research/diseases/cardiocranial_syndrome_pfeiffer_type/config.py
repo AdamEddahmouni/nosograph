@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'skeletal system disease (CARDIOCRANIAL_SYNDROME_PFEIFFER_TYPE)
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of skeletal system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Global developmental delay",
+    "Growth delay",
+    "Intrauterine growth retardation",
+    "Low-set ears",
+    "Micrognathia",
+    "Sagittal craniosynostosis",
+    "Temporomandibular joint ankylosis",
+    "Abnormal hair whorl",
+    "Abnormal heart morphology",
+    "Abnormal trachea morphology",
+    "Bifid uvula",
+    "Broad philtrum",
+    "Contracture of the proximal interphalangeal joint of the 2nd finger",
+    "Cryptorchidism",
+    "Cutaneous syndactyly of toes",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

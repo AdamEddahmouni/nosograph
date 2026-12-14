@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'hyperinsulinemic hypoglycemia, familial, 8 (HYPERINSULINEMIC_H
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hyperinsulinemic hypoglycemia, familial, 8
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859362.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Atrial septal defect",
+    "Attention deficit hyperactivity disorder",
+    "Chronic constipation",
+    "Elevated circulating thyroid-stimulating hormone concentration",
+    "Expressive language delay",
+    "Global developmental delay",
+    "Growth delay",
+    "Hyperammonemia",
+    "Hypercholesterolemia",
+    "Hyperinsulinemia",
+    "Hypoglycemia",
+    "Hypoglycemic seizures",
+    "Hypothyroidism",
+    "Mild intellectual disability",
+    "Elevated circulating C-peptide concentration",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

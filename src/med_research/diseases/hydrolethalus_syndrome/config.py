@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'autosomal recessive disease (HYDROLETHALUS_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of autosomal recessive disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Absent septum pellucidum",
+    "Agenesis of corpus callosum",
+    "Hydrocephalus",
+    "Micrognathia",
+    "Polyhydramnios",
+    "Postaxial hand polydactyly",
+    "Premature birth",
+    "Retrognathia",
+    "Abnormal cardiovascular system morphology",
+    "Abnormality of the respiratory system",
+    "Abnormality of the sense of smell",
+    "Bifid uvula",
+    "Cleft palate",
+    "Deeply set eye",
+    "Gingival cleft",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

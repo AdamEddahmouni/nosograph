@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neurodevelopmental disorder with severe motor impairment, abse
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurodevelopmental disorder with severe motor impairment, absent language, cerebral hypomyelination, and brain atrophy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859266.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Brachycephaly",
+    "Delayed ability to roll over",
+    "Delayed ability to sit",
+    "Delayed speech and language development",
+    "Global developmental delay",
+    "Intellectual disability",
+    "Lateral ventricle dilatation",
+    "Long philtrum",
+    "Progressive spasticity",
+    "Ptosis",
+    "Severe global developmental delay",
+    "Short corpus callosum",
+    "Small posterior fossa",
+    "Talipes equinovarus",
+    "Tented upper lip vermilion",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

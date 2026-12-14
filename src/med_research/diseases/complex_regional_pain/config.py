@@ -8,8 +8,23 @@ PIPELINE_LABEL = "Complex regional pain syndrome (COMPLEX_REGIONAL_PAIN)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Complex regional pain syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Limb pain",
+    "Abnormality of hair growth",
+    "Allodynia",
+    "Dry skin",
+    "Dysesthesia",
+    "Edema of the upper limbs",
+    "Erythema",
+    "Involuntary movements",
+    "Pedal edema",
+    "Slow-growing nails",
+    "Somatic sensory dysfunction",
+    "Trophic changes related to pain",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

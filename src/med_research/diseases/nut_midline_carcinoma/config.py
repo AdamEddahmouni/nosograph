@@ -8,8 +8,20 @@ PIPELINE_LABEL = "NUT midline carcinoma (NUT_MIDLINE_CARCINOMA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of NUT midline carcinoma
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Neoplasm",
+    "Abnormal mediastinum morphology",
+    "Ewing sarcoma",
+    "Leukemia",
+    "Neuroblastoma",
+    "Oropharyngeal squamous cell carcinoma",
+    "Pancreatoblastoma",
+    "Squamous cell carcinoma",
+    "Pancreatic squamous cell carcinoma",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = "dermatitis herpetiformis (DERMATITIS_HERPETIFORMIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of dermatitis herpetiformis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal blistering of the skin",
+    "Autoimmunity",
+    "Erythema",
+    "Gluten intolerance",
+    "Macule",
+    "Malabsorption",
+    "Microcytic anemia",
+    "Pruritus",
+    "Recurrent fractures",
+    "Skin vesicle",
+    "Urticaria",
+    "Anti-endomysial antibody positivity",
+    "Anti-epidermal transglutaminase antibody positivity",
+    "Anti-reticulin antibody positivity",
+    "Anti-transglutaminase 6 antibody",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

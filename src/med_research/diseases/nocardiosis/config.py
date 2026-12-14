@@ -8,8 +8,26 @@ PIPELINE_LABEL = "nocardiosis (NOCARDIOSIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nocardiosis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Fever",
+    "Abnormal sputum",
+    "Bacteremia",
+    "Chest pain",
+    "Dyspnea",
+    "Fatigue",
+    "Immunodeficiency",
+    "Pneumonia",
+    "Productive cough",
+    "Anorexia",
+    "Brain abscess",
+    "Chills",
+    "Conjunctivitis",
+    "Cutaneous abscess",
+    "Dacryocystitis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

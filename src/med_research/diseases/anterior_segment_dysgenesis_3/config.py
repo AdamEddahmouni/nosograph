@@ -8,8 +8,24 @@ PIPELINE_LABEL = 'anterior segment dysgenesis 3 (ANTERIOR_SEGMENT_DYSGENESIS_3)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of anterior segment dysgenesis 3
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0024456.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Posterior embryotoxon",
+    "Ectopia pupillae",
+    "Hypoplastic iris stroma",
+    "Axenfeld anomaly",
+    "Glaucoma",
+    "Peters anomaly",
+    "Abnormal iris vasculature",
+    "Cerebellar vermis hypoplasia",
+    "Enlarged cisterna magna",
+    "Rieger anomaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

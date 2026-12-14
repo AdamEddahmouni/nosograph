@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Whipple disease (WHIPPLE_DISEASE)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Whipple disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abdominal pain",
+    "Anorexia",
+    "Arthralgia",
+    "Arthritis",
+    "Cachexia",
+    "Depression",
+    "Developmental regression",
+    "Diarrhea",
+    "Fatigue",
+    "Fever",
+    "Malabsorption",
+    "Mediastinal lymphadenopathy",
+    "Myoclonus",
+    "Hepatomegaly",
+    "Hypotension",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,22 @@ PIPELINE_LABEL = 'spinal dysplasia, Anhalt type (SPINAL_DYSPLASIA_ANHALT_TYPE)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of spinal dysplasia, Anhalt type
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011040.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent spinous processes of lower thoracic and lumbar vertebrae",
+    "Coxa vara",
+    "Narrow anterio-posterior vertebral body diameter",
+    "Osteoarthritis of the small joints of the hand",
+    "Short stature",
+    "Spinal dysplasia",
+    "Thoracic hemivertebrae",
+    "Thoracolumbar scoliosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,20 @@ PIPELINE_LABEL = "Mast Cell Sarcoma (MAST_CELL_SARCOMA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Mast Cell Sarcoma
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Mastocytosis",
+    "Sarcoma",
+    "Fatigue",
+    "Hepatomegaly",
+    "Hypoplasia of the ear cartilage",
+    "Lymphadenopathy",
+    "Mediastinal lymphadenopathy",
+    "Splenomegaly",
+    "Weight loss",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

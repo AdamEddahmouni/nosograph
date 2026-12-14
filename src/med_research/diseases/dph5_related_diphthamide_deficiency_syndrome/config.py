@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'central nervous system disease (DPH5_RELATED_DIPHTHAMIDE_DEFIC
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of central nervous system disease
-SYMPTOMS = []
+SYMPTOMS = [
+    "Narrow forehead",
+    "Pes planus",
+    "Antenatal onset",
+    "Autosomal dominant inheritance",
+    "Bilateral tonic-clonic seizure",
+    "Congenital onset",
+    "Aortic aneurysm",
+    "Alveolar ridge overgrowth",
+    "Upslanted palpebral fissure",
+    "Atrial septal defect",
+    "Death in infancy",
+    "Motor regression",
+    "Prominent forehead",
+    "Downturned corners of mouth",
+    "Myoclonic seizure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

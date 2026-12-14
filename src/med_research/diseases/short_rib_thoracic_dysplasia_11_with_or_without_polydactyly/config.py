@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'short-rib thoracic dysplasia 11 with or without polydactyly (S
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of short-rib thoracic dysplasia 11 with or without polydactyly
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014287.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bell-shaped thorax",
+    "Brachydactyly",
+    "Cryptorchidism",
+    "Delayed speech and language development",
+    "Horizontal ribs",
+    "Lateral clavicle hook",
+    "Narrow chest",
+    "Nephrocalcinosis",
+    "Obesity",
+    "Polyhydramnios",
+    "Postaxial polydactyly",
+    "Recurrent respiratory infections",
+    "Respiratory insufficiency",
+    "Rod-cone dystrophy",
+    "Short long bone",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

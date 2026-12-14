@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (CHROMOSOME_19Q13_11_DELETION_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Aplasia cutis congenita",
+    "Cachexia",
+    "Clinodactyly of the 5th finger",
+    "Delayed speech and language development",
+    "Failure to thrive",
+    "Feeding difficulties",
+    "Growth delay",
+    "Hypospadias",
+    "Intellectual disability",
+    "Intrauterine growth retardation",
+    "Microcephaly",
+    "Broad columella",
+    "Cryptorchidism",
+    "Dry skin",
+    "Fine hair",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

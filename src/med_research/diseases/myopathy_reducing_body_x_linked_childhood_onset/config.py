@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'myopathy, reducing body, X-linked, childhood-onset (MYOPATHY_R
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of myopathy, reducing body, X-linked, childhood-onset
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010415.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Difficulty running",
+    "Flexion contracture",
+    "Muscle fiber intracytoplasmic reducing inclusion bodies",
+    "Proximal muscle weakness",
+    "Respiratory insufficiency due to muscle weakness",
+    "Rimmed vacuoles",
+    "Scoliosis",
+    "Spinal rigidity",
+    "Dilated cardiomyopathy",
+    "Elevated circulating creatine kinase activity",
+    "Frequent falls",
+    "Hyperlordosis",
+    "Hyporeflexia",
+    "Increased variability in muscle fiber diameter",
+    "Kyphosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'microcephaly-cleft palate syndrome (MICROCEPHALY_CLEFT_PALATE_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of microcephaly-cleft palate syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Bifid uvula",
+    "Cleft palate",
+    "Microcephaly",
+    "Submucous cleft hard palate",
+    "Abnormality of retinal pigmentation",
+    "Camptodactyly of finger",
+    "Global developmental delay",
+    "Intellectual disability",
+    "Mandibular prognathia",
+    "Micrognathia",
+    "Retrognathia",
+    "Specific learning disability",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

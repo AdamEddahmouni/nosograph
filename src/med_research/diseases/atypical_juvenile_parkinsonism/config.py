@@ -8,8 +8,19 @@ PIPELINE_LABEL = "atypical juvenile parkinsonism (ATYPICAL_JUVENILE_PARKINSONISM
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of atypical juvenile parkinsonism
-SYMPTOMS = []
+SYMPTOMS = [
+    "Abnormal pyramidal sign",
+    "Tremor",
+    "Autosomal recessive inheritance",
+    "MONDO_0001627",
+    "Abnormal pyramidal tract morphology",
+    "Adult onset",
+    "Parkinsonism",
+    "Young adult onset",
+    "Kyphoscoliosis",
+    "Ophthalmoparesis",
+    "Rigidity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

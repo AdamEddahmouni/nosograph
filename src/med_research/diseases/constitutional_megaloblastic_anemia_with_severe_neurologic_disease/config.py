@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'hematologic disease (CONSTITUTIONAL_MEGALOBLASTIC_ANEMIA_WITH_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hematologic disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013456.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Decreased CSF 5-methyltetrahydrofolate concentration",
+    "Increased mean corpuscular volume",
+    "Absence seizure with eyelid myoclonia",
+    "Megaloblastic anemia",
+    "Increased circulating lactate dehydrogenase concentration",
+    "Ataxia",
+    "Cerebellar hypoplasia",
+    "Cerebral atrophy",
+    "Delayed myelination",
+    "Eyelid myoclonus",
+    "Feeding difficulties",
+    "Generalized hypotonia",
+    "Generalized non-motor (absence) seizure",
+    "Global developmental delay",
+    "Hepatomegaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'genetic disorder (DISTAL_7Q11_23_MICRODELETION_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Intellectual disability",
+    "Seizure",
+    "Specific learning disability",
+    "Aggressive behavior",
+    "Atrial septal defect",
+    "Attention deficit hyperactivity disorder",
+    "Autism",
+    "Bipolar affective disorder",
+    "Chiari malformation",
+    "Microcephaly",
+    "Patent ductus arteriosus",
+    "Porencephaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

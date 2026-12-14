@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'metachromatic leukodystrophy due to saposin B deficiency (META
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of metachromatic leukodystrophy due to saposin B deficiency
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009590.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Decreased nerve conduction velocity",
+    "Developmental regression",
+    "Global developmental delay",
+    "Hypotonia",
+    "Increased CSF protein concentration",
+    "Loss of ambulation",
+    "Motor deterioration",
+    "Muscle weakness",
+    "Peripheral demyelination",
+    "Peripheral neuropathy",
+    "Polyneuropathy",
+    "Abnormal periventricular white matter morphology",
+    "Babinski sign",
+    "CNS demyelination",
+    "Dysarthria",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

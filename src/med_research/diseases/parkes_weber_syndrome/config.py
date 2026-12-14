@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'Parkes Weber syndrome (PARKES_WEBER_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Parkes Weber syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the lower limb",
+    "Arteriovenous malformation",
+    "Arteriovenous fistula",
+    "Bounding pulse",
+    "Capillary malformation",
+    "Dilatation",
+    "Erythematous plaque",
+    "Hemihypertrophy of lower limb",
+    "High-output congestive heart failure",
+    "Muscle hypertrophy of the lower extremities",
+    "Peripheral arteriovenous fistula",
+    "Prominent superficial blood vessels",
+    "Varicose veins",
+    "Vascular tortuosity",
+    "Venous malformation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

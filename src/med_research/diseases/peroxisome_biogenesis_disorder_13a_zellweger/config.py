@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (PEROXISOME_BIOGENESIS_DISORDER_13A_ZELLWEGER
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013952.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Areflexia",
+    "Axial hypotonia",
+    "Conjugated hyperbilirubinemia",
+    "Depressed nasal bridge",
+    "Dicarboxylic aciduria",
+    "Dolichocephaly",
+    "Elevated circulating alanine aminotransferase concentration",
+    "Elevated circulating aspartate aminotransferase concentration",
+    "Feeding difficulties",
+    "Flat occiput",
+    "Generalized hypotonia",
+    "Gray matter heterotopia",
+    "Hepatomegaly",
+    "High forehead",
+    "Hypotonia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

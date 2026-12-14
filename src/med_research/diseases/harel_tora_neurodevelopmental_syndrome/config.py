@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Harel-Tora neurodevelopmental syndrome (HAREL_TORA_NEURODEVELO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Harel-Tora neurodevelopmental syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0980703.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Ataxia",
+    "Broad hallux",
+    "Chilblains",
+    "Delayed ability to walk",
+    "Drooling",
+    "Epistaxis",
+    "Expressive language delay",
+    "Feeding difficulties",
+    "Flat face",
+    "Frequent falls",
+    "Gait imbalance",
+    "Gastroesophageal reflux",
+    "Hyperreflexia",
+    "Inability to walk",
+    "Inverted nipples",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

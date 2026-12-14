@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'hypersensitivity reaction disease (PEDIATRIC_ONSET_GRAVES_DISE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hypersensitivity reaction disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Autoimmunity",
+    "Graves disease",
+    "Increased circulating thyroxine level",
+    "Sinus tachycardia",
+    "Thyrotoxicosis with diffuse goiter",
+    "Abnormal eyelid morphology",
+    "Accelerated skeletal maturation",
+    "Anti-thyroid peroxidase antibody positivity",
+    "Diarrhea",
+    "Elevated circulating hepatic transaminase concentration",
+    "Emotional lability",
+    "Failure to thrive",
+    "Flushing",
+    "Goiter",
+    "Hepatomegaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

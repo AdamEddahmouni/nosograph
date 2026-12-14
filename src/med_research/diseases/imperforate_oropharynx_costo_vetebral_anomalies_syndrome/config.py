@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'imperforate oropharynx-costo vetebral anomalies syndrome (IMPE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of imperforate oropharynx-costo vetebral anomalies syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal form of the vertebral bodies",
+    "Abnormal lip morphology",
+    "Abnormal rib morphology",
+    "Abnormality of the mouth",
+    "Abnormality of the pharynx",
+    "Abnormality of the philtrum",
+    "Dyspnea",
+    "Hemivertebrae",
+    "Low-set ears",
+    "Missing ribs",
+    "Posteriorly rotated ears",
+    "Recurrent respiratory infections",
+    "Respiratory distress",
+    "Respiratory failure",
+    "Abnormality of the antitragus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

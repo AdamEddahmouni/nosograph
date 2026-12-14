@@ -8,8 +8,21 @@ PIPELINE_LABEL = 'genetic disorder (X_LINKED_EHLERS_DANLOS_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal cardiovascular system morphology",
+    "Bruising susceptibility",
+    "Gastroesophageal reflux",
+    "Hernia",
+    "Hyperextensible skin",
+    "Inguinal hernia",
+    "Joint hypermobility",
+    "Short stature",
+    "Thin skin",
+    "Umbilical hernia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

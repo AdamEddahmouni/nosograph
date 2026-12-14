@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'palmoplantar keratoderma-spastic paralysis syndrome (PALMOPLAN
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of palmoplantar keratoderma-spastic paralysis syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal fingernail morphology",
+    "Abnormal toenail morphology",
+    "EMG abnormality",
+    "Gait disturbance",
+    "Muscle flaccidity",
+    "Pain insensitivity",
+    "Palmoplantar keratoderma",
+    "Peripheral neuropathy",
+    "Pes cavus",
+    "Thickened skin",
+    "Hemiplegia",
+    "Spasticity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

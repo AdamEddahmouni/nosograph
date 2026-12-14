@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'autoimmune disease, multisystem, infantile-onset, 3 (AUTOIMMUN
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of autoimmune disease, multisystem, infantile-onset, 3
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0957388.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Decreased circulating specific pneumococcal antibody concentration",
+    "Increased circulating interleukin 10 concentration",
+    "Increased circulating interleukin 6 concentration",
+    "Decreased circulating IgM concentration",
+    "Hypothyroidism",
+    "Type I diabetes mellitus",
+    "Autoimmune hemolytic anemia",
+    "Decreased circulating IgA concentration",
+    "Decreased circulating IgG concentration",
+    "Hepatic hemophagocytosis",
+    "Partial absence of specific antibody response to tetanus vaccine",
+    "Recurrent fever",
+    "Recurrent lower respiratory tract infections",
+    "Recurrent otitis media",
+    "Urticaria",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

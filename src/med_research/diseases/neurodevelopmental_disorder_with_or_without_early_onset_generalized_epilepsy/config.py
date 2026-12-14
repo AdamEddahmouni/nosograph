@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neurodevelopmental disorder with or without early-onset genera
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurodevelopmental disorder with or without early-onset generalized epilepsy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0030930.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Delayed speech and language development",
+    "Global developmental delay",
+    "Seizure",
+    "Autistic behavior",
+    "Bilateral tonic-clonic seizure",
+    "Interictal epileptiform activity",
+    "Delayed ability to walk",
+    "Hypotonia",
+    "Myoclonic seizure",
+    "Broad-based gait",
+    "Generalized non-motor (absence) seizure",
+    "Aggressive behavior",
+    "Attention deficit hyperactivity disorder",
+    "Dystonia",
+    "Eczematoid dermatitis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

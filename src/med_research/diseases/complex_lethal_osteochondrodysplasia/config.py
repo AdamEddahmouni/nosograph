@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'skeletal system disease (COMPLEX_LETHAL_OSTEOCHONDRODYSPLASIA)
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of skeletal system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014821.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Multiple rib fractures",
+    "Adducted thumb",
+    "Anteverted nares",
+    "Ascites",
+    "Brachycephaly",
+    "Cardiomegaly",
+    "Cerebellar hypoplasia",
+    "Cleft palate",
+    "Decreased fibular diameter",
+    "Decreased skull ossification",
+    "Flared metaphysis",
+    "Flat face",
+    "Flexion contracture",
+    "Fractured radius",
+    "Hydronephrosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

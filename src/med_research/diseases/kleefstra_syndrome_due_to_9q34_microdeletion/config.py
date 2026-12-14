@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (KLEEFSTRA_SYNDROME_DUE_TO_9Q34_MICRODELETION
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Anteverted nares",
+    "Aphasia",
+    "Brachycephaly",
+    "Echolalia",
+    "Everted lower lip vermilion",
+    "Flat occiput",
+    "Global developmental delay",
+    "Highly arched eyebrow",
+    "Hypertelorism",
+    "Hypotonia",
+    "Intellectual disability",
+    "Mutism",
+    "Short nose",
+    "Specific learning disability",
+    "Abnormal cardiac septum morphology",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

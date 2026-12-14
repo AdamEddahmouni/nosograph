@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'mineral metabolism disease (MULTIPLE_MITOCHONDRIAL_DYSFUNCTION
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of mineral metabolism disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011582.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormality of extrapyramidal motor function",
+    "Alpha-aminoadipic aciduria",
+    "Axial hypotonia",
+    "Decreased activity of mitochondrial complex II",
+    "Decreased activity of mitochondrial respiratory chain",
+    "Elevated circulating 2-hydroxybutyric acid concentration",
+    "Episodic metabolic acidosis",
+    "Facial paralysis",
+    "Feeding difficulties",
+    "Hyperglycinuria",
+    "Increased circulating lactate concentration",
+    "Increased CSF glycine concentration",
+    "Increased CSF lactate",
+    "Increased urine alpha-ketoglutarate concentration",
+    "Lactic acidosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

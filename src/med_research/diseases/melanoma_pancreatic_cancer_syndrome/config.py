@@ -8,8 +8,20 @@ PIPELINE_LABEL = 'melanoma-pancreatic cancer syndrome (MELANOMA_PANCREATIC_CANCE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of melanoma-pancreatic cancer syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011713.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Melanoma",
+    "Oropharyngeal squamous cell carcinoma",
+    "Pancreatic adenocarcinoma",
+    "Pancreatic squamous cell carcinoma",
+    "Sarcoma",
+    "Squamous cell carcinoma",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

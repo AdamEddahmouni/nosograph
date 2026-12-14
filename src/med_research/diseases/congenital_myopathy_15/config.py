@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'congenital myopathy 15 (CONGENITAL_MYOPATHY_15)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of congenital myopathy 15
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859335.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Muscle weakness",
+    "Weakness of facial musculature",
+    "Fatty replacement of skeletal muscle",
+    "Motor delay",
+    "Osteopenia",
+    "Reduced forced vital capacity",
+    "Hypotonia",
+    "Increased variability in muscle fiber diameter",
+    "Polyhydramnios",
+    "Type 1 muscle fiber predominance",
+    "Vocal cord paralysis",
+    "Waddling gait",
+    "Camptodactyly",
+    "Decreased fetal movement",
+    "Joint hypermobility",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,16 @@ PIPELINE_LABEL = 'narcolepsy without cataplexy (NARCOLEPSY_WITHOUT_CATAPLEXY)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of narcolepsy without cataplexy
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Excessive daytime somnolence",
+    "Hallucinations",
+    "Insomnia",
+    "Sleep abnormality",
+    "Atypical behavior",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

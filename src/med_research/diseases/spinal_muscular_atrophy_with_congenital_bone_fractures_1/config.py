@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neuropathy (SPINAL_MUSCULAR_ATROPHY_WITH_CONGENITAL_BONE_FRACT
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neuropathy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014806.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Areflexia",
+    "Arthrogryposis multiplex congenita",
+    "Decreased fetal movement",
+    "Dysphagia",
+    "Global developmental delay",
+    "Increased variability in muscle fiber diameter",
+    "Microretrognathia",
+    "Muscle fiber atrophy",
+    "Muscle weakness",
+    "Neonatal respiratory distress",
+    "Severe muscular hypotonia",
+    "High palate",
+    "Hypertelorism",
+    "Multiple prenatal fractures",
+    "Oligohydramnios",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

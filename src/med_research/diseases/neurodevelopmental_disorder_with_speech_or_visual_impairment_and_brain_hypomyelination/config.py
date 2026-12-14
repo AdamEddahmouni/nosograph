@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neurodevelopmental disorder with speech or visual impairment a
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurodevelopmental disorder with speech or visual impairment and brain hypomyelination
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0976125.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal pyramidal sign",
+    "Abnormal talus morphology",
+    "Abnormality of movement",
+    "Absent speech",
+    "Aggressive behavior",
+    "Aspiration",
+    "Ataxia",
+    "Autism",
+    "Cerebral palsy",
+    "Cerebral visual impairment",
+    "Chronic constipation",
+    "CNS hypomyelination",
+    "Delayed ability to walk",
+    "Delayed CNS myelination",
+    "Developmental regression",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

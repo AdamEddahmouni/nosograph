@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'cardiac conduction disease with or without cardiomyopathy 2 (C
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of cardiac conduction disease with or without cardiomyopathy 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0700389.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Chest pain",
+    "First degree atrioventricular block",
+    "Mobitz I atrioventricular block",
+    "Palpitations",
+    "Monomorphic ventricular tachycardia",
+    "Myocardial fibrosis",
+    "2:1 atrioventricular block",
+    "Sinoatrial block",
+    "Atrial fibrillation",
+    "Atrial flutter",
+    "Cardiac arrest",
+    "Ventricular septal hypertrophy",
+    "Fatty replacement of ventricular myocardial tissue",
+    "Hypertrophic cardiomyopathy",
+    "Myocarditis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

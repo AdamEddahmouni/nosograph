@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'bone disease (SYNPOLYDACTYLY)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of bone disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "2-3 toe syndactyly",
+    "3-4 finger syndactyly",
+    "Abnormal metacarpal morphology",
+    "Camptodactyly of finger",
+    "Clinodactyly of the 5th finger",
+    "Postaxial foot polydactyly",
+    "Short foot",
+    "Short palm",
+    "Symphalangism affecting the phalanges of the hand",
+    "Mesoaxial polydactyly",
+    "Preaxial foot polydactyly",
+    "Sandal gap",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

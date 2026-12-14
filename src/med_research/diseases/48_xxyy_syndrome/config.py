@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'reproductive system disease (48_XXYY_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of reproductive system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of speech or vocalization",
+    "Azoospermia",
+    "Decreased testicular size",
+    "Global developmental delay",
+    "Hypergonadotropic hypogonadism",
+    "Infertility",
+    "Intellectual disability",
+    "Abnormality of dental enamel",
+    "Abnormality of the shoulder",
+    "Anxiety",
+    "Asthma",
+    "Attention deficit hyperactivity disorder",
+    "Blepharophimosis",
+    "Carious teeth",
+    "Chronic otitis media",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

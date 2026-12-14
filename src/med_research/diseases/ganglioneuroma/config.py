@@ -8,8 +8,26 @@ PIPELINE_LABEL = "ganglioneuroma (GANGLIONEUROMA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of ganglioneuroma
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal mediastinum morphology",
+    "Abnormality of the adrenal glands",
+    "Colorectal polyposis",
+    "Multiple intestinal neurofibromatosis",
+    "Episodic abdominal pain",
+    "Functional intestinal obstruction",
+    "Hamartomatous polyposis",
+    "Hypertension",
+    "Neoplasm of the adrenal gland",
+    "Abnormal bone structure",
+    "Abnormal prostate morphology",
+    "Abnormality of the orbital region",
+    "Abnormality of the rectum",
+    "Central hypoventilation",
+    "Ganglioneuroma",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'central nervous system disease (DISTAL_XQ28_MICRODUPLICATION_S
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of central nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of central sensory function",
+    "Absent antihelix",
+    "Aggressive behavior",
+    "Anxiety",
+    "Aplasia/Hypoplasia of the eyebrow",
+    "Arthralgia",
+    "Asthma",
+    "Attention deficit hyperactivity disorder",
+    "Autistic behavior",
+    "Broad nasal tip",
+    "Deeply set eye",
+    "Delayed fine motor development",
+    "Delayed speech and language development",
+    "Dental crowding",
+    "Depression",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

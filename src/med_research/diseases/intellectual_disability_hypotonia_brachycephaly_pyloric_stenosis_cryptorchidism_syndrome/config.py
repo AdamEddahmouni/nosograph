@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'stomach disease (INTELLECTUAL_DISABILITY_HYPOTONIA_BRACHYCEPHA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of stomach disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Bilateral cryptorchidism",
+    "Brachycephaly",
+    "Craniosynostosis",
+    "Depressed nasal bridge",
+    "Downslanted palpebral fissures",
+    "Floppy infant",
+    "Frontal bossing",
+    "High palate",
+    "Low-set ears",
+    "Macrotia",
+    "Pectus excavatum",
+    "Pyloric stenosis",
+    "Short stature",
+    "Thin upper lip vermilion",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

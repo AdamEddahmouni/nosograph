@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (MOSAIC_TRISOMY_8)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Intellectual disability, moderate",
+    "Abnormal pinna morphology",
+    "Abnormal rib morphology",
+    "Abnormality of the antihelix",
+    "Anteverted nares",
+    "Broad nasal tip",
+    "Camptodactyly of finger",
+    "Corneal opacity",
+    "Deep palmar crease",
+    "Deep plantar creases",
+    "Deeply set eye",
+    "Dolichocephaly",
+    "Frontal bossing",
+    "Hydronephrosis",
+    "Hypertelorism",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

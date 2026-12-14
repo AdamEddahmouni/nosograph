@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'myopathy, distal, 6, adult-onset, autosomal dominant (MYOPATHY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of myopathy, distal, 6, adult-onset, autosomal dominant
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032853.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Autophagic vacuoles",
+    "Distal amyotrophy",
+    "Distal muscle weakness",
+    "Elevated circulating creatine kinase activity",
+    "Foot dorsiflexor weakness",
+    "Gait disturbance",
+    "Increased variability in muscle fiber diameter",
+    "Internally nucleated skeletal muscle fibers",
+    "Proximal muscle weakness",
+    "Rimmed vacuoles",
+    "Type 1 muscle fiber predominance",
+    "Z-band streaming",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

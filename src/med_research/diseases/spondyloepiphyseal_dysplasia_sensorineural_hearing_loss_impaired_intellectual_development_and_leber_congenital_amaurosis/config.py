@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'nervous system disease (SPONDYLOEPIPHYSEAL_DYSPLASIA_SENSORINE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0031007.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal auditory evoked potentials",
+    "Axial hypotonia",
+    "Brain atrophy",
+    "Coarse facial features",
+    "Delayed ability to walk",
+    "Delayed CNS myelination",
+    "Delayed skeletal maturation",
+    "Depressed nasal bridge",
+    "Dyskinesia",
+    "Global developmental delay",
+    "Growth delay",
+    "High hypermetropia",
+    "Hypoplasia of the corpus callosum",
+    "Irregular epiphyses",
+    "Macular atrophy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

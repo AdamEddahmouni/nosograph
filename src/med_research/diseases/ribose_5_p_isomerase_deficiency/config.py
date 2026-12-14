@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'nervous system disease (RIBOSE_5_P_ISOMERASE_DEFICIENCY)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012073.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Elevated circulating ribitol concentration",
+    "Global developmental delay",
+    "Incoordination",
+    "Ataxia",
+    "Decreased CSF erythritol concentration",
+    "Decreased level of erythritol in urine",
+    "Dysarthria",
+    "Elevated brain polyol compounds by MRS",
+    "Elevated circulating D-threitol concentration",
+    "Increased CSF D-threitol concentration",
+    "Increased CSF ribitol concentration",
+    "Increased CSF ribose concentration",
+    "Increased CSF xylitol concentration",
+    "Increased level of D-threitol in urine",
+    "Increased level of ribitol in urine",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'musculoskeletal system disease (IDIOPATHIC_CAMPTOCORMIA)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of musculoskeletal system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal cerebral white matter morphology",
+    "Abnormal intervertebral disk morphology",
+    "Abnormality of the nervous system",
+    "Cerebral atrophy",
+    "Dystonia",
+    "EMG: impaired neuromuscular transmission",
+    "EMG: myopathic abnormalities",
+    "EMG: neuropathic changes",
+    "Osteoarthritis",
+    "Abnormal inflammatory response",
+    "Abnormality of movement",
+    "Abnormality of the head",
+    "Amyotrophic lateral sclerosis",
+    "Elevated circulating creatine kinase concentration",
+    "EMG: chronic denervation signs",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

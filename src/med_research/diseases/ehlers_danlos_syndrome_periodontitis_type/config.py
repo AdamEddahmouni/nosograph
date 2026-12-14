@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (EHLERS_DANLOS_SYNDROME_PERIODONTITIS_TYPE)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Bruising susceptibility",
+    "Erythematous plaque",
+    "Pretibial hyperpigmentation",
+    "Severe periodontitis",
+    "Agenesis of permanent teeth",
+    "Anxiety",
+    "Atrophic scars",
+    "Atrophy of alveolar ridges",
+    "Enamel hypoplasia",
+    "Fragile skin",
+    "Gingival recession",
+    "Headache",
+    "Hoarse voice",
+    "Hyperextensible skin",
+    "Hypoplasia of the dental root",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

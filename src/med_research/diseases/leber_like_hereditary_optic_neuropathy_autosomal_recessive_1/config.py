@@ -8,8 +8,19 @@ PIPELINE_LABEL = 'Leber-like hereditary optic neuropathy, autosomal recessive 1 
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Leber-like hereditary optic neuropathy, autosomal recessive 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0958183.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Central scotoma",
+    "Central retinal vessel vascular tortuosity",
+    "Reduced visual acuity",
+    "Retinal nerve fiber edema",
+    "Retinal telangiectasia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

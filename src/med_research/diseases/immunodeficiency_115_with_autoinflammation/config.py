@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'immunodeficiency 115 with autoinflammation (IMMUNODEFICIENCY_1
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of immunodeficiency 115 with autoinflammation
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0957981.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Decreased antigen-specific T cell proliferation",
+    "Decreased memory T cell proportion",
+    "Elevated circulating C-reactive protein concentration",
+    "Elevated circulating haptoglobin concentration",
+    "Elevated erythrocyte sedimentation rate",
+    "Fatty replacement of skeletal muscle",
+    "Hypoalbuminemia",
+    "Immunodeficiency",
+    "Intermittent diarrhea",
+    "Partial absence of specific antibody response to protein-conjugated Haemophilus influenzae type b vaccine",
+    "Partial absence of specific antibody response to unconjugated pneumococcus polysaccharide",
+    "Recurrent bacterial infections",
+    "Recurrent fever",
+    "Recurrent viral infections",
+    "Splenomegaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,24 @@ PIPELINE_LABEL = 'dermatoleukodystrophy (DERMATOLEUKODYSTROPHY)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of dermatoleukodystrophy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009093.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Intellectual disability",
+    "Abnormality of metabolism/homeostasis",
+    "Large hands",
+    "Leukodystrophy",
+    "Long foot",
+    "Macrotia",
+    "Premature skin wrinkling",
+    "Progeroid facial appearance",
+    "Prominent nose",
+    "Thickened skin",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

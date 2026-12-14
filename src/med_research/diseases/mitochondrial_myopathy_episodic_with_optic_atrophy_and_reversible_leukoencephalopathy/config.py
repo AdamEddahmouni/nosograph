@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'mitochondrial myopathy, episodic, with optic atrophy and rever
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of mitochondrial myopathy, episodic, with optic atrophy and reversible leukoencephalopathy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0020714.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "3-Methylglutaconic aciduria",
+    "Decreased activity of mitochondrial complex II",
+    "Dyspnea",
+    "Gowers sign",
+    "Highly elevated creatine kinase",
+    "Increased circulating lactate concentration",
+    "Ketonuria",
+    "Lactic acidosis",
+    "Limb-girdle muscle weakness",
+    "Lower limb muscle weakness",
+    "Muscle spasm",
+    "Myalgia",
+    "Myoglobinuria",
+    "Proximal muscle weakness",
+    "Waddling gait",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

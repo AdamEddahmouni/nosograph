@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'skin disease (HEREDITARY_ANGIOEDEMA_TYPE_1)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of skin disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abdominal pain",
+    "Abnormal respiratory system morphology",
+    "Abnormality of metabolism/homeostasis",
+    "Dermatographic urticaria",
+    "Edema of the dorsum of hands",
+    "Facial edema",
+    "Intestinal edema",
+    "Laryngeal edema",
+    "Limbal edema",
+    "Paresthesia",
+    "Tongue edema",
+    "Urticaria",
+    "Abnormality of salivation",
+    "Diarrhea",
+    "Dysphagia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

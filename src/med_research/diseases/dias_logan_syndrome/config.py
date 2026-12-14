@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (DIAS_LOGAN_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014914.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Delayed ability to walk",
+    "Global developmental delay",
+    "Intellectual disability",
+    "Persistence of hemoglobin F",
+    "Strabismus",
+    "Joint hypermobility",
+    "Thin upper lip vermilion",
+    "Everted lower lip vermilion",
+    "Midface retrusion",
+    "Microcephaly",
+    "Downslanted palpebral fissures",
+    "Prominent nasal tip",
+    "Sleep disturbance",
+    "Epicanthus",
+    "Blue sclerae",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

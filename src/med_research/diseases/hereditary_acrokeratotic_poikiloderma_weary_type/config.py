@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'skin disease (HEREDITARY_ACROKERATOTIC_POIKILODERMA_WEARY_TYPE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of skin disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal blistering of the skin",
+    "Dystrophic fingernails",
+    "Dystrophic toenail",
+    "Eczematoid dermatitis",
+    "Erythema",
+    "Gingivitis",
+    "Hypopigmented skin patches",
+    "Ichthyosis",
+    "Irregular hyperpigmentation",
+    "Nail dystrophy",
+    "Papule",
+    "Premature loss of primary teeth",
+    "Pustule",
+    "Telangiectasia of the skin",
+    "Thin skin",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

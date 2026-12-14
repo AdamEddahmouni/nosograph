@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'arthrogryposis, distal, type 1A (ARTHROGRYPOSIS_DISTAL_TYPE_1A
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of arthrogryposis, distal, type 1A
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0007157.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Overlapping fingers",
+    "Absent distal interphalangeal creases",
+    "Talipes equinovarus",
+    "Ulnar deviation of the hand or of fingers of the hand",
+    "Rocker bottom foot",
+    "Camptodactyly",
+    "Adducted thumb",
+    "Arthrogryposis multiplex congenita",
+    "Calcaneovalgus deformity",
+    "Congenital hip dislocation",
+    "Cryptorchidism",
+    "Decreased hip abduction",
+    "Elbow flexion contracture",
+    "Generalized hypotonia",
+    "Hand clenching",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

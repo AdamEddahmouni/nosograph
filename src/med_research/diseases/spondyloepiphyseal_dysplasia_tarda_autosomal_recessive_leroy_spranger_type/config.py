@@ -8,8 +8,28 @@ PIPELINE_LABEL = 'spondyloepiphyseal dysplasia tarda, autosomal recessive, Leroy
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of spondyloepiphyseal dysplasia tarda, autosomal recessive, Leroy-Spranger type
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012219.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Spondyloepiphyseal dysplasia",
+    "Broad femoral neck",
+    "Decreased hip abduction",
+    "Disproportionate short-trunk short stature",
+    "Flat capital femoral epiphysis",
+    "Genu valgum",
+    "Genu varum",
+    "Intervertebral space narrowing",
+    "Irregular vertebral endplates",
+    "Lumbar hyperlordosis",
+    "Pectus carinatum",
+    "Platyspondyly",
+    "Scoliosis",
+    "Thoracic kyphosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

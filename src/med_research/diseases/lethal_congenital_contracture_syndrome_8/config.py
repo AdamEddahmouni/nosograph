@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'lethal congenital contracture syndrome 8 (LETHAL_CONGENITAL_CO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of lethal congenital contracture syndrome 8
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014570.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Areflexia",
+    "Decreased fetal movement",
+    "Distal amyotrophy",
+    "Distal arthrogryposis",
+    "Distal sensory impairment",
+    "Facial diplegia",
+    "Feeding difficulties",
+    "Hammertoe",
+    "Hypotonia",
+    "Peripheral hypomyelination",
+    "Pes cavus",
+    "Vocal cord paralysis",
+    "Death in infancy",
+    "Neonatal death",
+    "Flexion contracture",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

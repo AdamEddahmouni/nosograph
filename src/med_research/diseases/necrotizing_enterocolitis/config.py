@@ -8,8 +8,26 @@ PIPELINE_LABEL = "necrotizing enterocolitis (NECROTIZING_ENTEROCOLITIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of necrotizing enterocolitis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Premature birth",
+    "Abdominal distention",
+    "Bloody diarrhea",
+    "Cyanosis",
+    "Decreased total neutrophil count",
+    "Diarrhea",
+    "Fatigue",
+    "Food intolerance",
+    "Hypoactive bowel sounds",
+    "Hyponatremia",
+    "Increased total leukocyte count",
+    "Poor appetite",
+    "Small for gestational age",
+    "Abdominal rigidity",
+    "Abnormal glucose homeostasis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'brain disease (X_LINKED_INTELLECTUAL_DISABILITY_PORTEOUS_TYPE)
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of brain disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Global developmental delay",
+    "Intellectual disability, mild",
+    "Bulbous nose",
+    "Cupped ear",
+    "Decreased body weight",
+    "Frontal balding",
+    "Hypoplasia of the maxilla",
+    "Long face",
+    "Macrotia",
+    "Mandibular prognathia",
+    "Narrow face",
+    "Short philtrum",
+    "Short stature",
+    "Strabismus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

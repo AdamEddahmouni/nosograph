@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'metabolic disease (MAN1B1_CONGENITAL_DISORDER_OF_GLYCOSYLATION
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of metabolic disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal facial shape",
+    "Floppy infant",
+    "Global developmental delay",
+    "Intellectual disability",
+    "Abnormality of brain morphology",
+    "Downslanted palpebral fissures",
+    "Hypertelorism",
+    "Intellectual disability, mild",
+    "Low-set ears",
+    "Macrotia",
+    "Poor speech",
+    "Truncal obesity",
+    "Type II transferrin isoform profile",
+    "Abnormal position of hair whorl",
+    "Atypical behavior",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

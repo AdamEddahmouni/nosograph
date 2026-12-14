@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (SEVERE_CONGENITAL_NEMALINE_MYOPATHY)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal thorax morphology",
+    "Axial muscle weakness",
+    "Breech presentation",
+    "Decreased fetal movement",
+    "Dysphagia",
+    "Facial palsy",
+    "Flexion contracture",
+    "Hypokinesia",
+    "Increased connective tissue",
+    "Motor delay",
+    "Multiple prenatal fractures",
+    "Nemaline bodies",
+    "Neonatal hypotonia",
+    "Polyhydramnios",
+    "Respiratory distress",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

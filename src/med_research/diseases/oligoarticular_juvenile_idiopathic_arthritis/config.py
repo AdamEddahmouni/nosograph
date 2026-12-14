@@ -10,8 +10,26 @@ PIPELINE_LABEL = (
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of oligoarticular juvenile idiopathic arthritis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Antinuclear antibody positivity",
+    "Arthritis",
+    "Oligoarthritis",
+    "Abnormal circulating interleukin concentration",
+    "Abnormality of the ankles",
+    "Autoimmunity",
+    "Elevated erythrocyte sedimentation rate",
+    "Failure to thrive",
+    "Increased serum interferon-gamma level",
+    "Joint hypermobility",
+    "Knee osteoarthritis",
+    "Uveitis",
+    "Anterior chamber synechiae",
+    "Band keratopathy",
+    "Reduced visual acuity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

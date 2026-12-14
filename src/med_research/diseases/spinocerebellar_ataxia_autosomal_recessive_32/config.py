@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'spinocerebellar ataxia, autosomal recessive 32 (SPINOCEREBELLA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of spinocerebellar ataxia, autosomal recessive 32
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859245.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cerebellar atrophy",
+    "Dysarthria",
+    "Gait ataxia",
+    "Limb ataxia",
+    "Dysphagia",
+    "Hypermetric saccades",
+    "Saccadic smooth pursuit interruptions",
+    "Postural tremor",
+    "Torticollis",
+    "Atrophy/Degeneration affecting the brainstem",
+    "Bradykinesia",
+    "Gaze-evoked nystagmus",
+    "Hypomimic face",
+    "Limb myoclonus",
+    "Ptosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

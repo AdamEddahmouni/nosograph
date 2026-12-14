@@ -8,8 +8,24 @@ PIPELINE_LABEL = 'homozygous 11P15-p14 deletion syndrome (HOMOZYGOUS_11P15_P14_D
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of homozygous 11P15-p14 deletion syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011678.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal intestine morphology",
+    "Congenital sensorineural hearing impairment",
+    "Diarrhea",
+    "Failure to thrive",
+    "Feeding difficulties in infancy",
+    "Generalized aminoaciduria",
+    "Hyperinsulinemia",
+    "Hypoglycemia",
+    "Renal tubular dysfunction",
+    "Vomiting",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'metabolic disease (COMBINED_OXIDATIVE_PHOSPHORYLATION_DEFECT_T
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of metabolic disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014397.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Ataxia",
+    "Cerebellar hypoplasia",
+    "Decreased activity of mitochondrial complex I",
+    "Decreased activity of mitochondrial complex IV",
+    "EEG with burst suppression",
+    "Elevated brain lactate level by MRS",
+    "Hyperalaninemia",
+    "Hypertonia",
+    "Hypertrophic cardiomyopathy",
+    "Hypoplasia of the corpus callosum",
+    "Hypotonia",
+    "Lactic acidosis",
+    "Left ventricular noncompaction",
+    "Muscle weakness",
+    "Progressive external ophthalmoplegia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

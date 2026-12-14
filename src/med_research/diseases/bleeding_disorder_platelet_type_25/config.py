@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'bleeding disorder, platelet-type, 25 (BLEEDING_DISORDER_PLATEL
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of bleeding disorder, platelet-type, 25
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0957580.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bruising susceptibility",
+    "Impaired collagen-induced platelet aggregation",
+    "Increased mean platelet volume",
+    "Menorrhagia",
+    "Macrothrombocytopenia",
+    "Excessive bleeding from superficial cuts",
+    "Impaired ADP-induced platelet aggregation",
+    "Spontaneous, recurrent epistaxis",
+    "Post-partum hemorrhage",
+    "Thrombocytopenia",
+    "Prolonged bleeding after dental extraction",
+    "Prolonged bleeding after surgery",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

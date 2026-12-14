@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neuropathy (NEUROPATHY_HEREDITARY_MOTOR_AND_SENSORY_TYPE_6B)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neuropathy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014671.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Peripheral axonal neuropathy",
+    "Ataxia",
+    "Global developmental delay",
+    "Hypertonia",
+    "Optic atrophy",
+    "Visual impairment",
+    "Areflexia",
+    "Babinski sign",
+    "Basal ganglia calcification",
+    "Cerebellar atrophy",
+    "Cerebellar gliosis",
+    "Delayed speech and language development",
+    "Distal amyotrophy",
+    "Dysmetria",
+    "Gait ataxia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

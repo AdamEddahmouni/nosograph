@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'primary ciliary dyskinesia 30 (PRIMARY_CILIARY_DYSKINESIA_30)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of primary ciliary dyskinesia 30
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014465.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Ciliary dyskinesia",
+    "Decreased nasal nitric oxide",
+    "Recurrent respiratory infections",
+    "Respiratory insufficiency",
+    "Bronchiectasis",
+    "Chronic sinusitis",
+    "Situs inversus totalis",
+    "Dextrocardia",
+    "Recurrent otitis media",
+    "Chronic bronchitis",
+    "Ventricular septal defect",
+    "Absent outer dynein arms",
+    "Asthma",
+    "Cough",
+    "Nasal congestion",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

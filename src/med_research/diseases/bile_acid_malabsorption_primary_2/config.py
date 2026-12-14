@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'bile acid malabsorption, primary, 2 (BILE_ACID_MALABSORPTION_P
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of bile acid malabsorption, primary, 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859180.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Chronic diarrhea",
+    "Copper accumulation in liver",
+    "Decreased circulating chenodeoxycholic acid concentration",
+    "Decreased circulating vitamin D concentration",
+    "Decreased circulating vitamin E concentration",
+    "Elevated circulating alanine aminotransferase concentration",
+    "Elevated circulating aspartate aminotransferase concentration",
+    "Elevated gamma-glutamyltransferase level",
+    "Reduced circulating vitamin A concentration",
+    "Steatorrhea",
+    "Periportal fibrosis",
+    "Prolonged neonatal jaundice",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

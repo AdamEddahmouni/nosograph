@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'Refsum disease, classic (REFSUM_DISEASE_CLASSIC)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Refsum disease, classic
-SYMPTOMS = []
+SYMPTOMS = [
+    "Arrhythmia",
+    "Reduced phytanic acid oxidase activity in cultured fibroblasts",
+    "Ptosis",
+    "Distal muscle weakness",
+    "Autosomal recessive inheritance",
+    "Limb muscle weakness",
+    "Pes cavus",
+    "Reduced visual acuity",
+    "Nyctalopia",
+    "Juvenile onset",
+    "Cardiomyopathy",
+    "MONDO_0020678",
+    "Cardiomegaly",
+    "Anosmia",
+    "Retinal degeneration",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

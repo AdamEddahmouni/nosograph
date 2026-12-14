@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'keratoconus posticus circumscriptus (KERATOCONUS_POSTICUS_CIRC
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of keratoconus posticus circumscriptus
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009488.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal vertebral segmentation and fusion",
+    "Brachydactyly",
+    "Central posterior corneal opacity",
+    "Cleft palate",
+    "Cleft upper lip",
+    "Clinodactyly of the 5th finger",
+    "Global developmental delay",
+    "Growth delay",
+    "Hypertelorism",
+    "Keratoconus",
+    "Limited elbow extension and supination",
+    "Recurrent urinary tract infections",
+    "Short neck",
+    "Vesicoureteral reflux",
+    "Webbed neck",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

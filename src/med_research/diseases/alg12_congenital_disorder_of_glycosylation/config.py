@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'metabolic disease (ALG12_CONGENITAL_DISORDER_OF_GLYCOSYLATION)
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of metabolic disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011783.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cryptorchidism",
+    "Decreased circulating IgA concentration",
+    "Decreased circulating IgG concentration",
+    "Decreased circulating IgM concentration",
+    "Epicanthus",
+    "Esodeviation",
+    "Failure to thrive",
+    "Feeding difficulties",
+    "Generalized hypotonia",
+    "Global developmental delay",
+    "Hypocalcemia",
+    "Hypoglycemia",
+    "Hypotonia",
+    "Inverted nipples",
+    "Lethargy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

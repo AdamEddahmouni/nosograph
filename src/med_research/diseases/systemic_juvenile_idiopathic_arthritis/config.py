@@ -8,8 +8,26 @@ PIPELINE_LABEL = "systemic juvenile idiopathic arthritis (SYSTEMIC_JUVENILE_IDIO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of systemic juvenile idiopathic arthritis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Arthralgia",
+    "Arthritis",
+    "Autoimmunity",
+    "Elevated circulating C-reactive protein concentration",
+    "Elevated erythrocyte sedimentation rate",
+    "Fever",
+    "Joint swelling",
+    "Juvenile rheumatoid arthritis",
+    "Skin rash",
+    "Lymphadenopathy",
+    "Abdominal pain",
+    "Anterior uveitis",
+    "Elevated pulmonary artery pressure",
+    "Glomerulonephritis",
+    "Growth delay",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

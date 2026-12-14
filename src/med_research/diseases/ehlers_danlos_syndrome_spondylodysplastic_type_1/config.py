@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Ehlers-Danlos syndrome, spondylodysplastic type, 1 (EHLERS_DAN
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Ehlers-Danlos syndrome, spondylodysplastic type, 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0020682.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Short stature",
+    "Hyperextensible skin",
+    "Narrow mouth",
+    "Proptosis",
+    "Broad forehead",
+    "Flat face",
+    "Hypertelorism",
+    "Craniosynostosis",
+    "Low-set ears",
+    "Blue sclerae",
+    "Radioulnar synostosis",
+    "Dislocated radial head",
+    "Flared metaphysis",
+    "Flexion contracture",
+    "Hypermetropia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,23 @@ PIPELINE_LABEL = "late-onset Alzheimers disease (LATE_ONSET_ALZHEIMERS_DISEASE)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of late-onset Alzheimers disease
-SYMPTOMS = []
+SYMPTOMS = [
+    "Abnormal nervous system electrophysiology",
+    "Progressive visual loss",
+    "Cerebral atrophy",
+    "Myoclonus",
+    "Seizure",
+    "Retinal degeneration",
+    "Increased neuronal autofluorescent lipopigment",
+    "Ataxia",
+    "Curvilinear intracellular accumulation of autofluorescent lipopigment storage material",
+    "Delayed speech and language development",
+    "Undetectable electroretinogram",
+    "Increased extraneuronal autofluorescent lipopigment",
+    "Reduced tissue tripeptidyl peptidase 1 activity",
+    "Developmental regression",
+    "Autosomal recessive inheritance",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

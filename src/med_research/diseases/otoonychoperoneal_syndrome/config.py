@@ -8,8 +8,28 @@ PIPELINE_LABEL = 'otoonychoperoneal syndrome (OTOONYCHOPERONEAL_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of otoonychoperoneal syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009822.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal nail morphology",
+    "Abnormality of the ear",
+    "Ankle flexion contracture",
+    "Aplasia/Hypoplasia of the fibula",
+    "Dolichocephaly",
+    "Hip contracture",
+    "Hypospadias",
+    "Knee flexion contracture",
+    "Low-set ears",
+    "Macrotia",
+    "Motor delay",
+    "Posteriorly rotated ears",
+    "Prominent superior crus of antihelix",
+    "Straight clavicle",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

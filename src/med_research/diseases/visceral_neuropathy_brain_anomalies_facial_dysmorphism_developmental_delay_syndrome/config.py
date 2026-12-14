@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'neuropathy (VISCERAL_NEUROPATHY_BRAIN_ANOMALIES_FACIAL_DYSMORP
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neuropathy
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Broad forehead",
+    "Cerebral calcification",
+    "Constipation",
+    "Downslanted palpebral fissures",
+    "Fetal megacystis",
+    "Global developmental delay",
+    "Intestinal pseudo-obstruction",
+    "Long philtrum",
+    "Multicystic kidney dysplasia",
+    "Retrognathia",
+    "Strabismus",
+    "Toe syndactyly",
+    "Arachnodactyly",
+    "Cryptorchidism",
+    "Finger syndactyly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

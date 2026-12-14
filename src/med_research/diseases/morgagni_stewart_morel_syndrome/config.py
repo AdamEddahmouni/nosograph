@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'Morgagni-Stewart-Morel syndrome (MORGAGNI_STEWART_MOREL_SYNDRO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Morgagni-Stewart-Morel syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal metabolism",
+    "Abnormality of the endocrine system",
+    "Abnormality of the nervous system",
+    "Atypical behavior",
+    "Headache",
+    "Obesity",
+    "Cerebral cortical atrophy",
+    "Diabetes mellitus",
+    "Hirsutism",
+    "Migraine",
+    "Abnormality of the thyroid gland",
+    "Acne",
+    "Action tremor",
+    "Brain atrophy",
+    "Brisk reflexes",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

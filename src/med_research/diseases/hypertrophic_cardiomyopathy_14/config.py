@@ -8,8 +8,22 @@ PIPELINE_LABEL = 'cardiomyopathy (HYPERTROPHIC_CARDIOMYOPATHY_14)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of cardiomyopathy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013197.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Complete right bundle branch block",
+    "Congestive heart failure",
+    "Death in middle age",
+    "Hypertrophic cardiomyopathy",
+    "Left ventricular hypertrophy",
+    "Left ventricular outflow tract obstruction",
+    "Severely reduced left ventricular ejection fraction",
+    "Ventricular tachycardia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

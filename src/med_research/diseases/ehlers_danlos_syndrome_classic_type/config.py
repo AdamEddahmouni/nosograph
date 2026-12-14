@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (EHLERS_DANLOS_SYNDROME_CLASSIC_TYPE)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Atrophic scars",
+    "Cigarette-paper scars",
+    "Fragile skin",
+    "Generalized joint hypermobility",
+    "Hyperextensible skin",
+    "Soft, doughy skin",
+    "Striae distensae",
+    "Chronic constipation",
+    "Fatigue",
+    "Gastroesophageal reflux",
+    "Hernia",
+    "Hypotonia",
+    "Joint dislocation",
+    "Muscle spasm",
+    "Muscle weakness",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

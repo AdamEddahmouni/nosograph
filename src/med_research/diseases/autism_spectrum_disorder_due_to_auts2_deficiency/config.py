@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'nervous system disease (AUTISM_SPECTRUM_DISORDER_DUE_TO_AUTS2_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014361.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Arthrogryposis multiplex congenita",
+    "Clinodactyly of the 5th finger",
+    "Decreased palmar creases",
+    "Deep philtrum",
+    "Delayed fine motor development",
+    "Depressed nasal bridge",
+    "Thick vermilion border",
+    "Wide mouth",
+    "Global developmental delay",
+    "Intellectual disability",
+    "Microcephaly",
+    "Delayed speech and language development",
+    "Short stature",
+    "Feeding difficulties",
+    "Narrow mouth",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

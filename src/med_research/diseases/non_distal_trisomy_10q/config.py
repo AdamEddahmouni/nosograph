@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (NON_DISTAL_TRISOMY_10Q)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of chromosome segregation",
+    "Blepharophimosis",
+    "Cognitive impairment",
+    "Depressed nasal bridge",
+    "Downslanted palpebral fissures",
+    "Everted lower lip vermilion",
+    "Frontal bossing",
+    "High forehead",
+    "Hypertelorism",
+    "Joint hypermobility",
+    "Microcephaly",
+    "Micrognathia",
+    "Posteriorly rotated ears",
+    "Short nose",
+    "Short stature",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

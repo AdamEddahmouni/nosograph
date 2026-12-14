@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'robinow syndrome, autosomal recessive 2 (ROBINOW_SYNDROME_AUTO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of robinow syndrome, autosomal recessive 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032800.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anteverted nares",
+    "Brachydactyly",
+    "Broad hallux",
+    "Broad thumb",
+    "Clinodactyly",
+    "Gingival overgrowth",
+    "High forehead",
+    "Hypertelorism",
+    "Long philtrum",
+    "Mesomelia",
+    "Micrognathia",
+    "Proptosis",
+    "Triangular mouth",
+    "Absent uvula",
+    "Camptodactyly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

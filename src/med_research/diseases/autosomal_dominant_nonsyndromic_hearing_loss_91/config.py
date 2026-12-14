@@ -8,8 +8,14 @@ PIPELINE_LABEL = 'autosomal dominant nonsyndromic hearing loss 91 (AUTOSOMAL_DOM
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of autosomal dominant nonsyndromic hearing loss 91
-SYMPTOMS = []
+SYMPTOMS = [
+    "Childhood onset",
+    "Middle age onset",
+    "Autosomal dominant inheritance",
+    "Vestibular areflexia",
+    "MONDO_0020678",
+    "Young adult onset",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

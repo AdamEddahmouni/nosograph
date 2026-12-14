@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'myoclonus, intractable, neonatal (MYOCLONUS_INTRACTABLE_NEONAT
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of myoclonus, intractable, neonatal
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014979.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Apnea",
+    "Athetosis",
+    "Clonic seizure",
+    "Dandy-Walker malformation",
+    "Dysphagia",
+    "Feeding difficulties",
+    "Global developmental delay",
+    "Hypoplasia of the corpus callosum",
+    "Hypotonia",
+    "Increased variability in muscle fiber diameter",
+    "Myoclonus",
+    "Optic disc pallor",
+    "Progressive leukoencephalopathy",
+    "Ptosis",
+    "Delayed CNS myelination",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

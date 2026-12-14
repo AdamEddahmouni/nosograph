@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'intellectual disability, autosomal dominant 6 (INTELLECTUAL_DI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of intellectual disability, autosomal dominant 6
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013509.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Atypical behavior",
+    "Bilateral tonic-clonic seizure",
+    "Focal impaired awareness seizure",
+    "Global developmental delay",
+    "Intellectual disability",
+    "Status epilepticus",
+    "EEG abnormality",
+    "Cryptorchidism",
+    "Choanal atresia",
+    "Hypothyroidism",
+    "Inguinal hernia",
+    "Microcephaly",
+    "Pes planus",
+    "Chorea",
+    "Dyskinesia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

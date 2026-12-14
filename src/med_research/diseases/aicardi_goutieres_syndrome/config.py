@@ -8,8 +8,23 @@ PIPELINE_LABEL = "Aicardi-Goutieres syndrome (AICARDI_GOUTIERES_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Aicardi-Goutieres syndrome
-SYMPTOMS = []
+SYMPTOMS = [
+    "Loss of ambulation",
+    "MONDO_0004790",
+    "Seizure",
+    "Antiphospholipid antibody positivity",
+    "Petechiae",
+    "Cerebral atrophy",
+    "Death in childhood",
+    "Fever",
+    "CSF lymphocytic pleiocytosis",
+    "Axial hypotonia",
+    "Intracerebral periventricular calcifications",
+    "Congenital onset",
+    "Progressive",
+    "Hemolytic anemia",
+    "Spastic tetraparesis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

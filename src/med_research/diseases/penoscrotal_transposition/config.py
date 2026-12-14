@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'reproductive system disease (PENOSCROTAL_TRANSPOSITION)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of reproductive system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal external genitalia",
+    "Abnormality of the genital system",
+    "Abnormality of the ureter",
+    "Abnormality of the urethra",
+    "Bilateral single transverse palmar creases",
+    "Cardiomyopathy",
+    "Cerebral cortical atrophy",
+    "Clinodactyly of the 5th finger",
+    "Hypospadias",
+    "Micrognathia",
+    "Pectus carinatum",
+    "Penoscrotal transposition",
+    "Renal agenesis",
+    "Renal dysplasia",
+    "Wide intermamillary distance",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

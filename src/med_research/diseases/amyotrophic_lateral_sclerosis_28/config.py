@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'amyotrophic lateral sclerosis 28 (AMYOTROPHIC_LATERAL_SCLEROSI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of amyotrophic lateral sclerosis 28
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0957538.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Lower limb muscle weakness",
+    "Diminished deep tendon reflex",
+    "Skeletal muscle atrophy",
+    "Difficulty climbing stairs",
+    "Dysarthria",
+    "Dysphagia",
+    "Fiber type grouping",
+    "Fasciculations",
+    "Gait disturbance",
+    "Upper limb muscle weakness",
+    "Babinski sign",
+    "Chaddock reflex",
+    "Difficulty standing",
+    "Muscle weakness",
+    "Myalgia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

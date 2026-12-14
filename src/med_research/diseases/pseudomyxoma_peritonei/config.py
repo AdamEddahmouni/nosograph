@@ -8,8 +8,23 @@ PIPELINE_LABEL = "pseudomyxoma peritonei (PSEUDOMYXOMA_PERITONEI)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of pseudomyxoma peritonei
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the abdominal wall",
+    "Abnormality of the peritoneum",
+    "Ascites",
+    "Inflammation of the large intestine",
+    "Abdominal pain",
+    "Constipation",
+    "Hernia",
+    "Intestinal obstruction",
+    "Lymphadenopathy",
+    "Nausea and vomiting",
+    "Respiratory insufficiency",
+    "Weight loss",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

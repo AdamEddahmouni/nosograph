@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'phenotype (INTELLECTUAL_DISABILITY_DYSMORPHISM_HYPOGONADISM_DI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal facial shape",
+    "Cleft ala nasi",
+    "Decreased serum testosterone concentration",
+    "Decreased testicular size",
+    "Deeply set eye",
+    "Elevated circulating follicle stimulating hormone level",
+    "Elevated circulating luteinizing hormone level",
+    "Eunuchoid habitus",
+    "Global developmental delay",
+    "Intellectual disability, moderate",
+    "Long face",
+    "Mandibular prognathia",
+    "Narrow nasal base",
+    "Sparse pubic hair",
+    "Type I diabetes mellitus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

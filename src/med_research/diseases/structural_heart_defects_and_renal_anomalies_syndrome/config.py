@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'structural heart defects and renal anomalies syndrome (STRUCTU
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of structural heart defects and renal anomalies syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0044321.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Elevated circulating creatinine concentration",
+    "Systolic heart murmur",
+    "Ventricular septal defect",
+    "Death in infancy",
+    "Cyanosis",
+    "Generalized edema",
+    "Partial agenesis of the corpus callosum",
+    "Truncus arteriosus",
+    "Abnormal facial shape",
+    "Atrial septal defect",
+    "Interrupted aortic arch",
+    "Low-set ears",
+    "Microcephaly",
+    "Neonatal hypotonia",
+    "Overlapping toe",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

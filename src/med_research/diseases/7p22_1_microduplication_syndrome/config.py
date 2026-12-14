@@ -8,8 +8,22 @@ PIPELINE_LABEL = 'nervous system disease (7P22_1_MICRODUPLICATION_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal facial shape",
+    "Abnormal heart morphology",
+    "Abnormality of the kidney",
+    "Abnormality of the outer ear",
+    "Abnormality of the skeletal system",
+    "Cryptorchidism",
+    "Delayed speech and language development",
+    "Global developmental delay",
+    "Hypertelorism",
+    "Macrocephaly",
+    "Motor delay",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

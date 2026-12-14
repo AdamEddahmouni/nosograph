@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'encephalomyelitis (ANTI_NMDA_RECEPTOR_ENCEPHALITIS)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of encephalomyelitis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Anti-NMDA receptor antibody positivity",
+    "Atypical behavior",
+    "Confusion",
+    "CSF anti-NMDA receptor antibody positivity",
+    "CSF pleocytosis",
+    "Memory impairment",
+    "Seizure",
+    "Short attention span",
+    "Abnormal autonomic nervous system physiology",
+    "Anxiety",
+    "Delusion",
+    "Diarrhea",
+    "Dyskinesia",
+    "EEG with temporal sharp slow waves",
+    "Fever",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

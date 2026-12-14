@@ -8,8 +8,20 @@ PIPELINE_LABEL = 'anterior segment dysgenesis 1 (ANTERIOR_SEGMENT_DYSGENESIS_1)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of anterior segment dysgenesis 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0007138.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Posterior polar cataract",
+    "Ocular anterior segment dysgenesis",
+    "Microcornea",
+    "Ocular hypertension",
+    "Opacification of the corneal stroma",
+    "Peters anomaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

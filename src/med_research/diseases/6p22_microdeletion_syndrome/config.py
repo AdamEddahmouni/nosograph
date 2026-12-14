@@ -8,8 +8,26 @@ PIPELINE_LABEL = '6p22 microdeletion syndrome (6P22_MICRODELETION_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of 6p22 microdeletion syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal skull morphology",
+    "Hypotonia",
+    "Intellectual disability, mild",
+    "Abnormal nervous system morphology",
+    "Clinodactyly",
+    "Deeply set eye",
+    "Epicanthus",
+    "Finger syndactyly",
+    "Hernia",
+    "Hydrocephalus",
+    "Hydronephrosis",
+    "Low-set ears",
+    "Overfolded helix",
+    "Patent ductus arteriosus",
+    "Short neck",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

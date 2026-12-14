@@ -8,8 +8,21 @@ PIPELINE_LABEL = 'autosomal recessive congenital ichthyosis 10 (AUTOSOMAL_RECESS
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of autosomal recessive congenital ichthyosis 10
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014011.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Congenital nonbullous ichthyosiform erythroderma",
+    "Erythroderma",
+    "Generalized ichthyosis",
+    "Palmoplantar keratoderma",
+    "Hypergranulosis",
+    "Hyperkeratosis",
+    "Orthokeratotic hyperkeratosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'bone disease (ACHONDROGENESIS)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of bone disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal enchondral ossification",
+    "Abnormality of bone mineral density",
+    "Anteverted nares",
+    "Aplasia/Hypoplasia of the lungs",
+    "Flat face",
+    "Frontal bossing",
+    "Hydrops fetalis",
+    "Long philtrum",
+    "Macrocephaly",
+    "Micrognathia",
+    "Micromelia",
+    "Narrow chest",
+    "Severe short stature",
+    "Short neck",
+    "Short nose",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

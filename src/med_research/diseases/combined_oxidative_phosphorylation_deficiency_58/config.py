@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'combined oxidative phosphorylation deficiency 58 (COMBINED_OXI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of combined oxidative phosphorylation deficiency 58
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0957537.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Ataxia",
+    "Cerebellar atrophy",
+    "CNS demyelination",
+    "Decreased activity of mitochondrial complex I",
+    "Decreased activity of mitochondrial complex IV",
+    "Delayed speech and language development",
+    "Elevated brain lactate level by MRS",
+    "Elevated circulating alkaline phosphatase concentration",
+    "EMG: decremental response of compound muscle action potential to repetitive nerve stimulation",
+    "Gliosis",
+    "Global developmental delay",
+    "Hyperalaninemia",
+    "Hyperprolinemia",
+    "Hypoglycemia",
+    "Increased circulating lactate concentration",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

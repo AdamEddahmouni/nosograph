@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'genetic disorder (PHOSPHORIBOSYLAMINOIMIDAZOLE_CARBOXYLASE_DEF
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+SYMPTOMS = [
+    "Anteverted nares",
+    "Polyhydramnios",
+    "Missing ribs",
+    "Autosomal recessive inheritance",
+    "Short neck",
+    "Depressed nasal bridge",
+    "Choanal atresia",
+    "Clinodactyly of the 5th finger",
+    "Choanal stenosis",
+    "Esophageal atresia",
+    "Low-set ears",
+    "Short stature",
+    "Bilateral choanal atresia",
+    "Tracheoesophageal fistula",
+    "Short nose",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

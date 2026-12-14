@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (X_LINKED_INTELLECTUAL_DISABILITY_HYPOGAMMAGL
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Bilateral single transverse palmar creases",
+    "Decreased circulating antibody level",
+    "Hypertrichosis",
+    "Intellectual disability, moderate",
+    "Mandibular prognathia",
+    "Progressive neurologic deterioration",
+    "Prominent metopic ridge",
+    "Seizure",
+    "Synophrys",
+    "Ataxia",
+    "Cerebellar atrophy",
+    "Cleft palate",
+    "Gait disturbance",
+    "Hypertelorism",
+    "Kyphosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

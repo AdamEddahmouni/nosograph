@@ -8,8 +8,24 @@ PIPELINE_LABEL = 'central nervous system disease (RICHARDS_RUNDLE_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of central nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Ataxia",
+    "Distal amyotrophy",
+    "Gait disturbance",
+    "Hearing impairment",
+    "Hypergonadotropic hypogonadism",
+    "Mental deterioration",
+    "Hyperreflexia",
+    "Hypertonia",
+    "Ketonuria",
+    "Dolichocephaly",
+    "Joint stiffness",
+    "Nystagmus",
+    "Reduced bone mineral density",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

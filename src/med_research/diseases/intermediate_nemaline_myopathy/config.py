@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'muscular disease (INTERMEDIATE_NEMALINE_MYOPATHY)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of muscular disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Generalized muscle weakness",
+    "Nemaline bodies",
+    "Severe muscular hypotonia",
+    "Abnormal thorax morphology",
+    "Decreased fetal movement",
+    "Dysphagia",
+    "EMG: myopathic abnormalities",
+    "Facial palsy",
+    "Flexion contracture",
+    "Gait disturbance",
+    "Hypokinesia",
+    "Hyporeflexia",
+    "Motor delay",
+    "Multiple prenatal fractures",
+    "Myopathic facies",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

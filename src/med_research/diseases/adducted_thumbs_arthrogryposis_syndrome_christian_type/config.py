@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (ADDUCTED_THUMBS_ARTHROGRYPOSIS_SYNDROME_CHRI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0008724.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Arthrogryposis multiplex congenita",
+    "Cerebral dysmyelination",
+    "Cleft palate",
+    "Craniosynostosis",
+    "Dysphagia",
+    "Generalized hypotonia",
+    "High palate",
+    "High, narrow palate",
+    "Hypertrichosis",
+    "Microcephaly",
+    "Myelin-dependent gliosis",
+    "Myopathic facies",
+    "Myopathy",
+    "Respiratory insufficiency",
+    "Velopharyngeal insufficiency",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

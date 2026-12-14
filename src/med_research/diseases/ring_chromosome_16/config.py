@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'ring chromosome 16 (RING_CHROMOSOME_16)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of ring chromosome 16
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Delayed speech and language development",
+    "Downturned corners of mouth",
+    "Intellectual disability",
+    "Low-set ears",
+    "Microcephaly",
+    "Postnatal growth retardation",
+    "Wide nasal bridge",
+    "Abnormal heart morphology",
+    "Autistic behavior",
+    "Failure to thrive in infancy",
+    "Global developmental delay",
+    "Hypoplasia of the corpus callosum",
+    "Micrognathia",
+    "Seizure",
+    "Short philtrum",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

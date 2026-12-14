@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Hermansky-Pudlak syndrome 6 (HERMANSKY_PUDLAK_SYNDROME_6)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Hermansky-Pudlak syndrome 6
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013558.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Albinism",
+    "Amblyopia",
+    "Ecchymosis",
+    "Impaired ADP-induced platelet aggregation",
+    "Impaired arachidonic acid-induced platelet aggregation",
+    "Impaired collagen-induced platelet aggregation",
+    "Photophobia",
+    "Prolonged bleeding time",
+    "Reduced visual acuity",
+    "Absent platelet dense granules",
+    "Iris transillumination defect",
+    "Bruising susceptibility",
+    "Epistaxis",
+    "Horizontal nystagmus",
+    "Hypopigmentation of the skin",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

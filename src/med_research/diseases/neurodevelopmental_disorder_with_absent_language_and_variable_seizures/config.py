@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neurodevelopmental disorder with absent language and variable 
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurodevelopmental disorder with absent language and variable seizures
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032876.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Delayed ability to walk",
+    "Delayed speech and language development",
+    "Severe intellectual disability",
+    "Chronic constipation",
+    "Generalized hypotonia",
+    "Seizure",
+    "Strabismus",
+    "Broad-based gait",
+    "Midface retrusion",
+    "Feeding difficulties",
+    "Joint hypermobility",
+    "Pes planus",
+    "Cafe-au-lait spot",
+    "Delayed ability to sit",
+    "Tapered finger",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

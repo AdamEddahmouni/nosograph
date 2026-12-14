@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'vitamin K-antagonist embryofetopathy (VITAMIN_K_ANTAGONIST_EMB
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of vitamin K-antagonist embryofetopathy
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Anteverted nares",
+    "Depressed nasal bridge",
+    "Epiphyseal stippling",
+    "Punctate vertebral calcifications",
+    "Short nose",
+    "Brachydactyly",
+    "Intellectual disability",
+    "Intrauterine growth retardation",
+    "Respiratory insufficiency",
+    "Short distal phalanx of finger",
+    "Short neck",
+    "Abnormal cardiovascular system morphology",
+    "Aplasia/Hypoplasia affecting the eye",
+    "Cataract",
+    "Choanal atresia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

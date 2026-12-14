@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'metabolic disease (MULTIPLE_CONGENITAL_ANOMALIES_HYPOTONIA_SEI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of metabolic disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010466.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abdominal distention",
+    "Abnormal cerebral white matter morphology",
+    "Abnormal circulating iron concentration",
+    "Abnormal foot morphology",
+    "Abnormal hepatic iron concentration",
+    "Abnormal joint morphology",
+    "Abnormal macular morphology",
+    "Abnormal visual fixation",
+    "Abnormality of eye movement",
+    "Abnormality of the face",
+    "Abnormality of the glabella",
+    "Abnormality of the mitochondrion",
+    "Abnormality of the philtrum",
+    "Abnormality of the supraorbital ridges",
+    "Absent septum pellucidum",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,21 @@ PIPELINE_LABEL = 'genetic disorder (HERN_NDEZ_AGUIRRE_NEGRETE_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Bulbous nose",
+    "Deep philtrum",
+    "EEG abnormality",
+    "Global developmental delay",
+    "Obesity",
+    "Posteriorly rotated ears",
+    "Round face",
+    "Seizure",
+    "Wide mouth",
+    "Delayed puberty",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

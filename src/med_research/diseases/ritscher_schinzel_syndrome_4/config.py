@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (RITSCHER_SCHINZEL_SYNDROME_4)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0030331.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Agenesis of corpus callosum",
+    "Delayed ability to sit",
+    "Delayed ability to walk",
+    "Hypotonia",
+    "Impaired toileting ability",
+    "Severe global developmental delay",
+    "Severe intellectual disability",
+    "Cerebellar hypoplasia",
+    "Absent speech",
+    "Dysphagia",
+    "Dysgenesis of the hippocampus",
+    "Micropenis",
+    "Scoliosis",
+    "Strabismus",
+    "Aggressive behavior",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

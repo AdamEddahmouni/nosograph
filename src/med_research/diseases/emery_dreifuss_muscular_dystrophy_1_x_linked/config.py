@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Emery-Dreifuss muscular dystrophy 1, X-linked (EMERY_DREIFUSS_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Emery-Dreifuss muscular dystrophy 1, X-linked
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0100531.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent P wave",
+    "Achilles tendon contracture",
+    "Elbow flexion contracture",
+    "Elevated circulating creatine kinase activity",
+    "First degree atrioventricular block",
+    "Knee flexion contracture",
+    "Loss of ambulation",
+    "Palpitations",
+    "Skeletal muscle atrophy",
+    "Abnormality of the neck",
+    "Atrial arrhythmia",
+    "Atrioventricular block",
+    "Decreased cervical spine flexion due to contractures of posterior cervical muscles",
+    "Myopathy",
+    "Pectus excavatum",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

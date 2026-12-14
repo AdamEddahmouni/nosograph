@@ -8,8 +8,26 @@ PIPELINE_LABEL = "berylliosis (BERYLLIOSIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of berylliosis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal respiratory system physiology",
+    "Hypersensitivity pneumonitis",
+    "Immunologic hypersensitivity",
+    "Abnormal proportion of CD4 T cells",
+    "Abnormal tracheobronchial morphology",
+    "Abnormality on pulmonary function testing",
+    "Cough",
+    "Dyspnea",
+    "Fatigue",
+    "Ground-glass opacification on pulmonary HRCT",
+    "Lymphocytic interstitial pneumonia",
+    "Pharyngitis",
+    "Reduced FEV1/FVC ratio",
+    "Respiratory insufficiency",
+    "Reticulonodular pattern on pulmonary HRCT",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

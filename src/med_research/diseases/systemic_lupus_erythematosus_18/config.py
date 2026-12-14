@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'systemic lupus erythematosus 18 (SYSTEMIC_LUPUS_ERYTHEMATOSUS_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of systemic lupus erythematosus 18
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:1060185.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abdominal distention",
+    "Abdominal pain",
+    "Alopecia",
+    "Anemia",
+    "Anti-dsDNA antibody positivity",
+    "Anti-myeloperoxidase antibody positivity",
+    "Anti-Sm antibody positivity",
+    "Anticardiolipin IgG antibody positivity",
+    "Antinuclear antibody positivity",
+    "Arthritis",
+    "Autoimmune hemolytic anemia",
+    "Bronchiectasis",
+    "Cutaneous photosensitivity",
+    "Decreased total leukocyte count",
+    "Elevated circulating C-reactive protein concentration",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

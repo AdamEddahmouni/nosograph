@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'orofaciodigital syndrome XV (OROFACIODIGITAL_SYNDROME_XV)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of orofaciodigital syndrome XV
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014932.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Agenesis of corpus callosum",
+    "Anteverted nares",
+    "Broad hallux",
+    "Cerebellar vermis hypoplasia",
+    "Duplication of phalanx of hallux",
+    "Flat face",
+    "Hydronephrosis",
+    "Hypertelorism",
+    "Lobulated tongue",
+    "Low-set ears",
+    "Midline notch of upper alveolar ridge",
+    "Molar tooth sign on MRI",
+    "Postaxial hand polydactyly",
+    "Ventriculomegaly",
+    "Wide nasal bridge",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

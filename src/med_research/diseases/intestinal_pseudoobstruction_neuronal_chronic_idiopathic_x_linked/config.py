@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'intestinal pseudoobstruction, neuronal, chronic idiopathic, X-
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of intestinal pseudoobstruction, neuronal, chronic idiopathic, X-linked
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010232.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abdominal distention",
+    "Abnormal facial shape",
+    "Congenital shortened small intestine",
+    "Downslanted palpebral fissures",
+    "Feeding difficulties in infancy",
+    "Hydronephrosis",
+    "Hypertelorism",
+    "Increased mean platelet volume",
+    "Increased size of the mandible",
+    "Intestinal malrotation",
+    "Intestinal pseudo-obstruction",
+    "Low-set ears",
+    "Patent ductus arteriosus",
+    "Pyloric stenosis",
+    "Seizure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'adrenal gland disease (PSEUDOLEPRECHAUNISM_SYNDROME_PATTERSON_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of adrenal gland disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal mandible condylar process morphology",
+    "Abnormal placental size",
+    "Abnormality of ethmoid bone",
+    "Abnormality of limb epiphysis morphology",
+    "Abnormality of the odontoid process",
+    "Bilateral tonic-clonic seizure",
+    "Bladder diverticulum",
+    "Delayed pubic bone ossification",
+    "Delayed skeletal maturation",
+    "Diabetes mellitus",
+    "Flat acetabular roof",
+    "Generalized bronze hyperpigmentation",
+    "Genu valgum",
+    "Hirsutism",
+    "Hyperplasia of the maxilla",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

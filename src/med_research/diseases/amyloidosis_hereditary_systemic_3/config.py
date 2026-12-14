@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'amyloidosis, hereditary systemic 3 (AMYLOIDOSIS_HEREDITARY_SYS
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of amyloidosis, hereditary systemic 3
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0971008.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Acanthosis nigricans",
+    "Amyloid deposition",
+    "Bruising susceptibility",
+    "Cardiac amyloidosis",
+    "Cardiomegaly",
+    "Congestive heart failure",
+    "Conjunctival amyloidosis",
+    "Cutaneous amyloidosis",
+    "Decreased circulating apolipoprotein A-I concentration",
+    "Decreased circulating HDL-C concentration",
+    "Diarrhea",
+    "Dilatation of the cerebral artery",
+    "Dyspnea",
+    "Elevated circulating alkaline phosphatase concentration",
+    "Generalized amyloid deposition",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

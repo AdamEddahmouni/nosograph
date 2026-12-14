@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'immunodeficiency, common variable, 15 (IMMUNODEFICIENCY_COMMON
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of immunodeficiency, common variable, 15
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0958013.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Decreased specific antibody response to unconjugated polysaccharide vaccine",
+    "Recurrent lower respiratory tract infections",
+    "Decreased circulating IgG concentration",
+    "Decreased specific antibody response to protein-conjugated polysaccharide vaccine",
+    "Decreased circulating IgA concentration",
+    "Partial absence of specific antibody response to tetanus vaccine",
+    "Decreased circulating IgM concentration",
+    "Recurrent otitis media",
+    "Complete or near-complete absence of specific antibody response to tetanus vaccine",
+    "Raynaud phenomenon",
+    "Recurrent sinusitis",
+    "Frequent Giardia lamblia infestation",
+    "Recurrent bronchitis",
+    "Recurrent tonsillitis",
+    "Sepsis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

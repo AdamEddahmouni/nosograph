@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'nervous system disease (ANTENATAL_MULTIMINICORE_DISEASE_WITH_A
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the palpebral fissures",
+    "Arthrogryposis multiplex congenita",
+    "Axial muscle weakness",
+    "Bell-shaped thorax",
+    "Clinodactyly",
+    "Cryptorchidism",
+    "Delayed gross motor development",
+    "Dolichocephaly",
+    "Flexion contracture",
+    "High palate",
+    "Increased endomysial connective tissue",
+    "Low-set ears",
+    "Minicore myopathy",
+    "Prominent nasal bridge",
+    "Reduced vital capacity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

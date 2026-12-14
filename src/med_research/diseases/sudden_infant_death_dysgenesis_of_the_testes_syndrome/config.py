@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (SUDDEN_INFANT_DEATH_DYSGENESIS_OF_THE_TESTES
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012124.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Exaggerated startle response",
+    "Feeding difficulties in infancy",
+    "Abnormal pattern of respiration",
+    "Abnormality of the voice",
+    "Ambiguous genitalia, male",
+    "Apnea",
+    "Bradycardia",
+    "Bronchoconstriction",
+    "Cardiorespiratory arrest",
+    "Cryptorchidism",
+    "Dysplastic testis",
+    "Gastroesophageal reflux",
+    "Growth delay",
+    "Hypothermia",
+    "Laryngospasm",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

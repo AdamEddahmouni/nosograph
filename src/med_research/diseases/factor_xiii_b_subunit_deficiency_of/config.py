@@ -8,8 +8,21 @@ PIPELINE_LABEL = 'factor XIII, b subunit, deficiency of (FACTOR_XIII_B_SUBUNIT_D
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of factor XIII, b subunit, deficiency of
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013190.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal bleeding",
+    "Factor XIII subunit B deficiency",
+    "Reduced factor XIII activity",
+    "Abnormal umbilical stump bleeding",
+    "Prolonged bleeding after surgery",
+    "Bruising susceptibility",
+    "Ecchymosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neuromuscular disease (PEROXISOME_BIOGENESIS_DISORDER_TYPE_3B)
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neuromuscular disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009959.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal light-adapted flicker electroretinogram",
+    "Areflexia",
+    "Ataxia",
+    "Dysarthria",
+    "Elevated circulating phytanic acid concentration",
+    "Esodeviation",
+    "Global developmental delay",
+    "Hypotonia",
+    "Intellectual disability",
+    "Nystagmus",
+    "Rod-cone dystrophy",
+    "Sensorineural hearing impairment",
+    "Abnormal bleeding",
+    "Abnormal facial shape",
+    "Depressed nasal ridge",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'nervous system disease (FACIAL_DYSMORPHISM_MACROCEPHALY_MYOPIA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal helix morphology",
+    "Abnormal palate morphology",
+    "Abnormality of the dentition",
+    "Broad forehead",
+    "Broad nail",
+    "Coarse facial features",
+    "Dandy-Walker malformation",
+    "Epicanthus",
+    "Fundus atrophy",
+    "Hemiplegia/hemiparesis",
+    "High forehead",
+    "Hirsutism",
+    "Intellectual disability, progressive",
+    "Intellectual disability, severe",
+    "Macrocephaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

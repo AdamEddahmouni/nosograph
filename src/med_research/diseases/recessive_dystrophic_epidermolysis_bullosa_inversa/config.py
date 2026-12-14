@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (RECESSIVE_DYSTROPHIC_EPIDERMOLYSIS_BULLOSA_I
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Fragile skin",
+    "Abnormal blistering of the skin",
+    "Abnormality of the urinary system",
+    "Anonychia",
+    "Atrophic scars",
+    "Carious teeth",
+    "Gastrointestinal inflammation",
+    "Genital blistering",
+    "Localized skin lesion",
+    "Milia",
+    "Nail dystrophy",
+    "Oral mucosal blisters",
+    "Anemia",
+    "Esophageal stricture",
+    "Growth delay",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

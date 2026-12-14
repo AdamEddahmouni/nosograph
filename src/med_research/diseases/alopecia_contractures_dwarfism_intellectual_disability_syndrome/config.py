@@ -10,8 +10,26 @@ PIPELINE_LABEL = (
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Alopecia",
+    "Hypohidrosis",
+    "Intellectual disability",
+    "Intellectual disability, progressive",
+    "Joint stiffness",
+    "Kyphosis",
+    "Severe short stature",
+    "Sparse hair",
+    "Abnormal helix morphology",
+    "Abnormal toenail morphology",
+    "Abnormality of dental enamel",
+    "Abnormality of the antihelix",
+    "Abnormality of the elbow",
+    "Biparietal narrowing",
+    "Brachydactyly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'musculoskeletal system disease (MITOCHONDRIAL_TRIFUNCTIONAL_PR
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of musculoskeletal system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Areflexia",
+    "Exercise intolerance",
+    "Rhabdomyolysis",
+    "Cardiomyopathy",
+    "Chronic hepatic failure",
+    "Congestive heart failure",
+    "Decreased patellar reflex",
+    "Difficulty climbing stairs",
+    "Diffuse hepatic steatosis",
+    "Failure to thrive in infancy",
+    "Feeding difficulties in infancy",
+    "Hypocalcemia",
+    "Hypoketotic hypoglycemia",
+    "Hypotonia",
+    "Left ventricular hypertrophy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

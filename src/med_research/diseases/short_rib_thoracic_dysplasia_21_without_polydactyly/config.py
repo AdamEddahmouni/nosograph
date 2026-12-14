@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'renal tubule disease (SHORT_RIB_THORACIC_DYSPLASIA_21_WITHOUT_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of renal tubule disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0030356.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Brachydactyly",
+    "Delayed gross motor development",
+    "Delayed speech and language development",
+    "Disproportionate short-limb short stature",
+    "Feeding difficulties",
+    "Hypertrichosis",
+    "Hypotonia",
+    "Narrow chest",
+    "Neonatal respiratory distress",
+    "Short long bone",
+    "Thoracic hypoplasia",
+    "Tube feeding",
+    "Widely spaced teeth",
+    "Dysgenesis of the cerebellar vermis",
+    "Flat face",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

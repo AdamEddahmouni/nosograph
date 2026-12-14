@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'phenotype (RECESSIVE_INTELLECTUAL_DISABILITY_MOTOR_DYSFUNCTION
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Absent speech",
+    "Developmental regression",
+    "Intellectual disability, severe",
+    "Limb joint contracture",
+    "Ankle flexion contracture",
+    "Elbow flexion contracture",
+    "Febrile seizure (within the age range of 3 months to 6 years)",
+    "Knee flexion contracture",
+    "Macroglossia",
+    "Wide mouth",
+    "Abnormal lumbar spine morphology",
+    "Abnormal pinna morphology",
+    "Ankle clonus",
+    "Dysphagia",
+    "Hand tremor",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

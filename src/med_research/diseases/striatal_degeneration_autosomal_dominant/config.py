@@ -8,8 +8,18 @@ PIPELINE_LABEL = 'nervous system disease (STRIATAL_DEGENERATION_AUTOSOMAL_DOMINA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of movement",
+    "Bradykinesia",
+    "Dysarthria",
+    "Dysdiadochokinesis",
+    "Rigidity",
+    "Dysphagia",
+    "Gait disturbance",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

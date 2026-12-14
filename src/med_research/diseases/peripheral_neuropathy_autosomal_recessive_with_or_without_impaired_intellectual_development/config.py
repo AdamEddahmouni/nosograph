@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (PERIPHERAL_NEUROPATHY_AUTOSOMAL_RECESSIVE_WI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0029131.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Ataxia",
+    "Distal muscle weakness",
+    "Hypotonia",
+    "Peripheral axonal neuropathy",
+    "Sensorimotor neuropathy",
+    "Intellectual disability",
+    "Loss of ambulation",
+    "Areflexia of lower limbs",
+    "Mild intellectual disability",
+    "Delayed ability to walk",
+    "Motor delay",
+    "Pes cavus",
+    "Split hand",
+    "Premature ovarian insufficiency",
+    "Short stature",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

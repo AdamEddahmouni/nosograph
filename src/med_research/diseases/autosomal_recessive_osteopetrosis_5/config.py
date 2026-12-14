@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'autosomal recessive osteopetrosis 5 (AUTOSOMAL_RECESSIVE_OSTEO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of autosomal recessive osteopetrosis 5
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009817.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cranial hyperostosis",
+    "Facial palsy",
+    "Hepatomegaly",
+    "Hypochromic microcytic anemia",
+    "Increased bone mineral density",
+    "Increased total leukocyte count",
+    "Irritability",
+    "Mydriasis",
+    "Osteopetrosis",
+    "Proptosis",
+    "Seizure",
+    "Splenomegaly",
+    "Visual impairment",
+    "Cerebral atrophy",
+    "Thrombocytopenia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

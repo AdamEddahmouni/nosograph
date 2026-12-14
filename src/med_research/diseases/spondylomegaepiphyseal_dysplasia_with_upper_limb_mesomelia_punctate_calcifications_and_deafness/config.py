@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'spondylomegaepiphyseal dysplasia with upper limb mesomelia, pu
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of spondylomegaepiphyseal dysplasia with upper limb mesomelia, punctate calcifications, and deafness
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012311.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Beaking of vertebral bodies",
+    "Brachydactyly",
+    "Broad toe",
+    "Cone-shaped epiphyses of the phalanges of the hand",
+    "Cupped ribs",
+    "Delayed ossification of carpal bones",
+    "Disproportionate short stature",
+    "Distal ulnar epiphyseal stippling",
+    "Enlarged epiphyses of the phalanges of the hand",
+    "Enlarged metacarpal epiphyses",
+    "Flat acetabular roof",
+    "Hypoplastic iliac wing",
+    "Hypoplastic pubic bone",
+    "Irregular vertebral endplates",
+    "Lumbar hyperlordosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

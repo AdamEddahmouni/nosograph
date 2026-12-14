@@ -8,8 +8,27 @@ PIPELINE_LABEL = 'motor neuron disease (AUTOSOMAL_RECESSIVE_DISTAL_SPINAL_MUSCUL
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of motor neuron disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011585.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent Achilles reflex",
+    "Decreased compound muscle action potential amplitude",
+    "Decreased motor nerve conduction velocity",
+    "Distal amyotrophy",
+    "Distal muscle weakness",
+    "Foot dorsiflexor weakness",
+    "Hyperactive patellar reflex",
+    "Babinski sign",
+    "Claw hand deformity",
+    "Hammertoe",
+    "Pes cavus",
+    "Progressive",
+    "Spinal muscular atrophy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

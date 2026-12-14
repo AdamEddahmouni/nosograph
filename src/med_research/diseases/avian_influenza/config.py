@@ -8,8 +8,26 @@ PIPELINE_LABEL = "avian influenza (AVIAN_INFLUENZA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of avian influenza
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cough",
+    "Fatigue",
+    "Fever",
+    "Myalgia",
+    "Pharyngitis",
+    "Elevated circulating C-reactive protein concentration",
+    "Ground-glass opacification on pulmonary HRCT",
+    "Headache",
+    "Hypoxemia",
+    "Leukopenia",
+    "Lymphopenia",
+    "Nonproductive cough",
+    "Pulmonary infiltrates",
+    "Thrombocytopenia",
+    "Abdominal pain",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

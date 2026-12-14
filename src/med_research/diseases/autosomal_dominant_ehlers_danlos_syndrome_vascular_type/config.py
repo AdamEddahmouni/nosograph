@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'vascular disease (AUTOSOMAL_DOMINANT_EHLERS_DANLOS_SYNDROME_VA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of vascular disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0007524.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anemia",
+    "Ascending aortic dissection",
+    "Bruising susceptibility",
+    "Combined cystic and ground-glass pattern on pulmonary HRCT",
+    "Cryptorchidism",
+    "Dermal translucency",
+    "Diffuse alveolar hemorrhage",
+    "Finger joint hypermobility",
+    "Hyperextensible skin",
+    "Hypermobility of interphalangeal joints",
+    "Inguinal hernia",
+    "Joint hypermobility",
+    "Metacarpophalangeal joint hyperextensibility",
+    "Nodular pattern on pulmonary HRCT",
+    "Pneumothorax",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neurodevelopmental disorder with congenital cardiac defects an
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurodevelopmental disorder with congenital cardiac defects and variable renal and ocular abnormalities
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0980965.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent speech",
+    "Anteriorly placed anus",
+    "Anteverted ears",
+    "Astigmatism",
+    "Bifid uvula",
+    "Bilateral cryptorchidism",
+    "Cardiomegaly",
+    "Clinodactyly",
+    "Clubbing of toes",
+    "Coloboma",
+    "Constipation",
+    "Delayed ability to sit",
+    "Delayed fine motor development",
+    "Delayed gross motor development",
+    "Downslanted palpebral fissures",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

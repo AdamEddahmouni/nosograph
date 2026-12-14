@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'phenotype (SEVERE_INTELLECTUAL_DISABILITY_EPILEPSY_ANAL_ANOMAL
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Downturned corners of mouth",
+    "Ectopic anus",
+    "Highly arched eyebrow",
+    "Hypertelorism",
+    "Hypoplastic toenails",
+    "Hypotonia",
+    "Intellectual disability, severe",
+    "Seizure",
+    "Aplasia/Hypoplasia of the distal phalanges of the hand",
+    "Aplasia/Hypoplasia of the distal phalanges of the toes",
+    "Cleft palate",
+    "Malar flattening",
+    "Mandibular prognathia",
+    "Plagiocephaly",
+    "Short philtrum",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

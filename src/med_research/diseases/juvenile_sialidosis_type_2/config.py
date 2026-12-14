@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'musculoskeletal system disease (JUVENILE_SIALIDOSIS_TYPE_2)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of musculoskeletal system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Coarse facial features",
+    "Dysostosis multiplex",
+    "Global developmental delay",
+    "Visceromegaly",
+    "Cataract",
+    "Cherry red spot of the macula",
+    "Floppy infant",
+    "Hearing impairment",
+    "Seizure",
+    "Abnormal form of the vertebral bodies",
+    "Abnormal heart morphology",
+    "Abnormality of the kidney",
+    "Abnormality of the respiratory system",
+    "Ataxia",
+    "Corneal opacity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

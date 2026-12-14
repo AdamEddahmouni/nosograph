@@ -8,8 +8,19 @@ PIPELINE_LABEL = 'dislocation (CONGENITAL_PATELLA_DISLOCATION)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of dislocation
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Aplasia/Hypoplasia of the quadriceps",
+    "Arthralgia",
+    "Gait disturbance",
+    "Genu valgum",
+    "Knee flexion contracture",
+    "Limited knee extension",
+    "Myalgia",
+    "Patellar dislocation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

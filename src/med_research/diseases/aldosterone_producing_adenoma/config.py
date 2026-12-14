@@ -8,8 +8,26 @@ PIPELINE_LABEL = "aldosterone-producing adenoma (ALDOSTERONE_PRODUCING_ADENOMA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of aldosterone-producing adenoma
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Decreased circulating renin concentration",
+    "Glucocortocoid-insensitive primary hyperaldosteronism",
+    "Hypokalemia",
+    "Increased circulating cortisol level",
+    "Metabolic alkalosis",
+    "Muscle weakness",
+    "Abnormal T-wave",
+    "Increased urinary potassium",
+    "Muscle spasm",
+    "Nausea",
+    "Palpitations",
+    "Paresthesia",
+    "Epistaxis",
+    "Headache",
+    "Intracranial hemorrhage",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

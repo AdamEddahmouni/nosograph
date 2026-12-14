@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'spondyloepiphyseal dysplasia with coronal craniosynostosis, ca
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of spondyloepiphyseal dysplasia with coronal craniosynostosis, cataracts, cleft palate, and intellectual disability
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal bone ossification",
+    "Abnormality of the femoral neck or head region",
+    "Abnormality of the skull base",
+    "Anterior plagiocephaly",
+    "Anteverted nares",
+    "Brachycephaly",
+    "Cataract",
+    "Coxa valga",
+    "Delayed patellar ossification",
+    "Depressed nasal bridge",
+    "Downturned corners of mouth",
+    "Epicanthus",
+    "Flat acetabular roof",
+    "Flattened epiphysis",
+    "Global developmental delay",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

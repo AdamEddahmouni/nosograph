@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Meester-Loeys syndrome (MEESTER_LOEYS_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Meester-Loeys syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010515.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Relative macrocephaly",
+    "Ventriculomegaly",
+    "Malar flattening",
+    "Aortic root aneurysm",
+    "Downslanted palpebral fissures",
+    "Joint hypermobility",
+    "Hypertelorism",
+    "Frontal bossing",
+    "Gingival overgrowth",
+    "Hypertrichosis",
+    "Proptosis",
+    "Dolichocephaly",
+    "Joint contracture",
+    "Pes planus",
+    "Broad distal phalanx of finger",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

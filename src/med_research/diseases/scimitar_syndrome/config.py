@@ -8,8 +8,26 @@ PIPELINE_LABEL = "scimitar syndrome (SCIMITAR_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of scimitar syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal cardiovascular system morphology",
+    "Abnormal heart morphology",
+    "Abnormal lung morphology",
+    "Abnormal vena cava morphology",
+    "Atrial septal defect",
+    "Coarctation of aorta",
+    "Congestive heart failure",
+    "Dextrocardia",
+    "Pulmonary artery hypoplasia",
+    "Pulmonary hypoplasia",
+    "Ventricular septal defect",
+    "Abnormal hemidiaphragm morphology",
+    "Anomalous pulmonary venous return",
+    "Bronchogenic cyst",
+    "Cough",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

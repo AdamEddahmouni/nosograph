@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'phenotype (CRANIODIGITAL_SYNDROME_INTELLECTUAL_DISABILITY_SYND
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal dermatoglyphics",
+    "Abnormal hair pattern",
+    "Brachycephaly",
+    "Finger syndactyly",
+    "Generalized hirsutism",
+    "Intellectual disability",
+    "Long eyelashes",
+    "Micrognathia",
+    "Narrow nasal bridge",
+    "Short nose",
+    "Short stature",
+    "Thick eyebrow",
+    "Thick hair",
+    "Spina bifida occulta",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

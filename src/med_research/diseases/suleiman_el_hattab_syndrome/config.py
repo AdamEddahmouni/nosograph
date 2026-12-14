@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (SULEIMAN_EL_HATTAB_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0033532.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cryptorchidism",
+    "Epicanthus",
+    "Feeding difficulties",
+    "Generalized hypotonia",
+    "Global developmental delay",
+    "Highly arched eyebrow",
+    "Hypertelorism",
+    "Low-set ears",
+    "Microcephaly",
+    "Periorbital fullness",
+    "Protruding ear",
+    "Synophrys",
+    "Thick eyebrow",
+    "Wide nasal bridge",
+    "Failure to thrive",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

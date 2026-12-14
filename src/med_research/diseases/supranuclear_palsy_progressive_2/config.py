@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'supranuclear palsy, progressive, 2 (SUPRANUCLEAR_PALSY_PROGRES
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of supranuclear palsy, progressive, 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012278.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Neuronal loss in central nervous system",
+    "Akinesia",
+    "Apathy",
+    "Axial dystonia",
+    "Blurred vision",
+    "Bradykinesia",
+    "Diplopia",
+    "Dysarthria",
+    "Dysphagia",
+    "Eyelid apraxia",
+    "Falls",
+    "Frontal release signs",
+    "Frontolimbic dementia",
+    "Gait imbalance",
+    "Gliosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

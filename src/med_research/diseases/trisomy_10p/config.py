@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (TRISOMY_10P)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Growth delay",
+    "Intellectual disability",
+    "Intrauterine growth retardation",
+    "Small for gestational age",
+    "Abnormal facial shape",
+    "Abnormal foot morphology",
+    "Abnormal lip morphology",
+    "Abnormality of the ear",
+    "Abnormality of the eye",
+    "Abnormality of the genitourinary system",
+    "Abnormality of the hand",
+    "Abnormality of the nose",
+    "Abnormality of the skeletal system",
+    "Dolichocephaly",
+    "High forehead",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

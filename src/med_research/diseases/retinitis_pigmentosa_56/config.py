@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'retinitis pigmentosa 56 (RETINITIS_PIGMENTOSA_56)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of retinitis pigmentosa 56
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013314.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Reduced visual acuity",
+    "Visual field defect",
+    "Attenuation of retinal blood vessels",
+    "Optic disc pallor",
+    "Spicular pigmentation of the retina",
+    "Retinal pigment epithelial atrophy",
+    "Posterior subcapsular cataract",
+    "Nuclear cataract",
+    "Posterior staphyloma",
+    "Nyctalopia",
+    "Pigmentary retinopathy",
+    "Rod-cone dystrophy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

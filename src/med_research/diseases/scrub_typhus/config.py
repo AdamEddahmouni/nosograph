@@ -8,8 +8,26 @@ PIPELINE_LABEL = "scrub typhus (SCRUB_TYPHUS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of scrub typhus
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cough",
+    "Fever",
+    "Hyperhidrosis",
+    "Lethargy",
+    "Myalgia",
+    "Reduced consciousness",
+    "Skin rash",
+    "Abdominal pain",
+    "Anterior uveitis",
+    "Gangrene",
+    "Headache",
+    "Hypotension",
+    "Lymphadenopathy",
+    "Macule",
+    "Nausea and vomiting",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

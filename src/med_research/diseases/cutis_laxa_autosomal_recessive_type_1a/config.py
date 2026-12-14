@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (CUTIS_LAXA_AUTOSOMAL_RECESSIVE_TYPE_1A)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009052.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal cutaneous elastic fiber morphology",
+    "Cutis laxa",
+    "Emphysema",
+    "Recurrent respiratory infections",
+    "Redundant skin",
+    "Aortic regurgitation",
+    "Hypotonia",
+    "Inguinal hernia",
+    "Peripheral pulmonary artery stenosis",
+    "Premature sagging cheeks",
+    "Bladder diverticulum",
+    "Supravalvular aortic stenosis",
+    "Arachnodactyly",
+    "Ascending tubular aorta aneurysm",
+    "Joint hypermobility",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

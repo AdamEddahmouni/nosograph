@@ -8,8 +8,24 @@ PIPELINE_LABEL = 'neurodevelopmental disorder with microcephaly, hypotonia, and 
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurodevelopmental disorder with microcephaly, hypotonia, and absent language
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859287.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent speech",
+    "Aggressive behavior",
+    "Global developmental delay",
+    "Hearing impairment",
+    "Hypotonia",
+    "Inability to walk",
+    "Microcephaly",
+    "Motor delay",
+    "Severe intellectual disability",
+    "Attention deficit hyperactivity disorder",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

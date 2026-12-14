@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'nervous system disease (SANDHOFF_DISEASE_JUVENILE_FORM)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Ataxia",
+    "Abnormal pyramidal sign",
+    "Cerebellar atrophy",
+    "Cognitive impairment",
+    "Dysarthria",
+    "Failure to thrive",
+    "Gait disturbance",
+    "Incoordination",
+    "Proximal muscle weakness",
+    "Skeletal muscle atrophy",
+    "Abnormality of extrapyramidal motor function",
+    "Acroparesthesia",
+    "Cerebral atrophy",
+    "Constipation",
+    "Diarrhea",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

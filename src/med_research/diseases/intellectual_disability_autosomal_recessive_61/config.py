@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'intellectual disability, autosomal recessive 61 (INTELLECTUAL_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of intellectual disability, autosomal recessive 61
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0030915.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Hypotonia",
+    "Intellectual disability",
+    "Axial hypotonia",
+    "Bulbous nose",
+    "High palate",
+    "Hyperreflexia",
+    "Infantile spasms",
+    "Long face",
+    "Prominent fingertip pads",
+    "Spasticity",
+    "Tonic seizure",
+    "Aggressive behavior",
+    "Atonic seizure",
+    "Babinski sign",
+    "Brain atrophy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

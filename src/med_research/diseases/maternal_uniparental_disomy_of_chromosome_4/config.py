@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (MATERNAL_UNIPARENTAL_DISOMY_OF_CHROMOSOME_4)
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abetalipoproteinemia",
+    "Abnormal erythrocyte morphology",
+    "Abnormality of the nervous system",
+    "Acanthocytosis",
+    "Ataxia",
+    "Calf muscle pseudohypertrophy",
+    "Chaddock reflex",
+    "Decreased body weight",
+    "Decreased LDL cholesterol concentration",
+    "Delayed speech and language development",
+    "Depression",
+    "Diarrhea",
+    "Dysmetria",
+    "Elevated circulating creatine kinase concentration",
+    "Fat malabsorption",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

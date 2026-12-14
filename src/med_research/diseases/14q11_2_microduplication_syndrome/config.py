@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (14Q11_2_MICRODUPLICATION_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Delayed speech and language development",
+    "Neurodevelopmental delay",
+    "Aggressive behavior",
+    "Attention deficit hyperactivity disorder",
+    "Generalized hypotonia",
+    "Intellectual disability",
+    "Microcephaly",
+    "Obesity",
+    "Polyphagia",
+    "Acanthosis nigricans",
+    "Autism",
+    "Depressed nasal bridge",
+    "Epicanthus",
+    "Exaggerated cupid's bow",
+    "Feeding difficulties in infancy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

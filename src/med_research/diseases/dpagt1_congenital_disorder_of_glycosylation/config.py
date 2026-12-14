@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'congenital disorder of glycosylation type I (DPAGT1_CONGENITAL
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of congenital disorder of glycosylation type I
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011964.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Clinodactyly of the 5th finger",
+    "Exotropia",
+    "Global developmental delay",
+    "Hypotonia",
+    "Hypsarrhythmia",
+    "Infantile spasms",
+    "Microcephaly",
+    "Single transverse palmar crease",
+    "Type I transferrin isoform profile",
+    "Aggressive behavior",
+    "Apnea",
+    "Cataract",
+    "Cryptorchidism",
+    "Elevated circulating hepatic transaminase concentration",
+    "Flexion contracture",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

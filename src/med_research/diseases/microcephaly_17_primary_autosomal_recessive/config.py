@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'microcephaly 17, primary, autosomal recessive (MICROCEPHALY_17
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of microcephaly 17, primary, autosomal recessive
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014908.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Delayed early-childhood social milestone development",
+    "Delayed fine motor development",
+    "Delayed gross motor development",
+    "Delayed speech and language development",
+    "Global developmental delay",
+    "Intellectual disability",
+    "Macrotia",
+    "Primary microcephaly",
+    "Simplified gyral pattern",
+    "Thick vermilion border",
+    "Hypoplasia of the corpus callosum",
+    "Hyperreflexia",
+    "Hypertonia",
+    "Sloping forehead",
+    "Low anterior hairline",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

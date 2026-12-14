@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'reproductive system disease (17_20_LYASE_DEFICIENCY_ISOLATED)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of reproductive system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of circulating corticosterone level",
+    "Absence of secondary sex characteristics",
+    "Decreased circulating androgen level",
+    "Decreased fertility",
+    "Decreased serum estradiol",
+    "Decreased serum testosterone concentration",
+    "Delayed puberty",
+    "Delayed skeletal maturation",
+    "Dysmenorrhea",
+    "Elevated circulating follicle stimulating hormone level",
+    "Elevated circulating luteinizing hormone level",
+    "Enlarged polycystic ovaries",
+    "Hypergonadotropic hypogonadism",
+    "Hypoplasia of the uterus",
+    "Hypospadias",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

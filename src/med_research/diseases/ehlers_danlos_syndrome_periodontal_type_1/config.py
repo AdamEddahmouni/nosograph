@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Ehlers-Danlos syndrome, periodontal type 1 (EHLERS_DANLOS_SYND
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Ehlers-Danlos syndrome, periodontal type 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0020684.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Pretibial plaque",
+    "Gingival fragility",
+    "Bruising susceptibility",
+    "Periodontitis",
+    "Gingival recession",
+    "Gingival bleeding",
+    "Fragile skin",
+    "Hyperextensible skin",
+    "Atrophic scars",
+    "Joint hypermobility",
+    "Prominent superficial veins",
+    "Arthralgia",
+    "Scoliosis",
+    "Umbilical hernia",
+    "Joint dislocation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

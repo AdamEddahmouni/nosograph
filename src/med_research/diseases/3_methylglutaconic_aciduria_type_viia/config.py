@@ -8,8 +8,29 @@ PIPELINE_LABEL = '3-methylglutaconic aciduria, type VIIA (3_METHYLGLUTACONIC_ACI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of 3-methylglutaconic aciduria, type VIIA
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859237.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "3-Methylglutaconic aciduria",
+    "Delayed speech and language development",
+    "Global developmental delay",
+    "Decreased total neutrophil count",
+    "Hypotonia",
+    "Anemia",
+    "Secondary microcephaly",
+    "Atypical absence seizure",
+    "Abnormal periventricular white matter morphology",
+    "Cerebellar atrophy",
+    "Absent speech",
+    "Anisopoikilocytosis",
+    "Bilateral tonic-clonic seizure",
+    "Delayed CNS myelination",
+    "Myoclonic seizure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

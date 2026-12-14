@@ -8,8 +8,16 @@ PIPELINE_LABEL = 'metabolic disease (ADENOSINE_MONOPHOSPHATE_DEAMINASE_DEFICIENC
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of metabolic disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Exercise-induced muscle fatigue",
+    "Exercise-induced myalgia",
+    "Limb muscle weakness",
+    "Muscle spasm",
+    "Myalgia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Aicardi-Goutieres syndrome 5 (AICARDI_GOUTIERES_SYNDROME_5)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Aicardi-Goutieres syndrome 5
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013059.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Global developmental delay",
+    "Increased circulating interferon-gamma concentration",
+    "Leukodystrophy",
+    "Basal ganglia calcification",
+    "CSF lymphocytic pleiocytosis",
+    "Intracerebral periventricular calcifications",
+    "Chilblains",
+    "Spasticity",
+    "Irritability",
+    "Arthropathy",
+    "Axial hypotonia",
+    "Deep white matter hypodensities",
+    "Dry skin",
+    "Feeding difficulties in infancy",
+    "Flexion contracture",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

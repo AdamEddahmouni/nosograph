@@ -8,8 +8,24 @@ PIPELINE_LABEL = 'ectodermal dysplasia 4, hair/nail type (ECTODERMAL_DYSPLASIA_4
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of ectodermal dysplasia 4, hair/nail type
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011177.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent eyebrow",
+    "Absent eyelashes",
+    "Alopecia",
+    "Congenital onychodystrophy",
+    "Nail dystrophy",
+    "Sparse body hair",
+    "Brittle hair",
+    "Onycholysis",
+    "Pili torti",
+    "Temporal hypotrichosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'gastrointestinal defect and immunodeficiency syndrome (GASTROI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of gastrointestinal defect and immunodeficiency syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Ectopic calcification",
+    "Gastrointestinal atresia",
+    "Intestinal atresia",
+    "Severe combined immunodeficiency",
+    "Abdominal distention",
+    "Absent eyebrow",
+    "Bloody diarrhea",
+    "Immunodeficiency",
+    "Intrauterine growth retardation",
+    "Jejunoileal ulceration",
+    "Polyhydramnios",
+    "Sparse hair",
+    "Abnormality of the ductus choledochus",
+    "Alopecia of scalp",
+    "Hypoplasia of the thymus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

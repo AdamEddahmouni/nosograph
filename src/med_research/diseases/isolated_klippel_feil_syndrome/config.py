@@ -8,8 +8,26 @@ PIPELINE_LABEL = "isolated Klippel-Feil syndrome (ISOLATED_KLIPPEL_FEIL_SYNDROME
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of isolated Klippel-Feil syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal vertebral segmentation and fusion",
+    "Abnormality of the vertebral column",
+    "Cervical C2/C3 vertebral fusion",
+    "Facial asymmetry",
+    "Limitation of neck motion",
+    "Low posterior hairline",
+    "Short neck",
+    "Webbed neck",
+    "Abnormal rib morphology",
+    "Abnormality of the genitourinary system",
+    "Abnormality of the shoulder",
+    "Congenital muscular torticollis",
+    "Headache",
+    "Hearing impairment",
+    "Neck pain",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

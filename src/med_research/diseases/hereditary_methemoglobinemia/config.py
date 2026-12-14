@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (HEREDITARY_METHEMOGLOBINEMIA)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cyanosis",
+    "Methemoglobinemia",
+    "Abnormal nail morphology",
+    "Abnormality of the nervous system",
+    "Exertional dyspnea",
+    "Lip discoloration",
+    "Athetosis",
+    "Blue sclerae",
+    "Cerebellar atrophy",
+    "Cerebral hypomyelination",
+    "Esotropia",
+    "Frontal cortical atrophy",
+    "Global brain atrophy",
+    "Global developmental delay",
+    "Intellectual disability, severe",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

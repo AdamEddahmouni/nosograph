@@ -8,8 +8,28 @@ PIPELINE_LABEL = 'growth hormone secreting pituitary adenoma 1 (GROWTH_HORMONE_S
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of growth hormone secreting pituitary adenoma 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0007052.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Pituitary prolactin cell adenoma",
+    "Pituitary adenoma",
+    "Acral overgrowth",
+    "Cardiomyopathy",
+    "Coarse facial features",
+    "Elevated circulating growth hormone concentration",
+    "Galactorrhea",
+    "Hypertension",
+    "Increased circulating insulin-like growth factor 1 concentration",
+    "Increased circulating prolactin concentration",
+    "Irregular menstruation",
+    "Left ventricular hypertrophy",
+    "Pituitary growth hormone cell adenoma",
+    "Typified by somatic mosaicism",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,23 @@ PIPELINE_LABEL = "Mayer-Rokitansky-Kuster-Hauser syndrome (MAYER_ROKITANSKY_KUST
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Mayer-Rokitansky-Kuster-Hauser syndrome
-SYMPTOMS = []
+SYMPTOMS = [
+    "Abnormal female external genitalia morphology",
+    "Aplasia of the fallopian tube",
+    "Congenital onset",
+    "Downslanted palpebral fissures",
+    "Hematocolpos",
+    "Abnormal rib morphology",
+    "Multicystic kidney dysplasia",
+    "Sprengel anomaly",
+    "Primary amenorrhea",
+    "Cerebellar cyst",
+    "Unilateral renal agenesis",
+    "MONDO_0016064",
+    "Azoospermia",
+    "Bicornuate uterus",
+    "MONDO_0018470",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

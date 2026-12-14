@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'skin disease (DYSKERATOSIS_CONGENITA_DIGENIC)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of skin disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0031057.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal skin pigmentation",
+    "Alopecia",
+    "Nail dystrophy",
+    "Sparse eyelashes",
+    "Short telomere length",
+    "Decreased circulating IgA concentration",
+    "Oral leukoplakia",
+    "Recurrent infections",
+    "Decreased circulating IgM concentration",
+    "Short stature",
+    "Abnormal palmar dermatoglyphics",
+    "Abnormality of the dentition",
+    "Anemia",
+    "Basal cell carcinoma",
+    "Bilateral ptosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

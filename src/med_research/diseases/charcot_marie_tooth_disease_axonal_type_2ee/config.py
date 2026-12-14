@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'nervous system disease (CHARCOT_MARIE_TOOTH_DISEASE_AXONAL_TYP
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032728.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Peripheral axonal neuropathy",
+    "Hepatic steatosis",
+    "Areflexia",
+    "Decreased distal sensory nerve action potential",
+    "Distal amyotrophy",
+    "Distal muscle weakness",
+    "Elevated circulating hepatic transaminase concentration",
+    "EMG: chronic denervation signs",
+    "Foot dorsiflexor weakness",
+    "Gait disturbance",
+    "Hammertoe",
+    "Hyporeflexia",
+    "Impaired distal tactile sensation",
+    "Increased CSF lactate",
+    "Mildly elevated creatine kinase",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

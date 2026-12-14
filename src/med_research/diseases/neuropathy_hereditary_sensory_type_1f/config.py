@@ -8,8 +8,24 @@ PIPELINE_LABEL = 'peripheral nervous system disease (NEUROPATHY_HEREDITARY_SENSO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of peripheral nervous system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014286.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Sensory axonal neuropathy",
+    "Hallux valgus",
+    "Impaired pain sensation",
+    "Hypoesthesia",
+    "Metatarsal fracture",
+    "Neuropathic arthropathy",
+    "Hyperkeratosis",
+    "Hyporeflexia of lower limbs",
+    "Osteolytic defects of the phalanges of the hand",
+    "Osteomyelitis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

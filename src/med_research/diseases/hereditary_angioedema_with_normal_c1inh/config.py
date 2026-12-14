@@ -8,8 +8,22 @@ PIPELINE_LABEL = 'hereditary angioedema with normal C1Inh (HEREDITARY_ANGIOEDEMA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hereditary angioedema with normal C1Inh
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Angioedema",
+    "Edema of the upper limbs",
+    "Facial edema",
+    "Intestinal edema",
+    "Laryngeal edema",
+    "Abdominal pain",
+    "Abnormal bleeding",
+    "Asthma",
+    "Genital edema",
+    "Tongue edema",
+    "Fatigue",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

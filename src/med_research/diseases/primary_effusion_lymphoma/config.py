@@ -8,8 +8,19 @@ PIPELINE_LABEL = "Primary Effusion Lymphoma (PRIMARY_EFFUSION_LYMPHOMA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Primary Effusion Lymphoma
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abdominal distention",
+    "Abdominal pain",
+    "Abnormality of the peritoneum",
+    "B-cell lymphoma",
+    "Dyspnea",
+    "Pericardial effusion",
+    "Pleural effusion",
+    "Immunodeficiency",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

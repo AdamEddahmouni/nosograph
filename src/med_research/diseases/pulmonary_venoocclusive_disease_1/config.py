@@ -8,8 +8,20 @@ PIPELINE_LABEL = 'lung disease (PULMONARY_VENOOCCLUSIVE_DISEASE_1)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of lung disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0020713.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormally loud pulmonic component of the second heart sound",
+    "Centrilobular ground-glass opacification on pulmonary HRCT",
+    "Interlobular septal thickening",
+    "Elevated jugular venous pressure",
+    "Pulmonary arterial hypertension",
+    "Pulmonary venous occlusion",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

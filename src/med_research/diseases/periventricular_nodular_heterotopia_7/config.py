@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'periventricular nodular heterotopia 7 (PERIVENTRICULAR_NODULAR
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of periventricular nodular heterotopia 7
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014966.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Global developmental delay",
+    "Gray matter heterotopia",
+    "Periventricular nodular heterotopia",
+    "2-3 toe syndactyly",
+    "Axial hypotonia",
+    "Cleft palate",
+    "Cryptorchidism",
+    "Clinodactyly of the 5th finger",
+    "Hypotonia",
+    "Micrognathia",
+    "Persistent head lag",
+    "1-4 toe syndactyly",
+    "4-5 finger cutaneous syndactyly",
+    "Anteverted nares",
+    "Ataxia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

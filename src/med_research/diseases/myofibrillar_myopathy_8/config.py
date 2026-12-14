@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'musculoskeletal system disease (MYOFIBRILLAR_MYOPATHY_8)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of musculoskeletal system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014993.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Hypernasal speech",
+    "Hyporeflexia",
+    "Limb muscle weakness",
+    "Muscle weakness",
+    "Myopathic facies",
+    "Difficulty climbing stairs",
+    "Dysphagia",
+    "High palate",
+    "Central core regions in muscle fibers",
+    "Centrally nucleated skeletal muscle fibers",
+    "Pes planus",
+    "Scapular winging",
+    "Elevated circulating creatine kinase activity",
+    "Gowers sign",
+    "Joint hypermobility",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'citrullinemia, type II, adult-onset (CITRULLINEMIA_TYPE_II_ADU
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of citrullinemia, type II, adult-onset
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011326.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Elevated plasma citrulline",
+    "Elevated circulating alanine aminotransferase concentration",
+    "Hepatic steatosis",
+    "Elevated gamma-glutamyltransferase level",
+    "Hepatic fibrosis",
+    "Hyperammonemia",
+    "Portal inflammation",
+    "Ballooning hepatocyte degeneration",
+    "Confusion",
+    "Pancreatitis",
+    "Coma",
+    "Hepatocellular carcinoma",
+    "Argininosuccinic aciduria",
+    "Cerebral edema",
+    "Hyperargininemia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'central nervous system calcification-deafness-tubular acidosis
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of central nervous system calcification-deafness-tubular acidosis-anemia syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Absent brainstem auditory responses",
+    "Absent speech",
+    "Atopic dermatitis",
+    "Axial hypotonia",
+    "Cerebellar hypoplasia",
+    "Developmental regression",
+    "Diffuse cerebral atrophy",
+    "Gliosis",
+    "Growth delay",
+    "Head titubation",
+    "Hyperreflexia",
+    "Hypochromic microcytic anemia",
+    "Increased circulating ferritin concentration",
+    "Seizure",
+    "Spastic tetraplegia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

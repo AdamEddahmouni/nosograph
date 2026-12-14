@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'pituitary adenoma 3, multiple types (PITUITARY_ADENOMA_3_MULTI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of pituitary adenoma 3, multiple types
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0054665.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Acral overgrowth",
+    "Elevated circulating growth hormone concentration",
+    "Hyperpigmentation of the skin",
+    "Increased circulating ACTH level",
+    "Increased circulating cortisol level",
+    "Increased circulating prolactin concentration",
+    "Pituitary corticotropic cell adenoma",
+    "Pituitary growth hormone cell adenoma",
+    "Typified by somatic mosaicism",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

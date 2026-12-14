@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'interstitial lung disease due to ABCA3 deficiency (INTERSTITIA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of interstitial lung disease due to ABCA3 deficiency
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012582.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Ground-glass opacification",
+    "Reticular pattern on pulmonary HRCT",
+    "Intraalveolar phospholipid accumulation",
+    "Neonatal respiratory distress",
+    "Cystic pattern on pulmonary HRCT",
+    "Bronchial wall thickening",
+    "Neonatal death",
+    "Desquamative interstitial pneumonitis",
+    "Honeycomb lung",
+    "Nonspecific interstitial pneumonia",
+    "Crazy paving pattern",
+    "Paraseptal emphysema",
+    "Death in infancy",
+    "Nodular pattern on pulmonary HRCT",
+    "Pulmonary fibrosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

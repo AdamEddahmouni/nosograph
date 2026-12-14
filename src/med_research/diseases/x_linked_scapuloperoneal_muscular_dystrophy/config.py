@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'X-linked scapuloperoneal muscular dystrophy (X_LINKED_SCAPULOP
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of X-linked scapuloperoneal muscular dystrophy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010400.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Elevated circulating creatine kinase activity",
+    "Foot dorsiflexor weakness",
+    "Hyporeflexia",
+    "Forearm supination contracture",
+    "Achilles tendon contracture",
+    "Complete right bundle branch block",
+    "Knee flexion contracture",
+    "Lower limb muscle weakness",
+    "Myofibrillar myopathy",
+    "Proximal muscle weakness",
+    "Scapular winging",
+    "Scapuloperoneal myopathy",
+    "Skeletal muscle atrophy",
+    "Steppage gait",
+    "Waddling gait",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

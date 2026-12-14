@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neurocardiorenal malformation syndrome (NEUROCARDIORENAL_MALFO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurocardiorenal malformation syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0980704.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "2-3 toe cutaneous syndactyly",
+    "2-3 toe syndactyly",
+    "3-4 finger cutaneous syndactyly",
+    "Abnormal cortical gyration",
+    "Absent speech",
+    "Aggressive behavior",
+    "Alopecia",
+    "Asthma",
+    "Axial hypotonia",
+    "Bilateral cryptorchidism",
+    "Bradycardia",
+    "Broad-based gait",
+    "Bronchitis",
+    "Bruxism",
+    "Cerebellar vermis hypoplasia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

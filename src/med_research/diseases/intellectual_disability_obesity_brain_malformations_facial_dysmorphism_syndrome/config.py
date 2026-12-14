@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'phenotype (INTELLECTUAL_DISABILITY_OBESITY_BRAIN_MALFORMATIONS
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal facial shape",
+    "Abnormality of brain morphology",
+    "Brachycephaly",
+    "Cerebellar hypoplasia",
+    "Cerebral cortical atrophy",
+    "Clinodactyly of the 5th finger",
+    "Congenital hypothyroidism",
+    "Congenital stationary night blindness",
+    "Downturned corners of mouth",
+    "Global developmental delay",
+    "Hypertelorism",
+    "Hypoplasia of the corpus callosum",
+    "Hypotonia",
+    "Intellectual disability, severe",
+    "Large fleshy ears",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

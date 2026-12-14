@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (SYNDROMIC_MULTISYSTEM_AUTOIMMUNE_DISEASE_DUE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013245.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal facial shape",
+    "Camptodactyly",
+    "Choanal atresia",
+    "Convex nasal ridge",
+    "Decreased circulating IgA concentration",
+    "Delayed skeletal maturation",
+    "Failure to thrive in infancy",
+    "Feeding difficulties in infancy",
+    "Frontal bossing",
+    "Gastroesophageal reflux",
+    "Global developmental delay",
+    "Hallux valgus",
+    "Hashimoto thyroiditis",
+    "Hypersplenism",
+    "Hypertelorism",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

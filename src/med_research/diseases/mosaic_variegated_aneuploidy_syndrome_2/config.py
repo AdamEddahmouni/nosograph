@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'mosaic variegated aneuploidy syndrome 2 (MOSAIC_VARIEGATED_ANE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of mosaic variegated aneuploidy syndrome 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013582.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Aortic regurgitation",
+    "Blepharophimosis",
+    "Bulbous nose",
+    "Clinodactyly of the 5th finger",
+    "Craniosynostosis",
+    "Decreased response to growth hormone stimulation test",
+    "Delayed skeletal maturation",
+    "Dolichocephaly",
+    "Downslanted palpebral fissures",
+    "Frontal bossing",
+    "Growth delay",
+    "Hypotelorism",
+    "Intellectual disability",
+    "Long face",
+    "Low-set ears",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

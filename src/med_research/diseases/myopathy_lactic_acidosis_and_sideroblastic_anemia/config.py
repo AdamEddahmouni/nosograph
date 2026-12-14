@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (MYOPATHY_LACTIC_ACIDOSIS_AND_SIDEROBLASTIC_A
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of metabolism/homeostasis",
+    "Anemia",
+    "Distichiasis",
+    "EMG abnormality",
+    "Generalized limb muscle atrophy",
+    "High palate",
+    "Hypotonia",
+    "Lactic acidosis",
+    "Long philtrum",
+    "Micrognathia",
+    "Mitochondrial myopathy",
+    "Myopathy",
+    "Delayed puberty",
+    "Glaucoma",
+    "Intellectual disability",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

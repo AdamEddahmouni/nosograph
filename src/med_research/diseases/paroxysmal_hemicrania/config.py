@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'Paroxysmal Hemicrania (PAROXYSMAL_HEMICRANIA)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Paroxysmal Hemicrania
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Migraine",
+    "Recurrent paroxysmal headache",
+    "Conjunctival hyperemia",
+    "Epiphora",
+    "Flushing",
+    "Phonophobia",
+    "Photophobia",
+    "Ptosis",
+    "Rhinitis",
+    "Rhinorrhea",
+    "Diabetes mellitus",
+    "Hypertension",
+    "Miosis",
+    "Nausea and vomiting",
+    "Neck pain",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'eye disease (CUTIS_LAXA_AUTOSOMAL_DOMINANT_1)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of eye disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0007411.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Peripheral pulmonary artery stenosis",
+    "Redundant skin",
+    "Bronchiectasis",
+    "Cutis laxa",
+    "Emphysema",
+    "Inguinal hernia",
+    "Congestive heart failure",
+    "Convex nasal ridge",
+    "Dyspnea",
+    "Uterine prolapse",
+    "Ventricular septal defect",
+    "Long philtrum",
+    "Aortic regurgitation",
+    "Mitral regurgitation",
+    "Prematurely aged appearance",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

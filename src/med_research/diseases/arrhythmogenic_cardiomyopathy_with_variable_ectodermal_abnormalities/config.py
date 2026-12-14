@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'arrhythmogenic cardiomyopathy with variable ectodermal abnorma
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of arrhythmogenic cardiomyopathy with variable ectodermal abnormalities
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0957795.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Dilated cardiomyopathy",
+    "Notched primary central incisor",
+    "Left ventricular systolic dysfunction",
+    "Dry hair",
+    "Failure to thrive",
+    "Coarse hair",
+    "Myocardial fibrosis",
+    "Myofiber disarray",
+    "Sparse scalp hair",
+    "Motor delay",
+    "High anterior hairline",
+    "Woolly scalp hair",
+    "Mitral regurgitation",
+    "Tricuspid regurgitation",
+    "Depressed nasal bridge",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

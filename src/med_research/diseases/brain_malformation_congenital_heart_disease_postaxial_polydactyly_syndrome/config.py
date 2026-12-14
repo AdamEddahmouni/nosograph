@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'phenotype (BRAIN_MALFORMATION_CONGENITAL_HEART_DISEASE_POSTAXI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal pinna morphology",
+    "Anteverted nares",
+    "Depressed nasal bridge",
+    "Everted lower lip vermilion",
+    "Hypotonia",
+    "Intrauterine growth retardation",
+    "Long philtrum",
+    "Nail dystrophy",
+    "Postaxial hand polydactyly",
+    "Severe global developmental delay",
+    "Short stature",
+    "Upslanted palpebral fissure",
+    "Ventricular septal defect",
+    "Alopecia",
+    "Aplasia/Hypoplasia of the cerebellar vermis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

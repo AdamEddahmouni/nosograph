@@ -10,8 +10,13 @@ PIPELINE_LABEL = (
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of foveal hypoplasia-presenile cataract syndrome
-SYMPTOMS = []
+SYMPTOMS = [
+    "Hypoplasia of the fovea",
+    "Visual impairment",
+    "Presenile cataracts",
+    "Autosomal dominant inheritance",
+    "Congenital nystagmus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

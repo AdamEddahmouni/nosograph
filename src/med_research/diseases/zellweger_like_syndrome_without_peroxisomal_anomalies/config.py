@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (ZELLWEGER_LIKE_SYNDROME_WITHOUT_PEROXISOMAL_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Anteverted nares",
+    "Bilateral single transverse palmar creases",
+    "Epicanthus",
+    "Frontal bossing",
+    "Global developmental delay",
+    "High forehead",
+    "High palate",
+    "Hyporeflexia",
+    "Hypotonia",
+    "Intellectual disability, severe",
+    "Mask-like facies",
+    "Microcephaly",
+    "Pointed chin",
+    "Upslanted palpebral fissure",
+    "Wide nasal bridge",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

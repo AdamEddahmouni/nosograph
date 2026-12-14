@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (HETEROTOPIA_PERIVENTRICULAR_X_LINKED_DOMINAN
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010233.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bone marrow maturation arrest",
+    "Cerebellar hypoplasia",
+    "Cerebral hemorrhage",
+    "Clinodactyly",
+    "Recurrent infections",
+    "Short finger",
+    "Syndactyly",
+    "Thin corpus callosum",
+    "Hypoplasia of the corpus callosum",
+    "Patent ductus arteriosus",
+    "Stroke",
+    "Strabismus",
+    "Bicuspid aortic valve",
+    "Abnormality of neuronal migration",
+    "Abnormality of the coagulation cascade",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

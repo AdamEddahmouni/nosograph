@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'neurodegenerative disease (PONTOCEREBELLAR_HYPOPLASIA_TYPE_2)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurodegenerative disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cerebellar hypoplasia",
+    "Cerebellar vermis hypoplasia",
+    "Choreoathetosis",
+    "Feeding difficulties",
+    "Generalized myoclonic seizure",
+    "Hypoplasia of the ventral pons",
+    "Impaired oropharyngeal swallow response",
+    "Seizure",
+    "Severe global developmental delay",
+    "Sleep abnormality",
+    "Apnea",
+    "Gastroesophageal reflux",
+    "Hypoplasia of the brainstem",
+    "Infantile spasms",
+    "Motor delay",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

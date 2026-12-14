@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (CHOANAL_ATRESIA_ATHELIA_HYPOTHYROIDISM_DELAY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0035651.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bilateral choanal atresia",
+    "Hypoplastic nipples",
+    "Thin upper lip vermilion",
+    "Absent nipple",
+    "Choanal atresia",
+    "Congenital hypothyroidism",
+    "Depressed nasal bridge",
+    "Echogenic fetal bowel",
+    "Hypertelorism",
+    "Intrauterine growth retardation",
+    "Low-set ears",
+    "Micrognathia",
+    "Microtia",
+    "Overfolded helix",
+    "Preauricular pit",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

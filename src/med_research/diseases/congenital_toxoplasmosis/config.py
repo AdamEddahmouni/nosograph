@@ -8,8 +8,26 @@ PIPELINE_LABEL = "congenital toxoplasmosis (CONGENITAL_TOXOPLASMOSIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of congenital toxoplasmosis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of retinal pigmentation",
+    "Premature birth",
+    "Anemia",
+    "Ascites",
+    "Cardiomegaly",
+    "Cerebral calcification",
+    "Cognitive impairment",
+    "Diarrhea",
+    "Elevated circulating hepatic transaminase concentration",
+    "Failure to thrive in infancy",
+    "Global developmental delay",
+    "Hearing impairment",
+    "Hepatomegaly",
+    "Hydrocephalus",
+    "Hypotonia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

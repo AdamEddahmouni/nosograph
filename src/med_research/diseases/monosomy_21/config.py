@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'monosomy 21 (MONOSOMY_21)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of monosomy 21
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Failure to thrive in infancy",
+    "Anemia",
+    "Atrial septal defect",
+    "Downslanted palpebral fissures",
+    "Epicanthus",
+    "Global developmental delay",
+    "High palate",
+    "Intellectual disability",
+    "Intrauterine growth retardation",
+    "Low anterior hairline",
+    "Low-set ears",
+    "Microretrognathia",
+    "Narrow forehead",
+    "Postnatal growth retardation",
+    "Recurrent infections",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

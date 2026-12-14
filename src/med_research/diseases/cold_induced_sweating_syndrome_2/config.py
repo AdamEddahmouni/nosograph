@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'cold-induced sweating syndrome 2 (COLD_INDUCED_SWEATING_SYNDRO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of cold-induced sweating syndrome 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012467.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "2-3 toe syndactyly",
+    "Clinodactyly",
+    "Cold-induced sweating",
+    "Cubitus valgus",
+    "Feeding difficulties",
+    "High palate",
+    "Limited elbow extension",
+    "Lumbar hyperlordosis",
+    "Protruding ear",
+    "Sensorimotor neuropathy",
+    "Thoracolumbar scoliosis",
+    "Weakness of facial musculature",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

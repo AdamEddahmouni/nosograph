@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'auriculocondylar syndrome 2B (AURICULOCONDYLAR_SYNDROME_2B)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of auriculocondylar syndrome 2B
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0957544.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Autistic behavior",
+    "Central sleep apnea",
+    "Chronic constipation",
+    "Darwin tubercle of helix",
+    "Failure to thrive",
+    "Full cheeks",
+    "Hypoplasia of the corpus callosum",
+    "Hypotonia",
+    "Long penis",
+    "Mandibular condyle hypoplasia",
+    "Micrognathia",
+    "Narrow forehead",
+    "Narrow mouth",
+    "Opisthotonus",
+    "Postauricular skin tag",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

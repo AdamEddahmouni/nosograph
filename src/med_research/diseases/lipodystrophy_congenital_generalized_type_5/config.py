@@ -8,8 +8,27 @@ PIPELINE_LABEL = 'lipodystrophy, congenital generalized, type 5 (LIPODYSTROPHY_C
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of lipodystrophy, congenital generalized, type 5
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0958023.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Decreased adiponectin level",
+    "Decreased body fat percentage",
+    "Decreased circulating HDL-C concentration",
+    "Elevated circulating hepatic transaminase concentration",
+    "Hepatic steatosis",
+    "Hyperglycemia",
+    "Hyperinsulinemia",
+    "Hypertriglyceridemia",
+    "Insulin resistance",
+    "Lipodystrophy",
+    "Loss of subcutaneous adipose tissue in limbs",
+    "Short stature",
+    "Type II diabetes mellitus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

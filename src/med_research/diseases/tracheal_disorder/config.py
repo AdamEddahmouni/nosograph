@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'lower respiratory tract disease (TRACHEAL_DISORDER)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of lower respiratory tract disease
-SYMPTOMS = []
+SYMPTOMS = [
+    "Inguinal lymphadenopathy",
+    "Autosomal dominant inheritance",
+    "Decreased specific antibody response to protein vaccine",
+    "Anti-thyroid peroxidase antibody positivity",
+    "Abnormal pulmonary interstitial morphology",
+    "Chronic diarrhea",
+    "Childhood onset",
+    "MONDO_0004822",
+    "Anti-Ro/SS-A antibody positivity",
+    "MONDO_0018882",
+    "Juvenile onset",
+    "Recurrent respiratory infections",
+    "Enlarged tonsils",
+    "Splenomegaly",
+    "Drug allergy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

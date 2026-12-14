@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'epilepsy (DEVELOPMENTAL_AND_EPILEPTIC_ENCEPHALOPATHY_88)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of epilepsy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0030072.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Axial hypotonia",
+    "Depressed nasal bridge",
+    "Epileptic encephalopathy",
+    "Everted lower lip vermilion",
+    "Global developmental delay",
+    "Growth delay",
+    "High forehead",
+    "Hyperglutamatemia",
+    "Hypertonia",
+    "Hypoplasia of the pons",
+    "Hypsarrhythmia",
+    "Inferior cerebellar vermis hypoplasia",
+    "Infra-orbital crease",
+    "Partial agenesis of the corpus callosum",
+    "Progressive microcephaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

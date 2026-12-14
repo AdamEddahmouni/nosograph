@@ -8,8 +8,26 @@ PIPELINE_LABEL = "maturity-onset diabetes of the young (TYPE3_DIABETES)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of maturity-onset diabetes of the young
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal C-peptide level",
+    "Abnormal circulating insulin concentration",
+    "Abnormal oral glucose tolerance",
+    "Elevated hemoglobin A1c",
+    "Glucose intolerance",
+    "Glycosuria",
+    "Hyperglycemia",
+    "Hypoinsulinemia",
+    "Hyperinsulinemic hypoglycemia",
+    "Insulin-resistant diabetes mellitus",
+    "Intrauterine growth retardation",
+    "Large for gestational age",
+    "Neonatal hypoglycemia",
+    "Nephropathy",
+    "Overweight",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

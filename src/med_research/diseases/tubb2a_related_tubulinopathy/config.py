@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'central nervous system disease (TUBB2A_RELATED_TUBULINOPATHY)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of central nervous system disease
-SYMPTOMS = []
+SYMPTOMS = [
+    "Enlarged posterior fossa",
+    "Hypotonia",
+    "Autosomal dominant inheritance",
+    "Absent speech",
+    "Cerebellar vermis hypoplasia",
+    "Seizure",
+    "Simplified gyral pattern",
+    "Hypoplasia of the brainstem",
+    "Infantile onset",
+    "Severe global developmental delay",
+    "Infantile spasms",
+    "Hypoplasia of the corpus callosum",
+    "Ventriculomegaly",
+    "Cortical dysplasia",
+    "Generalized hypotonia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Subependymoma (SUBEPENDYMOMA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Subependymoma
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal cell morphology",
+    "Migraine",
+    "Pain",
+    "Distal muscle weakness",
+    "Dysesthesia",
+    "Gait disturbance",
+    "Seizure",
+    "Spinal cord tumor",
+    "Supratentorial neoplasm",
+    "Vomiting",
+    "Ependymoma",
+    "Neoplasm of the breast",
+    "Neoplasm of the liver",
+    "Neoplasm of the lung",
+    "Ovarian neoplasm",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

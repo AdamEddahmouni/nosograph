@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'subaortic stenosis-short stature syndrome (SUBAORTIC_STENOSIS_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of subaortic stenosis-short stature syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal vocal cord morphology",
+    "Abnormality of the voice",
+    "Anteverted nares",
+    "Arrhythmia",
+    "Membranous subvalvular aortic stenosis",
+    "Short stature",
+    "Subvalvular aortic stenosis",
+    "Inguinal hernia",
+    "Kyphosis",
+    "Obesity",
+    "Respiratory insufficiency",
+    "Scoliosis",
+    "Abnormal circulating lipid concentration",
+    "Acne",
+    "Bilateral single transverse palmar creases",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

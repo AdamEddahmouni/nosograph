@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (TRISOMY_8P)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal lung lobation",
+    "Agenesis of corpus callosum",
+    "Annular pancreas",
+    "Anteverted nares",
+    "Aplasia/Hypoplasia of the gallbladder",
+    "Aplasia/Hypoplasia of the tragus",
+    "Astigmatism",
+    "Bifid uvula",
+    "Blue sclerae",
+    "Brachydactyly",
+    "Cleft palate",
+    "Clinodactyly of hallux",
+    "Clinodactyly of the 2nd finger",
+    "Clinodactyly of the 4th toe",
+    "Clinodactyly of the 5th finger",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

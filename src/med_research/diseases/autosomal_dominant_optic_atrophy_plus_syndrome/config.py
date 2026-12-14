@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'nervous system disease (AUTOSOMAL_DOMINANT_OPTIC_ATROPHY_PLUS_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Optic atrophy",
+    "Progressive visual loss",
+    "Abnormal retinal nerve fiber layer morphology",
+    "Abnormality of visual evoked potentials",
+    "Absent brainstem auditory responses",
+    "Bilateral ptosis",
+    "EMG: impaired neuromuscular transmission",
+    "Fatigue",
+    "Limb-girdle muscle weakness",
+    "Mitochondrial myopathy",
+    "Myopathy",
+    "Progressive external ophthalmoplegia",
+    "Sensorineural hearing impairment",
+    "Absent Achilles reflex",
+    "Ataxia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

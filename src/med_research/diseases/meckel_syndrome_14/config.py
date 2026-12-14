@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'ciliopathy (MECKEL_SYNDROME_14)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of ciliopathy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0030819.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abdominal distention",
+    "Anteverted nares",
+    "Bowing of the long bones",
+    "Decreased calvarial ossification",
+    "Holoprosencephaly",
+    "Increased nuchal translucency",
+    "Occipital encephalocele",
+    "Polycystic kidney dysplasia",
+    "Postaxial foot polydactyly",
+    "Postaxial hand polydactyly",
+    "Retrognathia",
+    "Short neck",
+    "Single ventricle",
+    "Low-set ears",
+    "Postaxial polydactyly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

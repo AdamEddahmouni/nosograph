@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Shwachman-Diamond syndrome 2 (SHWACHMAN_DIAMOND_SYNDROME_2)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Shwachman-Diamond syndrome 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0044205.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anterior rib cupping",
+    "Decreased total neutrophil count",
+    "Exocrine pancreatic insufficiency",
+    "Global developmental delay",
+    "Hyperechogenic pancreas",
+    "Metaphyseal irregularity",
+    "Prolonged partial thromboplastin time",
+    "Prolonged prothrombin time",
+    "Steatorrhea",
+    "Thrombocytopenia",
+    "Diarrhea",
+    "Failure to thrive",
+    "Hypotonia",
+    "Normocytic anemia",
+    "High palate",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

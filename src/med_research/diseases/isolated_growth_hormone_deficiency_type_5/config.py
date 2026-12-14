@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'isolated growth hormone deficiency, type 5 (ISOLATED_GROWTH_HO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of isolated growth hormone deficiency, type 5
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032569.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anterior pituitary hypoplasia",
+    "Decreased response to growth hormone stimulation test",
+    "Delayed skeletal maturation",
+    "Frontal bossing",
+    "Microcephaly",
+    "Postnatal growth retardation",
+    "Short stature",
+    "Abdominal obesity",
+    "Truncal obesity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

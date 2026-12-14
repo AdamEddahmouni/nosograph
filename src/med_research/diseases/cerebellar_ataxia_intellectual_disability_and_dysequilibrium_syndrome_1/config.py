@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'cerebellar ataxia, intellectual disability, and dysequilibrium
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of cerebellar ataxia, intellectual disability, and dysequilibrium syndrome 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0024542.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cerebellar ataxia associated with quadrupedal gait",
+    "Cerebellar hypoplasia",
+    "Delayed ability to walk",
+    "Dysarthria",
+    "Global developmental delay",
+    "Inferior cerebellar vermis hypoplasia",
+    "Intellectual disability",
+    "Lower limb hyperreflexia",
+    "Pes planus",
+    "Strabismus",
+    "Truncal ataxia",
+    "Seizure",
+    "Broad-based gait",
+    "Cataract",
+    "Cerebellar atrophy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

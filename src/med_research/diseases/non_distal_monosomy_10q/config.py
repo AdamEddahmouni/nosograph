@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (NON_DISTAL_MONOSOMY_10Q)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Ataxia",
+    "Bilateral single transverse palmar creases",
+    "Cognitive impairment",
+    "Epicanthus",
+    "Gait disturbance",
+    "Hypotonia",
+    "Strabismus",
+    "Upslanted palpebral fissure",
+    "Biparietal narrowing",
+    "Brachydactyly",
+    "Clinodactyly of the 5th finger",
+    "Overlapping fingers",
+    "Ptosis",
+    "Synophrys",
+    "Wide nasal bridge",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

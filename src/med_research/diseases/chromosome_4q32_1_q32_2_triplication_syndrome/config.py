@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'chromosome 4Q32.1-q32.2 triplication syndrome (CHROMOSOME_4Q32
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of chromosome 4Q32.1-q32.2 triplication syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013319.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Global developmental delay",
+    "Intellectual disability",
+    "Low-set ears",
+    "Microtia",
+    "Short nose",
+    "Wide nasal bridge",
+    "Hypoplasia of the zygomatic bone",
+    "Macrocephaly",
+    "Narrow palpebral fissure",
+    "Short columella",
+    "Short philtrum",
+    "Frontal bossing",
+    "Aganglionic megacolon",
+    "Autism",
+    "Autistic behavior",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'spastic ataxia 9, autosomal recessive (SPASTIC_ATAXIA_9_AUTOSO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of spastic ataxia 9, autosomal recessive
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032753.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal pyramidal sign",
+    "Ataxia",
+    "Babinski sign",
+    "Distal amyotrophy",
+    "Distal muscle weakness",
+    "Dysmetria",
+    "Growth delay",
+    "Hammertoe",
+    "Hoffmann sign",
+    "Hyperreflexia",
+    "Hypotonia",
+    "Intellectual disability",
+    "Pes cavus",
+    "Premature ovarian insufficiency",
+    "Slow saccadic eye movements",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

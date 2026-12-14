@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'infectious disease (CONGENITAL_ENTEROVIRUS_INFECTION)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of infectious disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Skin rash",
+    "Abnormality of the digestive system",
+    "Abnormality of the nervous system",
+    "Abnormality of the respiratory system",
+    "Fever",
+    "Irritability",
+    "Meningitis",
+    "Sepsis",
+    "Thrombocytopenia",
+    "Abnormal bleeding",
+    "Abnormal skin morphology",
+    "Anemia",
+    "Cardiomyopathy",
+    "Cholestasis",
+    "CSF lymphocytic pleiocytosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neurodegenerative disease (RECURRENT_METABOLIC_ENCEPHALOMYOPAT
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurodegenerative disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0018820.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent speech",
+    "Ataxia",
+    "Babinski sign",
+    "Brisk reflexes",
+    "Clonus",
+    "Coma",
+    "Developmental regression",
+    "Drooling",
+    "Dysarthria",
+    "Elevated circulating alanine aminotransferase concentration",
+    "Elevated circulating aldolase concentration",
+    "Elevated circulating aspartate aminotransferase concentration",
+    "Elevated circulating creatine kinase activity",
+    "Global developmental delay",
+    "Intellectual disability",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

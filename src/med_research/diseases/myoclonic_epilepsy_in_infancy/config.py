@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'myoclonic epilepsy in infancy (MYOCLONIC_EPILEPSY_IN_INFANCY)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of myoclonic epilepsy in infancy
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Attention deficit hyperactivity disorder",
+    "Bilateral tonic-clonic seizure",
+    "EEG with irregular generalized spike and wave complexes",
+    "Generalized myoclonic seizure",
+    "Intellectual disability, mild",
+    "Seizure",
+    "Aggressive behavior",
+    "Bilateral tonic-clonic seizure with generalized onset",
+    "Cerebellar atrophy",
+    "Developmental regression",
+    "EEG with focal spike waves",
+    "Focal-onset seizure",
+    "Interictal EEG abnormality",
+    "Irritability",
+    "Mental deterioration",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

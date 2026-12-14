@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'giant axonal neuropathy 1 (GIANT_AXONAL_NEUROPATHY_1)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of giant axonal neuropathy 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009749.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Areflexia",
+    "Lateral ventricle dilatation",
+    "Macrocephaly",
+    "Motor delay",
+    "Photophobia",
+    "Strabismus",
+    "Vomiting",
+    "Abnormal cerebellum morphology",
+    "Abnormal pyramidal sign",
+    "Abnormal pyramidal tract morphology",
+    "Areflexia of lower limbs",
+    "Curly hair",
+    "Decreased number of peripheral myelinated nerve fibers",
+    "Distal amyotrophy",
+    "Distal muscle weakness",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

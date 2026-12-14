@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'gastrointestinal defects and immunodeficiency syndrome 1 (GAST
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of gastrointestinal defects and immunodeficiency syndrome 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0800030.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bloody diarrhea",
+    "Enamel hypoplasia",
+    "Enterocolitis",
+    "Hypertelorism",
+    "Ileal atresia",
+    "Increased total leukocyte count",
+    "Interface hepatitis",
+    "Intestinal obstruction",
+    "Prominent forehead",
+    "Recurrent respiratory infections",
+    "T-cell lymphoma",
+    "Thrombocytosis",
+    "Jejunal atresia",
+    "Colonic atresia",
+    "Intestinal atresia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'nervous system disease (PONTOCEREBELLAR_HYPOPLASIA_TYPE_8)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013990.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Global developmental delay",
+    "Reduced cerebral white matter volume",
+    "Cerebellar hypoplasia",
+    "Hypoplasia of the corpus callosum",
+    "Reduced social responsiveness",
+    "Delayed ability to walk",
+    "Arthrogryposis multiplex congenita",
+    "Astigmatism",
+    "Cerebral visual impairment",
+    "Esotropia",
+    "Hyperreflexia",
+    "Hypotonia",
+    "Anteverted nares",
+    "Axial hypotonia",
+    "Brisk reflexes",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

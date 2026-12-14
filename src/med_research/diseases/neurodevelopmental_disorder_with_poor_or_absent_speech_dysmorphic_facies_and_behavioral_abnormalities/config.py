@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neurodevelopmental disorder with poor or absent speech, dysmor
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurodevelopmental disorder with poor or absent speech, dysmorphic facies, and behavioral abnormalities
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0976285.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anxiety",
+    "Bulbous nose",
+    "Cafe-au-lait spot",
+    "Cerebellar vermis hypoplasia",
+    "Clinodactyly of the 5th finger",
+    "Delayed ability to crawl",
+    "Delayed ability to roll over",
+    "Dystonia",
+    "Ectopic testis",
+    "Enlarged cisterna magna",
+    "Febrile seizure (within the age range of 3 months to 6 years)",
+    "Generalized dystonia",
+    "Generalized hypotonia",
+    "Global developmental delay",
+    "High palate",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

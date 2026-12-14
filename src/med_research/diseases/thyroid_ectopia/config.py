@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'metabolic disease (THYROID_ECTOPIA)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of metabolic disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abdominal distention",
+    "Abnormality of the face",
+    "Abnormality of the thyroid gland",
+    "Coarse facial features",
+    "Constipation",
+    "Elevated circulating thyroid-stimulating hormone concentration",
+    "Hypersomnia",
+    "Hypothyroidism",
+    "Hypotonia",
+    "Jaundice",
+    "Large fontanelles",
+    "Lingual thyroid",
+    "Macroglossia",
+    "Muscle weakness",
+    "Umbilical hernia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'bone disease (FREE_SIALIC_ACID_STORAGE_DISEASE_INFANTILE_FORM)
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of bone disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010027.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal foot morphology",
+    "Abnormal thorax morphology",
+    "Anteverted nares",
+    "Ascites",
+    "Cardiomegaly",
+    "Cerebral atrophy",
+    "Coarse facial features",
+    "Congestive heart failure",
+    "Conjugated hyperbilirubinemia",
+    "Death in childhood",
+    "Epicanthus",
+    "Failure to thrive",
+    "Fair hair",
+    "Generalized hypotonia",
+    "Gingival overgrowth",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

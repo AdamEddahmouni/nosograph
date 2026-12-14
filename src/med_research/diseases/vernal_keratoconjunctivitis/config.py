@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Vernal keratoconjunctivitis (VERNAL_KERATOCONJUNCTIVITIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Vernal keratoconjunctivitis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal conjunctiva morphology",
+    "Abnormal cornea morphology",
+    "Abnormal sclera morphology",
+    "Allergic conjunctivitis",
+    "Allergy",
+    "Conjunctival hyperemia",
+    "Corneal neovascularization",
+    "Epiphora",
+    "Keratoconjunctivitis",
+    "Photophobia",
+    "Punctate keratitis",
+    "Red eye",
+    "Blepharospasm",
+    "Blurred vision",
+    "Corneal foreign body sensation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

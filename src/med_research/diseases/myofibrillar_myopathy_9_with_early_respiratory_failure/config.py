@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'myofibrillar myopathy 9 with early respiratory failure (MYOFIB
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of myofibrillar myopathy 9 with early respiratory failure
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011362.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Scapular winging",
+    "Nocturnal hypoventilation",
+    "Calf muscle hypertrophy",
+    "Achilles tendon contracture",
+    "Diaphragmatic weakness",
+    "Elevated circulating creatine kinase activity",
+    "Foot dorsiflexor weakness",
+    "Frequent falls",
+    "Gait disturbance",
+    "Increased variability in muscle fiber diameter",
+    "Muscle fiber splitting",
+    "Myofibrillar myopathy",
+    "Neck flexor weakness",
+    "Pelvic girdle muscle weakness",
+    "Proximal muscle weakness",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

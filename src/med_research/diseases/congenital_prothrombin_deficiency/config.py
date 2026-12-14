@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'autosomal recessive disease (CONGENITAL_PROTHROMBIN_DEFICIENCY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of autosomal recessive disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013361.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bruising susceptibility",
+    "Ecchymosis",
+    "Epistaxis",
+    "Gastrointestinal hemorrhage",
+    "Gingival bleeding",
+    "Joint hemorrhage",
+    "Menorrhagia",
+    "Prolonged bleeding time",
+    "Prolonged partial thromboplastin time",
+    "Prolonged prothrombin time",
+    "Variable expressivity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

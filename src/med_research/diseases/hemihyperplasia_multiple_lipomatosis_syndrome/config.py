@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'hyperplasia (HEMIHYPERPLASIA_MULTIPLE_LIPOMATOSIS_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hyperplasia
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the cerebral vasculature",
+    "Macrodactyly",
+    "2-4 toe syndactyly",
+    "Abnormal venous morphology",
+    "Abnormality of the lymphatic system",
+    "Enlarged kidney",
+    "Foot polydactyly",
+    "Hydrocele testis",
+    "Hyperparakeratosis",
+    "Lipoatrophy",
+    "Microtia",
+    "Multiple lipomas",
+    "Nevus",
+    "Ovarian serous cystadenoma",
+    "Scoliosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

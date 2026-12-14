@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'endocrine system disease (GALLBLADDER_NEUROENDOCRINE_TUMOR_GRA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of endocrine system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abdominal distention",
+    "Anorexia",
+    "Ascites",
+    "Biliary tract obstruction",
+    "Cholecystitis",
+    "Chronic fatigue",
+    "Chronic noninfectious lymphadenopathy",
+    "Elevated alkaline phosphatase of hepatic origin",
+    "Elevated gamma-glutamyltransferase level",
+    "Episodic abdominal pain",
+    "Extrahepatic cholestasis",
+    "Intermittent jaundice",
+    "Nausea",
+    "Weight loss",
+    "Abnormal brain FDG positron emission tomography",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

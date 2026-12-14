@@ -8,8 +8,28 @@ PIPELINE_LABEL = 'rhabdomyolysis, susceptibility to, 2 (RHABDOMYOLYSIS_SUSCEPTIB
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of rhabdomyolysis, susceptibility to, 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0980721.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Acute kidney injury",
+    "Acute rhabdomyolysis",
+    "Centrally nucleated skeletal muscle fibers",
+    "Exercise-induced rhabdomyolysis",
+    "Increased muscle glycogen content",
+    "Myalgia",
+    "Myoglobinuria",
+    "Proximal muscle weakness",
+    "Viral infection-induced rhabdomyolysis",
+    "Elevated circulating creatine kinase activity",
+    "Distal muscle weakness",
+    "Fatty replacement of skeletal muscle",
+    "Renal insufficiency",
+    "Muscle hypertrophy of the lower extremities",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

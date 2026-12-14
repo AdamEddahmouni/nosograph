@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'microlissencephaly-micromelia syndrome (MICROLISSENCEPHALY_MIC
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of microlissencephaly-micromelia syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "11 pairs of ribs",
+    "Adducted thumb",
+    "Areflexia",
+    "Bilateral single transverse palmar creases",
+    "Cerebellar hypoplasia",
+    "Coarse facial features",
+    "EEG abnormality",
+    "Failure to thrive",
+    "Fetal pyelectasis",
+    "Generalized hypertrichosis",
+    "Global developmental delay",
+    "Lissencephaly",
+    "Long philtrum",
+    "Micromelia",
+    "Palpebral edema",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

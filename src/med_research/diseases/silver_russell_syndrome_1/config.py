@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Silver-Russell syndrome 1 (SILVER_RUSSELL_SYNDROME_1)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Silver-Russell syndrome 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0020796.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormality of the cardiovascular system",
+    "Abnormality of the ureter",
+    "Blue sclerae",
+    "Cafe-au-lait spot",
+    "Clinodactyly of the 5th finger",
+    "Congenital posterior urethral valve",
+    "Craniofacial disproportion",
+    "Craniopharyngioma",
+    "Decreased response to growth hormone stimulation test",
+    "Delayed cranial suture closure",
+    "Delayed skeletal maturation",
+    "Downturned corners of mouth",
+    "Fasting hypoglycemia",
+    "Frontal bossing",
+    "Global developmental delay",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

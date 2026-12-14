@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'mineral metabolism disease (ENCEPHALOPATHY_DUE_TO_SULFITE_OXID
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of mineral metabolism disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal pattern of respiration",
+    "Abnormality of movement",
+    "Aminoaciduria",
+    "Ataxia",
+    "Deeply set eye",
+    "Developmental regression",
+    "Ectopia lentis",
+    "Feeding difficulties in infancy",
+    "Full cheeks",
+    "Hemiplegia/hemiparesis",
+    "Intellectual disability, severe",
+    "Long philtrum",
+    "Myopia",
+    "Nausea and vomiting",
+    "Prominent forehead",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (TETRASOMY_9P)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of earlobe",
+    "Amblyopia",
+    "Convex nasal ridge",
+    "Deeply set eye",
+    "Delayed speech and language development",
+    "Downslanted palpebral fissures",
+    "Global developmental delay",
+    "Hypertelorism",
+    "Micrognathia",
+    "Myopia",
+    "Pilomatrixoma",
+    "Strabismus",
+    "Abnormal cardiac septum morphology",
+    "Abnormal mitral valve morphology",
+    "Abnormal number of permanent teeth",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

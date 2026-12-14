@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'phenotype (CRYPTORCHIDISM_ARACHNODACTYLY_INTELLECTUAL_DISABILI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Aplasia/Hypoplasia of the lungs",
+    "Arachnodactyly",
+    "Dolichocephaly",
+    "Hypotonia",
+    "Intellectual disability",
+    "Kyphosis",
+    "Pectus carinatum",
+    "Scoliosis",
+    "Strabismus",
+    "Abnormal testis morphology",
+    "Abnormality of the dentition",
+    "Abnormality of the voice",
+    "Bilateral single transverse palmar creases",
+    "Delayed skeletal maturation",
+    "Hypospadias",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

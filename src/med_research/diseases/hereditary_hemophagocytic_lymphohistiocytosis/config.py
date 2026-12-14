@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'hematologic disease (HEREDITARY_HEMOPHAGOCYTIC_LYMPHOHISTIOCYT
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hematologic disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of multiple cell lineages in the bone marrow",
+    "Abnormality of serum cytokine level",
+    "Abnormality of tumor necrosis factor secretion",
+    "Anemia",
+    "Elevated circulating hepatic transaminase concentration",
+    "Fever",
+    "Hemophagocytosis",
+    "Hypoalbuminemia",
+    "Immune dysregulation",
+    "Increased circulating ferritin concentration",
+    "Increased serum interferon-gamma level",
+    "Thrombocytopenia",
+    "Abnormal natural killer cell physiology",
+    "Abnormal renal physiology",
+    "Abnormal skin morphology",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

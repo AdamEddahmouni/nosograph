@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'neoplasm (HEREDITARY_MULTIPLE_OSTEOCHONDROMAS)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neoplasm
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal bone structure",
+    "Abnormal cartilage morphology",
+    "Abnormal lower limb bone morphology",
+    "Abnormality of femur morphology",
+    "Abnormality of the knee",
+    "Deformed forearm bones",
+    "Functional motor deficit",
+    "Limitation of joint mobility",
+    "Pain",
+    "Short stature",
+    "Abnormal fibula morphology",
+    "Abnormal hand morphology",
+    "Abnormal morphology of ulna",
+    "Abnormality of tibia morphology",
+    "Arthritis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

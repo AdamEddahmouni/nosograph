@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'myopathy (BENIGN_SAMARITAN_CONGENITAL_MYOPATHY)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of myopathy
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Epicanthus",
+    "Generalized hypotonia",
+    "Hypertelorism",
+    "Hyporeflexia",
+    "Narrow forehead",
+    "Motor delay",
+    "Thickened skin",
+    "Weak cry",
+    "Abnormal respiratory system physiology",
+    "Centrally nucleated skeletal muscle fibers",
+    "Dolichocephaly",
+    "Fasciculations",
+    "Frog-leg posture",
+    "Internally nucleated skeletal muscle fibers",
+    "Lethargy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Bartter disease type 4B (BARTTER_DISEASE_TYPE_4B)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Bartter disease type 4B
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0000909.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Decreased glomerular filtration rate",
+    "Edema",
+    "Failure to thrive",
+    "Fetal polyuria",
+    "Generalized hypotonia",
+    "Hyperchloriduria",
+    "Hypernatriuria",
+    "Hypochloremia",
+    "Hypokalemia",
+    "Hypokalemic hypochloremic metabolic alkalosis",
+    "Hyponatremia",
+    "Hyporeflexia",
+    "Hypotonia",
+    "Increased circulating aldosterone concentration",
+    "Increased urinary potassium",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

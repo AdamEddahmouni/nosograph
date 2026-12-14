@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (SULFITE_OXIDASE_DEFICIENCY_DUE_TO_MOLYBDENUM
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009644.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bilateral tonic-clonic seizure",
+    "Decreased urinary urate",
+    "Diffuse cerebral atrophy",
+    "Feeding difficulties",
+    "Global developmental delay",
+    "Hypotonia",
+    "Hypouricemia",
+    "Increased urinary sulfite level",
+    "Irritability",
+    "Microcephaly",
+    "Neonatal death",
+    "Nystagmus",
+    "Opisthotonus",
+    "Spastic tetraplegia",
+    "Thin corpus callosum",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

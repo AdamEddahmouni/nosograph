@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (HEREDITARY_VON_WILLEBRAND_DISEASE)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal platelet function",
+    "Abnormality of coagulation",
+    "Abnormality of thrombocytes",
+    "Reduced von Willebrand factor activity",
+    "Abnormal mitral valve morphology",
+    "Bruising susceptibility",
+    "Epistaxis",
+    "Gastrointestinal angiodysplasia",
+    "Impaired ristocetin cofactor assay activity",
+    "Menorrhagia",
+    "Reduced factor VIII activity",
+    "Deviation of finger",
+    "Gastrointestinal hemorrhage",
+    "Joint hemorrhage",
+    "Microcytic anemia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

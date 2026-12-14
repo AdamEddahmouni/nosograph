@@ -8,8 +8,22 @@ PIPELINE_LABEL = 'angioedema, hereditary, 8 (ANGIOEDEMA_HEREDITARY_8)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of angioedema, hereditary, 8
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0030298.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abdominal pain",
+    "Angioedema",
+    "Diarrhea",
+    "Edema of the dorsum of hands",
+    "Episodic vomiting",
+    "Facial edema",
+    "Laryngeal edema",
+    "Swollen lip",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

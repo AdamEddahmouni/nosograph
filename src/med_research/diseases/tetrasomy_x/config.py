@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'endocrine system disease (TETRASOMY_X)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of endocrine system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the dentition",
+    "Cognitive impairment",
+    "Epicanthus",
+    "Global developmental delay",
+    "Hypertelorism",
+    "Hypotonia",
+    "Joint hypermobility",
+    "Radioulnar synostosis",
+    "Specific learning disability",
+    "Strabismus",
+    "Upslanted palpebral fissure",
+    "Abnormal cardiovascular system morphology",
+    "Abnormality of immune system physiology",
+    "Brachydactyly",
+    "Clinodactyly of the 5th finger",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

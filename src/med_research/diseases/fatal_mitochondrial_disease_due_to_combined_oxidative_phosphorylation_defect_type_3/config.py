@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (FATAL_MITOCHONDRIAL_DISEASE_DUE_TO_COMBINED_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012512.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Death in infancy",
+    "Decreased activity of mitochondrial complex I",
+    "Decreased activity of mitochondrial complex III",
+    "Decreased activity of mitochondrial complex IV",
+    "Hypotonia",
+    "Increased circulating lactate concentration",
+    "Neonatal hypotonia",
+    "Severe lactic acidosis",
+    "Apathy",
+    "Bilateral tonic-clonic seizure",
+    "Concentric hypertrophic cardiomyopathy",
+    "Decreased fetal movement",
+    "Dyspnea",
+    "Elevated circulating creatine kinase activity",
+    "Elevated lactate:pyruvate ratio",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

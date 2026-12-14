@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'CHD7-related CHARGE syndrome (CHD7_RELATED_CHARGE_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of CHD7-related CHARGE syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:1010178.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Global developmental delay",
+    "Intellectual disability",
+    "Motor delay",
+    "Postnatal growth retardation",
+    "Sensorineural hearing impairment",
+    "Ventricular septal defect",
+    "Coloboma",
+    "Absent tibia",
+    "Bilateral talipes equinovarus",
+    "Low-set ears",
+    "Micropenis",
+    "Unilateral microphthalmos",
+    "Facial asymmetry",
+    "Aplasia of the semicircular canal",
+    "External genital hypoplasia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

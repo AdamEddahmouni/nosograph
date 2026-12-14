@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'chromosome 17p13.3 duplication syndrome (CHROMOSOME_17P13_3_DU
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of chromosome 17p13.3 duplication syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013182.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Global developmental delay",
+    "Hypotonia",
+    "Low hanging columella",
+    "Synophrys",
+    "Thin upper lip vermilion",
+    "Attention deficit hyperactivity disorder",
+    "Autism",
+    "High palate",
+    "Large hands",
+    "Long face",
+    "Macrotia",
+    "Microcephaly",
+    "Scoliosis",
+    "Short stature",
+    "Upslanted palpebral fissure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

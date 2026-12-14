@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (CONGENITAL_MUSCULAR_DYSTROPHY_WITH_INTELLECT
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Elevated circulating creatine kinase concentration",
+    "Floppy infant",
+    "Hypoglycosylation of alpha-dystroglycan",
+    "Intellectual disability",
+    "Reduced muscle fiber alpha dystroglycan",
+    "Calf muscle hypertrophy",
+    "Cerebral cortical atrophy",
+    "Fatigable weakness of skeletal muscles",
+    "Feeding difficulties",
+    "Global developmental delay",
+    "Limb-girdle muscle weakness",
+    "Microcephaly",
+    "Motor delay",
+    "Multiple joint contractures",
+    "Poor gross motor coordination",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

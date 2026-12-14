@@ -8,8 +8,21 @@ PIPELINE_LABEL = "malignant peritoneal mesothelioma (MALIGNANT_PERITONEAL_MESOTH
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of malignant peritoneal mesothelioma
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abdominal distention",
+    "Abdominal pain",
+    "Ascites",
+    "Neoplasm",
+    "Peritonitis",
+    "Weight loss",
+    "Abnormality of coagulation",
+    "Dyspnea",
+    "Ileus",
+    "Pedal edema",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

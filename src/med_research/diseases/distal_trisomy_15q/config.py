@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (DISTAL_TRISOMY_15Q)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Arachnodactyly",
+    "Camptodactyly of finger",
+    "Cryptorchidism",
+    "Downslanted palpebral fissures",
+    "Downturned corners of mouth",
+    "High palate",
+    "Intellectual disability",
+    "Joint stiffness",
+    "Long philtrum",
+    "Micrognathia",
+    "Pectus excavatum",
+    "Prominent nasal bridge",
+    "Sloping forehead",
+    "Abnormal cardiovascular system morphology",
+    "Abnormality of female external genitalia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

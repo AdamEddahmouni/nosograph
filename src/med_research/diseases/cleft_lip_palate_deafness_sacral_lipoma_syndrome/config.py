@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'skeletal system disease (CLEFT_LIP_PALATE_DEAFNESS_SACRAL_LIPO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of skeletal system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Absent nasal septal cartilage",
+    "Ataxia",
+    "Depressed nasal ridge",
+    "Facial asymmetry",
+    "Hip dislocation",
+    "Lower limb asymmetry",
+    "Meningocele",
+    "Non-midline cleft of the upper lip",
+    "Sacral lipoma",
+    "Severe sensorineural hearing impairment",
+    "Sparse scalp hair",
+    "Tooth agenesis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

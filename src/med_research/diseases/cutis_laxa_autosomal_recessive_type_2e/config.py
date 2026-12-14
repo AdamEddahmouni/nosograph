@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'cutis laxa, autosomal recessive, type 2E (CUTIS_LAXA_AUTOSOMAL
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of cutis laxa, autosomal recessive, type 2E
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0030337.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Broad nasal tip",
+    "Copper beaten skull",
+    "Cutis laxa",
+    "Short stature",
+    "Wide nasal bridge",
+    "Brachydactyly",
+    "Clinodactyly of the 5th finger",
+    "Coarse facial features",
+    "Convex nasal ridge",
+    "Deep palmar crease",
+    "Long eyelashes",
+    "Long philtrum",
+    "Premature sagging cheeks",
+    "Thick lower lip vermilion",
+    "Craniosynostosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

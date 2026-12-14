@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'chromosome 15q25 deletion syndrome (CHROMOSOME_15Q25_DELETION_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of chromosome 15q25 deletion syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013672.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cryptorchidism",
+    "Global developmental delay",
+    "Congenital diaphragmatic hernia",
+    "Short neck",
+    "Webbed neck",
+    "Hypoplasia of the corpus callosum",
+    "Cleft palate",
+    "Coronary artery fistula",
+    "Dilatation of renal calices",
+    "Flat occiput",
+    "Inguinal hernia",
+    "Intrauterine growth retardation",
+    "Low-set ears",
+    "Pectus excavatum",
+    "Polysplenia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

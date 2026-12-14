@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'MEGF8-related Carpenter syndrome (MEGF8_RELATED_CARPENTER_SYND
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of MEGF8-related Carpenter syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013998.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Epicanthus",
+    "Hypertelorism",
+    "Short digit",
+    "Wide intermamillary distance",
+    "Low-set ears",
+    "Preaxial polydactyly",
+    "Cryptorchidism",
+    "Anteverted nares",
+    "Aplasia of the middle phalanx of the hand",
+    "Bilateral cryptorchidism",
+    "Camptodactyly",
+    "Cutis laxa",
+    "Depressed nasal bridge",
+    "Dextrocardia",
+    "Highly arched eyebrow",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

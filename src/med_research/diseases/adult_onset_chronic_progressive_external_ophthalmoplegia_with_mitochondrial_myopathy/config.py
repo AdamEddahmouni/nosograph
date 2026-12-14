@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'muscular disease (ADULT_ONSET_CHRONIC_PROGRESSIVE_EXTERNAL_OPH
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of muscular disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Exercise intolerance",
+    "Limb muscle weakness",
+    "Areflexia of lower limbs",
+    "Bilateral ptosis",
+    "Difficulty climbing stairs",
+    "Dysarthria",
+    "Dysphagia",
+    "Exercise-induced myalgia",
+    "Fatigable weakness of respiratory muscles",
+    "Feeding difficulties",
+    "Hearing impairment",
+    "High palate",
+    "Myalgia",
+    "Respiratory insufficiency due to muscle weakness",
+    "Skeletal muscle atrophy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

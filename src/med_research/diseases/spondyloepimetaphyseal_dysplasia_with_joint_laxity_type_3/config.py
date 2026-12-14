@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'spondyloepimetaphyseal dysplasia with joint laxity, type 3 (SP
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of spondyloepimetaphyseal dysplasia with joint laxity, type 3
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032724.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Carpal bone hypoplasia",
+    "Delayed ability to walk",
+    "Delayed ossification of carpal bones",
+    "Dislocated radial head",
+    "Hip dislocation",
+    "Irregular vertebral endplates",
+    "Joint hypermobility",
+    "Knee dislocation",
+    "Narrow vertebral interpedicular distance",
+    "Patellar dislocation",
+    "Scoliosis",
+    "Dolichocephaly",
+    "Hypoplasia of the ulna",
+    "Metaphyseal irregularity",
+    "Multiple joint dislocation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

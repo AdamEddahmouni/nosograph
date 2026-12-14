@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (CARNEY_COMPLEX_TYPE_1)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0008057.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abdominal obesity",
+    "Adrenocorticotropic hormone deficiency",
+    "Cutaneous myxoma",
+    "Dermal translucency",
+    "Dorsocervical fat pad",
+    "Dyspnea",
+    "Exercise intolerance",
+    "Fatigue",
+    "Hypertension",
+    "Increased circulating cortisol level",
+    "Increased urinary cortisol level",
+    "Lip freckle",
+    "Lip hyperpigmentation",
+    "Macronodular adrenal hyperplasia",
+    "Moon facies",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'myopathy, congenital, progressive, with scoliosis (MYOPATHY_CO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of myopathy, congenital, progressive, with scoliosis
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032821.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Ptosis",
+    "Axial hypotonia",
+    "Gait disturbance",
+    "Generalized hypotonia",
+    "Areflexia",
+    "High palate",
+    "Triangular face",
+    "Cryptorchidism",
+    "Congenital contracture",
+    "Bell-shaped thorax",
+    "Decreased fetal movement",
+    "Depressed nasal ridge",
+    "Facial hypotonia",
+    "Gaze-evoked horizontal nystagmus",
+    "Hearing impairment",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

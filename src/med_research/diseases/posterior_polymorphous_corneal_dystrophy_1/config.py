@@ -8,8 +8,27 @@ PIPELINE_LABEL = 'posterior polymorphous corneal dystrophy 1 (POSTERIOR_POLYMORP
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of posterior polymorphous corneal dystrophy 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0007378.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal corneal endothelium morphology",
+    "Abnormal Descemet membrane morphology",
+    "Anterior synechiae of the anterior chamber",
+    "Band keratopathy",
+    "Corneal opacity",
+    "Ectopia pupillae",
+    "Epiphora",
+    "Glaucoma",
+    "Iris atrophy",
+    "Photophobia",
+    "Polymorphous posterior corneal dystrophy",
+    "Thinning of Descemet membrane",
+    "Uveal ectropion",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

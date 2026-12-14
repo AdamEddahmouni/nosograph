@@ -8,8 +8,26 @@ PIPELINE_LABEL = '19p13.12 microdeletion syndrome (19P13_12_MICRODELETION_SYNDRO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of 19p13.12 microdeletion syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Delayed speech and language development",
+    "Global developmental delay",
+    "Abnormal pinna morphology",
+    "Anteverted nares",
+    "Arrhythmia",
+    "Atrial septal defect",
+    "Brachycephaly",
+    "Broad forehead",
+    "Clinodactyly of the 5th finger",
+    "Epicanthus",
+    "Hyperactivity",
+    "Hypodontia",
+    "Hypotonia",
+    "Intrauterine growth retardation",
+    "Low-set ears",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

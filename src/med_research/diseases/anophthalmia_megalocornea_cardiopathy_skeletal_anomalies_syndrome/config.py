@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'phenotype (ANOPHTHALMIA_MEGALOCORNEA_CARDIOPATHY_SKELETAL_ANOM
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal cardiovascular system morphology",
+    "Abnormal optic nerve morphology",
+    "Abnormal size of the palpebral fissures",
+    "Abnormal vitreous humor morphology",
+    "Abnormality of the ear",
+    "Aniridia",
+    "Anophthalmia",
+    "Camptodactyly of finger",
+    "Corneal dystrophy",
+    "Cryptorchidism",
+    "Dolichocephaly",
+    "High, narrow palate",
+    "Hypoplasia of the maxilla",
+    "Hypoplasia of the musculature",
+    "Inguinal hernia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

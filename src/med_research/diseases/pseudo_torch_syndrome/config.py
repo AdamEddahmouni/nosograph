@@ -8,8 +8,18 @@ PIPELINE_LABEL = 'autosomal recessive disease (PSEUDO_TORCH_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of autosomal recessive disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cerebral calcification",
+    "Hyperreflexia",
+    "Microcephaly",
+    "Seizure",
+    "Spasticity",
+    "Abnormality of movement",
+    "Cerebral cortical atrophy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

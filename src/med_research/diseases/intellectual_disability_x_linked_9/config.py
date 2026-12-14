@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'intellectual disability, X-linked 9 (INTELLECTUAL_DISABILITY_X
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of intellectual disability, X-linked 9
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010660.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Global developmental delay",
+    "Intellectual disability",
+    "Moderate intellectual disability",
+    "Macrotia",
+    "Aggressive behavior",
+    "Autism",
+    "Delayed gross motor development",
+    "Delayed speech and language development",
+    "Depressed nasal bridge",
+    "Short distal phalanx of finger",
+    "Anxiety",
+    "Schizophrenia",
+    "Long palpebral fissure",
+    "Periorbital fullness",
+    "Seizure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

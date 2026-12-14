@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Meier-Gorlin syndrome 10 (MEIER_GORLIN_SYNDROME_10)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Meier-Gorlin syndrome 10
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0981050.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Acetabular dysplasia",
+    "Atrial septal defect",
+    "Birth length less than 3rd percentile",
+    "Brachydactyly",
+    "Clinodactyly of the 5th finger",
+    "Clitoral hypertrophy",
+    "Clubbing",
+    "Congenital knee dislocation",
+    "Convex nasal ridge",
+    "Craniofacial dystonia",
+    "Cryptorchidism",
+    "Delayed ability to walk",
+    "Delayed skeletal maturation",
+    "Depressed nasal bridge",
+    "Dislocated radial head",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Tessadori-van Haaften neurodevelopmental syndrome 1 (TESSADORI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Tessadori-van Haaften neurodevelopmental syndrome 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0030729.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bifid nasal tip",
+    "Growth delay",
+    "Intellectual disability",
+    "Microcephaly",
+    "Upslanted palpebral fissure",
+    "Wide mouth",
+    "Broad nasal tip",
+    "Hypertelorism",
+    "Hypotonia",
+    "Absence of renal corticomedullary differentiation",
+    "Amblyopia",
+    "Clinodactyly of the 5th finger",
+    "Cutis marmorata",
+    "Decreased fetal movement",
+    "Esodeviation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

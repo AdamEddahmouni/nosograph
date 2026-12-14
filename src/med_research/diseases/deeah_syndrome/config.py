@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (DEEAH_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0033561.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Hypotonia",
+    "Motor delay",
+    "Severe global developmental delay",
+    "Short stature",
+    "Decreased hemoglobin concentration",
+    "Exocrine pancreatic insufficiency",
+    "Narrow mouth",
+    "Delayed speech and language development",
+    "Cryptorchidism",
+    "Decreased response to growth hormone stimulation test",
+    "Micropenis",
+    "Decreased body weight",
+    "Impaired pain sensation",
+    "Chronic diarrhea",
+    "EEG abnormality",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

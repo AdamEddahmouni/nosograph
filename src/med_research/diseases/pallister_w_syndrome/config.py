@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'Pallister-W syndrome (PALLISTER_W_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Pallister-W syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the scalp hair",
+    "Acne",
+    "Agenesis of maxillary central incisor",
+    "Alternating esotropia",
+    "Bilateral tonic-clonic seizure",
+    "Broad nasal tip",
+    "Broad uvula",
+    "Camptodactyly",
+    "Clinodactyly",
+    "Cubitus valgus",
+    "Depressed nasal bridge",
+    "Downslanted palpebral fissures",
+    "Elbow dislocation",
+    "Global developmental delay",
+    "Hypertelorism",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'musculoskeletal system disease (ACROFRONTOFACIONASAL_DYSOSTOSI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of musculoskeletal system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009402.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bifid scrotum",
+    "Brachycephaly",
+    "Broad forehead",
+    "Broad hallux",
+    "Broad thumb",
+    "Downslanted palpebral fissures",
+    "Hand polydactyly",
+    "High palate",
+    "Hypertelorism",
+    "Hypospadias",
+    "Low-set ears",
+    "Microcephaly",
+    "Overfolded helix",
+    "Posteriorly rotated ears",
+    "Proptosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

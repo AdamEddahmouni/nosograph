@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'velocardiofacial syndrome (VELOCARDIOFACIAL_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of velocardiofacial syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0008644.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Velopharyngeal insufficiency",
+    "Intellectual disability",
+    "Hypotonia",
+    "Short stature",
+    "Submucous cleft hard palate",
+    "Tetralogy of Fallot",
+    "Cleft palate",
+    "Hypocalcemia",
+    "Interrupted aortic arch",
+    "Pulmonary artery atresia",
+    "Talipes",
+    "Cryptorchidism",
+    "Hypoparathyroidism",
+    "Inguinal hernia",
+    "Double aortic arch",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

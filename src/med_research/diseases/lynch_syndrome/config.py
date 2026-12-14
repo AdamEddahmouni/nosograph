@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Lynch syndrome (LYNCH_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Lynch syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abdominal pain",
+    "Adenoma sebaceum",
+    "Constipation",
+    "Fatigue",
+    "Gastrointestinal hemorrhage",
+    "Glioblastoma multiforme",
+    "Malabsorption",
+    "Neoplasm of the skin",
+    "Weight loss",
+    "Anxiety",
+    "Attention deficit hyperactivity disorder",
+    "Atypical behavior",
+    "Colon cancer",
+    "Death in early adulthood",
+    "Death in infancy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

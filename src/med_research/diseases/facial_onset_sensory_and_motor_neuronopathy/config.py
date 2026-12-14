@@ -8,8 +8,18 @@ PIPELINE_LABEL = 'central nervous system disease (FACIAL_ONSET_SENSORY_AND_MOTOR
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of central nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Dysarthria",
+    "Dysphagia",
+    "Fasciculations",
+    "Muscle spasm",
+    "Muscle weakness",
+    "Paresthesia",
+    "Skeletal muscle atrophy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

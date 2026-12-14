@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'metabolic disease (CONGENITAL_DISORDER_OF_GLYCOSYLATION_TYPE_I
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of metabolic disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0030043.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal protein O-linked glycosylation",
+    "Low-set ears",
+    "Posteriorly rotated ears",
+    "Abnormal cerebral white matter morphology",
+    "Autistic behavior",
+    "Decreased serum creatinine",
+    "Insomnia",
+    "Seizure",
+    "Severe intellectual disability",
+    "Delayed ability to walk",
+    "Delayed gross motor development",
+    "Reduced eye contact",
+    "Delayed ability to sit",
+    "Decreased circulating HDL-C concentration",
+    "Hypotriglyceridemia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

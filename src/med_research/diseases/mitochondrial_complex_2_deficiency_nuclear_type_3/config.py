@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'myopathy (MITOCHONDRIAL_COMPLEX_2_DEFICIENCY_NUCLEAR_TYPE_3)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of myopathy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0030937.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Aspiration pneumonia",
+    "Ataxia",
+    "Decreased activity of mitochondrial complex II",
+    "Developmental regression",
+    "Dilated cardiomyopathy",
+    "Dystonia",
+    "Feeding difficulties",
+    "Global developmental delay",
+    "Hepatomegaly",
+    "Hypotonia",
+    "Ketonuria",
+    "Lactic acidosis",
+    "Lacticaciduria",
+    "Left ventricular hypertrophy",
+    "Left ventricular noncompaction",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

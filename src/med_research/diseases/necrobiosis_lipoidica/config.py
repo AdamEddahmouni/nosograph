@@ -8,8 +8,26 @@ PIPELINE_LABEL = "necrobiosis lipoidica (NECROBIOSIS_LIPOIDICA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of necrobiosis lipoidica
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Annular cutaneous lesion",
+    "Inflammatory abnormality of the skin",
+    "Abnormality of neutrophil physiology",
+    "Abnormality of the lower limb",
+    "Atrophic scars",
+    "Diabetes mellitus",
+    "Erythema",
+    "Fragile skin",
+    "Granuloma",
+    "Indurated nodule",
+    "Papule",
+    "Skin nodule",
+    "Skin plaque",
+    "Skin ulcer",
+    "Telangiectasia of the skin",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

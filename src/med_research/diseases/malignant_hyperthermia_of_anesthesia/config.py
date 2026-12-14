@@ -8,8 +8,23 @@ PIPELINE_LABEL = "malignant hyperthermia of anesthesia (MALIGNANT_HYPERTHERMIA_O
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of malignant hyperthermia of anesthesia
-SYMPTOMS = []
+SYMPTOMS = [
+    "Tachycardia",
+    "Hypercapnia",
+    "Fever",
+    "Autosomal dominant inheritance",
+    "Rigidity",
+    "Mixed respiratory and metabolic acidosis",
+    "Abnormality of the coagulation cascade",
+    "Anesthetic-induced rhabdomylosis",
+    "Elevated circulating creatine kinase activity",
+    "MONDO_0005468",
+    "Exercise-induced rhabdomyolysis",
+    "Myoglobinuria",
+    "MONDO_0005336",
+    "MONDO_0000328",
+    "MONDO_0006040",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

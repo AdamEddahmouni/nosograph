@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'bone marrow failure syndrome 3 (BONE_MARROW_FAILURE_SYNDROME_3
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of bone marrow failure syndrome 3
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014887.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anemia",
+    "Decreased circulating vitamin E concentration",
+    "Decreased total neutrophil count",
+    "Hyperechogenic pancreas",
+    "Intrauterine growth retardation",
+    "Bone marrow hypocellularity",
+    "Decreased circulating vitamin D concentration",
+    "Pancytopenia",
+    "Persistence of hemoglobin F",
+    "Thrombocytopenia",
+    "Short stature",
+    "Exocrine pancreatic insufficiency",
+    "Metaphyseal dysplasia",
+    "Microcephaly",
+    "Global developmental delay",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

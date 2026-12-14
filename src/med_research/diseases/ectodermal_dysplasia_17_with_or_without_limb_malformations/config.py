@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'ectodermal dysplasia 17 with or without limb malformations (EC
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of ectodermal dysplasia 17 with or without limb malformations
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0979228.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "1-2 toe syndactyly",
+    "2-4 toe syndactyly",
+    "Cryptorchidism",
+    "Delayed eruption of teeth",
+    "Microdontia",
+    "Preaxial hand polydactyly",
+    "Ridged nail",
+    "Taurodontia",
+    "3-4 finger osseus syndactyly",
+    "Sparse eyebrow",
+    "Sparse eyelashes",
+    "Hypoplastic nipples",
+    "Dry skin",
+    "Short thumb",
+    "Oligodontia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

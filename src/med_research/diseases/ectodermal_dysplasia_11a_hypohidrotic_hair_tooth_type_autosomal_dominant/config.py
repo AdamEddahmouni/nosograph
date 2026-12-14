@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'ectodermal dysplasia 11A, hypohidrotic/hair/tooth type, autoso
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of ectodermal dysplasia 11A, hypohidrotic/hair/tooth type, autosomal dominant
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013982.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Brittle hair",
+    "Hypodontia",
+    "Hypohidrosis",
+    "Oligodontia",
+    "Sparse hair",
+    "Absent hair",
+    "Absent nipple",
+    "Anhidrosis",
+    "Dry skin",
+    "Everted lower lip vermilion",
+    "Hypohidrotic ectodermal dysplasia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

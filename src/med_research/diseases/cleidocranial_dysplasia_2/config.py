@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'cleidocranial dysplasia 2 (CLEIDOCRANIAL_DYSPLASIA_2)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of cleidocranial dysplasia 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859307.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Delayed ossification of carpal bones",
+    "Short distal phalanx of finger",
+    "Congenital pseudoarthrosis of the clavicle",
+    "Global developmental delay",
+    "Hypoplasia of the maxilla",
+    "Wide anterior fontanel",
+    "Delayed pubic bone ossification",
+    "Delayed eruption of primary teeth",
+    "Down-sloping shoulders",
+    "Hearing impairment",
+    "Supernumerary tooth",
+    "Broad thumb",
+    "Pes planus",
+    "Plagiocephaly",
+    "Pointed chin",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

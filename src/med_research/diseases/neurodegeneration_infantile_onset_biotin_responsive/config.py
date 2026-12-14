@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (NEURODEGENERATION_INFANTILE_ONSET_BIOTIN_RES
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0033546.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cerebral atrophy",
+    "Cerebral palsy",
+    "Decreased circulating IgG concentration",
+    "Gastrostomy tube feeding in infancy",
+    "Global developmental delay",
+    "Hypoplasia of the corpus callosum",
+    "Hypoplasia of the pons",
+    "Microcephaly",
+    "Nystagmus",
+    "Polymicrogyria",
+    "Poor head control",
+    "Cerebellar atrophy",
+    "Clubbing of fingers",
+    "Enlarged cisterna magna",
+    "Episodic vomiting",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

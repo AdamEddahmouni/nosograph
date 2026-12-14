@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'musculoskeletal system disease (MICROCEPHALY_BRACHYDACTYLY_KYP
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of musculoskeletal system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Decreased muscle mass",
+    "Dolichocephaly",
+    "Flat occiput",
+    "High, narrow palate",
+    "Intellectual disability, profound",
+    "Kyphoscoliosis",
+    "Low-set ears",
+    "Macrotia",
+    "Malar flattening",
+    "Microcephaly",
+    "Short stature",
+    "Shuffling gait",
+    "Atlantoaxial abnormality",
+    "Broad hallux",
+    "Broad thumb",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

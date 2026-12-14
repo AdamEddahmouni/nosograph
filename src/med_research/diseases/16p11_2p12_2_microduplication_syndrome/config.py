@@ -8,8 +8,25 @@ PIPELINE_LABEL = '16p11.2p12.2 microduplication syndrome (16P11_2P12_2_MICRODUPL
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of 16p11.2p12.2 microduplication syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Microcephaly",
+    "Attention deficit hyperactivity disorder",
+    "Autism",
+    "Cleft palate",
+    "Dystonia",
+    "Global developmental delay",
+    "Hypospadias",
+    "Intellectual disability",
+    "Language impairment",
+    "Myopia",
+    "Pectus excavatum",
+    "Psychosis",
+    "Schizophrenia",
+    "Seizure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

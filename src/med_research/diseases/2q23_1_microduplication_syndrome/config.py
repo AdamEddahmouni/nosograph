@@ -8,8 +8,26 @@ PIPELINE_LABEL = '2q23.1 microduplication syndrome (2Q23_1_MICRODUPLICATION_SYND
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of 2q23.1 microduplication syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the outer ear",
+    "Atypical behavior",
+    "Autistic behavior",
+    "Floppy infant",
+    "Global developmental delay",
+    "Motor delay",
+    "Poor speech",
+    "Wide mouth",
+    "Abnormal foot morphology",
+    "Abnormality of the dentition",
+    "Abnormality of the hand",
+    "Bilateral ptosis",
+    "Broad hallux",
+    "Broad-based gait",
+    "Bulbous nose",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

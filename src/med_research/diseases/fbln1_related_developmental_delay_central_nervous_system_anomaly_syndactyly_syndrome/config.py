@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'phenotype (FBLN1_RELATED_DEVELOPMENTAL_DELAY_CENTRAL_NERVOUS_S
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cerebral cortical atrophy",
+    "Choroidal neovascularization",
+    "Congenital bilateral hip dislocation",
+    "Cryptorchidism",
+    "Delayed ability to walk",
+    "Delayed speech and language development",
+    "Drooling",
+    "Dysarthria",
+    "Dystonia",
+    "Infantile spasms",
+    "Intellectual disability, moderate",
+    "Macular degeneration",
+    "Motor delay",
+    "Nonprogressive encephalopathy",
+    "Pseudobulbar signs",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

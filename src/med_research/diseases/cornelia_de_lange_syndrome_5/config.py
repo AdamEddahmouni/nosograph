@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Cornelia de Lange syndrome 5 (CORNELIA_DE_LANGE_SYNDROME_5)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Cornelia de Lange syndrome 5
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010471.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Clinodactyly of the 5th finger",
+    "Global developmental delay",
+    "Highly arched eyebrow",
+    "Hirsutism",
+    "Long eyelashes",
+    "Low anterior hairline",
+    "Proximal placement of thumb",
+    "Synophrys",
+    "Downturned corners of mouth",
+    "Limited elbow extension",
+    "Long philtrum",
+    "Micrognathia",
+    "Prominent nasal bridge",
+    "Thin vermilion border",
+    "Brachycephaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

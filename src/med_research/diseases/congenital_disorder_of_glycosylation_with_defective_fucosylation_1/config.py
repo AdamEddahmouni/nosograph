@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'congenital disorder of glycosylation with defective fucosylati
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of congenital disorder of glycosylation with defective fucosylation 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0020775.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Failure to thrive",
+    "Feeding difficulties",
+    "Hypotonia",
+    "Intellectual disability",
+    "Intrauterine growth retardation",
+    "Limb undergrowth",
+    "Microcephaly",
+    "Seizure",
+    "Severe global developmental delay",
+    "Short stature",
+    "Polyhydramnios",
+    "Atrial septal defect",
+    "Broad forehead",
+    "Buphthalmos",
+    "Decreased total neutrophil count",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

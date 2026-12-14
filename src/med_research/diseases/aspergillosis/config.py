@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'aspergillosis (ASPERGILLOSIS)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of aspergillosis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cough",
+    "Positive blood 1,3 beta glucan test",
+    "Abnormal sputum",
+    "Abnormality on pulmonary function testing",
+    "Chest pain",
+    "Chronic lung disease",
+    "Decreased total neutrophil count",
+    "Fever",
+    "Ground-glass opacification on pulmonary HRCT",
+    "Hemoptysis",
+    "Immunodeficiency",
+    "Increased total eosinophil count",
+    "Parenchymal consolidation",
+    "Pulmonary infiltrates",
+    "Abnormal esophagus morphology",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

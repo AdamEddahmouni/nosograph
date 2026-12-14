@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'hyperphosphatasia with intellectual disability syndrome 5 (HYP
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hyperphosphatasia with intellectual disability syndrome 5
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014457.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Coarse facial features",
+    "Elevated circulating alkaline phosphatase concentration",
+    "High palate",
+    "Hypsarrhythmia",
+    "Inguinal hernia",
+    "Profound global developmental delay",
+    "Severe global developmental delay",
+    "Tented upper lip vermilion",
+    "Tonic seizure",
+    "Umbilical hernia",
+    "Wide nasal bridge",
+    "Widened subarachnoid space",
+    "Absent speech",
+    "Global developmental delay",
+    "Intellectual disability",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (MENKE_HENNEKAM_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Feeding difficulties in infancy",
+    "Intellectual disability",
+    "Abnormality of the dentition",
+    "Abnormality of the philtrum",
+    "Anteverted nares",
+    "Autistic behavior",
+    "Cryptorchidism",
+    "Depressed nasal bridge",
+    "Epicanthus",
+    "Hearing impairment",
+    "Highly arched eyebrow",
+    "Hypermetropia",
+    "Hypertelorism",
+    "Intrauterine growth retardation",
+    "Long eyelashes",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

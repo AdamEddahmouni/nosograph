@@ -8,8 +8,26 @@ PIPELINE_LABEL = '46,XX disorder of sex development-anorectal anomalies syndrome
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of 46,XX disorder of sex development-anorectal anomalies syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal internal genitalia",
+    "Anal atresia",
+    "Female pseudohermaphroditism",
+    "Abnormality of the urethra",
+    "Hydronephrosis",
+    "Hydroureter",
+    "Multicystic kidney dysplasia",
+    "Oligohydramnios",
+    "Renal hypoplasia/aplasia",
+    "Respiratory insufficiency",
+    "Aplasia/Hypoplasia of the radius",
+    "Displacement of the urethral meatus",
+    "Intestinal malrotation",
+    "Tracheoesophageal fistula",
+    "Urogenital sinus anomaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

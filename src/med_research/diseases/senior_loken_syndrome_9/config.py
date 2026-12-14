@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Senior-Loken syndrome 9 (SENIOR_LOKEN_SYNDROME_9)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Senior-Loken syndrome 9
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014712.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Stage 5 chronic kidney disease",
+    "Tubulointerstitial nephritis",
+    "Nephronophthisis",
+    "Rod-cone dystrophy",
+    "Obesity",
+    "Global developmental delay",
+    "Chronic bronchitis",
+    "Hepatic fibrosis",
+    "Hypoplasia of the femoral head",
+    "Nystagmus",
+    "Polydactyly",
+    "Cholestasis",
+    "Hypogonadism",
+    "Macular degeneration",
+    "Osteopenia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

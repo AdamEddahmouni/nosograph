@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'mesoaxial hexadactyly and cardiac malformation (MESOAXIAL_HEXA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of mesoaxial hexadactyly and cardiac malformation
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009587.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal 3rd finger morphology",
+    "Atrial septal defect",
+    "Everted lower lip vermilion",
+    "External genital hypoplasia",
+    "Hand polydactyly",
+    "Mild intellectual disability",
+    "Patent ductus arteriosus",
+    "Pulmonic stenosis",
+    "Short stature",
+    "Torticollis",
+    "Ventricular septal defect",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

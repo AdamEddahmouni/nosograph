@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'autosomal recessive disease (AUTOSOMAL_RECESSIVE_CUTIS_LAXA_TY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of autosomal recessive disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Dermatochalasis",
+    "Emphysema",
+    "Fragmented elastic fibers in the dermis",
+    "Lack of skin elasticity",
+    "Redundant skin",
+    "Abnormal cardiovascular system morphology",
+    "Abnormal facial shape",
+    "Abnormal systemic arterial morphology",
+    "Abnormality of the cheek",
+    "Abnormality of the face",
+    "Abnormality of the thoracic cavity",
+    "Congestive heart failure",
+    "Hernia",
+    "Inguinal hernia",
+    "Intrauterine growth retardation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

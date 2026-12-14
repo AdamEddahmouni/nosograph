@@ -8,8 +8,27 @@ PIPELINE_LABEL = 'lacrimoauriculodentodigital syndrome 2 (LACRIMOAURICULODENTODI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of lacrimoauriculodentodigital syndrome 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859577.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent lacrimal punctum",
+    "Alacrima",
+    "Carious teeth",
+    "Conical tooth",
+    "Conjunctivitis",
+    "Cupped ear",
+    "Duplication of thumb phalanx",
+    "Hearing impairment",
+    "Lacrimal duct aplasia",
+    "Lacrimal duct atresia",
+    "Microtia",
+    "Hypodontia",
+    "Microdontia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

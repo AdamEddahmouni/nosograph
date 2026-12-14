@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neurodevelopmental disorder with hypotonia, brain anomalies, d
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurodevelopmental disorder with hypotonia, brain anomalies, distinctive facies, and absent language
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0971172.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal cerebral white matter morphology",
+    "Anxiety",
+    "Brain atrophy",
+    "Central apnea",
+    "Cerebral atrophy",
+    "Delayed speech and language development",
+    "Gait disturbance",
+    "Gliosis",
+    "Global developmental delay",
+    "Gray matter heterotopia",
+    "Intellectual disability",
+    "Microcephaly",
+    "Motor delay",
+    "Restricted or repetitive behaviors or interests",
+    "Self-injurious behavior",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

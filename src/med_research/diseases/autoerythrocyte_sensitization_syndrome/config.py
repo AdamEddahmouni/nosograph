@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'autoerythrocyte sensitization syndrome (AUTOERYTHROCYTE_SENSIT
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of autoerythrocyte sensitization syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Bruising susceptibility",
+    "Ecchymosis",
+    "Abnormality of limbs",
+    "Atypical behavior",
+    "Pain",
+    "Superficial dermal perivascular inflammatory infiltrate",
+    "Abnormality of the face",
+    "Abnormality of the nervous system",
+    "Anxiety",
+    "Arthralgia",
+    "Asthenia",
+    "Borderline personality disorder",
+    "Depression",
+    "Diarrhea",
+    "Edema",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

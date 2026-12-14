@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'granulomatous disease, chronic, autosomal recessive, cytochrom
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of granulomatous disease, chronic, autosomal recessive, cytochrome b-negative
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009308.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absence of bactericidal oxidative respiratory burst in phagocytes",
+    "Cellulitis",
+    "Decreased activity of NADPH oxidase",
+    "Decreased neutrophil oxidative burst",
+    "Deficiency or absence of cytochrome b(-245)",
+    "Discoid lupus rash",
+    "Eczematoid dermatitis",
+    "Granulomatosis",
+    "Hepatomegaly",
+    "Immunodeficiency",
+    "Liver abscess",
+    "Lymphadenitis",
+    "Lymphadenopathy",
+    "Osteomyelitis",
+    "Rectal abscess",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

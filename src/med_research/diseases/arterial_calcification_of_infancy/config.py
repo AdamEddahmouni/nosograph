@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'cardiovascular disease (ARTERIAL_CALCIFICATION_OF_INFANCY)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of cardiovascular disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Arterial calcification",
+    "Calcification of the aorta",
+    "Generalized arterial calcification",
+    "Hepatic calcification",
+    "Coronary artery calcification",
+    "Cyanosis",
+    "Ectopic calcification",
+    "Feeding difficulties",
+    "Fetal distress",
+    "Hearing impairment",
+    "Hypertension",
+    "Hypophosphatemic rickets",
+    "Left ventricular systolic dysfunction",
+    "Medial calcification of large arteries",
+    "Medial calcification of medium-sized arteries",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,24 @@ PIPELINE_LABEL = "pulmonary arterial hypertension (PULMONARY_ARTERIAL_HYPERTENSI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of pulmonary arterial hypertension
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Pulmonary arterial hypertension",
+    "Abnormality of cardiovascular system physiology",
+    "Dyspnea",
+    "Chest pain",
+    "Elevated jugular venous pressure",
+    "Fatigue",
+    "Heart murmur",
+    "Hepatomegaly",
+    "Palpitations",
+    "Right ventricular dilatation",
+    "Syncope",
+    "Tricuspid regurgitation",
+    "Pedal edema",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

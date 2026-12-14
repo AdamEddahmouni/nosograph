@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'metabolic disease (MULTIPLE_MITOCHONDRIAL_DYSFUNCTIONS_SYNDROM
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of metabolic disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014132.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Arthrogryposis multiplex congenita",
+    "Beta-aminoisobutyric aciduria",
+    "Cerebral atrophy",
+    "Decreased activity of mitochondrial complex I",
+    "Decreased activity of mitochondrial complex II",
+    "Elevated brain choline level by MRS",
+    "Elevated lactate:pyruvate ratio",
+    "Feeding difficulties",
+    "Hyperglycinemia",
+    "Hypoplasia of the corpus callosum",
+    "Hypotonia",
+    "Increased CSF glycine concentration",
+    "Increased CSF lactate",
+    "Intrauterine growth retardation",
+    "Lactic acidosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (MATERNAL_UNIPARENTAL_DISOMY_OF_CHROMOSOME_2)
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the amniotic fluid",
+    "Intrauterine growth retardation",
+    "Postnatal growth retardation",
+    "Abnormality of the ankles",
+    "Contractures of the large joints",
+    "Elevated amniotic fluid alpha-fetoprotein",
+    "Hypothyroidism",
+    "Neonatal respiratory distress",
+    "Oligohydramnios",
+    "Bilateral cryptorchidism",
+    "C1-C2 vertebral abnormality",
+    "Chordee",
+    "Clinodactyly of the 5th finger",
+    "Decreased response to growth hormone stimulation test",
+    "Hypospadias",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

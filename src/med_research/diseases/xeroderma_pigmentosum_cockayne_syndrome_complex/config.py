@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'skin disease (XERODERMA_PIGMENTOSUM_COCKAYNE_SYNDROME_COMPLEX)
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of skin disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of amino acid metabolism",
+    "Arteriosclerosis",
+    "Ataxia",
+    "Cachexia",
+    "Cutaneous photosensitivity",
+    "Dermal atrophy",
+    "Dry skin",
+    "Hearing impairment",
+    "Hydrocephalus",
+    "Intellectual disability",
+    "Microcephaly",
+    "Numerous pigmented freckles",
+    "Nystagmus",
+    "Optic atrophy",
+    "Poikiloderma",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

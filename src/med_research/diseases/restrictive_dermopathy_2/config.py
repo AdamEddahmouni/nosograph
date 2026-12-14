@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (RESTRICTIVE_DERMOPATHY_2)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0030781.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Proptosis",
+    "Short clavicles",
+    "Thickened skin",
+    "Convex nasal ridge",
+    "Cyanosis",
+    "Decreased fetal movement",
+    "Feeding difficulties",
+    "Fetal distress",
+    "Gastroesophageal reflux",
+    "Hypoplastic facial bones",
+    "Intrauterine growth retardation",
+    "Microretrognathia",
+    "Overtubulated long bones",
+    "Rectal prolapse",
+    "Respiratory distress",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

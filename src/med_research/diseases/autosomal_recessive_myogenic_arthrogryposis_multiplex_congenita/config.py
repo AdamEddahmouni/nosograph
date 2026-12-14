@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'neuromuscular disease (AUTOSOMAL_RECESSIVE_MYOGENIC_ARTHROGRYP
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neuromuscular disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Arthrogryposis multiplex congenita",
+    "Bilateral facial palsy",
+    "Bilateral talipes equinovarus",
+    "Decreased fetal movement",
+    "Fatiguable weakness of proximal limb muscles",
+    "Generalized neonatal hypotonia",
+    "Hyporeflexia",
+    "Inability to walk",
+    "Motor delay",
+    "Cryptorchidism",
+    "Scoliosis",
+    "Adducted thumb",
+    "Congenital knee dislocation",
+    "Depressed nasal bridge",
+    "Flat occiput",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

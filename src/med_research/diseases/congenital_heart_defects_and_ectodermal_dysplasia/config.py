@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (CONGENITAL_HEART_DEFECTS_AND_ECTODERMAL_DYSP
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0044303.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Atrioventricular canal defect",
+    "Feeding difficulties",
+    "Microcephaly",
+    "Sparse scalp hair",
+    "Widely spaced teeth",
+    "Delayed speech and language development",
+    "2-3 toe cutaneous syndactyly",
+    "Anteverted nares",
+    "Attention deficit hyperactivity disorder",
+    "Brachycephaly",
+    "Broad thumb",
+    "Deep plantar creases",
+    "Depressed nasal bridge",
+    "Dry skin",
+    "Fragile nails",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

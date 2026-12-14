@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'neoplasm (PHAKOMATOSIS_PIGMENTOKERATOTICA)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neoplasm
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Linear nevus sebaceous",
+    "Nevus spilus",
+    "Scoliosis",
+    "Basal cell carcinoma",
+    "Hemiatrophy",
+    "Hypophosphatemic rickets",
+    "Melanocytic nevus",
+    "Neurodevelopmental delay",
+    "Rhabdomyosarcoma",
+    "Arachnoid cyst",
+    "Arrhythmia",
+    "Blue nevus",
+    "Coloboma",
+    "Cryptorchidism",
+    "Cutaneous melanoma",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

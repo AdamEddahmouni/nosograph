@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'anauxetic dysplasia 1 (ANAUXETIC_DYSPLASIA_1)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of anauxetic dysplasia 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0054560.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Aortic valve stenosis",
+    "Barrel-shaped chest",
+    "Delayed ossification of carpal bones",
+    "Elbow flexion contracture",
+    "Flared metaphysis",
+    "Lumbar hyperlordosis",
+    "Macroglossia",
+    "Microdontia",
+    "Rhizomelia",
+    "Short foot",
+    "Short palm",
+    "Thoracic kyphosis",
+    "Severe short stature",
+    "Atlantoaxial dislocation",
+    "Cervical cord compression",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

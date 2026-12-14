@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'phenotype (BLEPHAROPHIMOSIS_PTOSIS_ESOTROPIA_SYNDACTYLY_SHORT_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0008875.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal foot morphology",
+    "Anosmia",
+    "Blepharophimosis",
+    "Borderline intellectual disability",
+    "Cutaneous finger syndactyly",
+    "Esotropia",
+    "Frontalis muscle weakness",
+    "Hypertropia",
+    "Mandibular prognathia",
+    "Ptosis",
+    "Short stature",
+    "Synophrys",
+    "Thick eyebrow",
+    "Thick lower lip vermilion",
+    "Weak extraocular muscles",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

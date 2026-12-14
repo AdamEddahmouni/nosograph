@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'bone disease (NEURODEVELOPMENTAL_DISORDER_CRANIOFACIAL_DYSMORP
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of bone disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Hypotonia",
+    "Long palpebral fissure",
+    "Abnormal heart morphology",
+    "Broad nasal tip",
+    "Bruxism",
+    "Craniosynostosis",
+    "Cryptorchidism",
+    "Delayed ability to walk",
+    "Dental malocclusion",
+    "Downturned corners of mouth",
+    "Exaggerated median tongue furrow",
+    "Gray matter heterotopia",
+    "Growth delay",
+    "Hip dysplasia",
+    "Hydronephrosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neurodevelopmental disorder with hypotonia, epilepsy, and abse
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurodevelopmental disorder with hypotonia, epilepsy, and absent speech
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0980940.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent speech",
+    "Anteverted nares",
+    "Aspiration pneumonia",
+    "Asthma",
+    "Atrophy of the spinal cord",
+    "Axonal spheroids",
+    "Clinodactyly of the 5th finger",
+    "Congenital diaphragmatic hernia",
+    "Cough",
+    "Cryptorchidism",
+    "Decreased compound muscle action potential amplitude",
+    "Decreased fetal movement",
+    "Delayed ability to walk",
+    "Delayed speech and language development",
+    "Dysphagia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

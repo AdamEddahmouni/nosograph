@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'ichthyosis, hystrix-like, with hearing loss (ICHTHYOSIS_HYSTRI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of ichthyosis, hystrix-like, with hearing loss
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011245.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cobblestone-like hyperkeratosis",
+    "Erythroderma",
+    "Ichthyosis",
+    "Palmoplantar hyperkeratosis",
+    "Sensorineural hearing impairment",
+    "Sparse eyebrow",
+    "Sparse eyelashes",
+    "Sparse scalp hair",
+    "Squamous cell carcinoma",
+    "Absent eyelashes",
+    "Hyperkeratosis",
+    "Palmoplantar keratoderma",
+    "Pes cavus",
+    "Punctate keratitis",
+    "Scarring alopecia of scalp",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'immune-mediated necrotizing myopathy (IMMUNE_MEDIATED_NECROTIZ
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of immune-mediated necrotizing myopathy
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Autoimmune antibody positivity",
+    "Elevated circulating creatine kinase concentration",
+    "EMG: myopathic abnormalities",
+    "Fatiguable weakness of proximal limb muscles",
+    "Muscle fiber necrosis",
+    "Myopathy",
+    "Anti-3-hydroxy- 3-methylglutaryl-coA reductase antibody positivity",
+    "Anti-signal recognition particle antibody positivity",
+    "Dysphagia",
+    "Myalgia",
+    "Myositis",
+    "Proximal muscle weakness in lower limbs",
+    "Skeletal muscle atrophy",
+    "Abnormal pulmonary interstitial morphology",
+    "Axial muscle weakness",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

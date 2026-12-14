@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'phenotype (MICROCEPHALY_INTELLECTUAL_DISABILITY_PHALANGEAL_AND
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014096.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Global developmental delay",
+    "Hypoplastic fifth toenail",
+    "Limited elbow extension",
+    "Lingual dystonia",
+    "Optic atrophy",
+    "Single transverse palmar crease",
+    "Spastic paraplegia",
+    "3-4 finger cutaneous syndactyly",
+    "Broad nail",
+    "Frontal hirsutism",
+    "Hyperreflexia",
+    "Low hanging columella",
+    "Supernumerary nipple",
+    "Thin vermilion border",
+    "Ventricular septal defect",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

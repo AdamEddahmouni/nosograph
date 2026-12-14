@@ -8,8 +8,26 @@ PIPELINE_LABEL = "somatostatinoma (SOMATOSTATINOMA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of somatostatinoma
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Anorexia",
+    "Chronic fatigue",
+    "Constipation",
+    "Diabetes mellitus",
+    "Diarrhea",
+    "Episodic abdominal pain",
+    "Gallbladder dysfunction",
+    "Hepatomegaly",
+    "Hypochromic microcytic anemia",
+    "Nausea and vomiting",
+    "Neoplasm of the pancreas",
+    "Neoplasm of the small intestine",
+    "Poor appetite",
+    "Steatorrhea",
+    "Weight loss",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

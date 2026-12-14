@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'enhanced S-cone syndrome 2 (ENHANCED_S_CONE_SYNDROME_2)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of enhanced S-cone syndrome 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0700386.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal electroretinogram",
+    "Amblyopia",
+    "Attenuation of retinal blood vessels",
+    "Constriction of peripheral visual field",
+    "Cystoid macular degeneration",
+    "Hypermetropia",
+    "Mild myopia",
+    "Nummular pigmentation of the retina",
+    "Nyctalopia",
+    "Patchy atrophy of the retinal pigment epithelium",
+    "Pigmentary retinopathy",
+    "Reduced visual acuity",
+    "Retinal degeneration",
+    "Retinal thinning on OCT",
+    "Retinitis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

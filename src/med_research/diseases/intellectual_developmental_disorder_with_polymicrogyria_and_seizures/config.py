@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'intellectual developmental disorder with polymicrogyria and se
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of intellectual developmental disorder with polymicrogyria and seizures
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0976124.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bilateral perisylvian polymicrogyria",
+    "Bilateral tonic-clonic seizure",
+    "Cow milk allergy",
+    "Delayed speech and language development",
+    "Dental crowding",
+    "Failure to thrive",
+    "Focal impaired awareness seizure",
+    "Hemiparesis",
+    "High palate",
+    "Highly arched eyebrow",
+    "Interictal epileptiform activity",
+    "Jaundice",
+    "Long palpebral fissure",
+    "Micrognathia",
+    "Mild intellectual disability",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'mental or behavioural disorder (X_LINKED_INTELLECTUAL_DISABILI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of mental or behavioural disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Anteverted nares",
+    "Broad nasal tip",
+    "Clinodactyly of the 5th finger",
+    "Frontal bossing",
+    "Hypertelorism",
+    "Hypoplastic nasal bridge",
+    "Intellectual disability",
+    "Large forehead",
+    "Long philtrum",
+    "Malar flattening",
+    "Short stature",
+    "Widow's peak",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

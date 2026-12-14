@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'myopathy (AUTOSOMAL_RECESSIVE_CENTRONUCLEAR_MYOPATHY)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of myopathy
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Difficulty climbing stairs",
+    "Difficulty running",
+    "Facial palsy",
+    "Generalized amyotrophy",
+    "Generalized hypotonia",
+    "Gowers sign",
+    "High palate",
+    "Motor delay",
+    "Progressive muscle weakness",
+    "Respiratory insufficiency",
+    "Retrognathia",
+    "Waddling gait",
+    "Abnormal facial shape",
+    "Abnormal heart valve morphology",
+    "Areflexia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

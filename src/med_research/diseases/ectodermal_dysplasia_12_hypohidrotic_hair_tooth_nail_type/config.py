@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'ectodermal dysplasia 12, hypohidrotic/hair/tooth/nail type (EC
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of ectodermal dysplasia 12, hypohidrotic/hair/tooth/nail type
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0015024.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Acne inversa",
+    "Concave nasal ridge",
+    "Hypohidrosis",
+    "Hypoplastic sweat glands",
+    "Orthokeratosis",
+    "Palmar hyperlinearity",
+    "Sparse lateral eyebrow",
+    "Keratosis pilaris",
+    "Nail dystrophy",
+    "Eczematoid dermatitis",
+    "Short philtrum",
+    "Subungual hyperkeratosis",
+    "Knuckle pad",
+    "Cleft palate",
+    "Natal tooth",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

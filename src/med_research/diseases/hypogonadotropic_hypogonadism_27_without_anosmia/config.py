@@ -8,8 +8,19 @@ PIPELINE_LABEL = 'hypogonadotropic hypogonadism 27 without anosmia (HYPOGONADOTR
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hypogonadotropic hypogonadism 27 without anosmia
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0030684.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absence of pubertal development",
+    "Decreased circulating follicle stimulating hormone concentration",
+    "Decreased circulating luteinizing hormone level",
+    "Obesity",
+    "Reduced response to gonadotropin-releasing hormone stimulation test",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

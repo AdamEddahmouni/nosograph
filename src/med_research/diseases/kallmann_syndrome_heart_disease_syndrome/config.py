@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'endocrine system disease (KALLMANN_SYNDROME_HEART_DISEASE_SYND
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of endocrine system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Intellectual disability",
+    "Total anosmia",
+    "Anomalous origin of left coronary artery from the pulmonary artery",
+    "Bilateral cryptorchidism",
+    "Cleft palate",
+    "Cyanosis",
+    "Decreased testicular size",
+    "Delayed puberty",
+    "Delayed skeletal maturation",
+    "Dilated cardiomyopathy",
+    "Double outlet right ventricle",
+    "Growth delay",
+    "Heart murmur",
+    "Micropenis",
+    "Osteopenia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

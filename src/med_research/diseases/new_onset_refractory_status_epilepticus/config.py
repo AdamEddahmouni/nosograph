@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'new-onset refractory status epilepticus (NEW_ONSET_REFRACTORY_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of new-onset refractory status epilepticus
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Interictal EEG abnormality",
+    "Refractory status epilepticus",
+    "Seizure precipitated by febrile infection",
+    "Abnormal circulating interleukin concentration",
+    "Abnormal head movements",
+    "Autoimmunity",
+    "Bilateral tonic-clonic seizure with focal onset",
+    "Brain imaging abnormality",
+    "Cognitive impairment",
+    "CSF pleocytosis",
+    "EEG with frontal epileptiform discharges",
+    "EEG with generalized slow activity",
+    "EEG with temporal epileptiform discharges",
+    "Facial tics",
+    "Fever",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (ARTHROGRYPOSIS_RENAL_DYSFUNCTION_CHOLESTASIS
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Arthrogryposis multiplex congenita",
+    "Failure to thrive in infancy",
+    "Abnormal alpha granules",
+    "Abnormal platelet aggregation",
+    "Abnormal platelet count",
+    "Aplasia/Hypoplasia of the corpus callosum",
+    "Chronic diarrhea",
+    "Congenital bilateral hip dislocation",
+    "Conjugated hyperbilirubinemia",
+    "Hepatomegaly",
+    "Hyperkeratosis",
+    "Ichthyosis",
+    "Intellectual disability",
+    "Neonatal cholestatic liver disease",
+    "Recurrent infections",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

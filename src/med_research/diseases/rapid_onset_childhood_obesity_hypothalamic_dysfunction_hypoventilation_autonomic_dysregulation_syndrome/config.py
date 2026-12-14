@@ -8,8 +8,26 @@ PIPELINE_LABEL = "endocrine system disease (RAPID_ONSET_CHILDHOOD_OBESITY_HYPOTH
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of endocrine system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal autonomic nervous system physiology",
+    "Abnormality of midbrain morphology",
+    "Abnormality of the hypothalamus-pituitary axis",
+    "Anteverted nares",
+    "Autistic behavior",
+    "Central hypothyroidism",
+    "Central hypoventilation",
+    "Cyanosis",
+    "Decreased lacrimation",
+    "Decreased response to growth hormone stimulation test",
+    "Depressed nasal bridge",
+    "Elevated circulating hepatic transaminase concentration",
+    "Feeding difficulties",
+    "Gonadotropin deficiency",
+    "Hyperglycemia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

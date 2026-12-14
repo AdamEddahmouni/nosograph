@@ -8,8 +8,21 @@ PIPELINE_LABEL = 'central nervous system disease (SPORADIC_FETAL_BRAIN_DISRUPTIO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of central nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cerebral cortical atrophy",
+    "Intellectual disability, progressive",
+    "Intellectual disability, severe",
+    "Microcephaly",
+    "Plagiocephaly",
+    "Prominent occiput",
+    "Severe global developmental delay",
+    "Spasticity",
+    "Abnormality of the adrenal glands",
+    "Aplasia/Hypoplasia of the thymus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

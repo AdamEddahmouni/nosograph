@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Cognitive impairment-coarse facies-heart defects-obesity-pulmo
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Cognitive impairment-coarse facies-heart defects-obesity-pulmonary involvement-short stature-skeletal dysplasia syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014609.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Brachydactyly",
+    "Coarse facial features",
+    "Cryptorchidism",
+    "Global developmental delay",
+    "Obesity",
+    "Patent ductus arteriosus",
+    "Short stature",
+    "Synophrys",
+    "Thick eyebrow",
+    "Gastroesophageal reflux",
+    "Laryngomalacia",
+    "Round face",
+    "Sleep apnea",
+    "Ventricular septal defect",
+    "Vesicoureteral reflux",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

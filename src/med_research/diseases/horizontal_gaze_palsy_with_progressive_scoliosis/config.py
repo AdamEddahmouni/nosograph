@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (HORIZONTAL_GAZE_PALSY_WITH_PROGRESSIVE_SCOLI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Horizontal supranuclear gaze palsy",
+    "Kyphosis",
+    "Scoliosis",
+    "Cognitive impairment",
+    "Delayed skeletal maturation",
+    "Duane anomaly",
+    "Hypotonia",
+    "Microcephaly",
+    "Myopathy",
+    "Nystagmus",
+    "Proportionate short stature",
+    "Short neck",
+    "Strabismus",
+    "Visual impairment",
+    "Seizure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

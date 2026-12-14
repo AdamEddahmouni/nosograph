@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Antiphospholipid syndrome (ANTIPHOSPHOLIPID_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Antiphospholipid syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Intrauterine growth retardation",
+    "Anti-beta 2 glycoprotein I antibody positivity",
+    "Anti-beta-2-Glycoprotein I IgG antibody positivity",
+    "Anti-beta-2-Glycoprotein I IgM antibody positivity",
+    "Anticardiolipin IgG antibody positivity",
+    "Anticardiolipin IgM antibody positivity",
+    "Antiphospholipid antibody positivity",
+    "Arterial thrombosis",
+    "Fatigue",
+    "Female infertility",
+    "Hypercoagulability",
+    "Hypertension",
+    "Ischemic stroke",
+    "Livedo racemosa",
+    "Livedo reticularis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

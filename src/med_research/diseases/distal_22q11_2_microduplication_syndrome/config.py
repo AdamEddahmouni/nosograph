@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (DISTAL_22Q11_2_MICRODUPLICATION_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal helix morphology",
+    "Abnormality of movement",
+    "Abnormality of the antihelix",
+    "Anal atresia",
+    "Attention deficit hyperactivity disorder",
+    "Biparietal narrowing",
+    "Branchial fistula",
+    "Broad forehead",
+    "Bulbous nose",
+    "Camptodactyly of finger",
+    "Camptodactyly of toe",
+    "Coarse facial features",
+    "Cryptorchidism",
+    "Deeply set eye",
+    "Depressed nasal ridge",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

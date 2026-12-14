@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'infantile spams-psychomotor retardation-progressive brain atro
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of infantile spams-psychomotor retardation-progressive brain atrophy-basal ganglia disease syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal basal ganglia morphology",
+    "Global developmental delay",
+    "Small basal ganglia",
+    "Abnormal brainstem MRI signal intensity",
+    "Ataxia",
+    "Confusion",
+    "Drowsiness",
+    "Dysarthria",
+    "Dystonia",
+    "Hyperreflexia",
+    "Inappropriate crying",
+    "Infantile encephalopathy",
+    "Irritability",
+    "Loss of consciousness",
+    "Poor speech",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

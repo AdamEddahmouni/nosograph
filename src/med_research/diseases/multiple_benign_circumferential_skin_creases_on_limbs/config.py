@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'integumentary system disease (MULTIPLE_BENIGN_CIRCUMFERENTIAL_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of integumentary system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Edema",
+    "Increased number of skin folds",
+    "Thickened skin",
+    "Cleft palate",
+    "Irregular hyperpigmentation",
+    "Abnormal pinna morphology",
+    "Abnormality of the face",
+    "Abnormality of the musculature",
+    "Abnormality of the scrotum",
+    "Congestive heart failure",
+    "Cryptorchidism",
+    "Epicanthus",
+    "Generalized hirsutism",
+    "Global developmental delay",
+    "Hypospadias",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

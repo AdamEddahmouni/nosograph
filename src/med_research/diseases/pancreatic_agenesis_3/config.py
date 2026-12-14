@@ -8,8 +8,21 @@ PIPELINE_LABEL = 'pancreatic agenesis 3 (PANCREATIC_AGENESIS_3)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of pancreatic agenesis 3
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0975839.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anemia",
+    "Decreased circulating immunoglobulin concentration",
+    "Exocrine pancreatic insufficiency",
+    "Pancreatic aplasia",
+    "Small for gestational age",
+    "Type I diabetes mellitus",
+    "Premature birth",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

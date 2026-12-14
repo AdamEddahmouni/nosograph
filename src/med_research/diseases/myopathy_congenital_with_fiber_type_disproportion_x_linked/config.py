@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'myopathy, congenital, with fiber-type disproportion, X-linked 
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of myopathy, congenital, with fiber-type disproportion, X-linked
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010365.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Decreased body weight",
+    "Dilated cardiomyopathy",
+    "Facial palsy",
+    "Frontalis muscle weakness",
+    "Generalized neonatal hypotonia",
+    "Micrognathia",
+    "Myopathy",
+    "Polyhydramnios",
+    "Poor suck",
+    "Ptosis",
+    "Respiratory distress",
+    "Respiratory insufficiency due to muscle weakness",
+    "Short stature",
+    "Type 1 fibers relatively smaller than type 2 fibers",
+    "Weak cry",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

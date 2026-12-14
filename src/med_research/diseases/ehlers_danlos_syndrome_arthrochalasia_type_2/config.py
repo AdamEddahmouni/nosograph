@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Ehlers-Danlos syndrome, arthrochalasia type, 2 (EHLERS_DANLOS_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Ehlers-Danlos syndrome, arthrochalasia type, 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0040501.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Hip dislocation",
+    "Joint hypermobility",
+    "Atrophic scars",
+    "Bladder diverticulum",
+    "Breech presentation",
+    "Bruising susceptibility",
+    "Delayed gross motor development",
+    "Fragile skin",
+    "Generalized hypotonia",
+    "Hallux valgus",
+    "Hyperextensibility of the finger joints",
+    "Hyperextensible skin",
+    "Hyperlordosis",
+    "Joint subluxation",
+    "Kyphosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

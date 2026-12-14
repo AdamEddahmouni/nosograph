@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Coffin-Siris syndrome 7 (COFFIN_SIRIS_SYNDROME_7)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Coffin-Siris syndrome 7
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0054831.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Delayed speech and language development",
+    "Global developmental delay",
+    "Hypoplastic fifth toenail",
+    "Intellectual disability",
+    "Downslanted palpebral fissures",
+    "Sparse scalp hair",
+    "Constipation",
+    "Delayed ability to walk",
+    "Recurrent otitis media",
+    "Brachydactyly",
+    "Feeding difficulties",
+    "Motor delay",
+    "Prominent forehead",
+    "Thick nasal alae",
+    "Hypotonia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

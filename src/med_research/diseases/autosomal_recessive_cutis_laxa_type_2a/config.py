@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'bone disease (AUTOSOMAL_RECESSIVE_CUTIS_LAXA_TYPE_2A)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of bone disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0018163.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Excessive wrinkled skin",
+    "Wide anterior fontanel",
+    "Joint hypermobility",
+    "Intellectual disability",
+    "Abnormal isoelectric focusing of serum transferrin",
+    "Abnormality of hair texture",
+    "Anteverted nares",
+    "Brittle hair",
+    "Carious teeth",
+    "Coarse hair",
+    "Congenital hip dislocation",
+    "Cutis laxa",
+    "Dandy-Walker malformation",
+    "Downslanted palpebral fissures",
+    "Failure to thrive",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

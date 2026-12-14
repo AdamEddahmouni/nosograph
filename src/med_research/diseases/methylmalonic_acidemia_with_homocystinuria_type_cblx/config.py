@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'vitamin B12 deficiency (METHYLMALONIC_ACIDEMIA_WITH_HOMOCYSTIN
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of vitamin B12 deficiency
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010657.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Delayed CNS myelination",
+    "Methylmalonic acidemia",
+    "Methylmalonic aciduria",
+    "Global developmental delay",
+    "Seizure",
+    "Hyperhomocystinemia",
+    "Microcephaly",
+    "Failure to thrive",
+    "Choreoathetosis",
+    "Hypotonia",
+    "Hypsarrhythmia",
+    "Infantile spasms",
+    "Chorea",
+    "Athetosis",
+    "Brachycephaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

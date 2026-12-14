@@ -8,8 +8,26 @@ PIPELINE_LABEL = "autosomal recessive disease (3M_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of autosomal recessive disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal metaphysis morphology",
+    "Anteverted nares",
+    "Broad forehead",
+    "Bulbous nose",
+    "Delayed skeletal maturation",
+    "Everted lower lip vermilion",
+    "Frontal bossing",
+    "Hypoplastic ischia",
+    "Hypoplastic pelvis",
+    "Hypoplastic pubic bone",
+    "Increased vertebral height",
+    "Intrauterine growth retardation",
+    "Midface retrusion",
+    "Rocker bottom foot",
+    "Scapular winging",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

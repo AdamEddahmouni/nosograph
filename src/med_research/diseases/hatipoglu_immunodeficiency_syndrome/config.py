@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'immune system disease (HATIPOGLU_IMMUNODEFICIENCY_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of immune system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0957229.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anemia",
+    "Failure to thrive",
+    "Hemivertebrae",
+    "Immunodeficiency",
+    "Pancytopenia",
+    "Petechiae",
+    "Proportionate short stature",
+    "Recurrent bronchitis",
+    "Recurrent fever",
+    "Recurrent herpes",
+    "Recurrent infections",
+    "Delayed speech and language development",
+    "Hyperpigmented/hypopigmented macules",
+    "Recurrent otitis media",
+    "Specific learning disability",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neurodevelopmental disorder with dysmorphic facies, absent spe
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurodevelopmental disorder with dysmorphic facies, absent speech and ambulation, and brain abnormalities
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0975874.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Adducted thumb",
+    "Anteverted nares",
+    "Atrial septal defect",
+    "Axial hypotonia",
+    "Cerebral cortical atrophy",
+    "Chronic diarrhea",
+    "CNS hypomyelination",
+    "Congenital posterior urethral valve",
+    "Cryptorchidism",
+    "Delayed ability to walk with support",
+    "Delayed speech and language development",
+    "Distal arthrogryposis",
+    "Dystonia",
+    "Encephalopathy",
+    "Exocrine pancreatic insufficiency",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

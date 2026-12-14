@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'nervous system disease (X_LINKED_LISSENCEPHALY_WITH_ABNORMAL_G
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010268.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Thin upper lip vermilion",
+    "Agenesis of corpus callosum",
+    "Ambiguous genitalia",
+    "Decreased testicular size",
+    "Diarrhea",
+    "Duane anomaly",
+    "Feeding difficulties in infancy",
+    "Generalized hypotonia",
+    "Gliosis",
+    "High forehead",
+    "High palate",
+    "Hyperreflexia",
+    "Hypotonia",
+    "Lissencephaly",
+    "Long philtrum",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

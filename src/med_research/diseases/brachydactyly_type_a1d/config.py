@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'brachydactyly type A1D (BRACHYDACTYLY_TYPE_A1D)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of brachydactyly type A1D
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014798.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Aplasia/Hypoplasia of the middle phalanx of the 2nd finger",
+    "Clinodactyly of the 5th finger",
+    "Short distal phalanx of the 2nd finger",
+    "Short distal phalanx of the thumb",
+    "Short middle phalanx of the 5th finger",
+    "Short proximal phalanx of finger",
+    "Short proximal phalanx of thumb",
+    "Delayed speech and language development",
+    "Incoordination",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

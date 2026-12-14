@@ -8,8 +8,21 @@ PIPELINE_LABEL = 'auditory system disease (X_LINKED_DEAFNESS)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of auditory system disease
-SYMPTOMS = []
+SYMPTOMS = [
+    "Ptosis",
+    "X-linked recessive inheritance",
+    "Congenital onset",
+    "Posteriorly rotated ears",
+    "Telecanthus",
+    "Atresia of the external auditory canal",
+    "Unilateral microphthalmos",
+    "Wide nasal bridge",
+    "Intellectual disability",
+    "Thick eyebrow",
+    "Stenosis of the external auditory canal",
+    "Hearing impairment",
+    "Global developmental delay",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

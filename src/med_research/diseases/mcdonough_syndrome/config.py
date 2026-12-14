@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'respiratory system disease (MCDONOUGH_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of respiratory system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal cardiovascular system morphology",
+    "Aplasia/Hypoplasia of the abdominal wall musculature",
+    "Intellectual disability",
+    "Kyphosis",
+    "Macrotia",
+    "Open bite",
+    "Prominent nose",
+    "Prominent supraorbital ridges",
+    "Protruding ear",
+    "Scoliosis",
+    "Short stature",
+    "Strabismus",
+    "Synophrys",
+    "Abnormal palate morphology",
+    "Bilateral single transverse palmar creases",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

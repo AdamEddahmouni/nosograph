@@ -8,8 +8,20 @@ PIPELINE_LABEL = 'nervous system disease (HTRA1_RELATED_AUTOSOMAL_DOMINANT_CEREB
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+SYMPTOMS = [
+    "Cerebral atrophy",
+    "Infantile onset",
+    "Leukoencephalopathy",
+    "Severe intellectual disability",
+    "Global developmental delay",
+    "Lacunar stroke",
+    "MONDO_0017410",
+    "Hypotonia",
+    "Spastic tetraplegia",
+    "Autosomal recessive inheritance",
+    "Cerebral calcification",
+    "Seizure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

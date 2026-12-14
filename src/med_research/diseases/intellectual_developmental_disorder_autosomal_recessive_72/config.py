@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'intellectual developmental disorder, autosomal recessive 72 (I
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of intellectual developmental disorder, autosomal recessive 72
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032860.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Delayed speech and language development",
+    "Microcephaly",
+    "Severe intellectual disability",
+    "Decreased body weight",
+    "Aggressive behavior",
+    "Attention deficit hyperactivity disorder",
+    "Macrotia",
+    "Spasticity",
+    "Autistic behavior",
+    "Broad nasal tip",
+    "Long philtrum",
+    "Low-set ears",
+    "Narrow nasal base",
+    "Overhanging nasal tip",
+    "Posteriorly rotated ears",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

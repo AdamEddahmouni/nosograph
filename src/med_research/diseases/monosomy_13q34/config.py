@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'monosomy 13q34 (MONOSOMY_13Q34)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of monosomy 13q34
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal facial shape",
+    "Global developmental delay",
+    "Growth delay",
+    "Intellectual disability, mild",
+    "Obesity",
+    "Abnormality of the coagulation cascade",
+    "Broad forehead",
+    "Broad nasal tip",
+    "Downslanted palpebral fissures",
+    "Hypertelorism",
+    "Microcephaly",
+    "Prominent nasal bridge",
+    "Prominent nose",
+    "Abnormality of earlobe",
+    "Common atrium",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

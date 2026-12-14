@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Luo-Agrawal neurodevelopmental syndrome (LUO_AGRAWAL_NEURODEVE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Luo-Agrawal neurodevelopmental syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0981165.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal anterior horn cell morphology",
+    "Absent speech",
+    "Anisocoria",
+    "Apneic episodes in infancy",
+    "Aspiration",
+    "Attention deficit hyperactivity disorder",
+    "Colpocephaly",
+    "Congenital ptosis",
+    "Delayed fine motor development",
+    "Delayed speech and language development",
+    "EMG: neuropathic changes",
+    "Fiber type grouping",
+    "Gait disturbance",
+    "Gastrostomy tube feeding in infancy",
+    "Generalized hypotonia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

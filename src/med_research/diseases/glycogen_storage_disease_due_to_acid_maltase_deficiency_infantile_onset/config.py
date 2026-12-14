@@ -8,8 +8,23 @@ PIPELINE_LABEL = "glycogen storage disease due to acid maltase deficiency, infan
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of glycogen storage disease due to acid maltase deficiency, infantile onset
-SYMPTOMS = []
+SYMPTOMS = [
+    "Gait disturbance",
+    "Abnormal CNS myelination",
+    "Recurrent respiratory infections",
+    "Elevated circulating CK-MB concentration",
+    "Proximal muscle weakness",
+    "Autosomal recessive inheritance",
+    "Hyporeflexia",
+    "Shortened PR interval",
+    "Elevated urine glucose tetrasaccharide level",
+    "Limb muscle weakness",
+    "Firm muscles",
+    "Pleural effusion",
+    "Areflexia",
+    "Hearing impairment",
+    "Elevated circulating creatine kinase activity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

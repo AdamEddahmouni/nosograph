@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'integumentary system disease (IFAP_SYNDROME_1_WITH_OR_WITHOUT_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of integumentary system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0100213.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Atrichia",
+    "Ichthyosis follicularis",
+    "Photophobia",
+    "Ectrodactyly",
+    "Dry skin",
+    "Inguinal hernia",
+    "Nail dystrophy",
+    "Aganglionic megacolon",
+    "Butterfly vertebrae",
+    "Death in childhood",
+    "Neonatal death",
+    "Dystrophic fingernails",
+    "Sparse scalp hair",
+    "Absent eyebrow",
+    "Alopecia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

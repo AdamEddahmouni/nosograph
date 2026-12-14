@@ -8,8 +8,27 @@ PIPELINE_LABEL = 'vesiculobullous skin disease (EPIDERMOLYSIS_BULLOSA_SIMPLEX_5C
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of vesiculobullous skin disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012807.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal blistering of the skin",
+    "Anteverted nares",
+    "Aplasia cutis congenita",
+    "Congenital pyloric atresia",
+    "Deeply set eye",
+    "Macrocephaly",
+    "Microtia",
+    "Neonatal death",
+    "Underdeveloped nasal alae",
+    "Polyhydramnios",
+    "Flexion contracture",
+    "Fragile skin",
+    "Intra-epidermal blistering",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

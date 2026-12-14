@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'central nervous system disease (SLEEP_RELATED_HYPERMOTOR_EPILE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of central nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Nocturnal seizures",
+    "Abnormal repetitive mannerisms",
+    "Involuntary movements",
+    "Paroxysmal dystonia",
+    "Anxiety",
+    "Cognitive impairment",
+    "Confusional arousal",
+    "Depression",
+    "EEG with focal spikes",
+    "Hyperkinetic seizures",
+    "Hyperventilation",
+    "Increased theta frequency activity in EEG",
+    "Interictal epileptiform activity",
+    "Somnambulism",
+    "Suicidal ideation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

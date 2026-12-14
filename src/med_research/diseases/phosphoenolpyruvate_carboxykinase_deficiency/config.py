@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'glucose metabolism disease (PHOSPHOENOLPYRUVATE_CARBOXYKINASE_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of glucose metabolism disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Recurrent hypoglycemia",
+    "Elevated circulating alanine aminotransferase concentration",
+    "Elevated circulating aspartate aminotransferase concentration",
+    "Elevated urine fumaric acid level",
+    "Hyperglutaminemia",
+    "Hypoglycemic seizures",
+    "Increased circulating lactate concentration",
+    "Increased urine alpha-ketoglutarate concentration",
+    "Lactic acidosis",
+    "Lacticaciduria",
+    "Acute encephalopathy",
+    "Decreased liver function",
+    "Drowsiness",
+    "Hepatic steatosis",
+    "Hypoglycemic coma",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

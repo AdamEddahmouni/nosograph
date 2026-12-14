@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'immunodeficiency 134 (Epstein-Barr virus-specific) (IMMUNODEFI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of immunodeficiency 134 (Epstein-Barr virus-specific)
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0980729.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anemia",
+    "Complete or near-complete absence of specific antibody response to tetanus vaccine",
+    "Decreased effector memory CD4+ T cell proportion",
+    "Decreased effector memory CD8+ T cell proportion",
+    "Decreased total lymphocyte count",
+    "Elevated circulating alanine aminotransferase concentration",
+    "Elevated circulating aspartate aminotransferase concentration",
+    "Elevated gamma-glutamyltransferase level",
+    "Fever",
+    "Hepatic failure",
+    "Hepatitis",
+    "Hepatosplenomegaly",
+    "Hyperleukocytosis",
+    "Hypertrophic cardiomyopathy",
+    "Increased circulating lactate dehydrogenase concentration",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'genetic disorder (RING_CHROMOSOME_20)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "EEG abnormality",
+    "Non-convulsive status epilepticus without coma",
+    "Atypical behavior",
+    "Epileptic encephalopathy",
+    "Focal motor seizure",
+    "Mental deterioration",
+    "Nocturnal seizures",
+    "Growth delay",
+    "Intellectual disability",
+    "Neurodevelopmental delay",
+    "Short attention span",
+    "Specific learning disability",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

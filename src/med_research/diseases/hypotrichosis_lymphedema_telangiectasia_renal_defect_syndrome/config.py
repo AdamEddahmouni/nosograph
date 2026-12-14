@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'hypotrichosis-lymphedema-telangiectasia-renal defect syndrome 
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hypotrichosis-lymphedema-telangiectasia-renal defect syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0019073.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent eyebrow",
+    "Absent eyelashes",
+    "Hydrocele testis",
+    "Lymphedema",
+    "Sparse scalp hair",
+    "Dermal translucency",
+    "Nonimmune hydrops fetalis",
+    "Abnormal renal glomerulus morphology",
+    "Alopecia",
+    "Chronic kidney disease",
+    "Epicanthus",
+    "Facial telangiectasia in butterfly midface distribution",
+    "Freckling",
+    "Global developmental delay",
+    "Hyperkeratosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

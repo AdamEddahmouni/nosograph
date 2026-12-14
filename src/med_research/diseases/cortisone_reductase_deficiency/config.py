@@ -8,8 +8,21 @@ PIPELINE_LABEL = 'reproductive system disease (CORTISONE_REDUCTASE_DEFICIENCY)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of reproductive system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal circulating deoxycorticosterone level",
+    "Congenital adrenal hyperplasia",
+    "Elevated serum 11-deoxycortisol",
+    "Hypertension",
+    "Increased circulating androgen concentration",
+    "Irregular menstruation",
+    "Decreased circulating renin concentration",
+    "Hypokalemia",
+    "Precocious puberty",
+    "Premature adrenarche",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

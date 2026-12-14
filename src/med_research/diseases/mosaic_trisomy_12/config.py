@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'mosaic trisomy 12 (MOSAIC_TRISOMY_12)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of mosaic trisomy 12
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Epicanthus",
+    "Global developmental delay",
+    "Hypotonia",
+    "Low-set ears",
+    "Posteriorly rotated ears",
+    "Wide nasal bridge",
+    "Abnormal heart morphology",
+    "Broad forehead",
+    "Depigmentation/hyperpigmentation of skin",
+    "Hearing impairment",
+    "Hernia",
+    "Hypertelorism",
+    "Linear Hyperpigmentation along Blaschko's lines",
+    "Nystagmus",
+    "Polyhydramnios",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

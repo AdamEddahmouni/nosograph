@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'developmental and epileptic encephalopathy 121 (DEVELOPMENTAL_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of developmental and epileptic encephalopathy 121
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0980966.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent speech",
+    "Appendicular hypotonia",
+    "Delayed ability to sit",
+    "Delayed ability to walk",
+    "Delayed speech and language development",
+    "EEG with focal epileptiform discharges",
+    "Generalized clonic seizure",
+    "Hypotonia",
+    "Impairment of activities of daily living",
+    "Inability to walk by childhood/adolescence",
+    "Limb hypertonia",
+    "Motor delay",
+    "Primary microcephaly",
+    "Reduced eye contact",
+    "Respiratory failure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

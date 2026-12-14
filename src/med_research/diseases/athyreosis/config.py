@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'hyperthyroidism (ATHYREOSIS)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hyperthyroidism
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abdominal distention",
+    "Abnormal circulating thyroglobulin concentration",
+    "Abnormality of the face",
+    "Coarse facial features",
+    "Constipation",
+    "Fatigue",
+    "Feeding difficulties",
+    "Hypersomnia",
+    "Hypothyroidism",
+    "Hypotonia",
+    "Large fontanelles",
+    "Macroglossia",
+    "Muscle weakness",
+    "Thyroid agenesis",
+    "Coldness",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

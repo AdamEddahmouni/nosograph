@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'muscular disease (INTELLECTUAL_DISABILITY_MYOPATHY_SHORT_STATU
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of muscular disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal muscle fiber morphology",
+    "Abnormal palate morphology",
+    "Clinodactyly of the 5th finger",
+    "Craniofacial hyperostosis",
+    "Delayed skeletal maturation",
+    "Disproportionate tall stature",
+    "Downslanted palpebral fissures",
+    "Facial palsy",
+    "Hyperlordosis",
+    "Hypertelorism",
+    "Hypogonadotropic hypogonadism",
+    "Hypoplasia of penis",
+    "Intellectual disability, severe",
+    "Myopia",
+    "Ophthalmoparesis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'blood coagulation disease (VITAMIN_K_DEPENDENT_CLOTTING_FACTOR
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of blood coagulation disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010187.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Prolonged prothrombin time",
+    "Reduced factor IX activity",
+    "Reduced factor VII activity",
+    "Reduced factor X activity",
+    "Reduced protein S activity",
+    "Cerebral hemorrhage",
+    "Ecchymosis",
+    "Joint hemorrhage",
+    "Reduced protein C activity",
+    "Abnormal bleeding",
+    "Bruising susceptibility",
+    "Epiphyseal stippling",
+    "Epistaxis",
+    "Prolonged partial thromboplastin time",
+    "Short distal phalanx of finger",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

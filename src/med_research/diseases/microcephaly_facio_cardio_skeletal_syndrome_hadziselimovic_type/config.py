@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'cardiovascular disease (MICROCEPHALY_FACIO_CARDIO_SKELETAL_SYN
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of cardiovascular disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013053.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormally high-pitched voice",
+    "Absent speech",
+    "Anal atresia",
+    "Anteverted nares",
+    "Atrial septal defect",
+    "Cerebellar hypoplasia",
+    "Delayed skeletal maturation",
+    "Epicanthus",
+    "Failure to thrive",
+    "Generalized hypotonia",
+    "Global developmental delay",
+    "High palate",
+    "Hypoplasia of the corpus callosum",
+    "Hypotelorism",
+    "Hypotonia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

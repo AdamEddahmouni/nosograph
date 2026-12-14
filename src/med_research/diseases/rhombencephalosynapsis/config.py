@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'rhombencephalosynapsis (RHOMBENCEPHALOSYNAPSIS)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of rhombencephalosynapsis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the dentate nucleus",
+    "Agenesis of cerebellar vermis",
+    "Anteverted nares",
+    "Fusion of the cerebellar hemispheres",
+    "Hydrocephalus",
+    "Hypertelorism",
+    "Macrocephaly",
+    "Microretrognathia",
+    "Narrow mouth",
+    "Posteriorly rotated ears",
+    "Short nose",
+    "Ventriculomegaly",
+    "Ataxia",
+    "Fusion of the left and right thalami",
+    "Intellectual disability",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

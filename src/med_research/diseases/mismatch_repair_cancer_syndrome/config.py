@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'genetic disorder (MISMATCH_REPAIR_CANCER_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+SYMPTOMS = [
+    "Neuroblastoma",
+    "Adenomatous colonic polyposis",
+    "Ependymoma",
+    "Basal cell carcinoma",
+    "Oligodendroglioma",
+    "Rhabdomyosarcoma",
+    "Plexiform neurofibroma",
+    "Astrocytoma",
+    "MONDO_0019290",
+    "Agenesis of corpus callosum",
+    "Adenocarcinoma of the colon",
+    "Multiple cafe-au-lait spots",
+    "Leukemia",
+    "Adenocarcinoma of the small intestine",
+    "Axillary freckling",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

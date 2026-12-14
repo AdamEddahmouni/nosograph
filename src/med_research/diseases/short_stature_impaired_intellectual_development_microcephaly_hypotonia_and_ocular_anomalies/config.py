@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'short stature, impaired intellectual development, microcephaly
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of short stature, impaired intellectual development, microcephaly, hypotonia, and ocular anomalies
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859198.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent earlobe",
+    "Bilateral ptosis",
+    "Delayed ability to walk",
+    "Delayed speech and language development",
+    "Downturned corners of mouth",
+    "Epicanthus",
+    "Global developmental delay",
+    "Growth delay",
+    "Hypotonia",
+    "Kyphosis",
+    "Midface retrusion",
+    "Overlapping toe",
+    "Protruding ear",
+    "Strabismus",
+    "Synophrys",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

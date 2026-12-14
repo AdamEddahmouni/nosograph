@@ -8,8 +8,26 @@ PIPELINE_LABEL = '6q terminal deletion syndrome (6Q_TERMINAL_DELETION_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of 6q terminal deletion syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal cerebral white matter morphology",
+    "Abnormal facial shape",
+    "Abnormality of neuronal migration",
+    "Abnormality of the cerebral cortex",
+    "Cerebellar hypoplasia",
+    "Colpocephaly",
+    "Delayed speech and language development",
+    "Failure to thrive",
+    "Floppy infant",
+    "Global developmental delay",
+    "Gray matter heterotopia",
+    "High, narrow palate",
+    "Hypertelorism",
+    "Hypoplasia of the corpus callosum",
+    "Hypsarrhythmia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

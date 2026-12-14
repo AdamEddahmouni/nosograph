@@ -8,8 +8,24 @@ PIPELINE_LABEL = 'skeletal system disease (CAMPTODACTYLY_SYNDROME_GUADALAJARA_TY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of skeletal system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Camptodactyly of finger",
+    "Cuboid-shaped vertebral bodies",
+    "Hip dislocation",
+    "Intrauterine growth retardation",
+    "Labial hypoplasia",
+    "Microcephaly",
+    "Patellar hypoplasia",
+    "Pectus excavatum",
+    "Short 2nd toe",
+    "Short 3rd toe",
+    "Short 5th toe",
+    "Short stature",
+    "Talipes equinovarus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

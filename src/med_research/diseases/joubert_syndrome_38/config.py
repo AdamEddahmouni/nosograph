@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'ciliopathy (JOUBERT_SYNDROME_38)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of ciliopathy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0030353.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cerebellar vermis hypoplasia",
+    "Decreased circulating insulin-like growth factor 1 concentration",
+    "Ectopic posterior pituitary",
+    "Epicanthus",
+    "Global developmental delay",
+    "Molar tooth sign on MRI",
+    "Oculomotor apraxia",
+    "Posteriorly rotated ears",
+    "Decreased response to growth hormone stimulation test",
+    "Downturned corners of mouth",
+    "Esotropia",
+    "Frontal bossing",
+    "Hypermetropia",
+    "Hypotonia",
+    "Inferior cerebellar vermis hypoplasia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

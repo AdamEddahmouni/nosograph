@@ -8,8 +8,21 @@ PIPELINE_LABEL = 'thrombophilia (HEREDITARY_THROMBOPHILIA_DUE_TO_CONGENITAL_PROT
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of thrombophilia
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Aplasia/Hypoplasia of the skin",
+    "Purpura",
+    "Thin skin",
+    "Venous thrombosis",
+    "Abnormality of skin pigmentation",
+    "Abnormality of the cerebral vasculature",
+    "Gangrene",
+    "Pulmonary embolism",
+    "Venous insufficiency",
+    "Warfarin-induced skin necrosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

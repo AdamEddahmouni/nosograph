@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'trisomy 5p (TRISOMY_5P)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of trisomy 5p
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal metacarpal morphology",
+    "Abnormality of chromosome segregation",
+    "Developmental regression",
+    "Dolichocephaly",
+    "Frontal bossing",
+    "Hypertelorism",
+    "Hypoplasia of penis",
+    "Intellectual disability, severe",
+    "Macrocephaly",
+    "Obesity",
+    "Protruding ear",
+    "Ptosis",
+    "Renal hypoplasia/aplasia",
+    "Round face",
+    "Scoliosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

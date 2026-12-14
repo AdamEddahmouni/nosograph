@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neuromuscular disease (CHARCOT_MARIE_TOOTH_DISEASE_DOMINANT_IN
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neuromuscular disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013758.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Areflexia",
+    "Axonal loss",
+    "Distal lower limb amyotrophy",
+    "Distal muscle weakness",
+    "Distal upper limb amyotrophy",
+    "Onion bulb formation",
+    "Peripheral neuropathy",
+    "Proteinuria",
+    "Stage 5 chronic kidney disease",
+    "Elevated circulating creatine kinase activity",
+    "Sensorineural hearing impairment",
+    "Claw hand deformity",
+    "Distal sensory impairment",
+    "Focal segmental glomerulosclerosis",
+    "Foot dorsiflexor weakness",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'bone disease (INTRAUTERINE_GROWTH_RETARDATION_METAPHYSEAL_DYSP
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of bone disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032684.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bilateral cryptorchidism",
+    "Decreased body weight",
+    "Intrauterine growth retardation",
+    "Microcephaly",
+    "Severe short stature",
+    "Congenital adrenal hypoplasia",
+    "Hypospadias",
+    "Recurrent infections",
+    "Cafe-au-lait spot",
+    "Decreased response to growth hormone stimulation test",
+    "Osteopenia",
+    "Eczematoid dermatitis",
+    "Scoliosis",
+    "Seizure",
+    "Broad neck",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Galloway-Mowat syndrome 7 (GALLOWAY_MOWAT_SYNDROME_7)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Galloway-Mowat syndrome 7
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032692.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Intellectual disability",
+    "Microcephaly",
+    "Micrognathia",
+    "Narrow forehead",
+    "Sloping forehead",
+    "Stage 5 chronic kidney disease",
+    "Smooth philtrum",
+    "Eczematoid dermatitis",
+    "Proteinuria",
+    "Focal segmental glomerulosclerosis",
+    "Edema",
+    "Single transverse palmar crease",
+    "Clinodactyly",
+    "Cubitus valgus",
+    "Hallux valgus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

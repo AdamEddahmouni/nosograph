@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'integumentary system disease (BODY_SKIN_HYPERLAXITY_DUE_TO_VIT
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of integumentary system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012570.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal vaginal bleeding",
+    "Bruising susceptibility",
+    "Depressed nasal bridge",
+    "Endocarditis",
+    "Epistaxis",
+    "Focal segmental glomerulosclerosis",
+    "Fragmented elastic fibers in the dermis",
+    "Gastrointestinal hemorrhage",
+    "Gingival bleeding",
+    "Increased number of skin folds",
+    "Long philtrum",
+    "Macule",
+    "Midface retrusion",
+    "Peau d'orange",
+    "Peripheral pulmonary artery stenosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

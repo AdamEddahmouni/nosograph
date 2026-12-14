@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'generalized pustular psoriasis (GENERALIZED_PUSTULAR_PSORIASIS
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of generalized pustular psoriasis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal nail morphology",
+    "Erythroderma",
+    "Pain",
+    "Arthritis",
+    "Cheilitis",
+    "Elevated circulating C-reactive protein concentration",
+    "Fatigue",
+    "Fever",
+    "Geographic tongue",
+    "Increased total leukocyte count",
+    "Overweight",
+    "Elevated circulating hepatic transaminase concentration",
+    "Hypoalbuminemia",
+    "Hypocalcemia",
+    "Hyponatremia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

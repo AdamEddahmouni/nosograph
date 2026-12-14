@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'congenital heart defects, multiple types, 9 (CONGENITAL_HEART_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of congenital heart defects, multiple types, 9
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859532.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Hypoplastic left ventricle",
+    "Miscarriage",
+    "Truncus arteriosus",
+    "Aberrant right subclavian artery",
+    "Cystic hygroma",
+    "Intrauterine growth retardation",
+    "Left axis deviation",
+    "Low-set ears",
+    "Mitral atresia",
+    "Pectus excavatum",
+    "Single ventricle of indeterminate morphology",
+    "Aortopulmonary collateral arteries",
+    "Double outlet right ventricle",
+    "Pulmonary artery atresia",
+    "Pulmonic stenosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

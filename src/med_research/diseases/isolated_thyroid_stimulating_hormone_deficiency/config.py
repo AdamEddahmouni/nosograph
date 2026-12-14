@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'hypothyroidism (ISOLATED_THYROID_STIMULATING_HORMONE_DEFICIENC
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hypothyroidism
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010139.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Decreased circulating T4 concentration",
+    "Decreased thyroid-stimulating hormone level",
+    "Hypothyroidism",
+    "Depressed nasal bridge",
+    "Hoarse cry",
+    "Macroglossia",
+    "Wide anterior fontanel",
+    "Dry skin",
+    "Feeding difficulties",
+    "Motor delay",
+    "Omphalocele",
+    "Hypotonia",
+    "Intellectual disability",
+    "Severe intellectual disability",
+    "Severe postnatal growth retardation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

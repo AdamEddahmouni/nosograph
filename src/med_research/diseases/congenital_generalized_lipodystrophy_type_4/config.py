@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'metabolic disease (CONGENITAL_GENERALIZED_LIPODYSTROPHY_TYPE_4
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of metabolic disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013225.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Centrally nucleated skeletal muscle fibers",
+    "Elevated circulating creatine kinase activity",
+    "Increased variability in muscle fiber diameter",
+    "Lipodystrophy",
+    "Muscle mounding",
+    "Muscle stiffness",
+    "Skeletal muscle hypertrophy",
+    "Hepatomegaly",
+    "Splenomegaly",
+    "Muscle weakness",
+    "Acral overgrowth",
+    "Constipation",
+    "Flexion contracture",
+    "Hyperinsulinemia",
+    "Hypertriglyceridemia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'urinary system disease (RENAL_TUBULAR_ACIDOSIS_DISTAL_2_WITH_P
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of urinary system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009968.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Alkaline urine",
+    "Constipation",
+    "Decreased serum bicarbonate concentration",
+    "Dehydration",
+    "Distal renal tubular acidosis",
+    "Enlarged vestibular aqueduct",
+    "Failure to thrive",
+    "Global developmental delay",
+    "Hyperchloremia",
+    "Hyperchloremic metabolic acidosis",
+    "Hypocalcemia",
+    "Hypokalemic metabolic alkalosis",
+    "Hyposthenuria",
+    "Medullary nephrocalcinosis",
+    "Muscle weakness",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

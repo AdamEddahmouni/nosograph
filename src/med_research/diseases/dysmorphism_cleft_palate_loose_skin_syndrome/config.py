@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'genetic disorder (DYSMORPHISM_CLEFT_PALATE_LOOSE_SKIN_SYNDROME
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cleft palate",
+    "Epicanthus",
+    "Hyperreflexia",
+    "Hypotonia",
+    "Intellectual disability",
+    "Long face",
+    "Micrognathia",
+    "Narrow face",
+    "Redundant skin",
+    "Tall stature",
+    "Thickened nuchal skin fold",
+    "Trigonocephaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

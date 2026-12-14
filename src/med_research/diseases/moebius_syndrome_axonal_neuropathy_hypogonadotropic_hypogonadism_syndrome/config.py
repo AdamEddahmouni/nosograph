@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'reproductive system disease (MOEBIUS_SYNDROME_AXONAL_NEUROPATH
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of reproductive system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of finger",
+    "Abnormality of jaw muscles",
+    "Bilateral talipes equinovarus",
+    "Decreased corneal reflex",
+    "Demyelinating peripheral neuropathy",
+    "External ophthalmoplegia",
+    "Facial paralysis",
+    "Hypogonadotropic hypogonadism",
+    "Hypotonia",
+    "Inability to walk",
+    "Intellectual disability, moderate",
+    "Mask-like facies",
+    "Movement abnormality of the tongue",
+    "Peripheral axonal neuropathy",
+    "Strabismus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

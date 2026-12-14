@@ -8,8 +8,28 @@ PIPELINE_LABEL = 'female reproductive system disease (MAYER_ROKITANSKY_KUSTER_HA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of female reproductive system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010173.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Aplasia of the vagina",
+    "Aplasia of the upper vagina",
+    "Aplasia of the uterus",
+    "Downslanted palpebral fissures",
+    "Hematocolpos",
+    "Multicystic kidney dysplasia",
+    "Polycystic ovaries",
+    "Primary amenorrhea",
+    "Reduced renal corticomedullary differentiation",
+    "Renal cyst",
+    "Renal medullary hyperechogenicity",
+    "Sparse lateral eyebrow",
+    "Unicornuate uterus",
+    "Hypoplasia of the uterus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

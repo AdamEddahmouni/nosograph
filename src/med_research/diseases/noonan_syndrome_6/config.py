@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (NOONAN_SYNDROME_6)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013186.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Atrial septal defect",
+    "Bilateral ptosis",
+    "Downslanted palpebral fissures",
+    "High forehead",
+    "Hypertelorism",
+    "Hypertrophic cardiomyopathy",
+    "Low posterior hairline",
+    "Low-set ears",
+    "Multiple lentigines",
+    "Posteriorly rotated ears",
+    "Pulmonic stenosis",
+    "Short neck",
+    "Webbed neck",
+    "Abnormal sternum morphology",
+    "Motor delay",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

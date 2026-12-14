@@ -8,8 +8,26 @@ PIPELINE_LABEL = "macrophage activation syndrome (MACROPHAGE_ACTIVATION_SYNDROME
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of macrophage activation syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal circulating interleukin concentration",
+    "Abnormal natural killer cell count",
+    "Abnormality of tumor necrosis factor secretion",
+    "Anemia",
+    "Autoimmunity",
+    "Decreased liver function",
+    "Elevated circulating alanine aminotransferase concentration",
+    "Elevated erythrocyte sedimentation rate",
+    "Fever",
+    "Hemophagocytosis",
+    "Hypoalbuminemia",
+    "Increased circulating ferritin concentration",
+    "Increased circulating interleukin 6 concentration",
+    "Increased circulating lactate dehydrogenase concentration",
+    "Increased inflammatory response",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

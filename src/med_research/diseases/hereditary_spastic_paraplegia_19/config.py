@@ -8,8 +8,27 @@ PIPELINE_LABEL = 'nervous system disease (HEREDITARY_SPASTIC_PARAPLEGIA_19)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011785.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Ankle clonus",
+    "Babinski sign",
+    "Hyperreflexia",
+    "Impaired vibration sensation in the lower limbs",
+    "Knee clonus",
+    "Lower limb muscle weakness",
+    "Lower limb spasticity",
+    "Slowly progressive",
+    "Spastic gait",
+    "Spastic paraplegia",
+    "Urinary bladder sphincter dysfunction",
+    "Urinary incontinence",
+    "Urinary urgency",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'multiple mitochondrial dysfunctions syndrome 7 (MULTIPLE_MITOC
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of multiple mitochondrial dysfunctions syndrome 7
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0957382.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal diffusion weighted cerebral MRI morphology",
+    "Agitation",
+    "Ankle clonus",
+    "Anteverted nares",
+    "Apnea",
+    "Areflexia",
+    "Autistic behavior",
+    "Axial hypotonia",
+    "Coma",
+    "Cyanosis",
+    "Decreased liver function",
+    "Dolichocephaly",
+    "Dystonia",
+    "EEG with burst suppression",
+    "Elevated brain glycine level by MRS",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

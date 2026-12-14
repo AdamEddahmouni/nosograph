@@ -10,8 +10,23 @@ PIPELINE_LABEL = (
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of isolated congenital growth hormone deficiency
-SYMPTOMS = []
+SYMPTOMS = [
+    "X-linked recessive inheritance",
+    "Enteroviral dermatomyositis syndrome",
+    "Decreased circulating insulin-like growth factor 1 concentration",
+    "Hearing impairment",
+    "Delayed puberty",
+    "Prolonged neonatal jaundice",
+    "Reduced circulating growth hormone concentration",
+    "MONDO_0021108",
+    "Hypothyroidism",
+    "Autosomal recessive inheritance",
+    "Recurrent otitis media",
+    "Pituitary dwarfism",
+    "Short stature",
+    "Recurrent enteroviral infections",
+    "MONDO_0004779",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

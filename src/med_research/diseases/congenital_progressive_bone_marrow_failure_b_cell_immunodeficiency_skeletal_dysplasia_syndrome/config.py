@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'connective tissue disease (CONGENITAL_PROGRESSIVE_BONE_MARROW_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of connective tissue disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Anemia",
+    "Bone marrow hypocellularity",
+    "Abnormal facial shape",
+    "Cerebral hypoplasia",
+    "Coarse facial features",
+    "Congestive heart failure",
+    "Decreased total B cell count",
+    "Decreased total neutrophil count",
+    "Erythroid dysplasia",
+    "Intellectual disability",
+    "Leukopenia",
+    "Lymphopenia",
+    "Megakaryocyte dysplasia",
+    "Myelodysplasia",
+    "Neurodevelopmental delay",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

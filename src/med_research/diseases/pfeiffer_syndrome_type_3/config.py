@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (PFEIFFER_SYNDROME_TYPE_3)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Aqueductal stenosis",
+    "Brachyturricephaly",
+    "Broad hallux phalanx",
+    "Broad thumb",
+    "Chiari malformation",
+    "Depressed nasal bridge",
+    "Hallux varus",
+    "High forehead",
+    "High palate",
+    "Hypertelorism",
+    "Laryngomalacia",
+    "Limitation of joint mobility",
+    "Midface retrusion",
+    "Proptosis",
+    "Respiratory distress",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

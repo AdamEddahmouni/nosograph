@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'neurofibromatosis (NEUROFIBROMATOSIS_TYPE_1_DUE_TO_NF1_MUTATIO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurofibromatosis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cafe-au-lait spot",
+    "Hypertelorism",
+    "Abnormal facial shape",
+    "Abnormal heart morphology",
+    "Abnormality of the skeletal system",
+    "Attention deficit hyperactivity disorder",
+    "Axillary freckling",
+    "Bone cyst",
+    "Brain imaging abnormality",
+    "Broad neck",
+    "Coarse facial features",
+    "Hypotonia",
+    "Inguinal freckling",
+    "Joint hypermobility",
+    "Large hands",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

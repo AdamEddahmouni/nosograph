@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'central nervous system disease (MILD_CANAVAN_DISEASE)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of central nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal enzyme/coenzyme activity",
+    "Mild global developmental delay",
+    "Motor delay",
+    "Poor speech",
+    "Specific learning disability",
+    "Abnormal basal ganglia MRI signal intensity",
+    "Babinski sign",
+    "Delayed speech and language development",
+    "Hyperreflexia",
+    "Hypotonia",
+    "Macrocephaly",
+    "Mild microcephaly",
+    "Poor head control",
+    "Rod-cone dystrophy",
+    "Seizure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

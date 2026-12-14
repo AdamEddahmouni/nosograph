@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Serotonin Syndrome (SEROTONIN_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Serotonin Syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the autonomic nervous system",
+    "Anxiety",
+    "Confusion",
+    "Diarrhea",
+    "Insomnia",
+    "Irritability",
+    "Mental deterioration",
+    "Myoclonus",
+    "Nausea",
+    "Restlessness",
+    "Tachycardia",
+    "Tremor",
+    "Abnormal saccadic eye movements",
+    "Agitation",
+    "Clonus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

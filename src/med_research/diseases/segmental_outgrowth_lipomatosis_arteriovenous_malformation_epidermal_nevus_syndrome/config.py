@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'melanocytic nevus (SEGMENTAL_OUTGROWTH_LIPOMATOSIS_ARTERIOVENO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of melanocytic nevus
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Arteriovenous malformation",
+    "Excessive wrinkled skin",
+    "Lower limb asymmetry",
+    "Lymphangioma",
+    "Papule",
+    "Subcutaneous nodule",
+    "Upper limb asymmetry",
+    "Venous insufficiency",
+    "Visceral angiomatosis",
+    "Hamartoma",
+    "Reduced bone mineral density",
+    "Congestive heart failure",
+    "Hemiplegia/hemiparesis",
+    "Macrocephaly",
+    "Neoplasm of the breast",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

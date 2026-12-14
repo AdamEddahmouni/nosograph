@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'nervous system disease (NEURODEGENERATION_WITH_DEVELOPMENTAL_D
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0957225.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Global developmental delay",
+    "Hearing impairment",
+    "Limb joint contracture",
+    "Myoclonic seizure",
+    "Respiratory failure",
+    "Cryptorchidism",
+    "Brain atrophy",
+    "Dysgyria",
+    "Limb hypertonia",
+    "Axial hypotonia",
+    "Cerebellar atrophy",
+    "Exaggerated startle response",
+    "Intrauterine growth retardation",
+    "Nystagmus",
+    "Atrial septal defect",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

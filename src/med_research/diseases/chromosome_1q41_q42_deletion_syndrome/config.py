@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (CHROMOSOME_1Q41_Q42_DELETION_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012927.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Frontal bossing",
+    "Depressed nasal bridge",
+    "Seizure",
+    "Coarse facial features",
+    "Anteverted nares",
+    "Broad nasal tip",
+    "Hypertelorism",
+    "Narrow forehead",
+    "Cleft palate",
+    "Sparse eyebrow",
+    "Microcephaly",
+    "Talipes equinovarus",
+    "Short stature",
+    "Congenital diaphragmatic hernia",
+    "High palate",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

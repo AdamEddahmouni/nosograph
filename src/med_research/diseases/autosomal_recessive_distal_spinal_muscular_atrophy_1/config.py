@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'spinal cord disease (AUTOSOMAL_RECESSIVE_DISTAL_SPINAL_MUSCULA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of spinal cord disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011436.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Diaphragmatic eventration",
+    "Neonatal hypotonia",
+    "Talipes equinovarus",
+    "Axonal degeneration",
+    "Camptodactyly of finger",
+    "Constipation",
+    "Decreased fetal movement",
+    "Decreased nerve conduction velocity",
+    "Degeneration of anterior horn cells",
+    "Denervation of the diaphragm",
+    "Diaphragmatic paralysis",
+    "Diaphragmatic weakness",
+    "Distal amyotrophy",
+    "Distal muscle weakness",
+    "EMG: neuropathic changes",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

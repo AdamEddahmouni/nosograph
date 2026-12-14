@@ -8,8 +8,22 @@ PIPELINE_LABEL = "subcorneal pustular dermatosis (SUBCORNEAL_PUSTULAR_DERMATOSIS
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of subcorneal pustular dermatosis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Erythema",
+    "Hyperpigmentation of the skin",
+    "Pustule",
+    "Pruritus",
+    "Autoimmunity",
+    "Hyperthyroidism",
+    "Hypothyroidism",
+    "Increased circulating immunoglobulin concentration",
+    "Multiple myeloma",
+    "Rheumatoid arthritis",
+    "Systemic lupus erythematosus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

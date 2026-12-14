@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (RHIZOMELIC_LIMB_SHORTENING_WITH_DYSMORPHIC_F
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032935.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Long philtrum",
+    "Rhizomelia",
+    "Acanthosis nigricans",
+    "Arthralgia",
+    "Brisk reflexes",
+    "Clinodactyly of the 3rd finger",
+    "Delayed CNS myelination",
+    "Downslanted palpebral fissures",
+    "Hyperextensibility of the finger joints",
+    "Laryngomalacia",
+    "Limited shoulder movement",
+    "Macrocephaly",
+    "Micrognathia",
+    "Obesity",
+    "Patellar dislocation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

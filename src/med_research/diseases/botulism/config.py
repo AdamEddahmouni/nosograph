@@ -8,8 +8,26 @@ PIPELINE_LABEL = "botulism (BOTULISM)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of botulism
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abdominal pain",
+    "Cerebral palsy",
+    "Cranial nerve paralysis",
+    "Diaphragmatic paralysis",
+    "Diplopia",
+    "Dysarthria",
+    "Dysphagia",
+    "Fatigue",
+    "Muscle flaccidity",
+    "Mydriasis",
+    "Xerostomia",
+    "Arrhythmia",
+    "Constipation",
+    "Nausea and vomiting",
+    "Respiratory insufficiency",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

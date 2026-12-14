@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Charcot-Marie-Tooth disease, axonal, type 2KK (CHARCOT_MARIE_T
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Charcot-Marie-Tooth disease, axonal, type 2KK
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0980963.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent Achilles reflex",
+    "Absent patellar reflexes",
+    "Calf muscle pseudohypertrophy",
+    "Decreased motor nerve conduction velocity",
+    "Demyelinating motor neuropathy",
+    "Distal lower limb muscle weakness",
+    "Distal muscle weakness",
+    "Distal upper limb muscle weakness",
+    "Falls",
+    "Fatty replacement of skeletal muscle",
+    "Foot dorsiflexor weakness",
+    "Frequent falls",
+    "Gait disturbance",
+    "Hand muscle weakness",
+    "Impaired distal proprioception",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

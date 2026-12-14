@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Ramond-Elliott neurodevelopmental syndrome (RAMOND_ELLIOTT_NEU
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Ramond-Elliott neurodevelopmental syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0980751.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "2-3 toe syndactyly",
+    "Axial hypotonia",
+    "Delayed ability to walk",
+    "Delayed puberty",
+    "Delayed speech and language development",
+    "Fetal pericardial effusion",
+    "Gait ataxia",
+    "Generalized hypotonia",
+    "High forehead",
+    "Intellectual disability",
+    "Low-set ears",
+    "Lumbar scoliosis",
+    "Macroglossia",
+    "Maintenance insomnia",
+    "Moderate global developmental delay",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

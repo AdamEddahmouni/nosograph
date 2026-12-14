@@ -8,8 +8,17 @@ PIPELINE_LABEL = 'integumentary system disease (FAMILIAL_ANETODERMA)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of integumentary system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Papule",
+    "Abnormality of tibia morphology",
+    "Generalized joint hypermobility",
+    "High, narrow palate",
+    "Irregular dentition",
+    "Lumbar hyperlordosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

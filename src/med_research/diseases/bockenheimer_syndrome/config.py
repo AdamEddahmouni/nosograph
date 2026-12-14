@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'skin disease (BOCKENHEIMER_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of skin disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of limbs",
+    "Aplasia/hypoplasia involving bones of the upper limbs",
+    "Asymmetric growth",
+    "Capillary malformation",
+    "Hemihypertrophy",
+    "Prominent superficial veins",
+    "Telangiectasia of the skin",
+    "Venous malformation",
+    "Abnormal muscle physiology",
+    "Abnormal trabecular bone morphology",
+    "Edema",
+    "Hypertrophy of the upper limb",
+    "Hypoplasia of the radius",
+    "Hypoplasia of the ulna",
+    "Short humerus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

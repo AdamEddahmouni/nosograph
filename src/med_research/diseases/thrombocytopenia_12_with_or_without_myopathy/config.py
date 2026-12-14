@@ -8,8 +8,22 @@ PIPELINE_LABEL = 'thrombocytopenia 12 with or without myopathy (THROMBOCYTOPENIA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of thrombocytopenia 12 with or without myopathy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0958325.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bruising susceptibility",
+    "Increased mean platelet volume",
+    "Menorrhagia",
+    "Petechiae",
+    "Spontaneous, recurrent epistaxis",
+    "Thrombocytopenia",
+    "Increased megakaryocyte count",
+    "Epistaxis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

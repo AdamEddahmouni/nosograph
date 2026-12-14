@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'genetic disorder (CEREBELLAR_ATAXIA_ECTODERMAL_DYSPLASIA_SYNDR
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Ataxia",
+    "Fine hair",
+    "Gait disturbance",
+    "Hypodontia",
+    "Microdontia",
+    "Sparse hair",
+    "Triangular face",
+    "Abnormality of speech or vocalization",
+    "Broad forehead",
+    "Cryptorchidism",
+    "Inguinal hernia",
+    "Pes cavus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

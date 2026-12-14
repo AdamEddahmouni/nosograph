@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'endocrine system disease (ILEAL_NEUROENDOCRINE_TUMOR_WELL_DIFF
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of endocrine system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Dermatological manifestations of systemic disorders",
+    "Episodic abdominal pain",
+    "Increased serum serotonin",
+    "Intermittent diarrhea",
+    "Abnormal bowel sounds",
+    "Arterial occlusion",
+    "Chronic fatigue",
+    "Elevated circulating hepatic transaminase concentration",
+    "Elevated serum acid phosphatase",
+    "Episodic vomiting",
+    "Extrahepatic cholestasis",
+    "Functional intestinal obstruction",
+    "Gastrointestinal obstruction",
+    "Iron deficiency anemia",
+    "Lymphadenopathy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

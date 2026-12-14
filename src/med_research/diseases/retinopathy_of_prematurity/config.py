@@ -8,8 +8,26 @@ PIPELINE_LABEL = "retinopathy of prematurity (RETINOPATHY_OF_PREMATURITY)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of retinopathy of prematurity
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal retinal vascular morphology",
+    "Premature birth",
+    "Retinopathy of prematurity",
+    "Small for gestational age",
+    "Abnormal macular morphology",
+    "Amblyopia",
+    "Blindness",
+    "Cataract",
+    "Glaucoma",
+    "Myopia",
+    "Reduced visual acuity",
+    "Retinal arteriolar tortuosity",
+    "Strabismus",
+    "Tractional retinal detachment",
+    "Vitreous hemorrhage",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

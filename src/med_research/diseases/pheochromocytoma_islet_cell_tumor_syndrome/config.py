@@ -8,8 +8,27 @@ PIPELINE_LABEL = 'pheochromocytoma-islet cell tumor syndrome (PHEOCHROMOCYTOMA_I
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of pheochromocytoma-islet cell tumor syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0008235.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Axillary freckling",
+    "Cafe-au-lait spot",
+    "Cerebral hemorrhage",
+    "Congestive heart failure",
+    "Elevated urinary norepinephrine level",
+    "Episodic hypertension",
+    "Hypercalcemia",
+    "Hyperhidrosis",
+    "Hypertensive retinopathy",
+    "Pheochromocytoma",
+    "Positive regitine blocking test",
+    "Proteinuria",
+    "Tachycardia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

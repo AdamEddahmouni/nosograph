@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (LEUKOENCEPHALOPATHY_PALMOPLANTAR_KERATODERMA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Dementia",
+    "EEG with generalized slow activity",
+    "Pseudobulbar signs",
+    "Tetraparesis",
+    "Clumsiness",
+    "Diaphyseal dysplasia",
+    "Muscle weakness",
+    "Papule",
+    "Slurred speech",
+    "Tip-toe gait",
+    "Decreased number of peripheral myelinated nerve fibers",
+    "Hypoplasia of the corpus callosum",
+    "Cognitive impairment",
+    "Hypertonia",
+    "Palmoplantar hyperkeratosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

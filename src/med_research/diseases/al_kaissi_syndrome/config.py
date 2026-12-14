@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'developmental disorder of mental health (AL_KAISSI_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of developmental disorder of mental health
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0044324.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Broad nasal tip",
+    "Delayed ability to walk",
+    "Delayed speech and language development",
+    "Epicanthus",
+    "Global developmental delay",
+    "Intellectual disability",
+    "Joint hypermobility",
+    "Long philtrum",
+    "Low-set ears",
+    "Posteriorly rotated ears",
+    "Postnatal growth retardation",
+    "Short stature",
+    "Small hand",
+    "Telecanthus",
+    "Depressed nasal bridge",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

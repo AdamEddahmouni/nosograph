@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (ISOLATED_LISSENCEPHALY_TYPE_1_WITHOUT_KNOWN_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Agyria",
+    "Axial hypotonia",
+    "EEG with changes in voltage",
+    "Enlarged sylvian cistern",
+    "Feeding difficulties",
+    "Gray matter heterotopia",
+    "Hypsarrhythmia",
+    "Infantile spasms",
+    "Intellectual disability, profound",
+    "Intellectual disability, severe",
+    "Motor seizure",
+    "Neonatal hypotonia",
+    "Neurodevelopmental delay",
+    "Pachygyria",
+    "Seizure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

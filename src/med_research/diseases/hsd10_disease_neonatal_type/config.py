@@ -8,8 +8,20 @@ PIPELINE_LABEL = 'genetic disorder (HSD10_DISEASE_NEONATAL_TYPE)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal concentration of acylcarnitine in the urine",
+    "Abnormal enzyme/coenzyme activity",
+    "Global developmental delay",
+    "Hypertrophic cardiomyopathy",
+    "Lactic acidosis",
+    "Metabolic acidosis",
+    "Seizure",
+    "Abnormality of the coagulation cascade",
+    "Abnormality of the liver",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

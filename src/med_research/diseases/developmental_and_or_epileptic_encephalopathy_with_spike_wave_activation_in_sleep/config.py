@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'developmental and/or epileptic encephalopathy with spike-wave 
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of developmental and/or epileptic encephalopathy with spike-wave activation in sleep
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Continuous spike and waves during slow sleep",
+    "Interictal epileptiform activity",
+    "Seizure",
+    "Atypical absence seizure",
+    "Bilateral tonic-clonic seizure",
+    "Cognitive impairment",
+    "Developmental regression",
+    "EEG with centrotemporal focal spike waves",
+    "EEG with frontal focal spike waves",
+    "Focal aware seizure",
+    "Focal hemiclonic seizure",
+    "Focal impaired awareness seizure",
+    "Focal motor seizure",
+    "Focal-onset seizure",
+    "Intellectual disability",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

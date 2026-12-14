@@ -8,8 +8,26 @@ PIPELINE_LABEL = "phenotype (HYDROPS_FETALIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the neck",
+    "Ascites",
+    "Capillary leak",
+    "Increased placental thickness",
+    "Nonimmune hydrops fetalis",
+    "Small for gestational age",
+    "Spontaneous abortion",
+    "Abnormal cardiovascular system morphology",
+    "Abnormality of blood and blood-forming tissues",
+    "Abnormality of the kidney",
+    "Generalized edema",
+    "Lymphedema",
+    "Pericardial effusion",
+    "Pleural effusion",
+    "Polyhydramnios",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

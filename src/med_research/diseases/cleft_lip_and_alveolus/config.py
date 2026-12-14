@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'cleft lip and alveolus (CLEFT_LIP_AND_ALVEOLUS)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of cleft lip and alveolus
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Lip pit",
+    "Abnormal nasal morphology",
+    "Abnormal pattern of respiration",
+    "Abnormality of masticatory muscle",
+    "Abnormality of the face",
+    "Disturbance of facial expression",
+    "Hypernasal speech",
+    "Impaired mastication",
+    "Speech articulation difficulties",
+    "Abnormality of the nasal septum",
+    "Dysphagia",
+    "Hypodontia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'dyschromatosis, ichthyosis, deafness, and atopic disease (DYSC
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of dyschromatosis, ichthyosis, deafness, and atopic disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0980712.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Asthma",
+    "Chronic rhinitis",
+    "Eczematoid dermatitis",
+    "Facial telangiectasia",
+    "Generalized hyperpigmentation",
+    "Hyperkeratosis",
+    "Hypopigmented macule",
+    "Ichthyosis",
+    "Sensorineural hearing impairment",
+    "Atopic dermatitis",
+    "Hyperthyroidism",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

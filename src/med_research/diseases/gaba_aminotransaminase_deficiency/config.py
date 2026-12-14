@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'metabolic disease (GABA_AMINOTRANSAMINASE_DEFICIENCY)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of metabolic disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013166.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Death in childhood",
+    "Feeding difficulties",
+    "Global developmental delay",
+    "High-pitched cry",
+    "Hyperreflexia",
+    "Hypotonia",
+    "Lethargy",
+    "Seizure",
+    "Agenesis of corpus callosum",
+    "Cerebellar hypoplasia",
+    "Downslanted palpebral fissures",
+    "EEG with burst suppression",
+    "Leukodystrophy",
+    "Posterior fossa cyst",
+    "Retrognathia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

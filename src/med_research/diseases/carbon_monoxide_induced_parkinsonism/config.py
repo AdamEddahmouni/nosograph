@@ -8,8 +8,20 @@ PIPELINE_LABEL = 'nervous system disease (CARBON_MONOXIDE_INDUCED_PARKINSONISM)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal periventricular white matter morphology",
+    "Atypical behavior",
+    "Elevated brain choline level by MRS",
+    "Memory impairment",
+    "Reduced brain N-acetyl aspartate level by MRS",
+    "Abnormality of the upper limb",
+    "Bradykinesia",
+    "Decreased facial expression",
+    "Rigidity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

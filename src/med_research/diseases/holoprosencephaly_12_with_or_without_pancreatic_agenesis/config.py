@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'nervous system disease (HOLOPROSENCEPHALY_12_WITH_OR_WITHOUT_P
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032787.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Pancreatic aplasia",
+    "Type I diabetes mellitus",
+    "Absent gallbladder",
+    "Agenesis of corpus callosum",
+    "Exocrine pancreatic insufficiency",
+    "Intrauterine growth retardation",
+    "Low-set ears",
+    "Small for gestational age",
+    "Absent septum pellucidum",
+    "Elevated circulating alanine aminotransferase concentration",
+    "Elevated gamma-glutamyltransferase level",
+    "Focal impaired awareness seizure",
+    "Growth delay",
+    "High palate",
+    "Hitchhiker thumb",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

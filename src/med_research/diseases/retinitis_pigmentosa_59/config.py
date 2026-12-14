@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'eye disease (RETINITIS_PIGMENTOSA_59)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of eye disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013468.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Constriction of peripheral visual field",
+    "Nyctalopia",
+    "Reduced visual acuity",
+    "Rod-cone dystrophy",
+    "Axial hypotonia",
+    "Cryptorchidism",
+    "Cystoid macular edema",
+    "Elevated circulating hepatic transaminase concentration",
+    "Failure to thrive",
+    "Feeding difficulties",
+    "Hepatomegaly",
+    "Intrauterine growth retardation",
+    "Micropenis",
+    "Renal insufficiency",
+    "Seizure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

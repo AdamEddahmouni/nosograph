@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (BILIARY_RENAL_NEUROLOGIC_AND_SKELETAL_SYNDRO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859191.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anterior pituitary hypoplasia",
+    "Aqueductal stenosis",
+    "Atrioventricular canal defect",
+    "Conjugated hyperbilirubinemia",
+    "Diabetes insipidus",
+    "Elevated circulating aspartate aminotransferase concentration",
+    "Elevated gamma-glutamyltransferase level",
+    "Fetal distress",
+    "Frontal bossing",
+    "Gastroesophageal reflux",
+    "Hepatomegaly",
+    "Hypotonia",
+    "Intrahepatic bile duct dilatation",
+    "Jaundice",
+    "Joint hypermobility",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

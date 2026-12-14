@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'ring chromosome 19 (RING_CHROMOSOME_19)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of ring chromosome 19
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Autistic behavior",
+    "Cutis laxa",
+    "Deep philtrum",
+    "Delayed gross motor development",
+    "Global developmental delay",
+    "Growth delay",
+    "Hearing impairment",
+    "Hypertelorism",
+    "Intellectual disability",
+    "Low-set ears",
+    "Microcephaly",
+    "Micrognathia",
+    "Posteriorly rotated ears",
+    "Prominent forehead",
+    "Prominent nasal bridge",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

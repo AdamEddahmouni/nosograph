@@ -10,8 +10,23 @@ PIPELINE_LABEL = (
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of congenital fibrosis of extraocular muscles
-SYMPTOMS = []
+SYMPTOMS = [
+    "Carpal synostosis",
+    "Autosomal recessive inheritance",
+    "MONDO_0001286",
+    "Highly arched eyebrow",
+    "Congenital fibrosis of extraocular muscles",
+    "Esotropia",
+    "Autosomal dominant inheritance",
+    "Duane anomaly",
+    "Underdeveloped supraorbital ridges",
+    "Specific learning disability",
+    "Nonprogressive restrictive external ophthalmoplegia",
+    "Dysgenesis of the basal ganglia",
+    "Superior rectus atrophy",
+    "Hypoplastic anterior commissure",
+    "Congenital bilateral ptosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

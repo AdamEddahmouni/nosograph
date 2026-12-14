@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'skeletal system disease (MULTICENTRIC_OSTEOLYSIS_NODULOSIS_ART
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of skeletal system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal facial shape",
+    "Abnormal hand morphology",
+    "Arthritis",
+    "Arthropathy",
+    "Carpal osteolysis",
+    "Hirsutism",
+    "Osteolysis",
+    "Osteolysis involving bones of the lower limbs",
+    "Osteolysis involving bones of the upper limbs",
+    "Osteolysis involving tarsal bones",
+    "Osteopenia",
+    "Osteoporosis",
+    "Abnormal form of the vertebral bodies",
+    "Abnormality of the cardiovascular system",
+    "Brachycephaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'nodular nonsuppurative panniculitis (NODULAR_NONSUPPURATIVE_PA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nodular nonsuppurative panniculitis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abdominal pain",
+    "Aplasia/Hypoplasia of the skin",
+    "Arthralgia",
+    "Edema",
+    "Erythema",
+    "Fever",
+    "Myalgia",
+    "Nausea and vomiting",
+    "Panniculitis",
+    "Subcutaneous nodule",
+    "Weight loss",
+    "Autoimmunity",
+    "Hepatomegaly",
+    "Inflammatory abnormality of the eye",
+    "Splenomegaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

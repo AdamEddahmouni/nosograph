@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'lens disease (SULFITE_OXIDASE_DEFICIENCY_DUE_TO_MOLYBDENUM_COF
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of lens disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009643.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal muscle tone",
+    "Absent urinary urothione",
+    "Aldehyde oxidase deficiency",
+    "Axonal loss",
+    "Cerebral atrophy",
+    "Decreased urinary sulfate",
+    "Decreased urinary urate",
+    "Ectopia lentis",
+    "Elevated urinary S-sulfocysteine level",
+    "Feeding difficulties in infancy",
+    "Frontal bossing",
+    "Full cheeks",
+    "Gliosis",
+    "Growth delay",
+    "Hypertelorism",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

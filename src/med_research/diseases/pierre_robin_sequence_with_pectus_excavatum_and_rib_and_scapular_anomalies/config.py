@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'Pierre Robin sequence with pectus excavatum and rib and scapul
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Pierre Robin sequence with pectus excavatum and rib and scapular anomalies
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011203.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal rib morphology",
+    "Abnormal scalp morphology",
+    "Cleft palate",
+    "Generalized hypotonia",
+    "Hypoplastic distal segments of scapulae",
+    "Hypotonia",
+    "Joint hypermobility",
+    "Micrognathia",
+    "Pectus excavatum",
+    "Pierre-Robin sequence",
+    "Webbed neck",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

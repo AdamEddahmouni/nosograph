@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'type II hypersensitivity reaction disease (AUTOIMMUNE_HYPOPARA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of type II hypersensitivity reaction disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Hyperphosphatemia",
+    "Hypocalcemia",
+    "Autoimmune antibody positivity",
+    "Cataract",
+    "Chvostek sign",
+    "Decreased circulating parathyroid hormone level",
+    "Hypercalciuria",
+    "Hypoesthesia",
+    "Paresthesia",
+    "Trousseau sign",
+    "Abdominal symptom",
+    "Abnormality of extrapyramidal motor function",
+    "Alopecia",
+    "Anxiety",
+    "Autoimmunity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

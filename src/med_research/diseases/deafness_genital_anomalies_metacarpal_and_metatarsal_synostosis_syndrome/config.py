@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'deafness (DEAFNESS_GENITAL_ANOMALIES_METACARPAL_AND_METATARSAL
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of deafness
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal dermatoglyphics",
+    "Abnormal metacarpal morphology",
+    "Abnormal nasal morphology",
+    "Abnormality of the cerebellar vermis",
+    "Cerebellar hypoplasia",
+    "Cerebral cortical atrophy",
+    "Facial asymmetry",
+    "Hypospadias",
+    "Intellectual disability",
+    "Low-set ears",
+    "Pes cavus",
+    "Posteriorly rotated ears",
+    "Prominent forehead",
+    "Protruding ear",
+    "Sensorineural hearing impairment",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,27 @@ PIPELINE_LABEL = 'metabolic disease (MITCHELL_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of metabolic disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0030073.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal autonomic nervous system physiology",
+    "Abnormal cerebral white matter morphology",
+    "Absent speech",
+    "Areflexia of lower limbs",
+    "Clumsiness",
+    "Dysphagia",
+    "Encephalopathy",
+    "Gait disturbance",
+    "Hyporeflexia of upper limbs",
+    "Limb muscle weakness",
+    "Respiratory insufficiency due to muscle weakness",
+    "Seizure",
+    "Sensory axonal neuropathy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

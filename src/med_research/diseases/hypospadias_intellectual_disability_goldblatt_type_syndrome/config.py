@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'hypospadias-intellectual disability, Goldblatt type syndrome (
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hypospadias-intellectual disability, Goldblatt type syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Hypospadias",
+    "Hypotonia",
+    "Intellectual disability",
+    "Joint stiffness",
+    "Microcephaly",
+    "Abnormal fingernail morphology",
+    "Abnormal palate morphology",
+    "Abnormal toenail morphology",
+    "Convex nasal ridge",
+    "Midface retrusion",
+    "Overfolded helix",
+    "Posteriorly rotated ears",
+    "Synophrys",
+    "Trigonocephaly",
+    "Clinodactyly of the 5th finger",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

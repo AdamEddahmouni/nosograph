@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'skeletal system disease (SECKEL_SYNDROME_2)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of skeletal system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011715.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormally high-pitched voice",
+    "Basal ganglia calcification",
+    "Cerebellar calcifications",
+    "Growth delay",
+    "Microdontia",
+    "Microglossia",
+    "Micrognathia",
+    "Microphthalmia",
+    "Primary microcephaly",
+    "Short stature",
+    "Small for gestational age",
+    "Cerebellar hypoplasia",
+    "Clinodactyly of the 5th finger",
+    "Ectopic kidney",
+    "Few cafe-au-lait spots",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

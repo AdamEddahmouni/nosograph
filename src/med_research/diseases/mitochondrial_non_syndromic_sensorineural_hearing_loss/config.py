@@ -8,8 +8,13 @@ PIPELINE_LABEL = 'genetic disorder (MITOCHONDRIAL_NON_SYNDROMIC_SENSORINEURAL_HE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+SYMPTOMS = [
+    "Progressive sensorineural hearing impairment",
+    "MONDO_0020678",
+    "Autosomal recessive inheritance",
+    "Juvenile onset",
+    "Mitochondrial inheritance",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

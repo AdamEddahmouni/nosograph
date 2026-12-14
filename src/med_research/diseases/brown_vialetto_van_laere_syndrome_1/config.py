@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'nervous system disease (BROWN_VIALETTO_VAN_LAERE_SYNDROME_1)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0024537.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bulbar palsy",
+    "Muscle weakness",
+    "Stridor",
+    "Facial palsy",
+    "Hearing impairment",
+    "Hypotonia",
+    "Skeletal muscle atrophy",
+    "Tongue fasciculations",
+    "Ankle clonus",
+    "Brisk reflexes",
+    "Death in childhood",
+    "Encephalopathy",
+    "External ophthalmoplegia",
+    "Gait imbalance",
+    "Generalized muscle weakness",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = "listeriosis (LISTERIOSIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of listeriosis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Fever",
+    "Abnormal cellular immune system morphology",
+    "Bacteremia",
+    "Chills",
+    "Fatigue",
+    "Headache",
+    "Hypoglycorrhachia",
+    "Increased CSF protein concentration",
+    "Meningitis",
+    "Myalgia",
+    "Nausea",
+    "Stiff neck",
+    "Unusual CNS infection",
+    "Vomiting",
+    "Abdominal pain",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

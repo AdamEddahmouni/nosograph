@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (CONGENITAL_DISORDER_OF_GLYCOSYLATION_TYPE_IW
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859223.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Motor delay",
+    "Intellectual disability",
+    "High anterior hairline",
+    "Delayed speech and language development",
+    "Thin upper lip vermilion",
+    "Muscle spasm",
+    "Short palpebral fissure",
+    "Wide nasal bridge",
+    "Cavum septum pellucidum",
+    "Hypertonia",
+    "Mandibular prognathia",
+    "Osteoarthritis",
+    "Skeletal muscle hypertrophy",
+    "Inverted nipples",
+    "Long face",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

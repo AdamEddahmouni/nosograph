@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'trichohepatoenteric syndrome 2 (TRICHOHEPATOENTERIC_SYNDROME_2
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of trichohepatoenteric syndrome 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013818.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bloody diarrhea",
+    "Chronic diarrhea",
+    "Chronic hepatitis",
+    "Colitis",
+    "Decreased circulating iron concentration",
+    "Diarrhea",
+    "Hepatomegaly",
+    "Small for gestational age",
+    "Trichorrhexis nodosa",
+    "Wide nasal bridge",
+    "Woolly hair",
+    "Cirrhosis",
+    "Intrauterine growth retardation",
+    "Villous atrophy",
+    "Immunodeficiency",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

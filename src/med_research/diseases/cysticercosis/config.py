@@ -8,8 +8,26 @@ PIPELINE_LABEL = "cysticercosis (CYSTICERCOSIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of cysticercosis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the nervous system",
+    "Abnormal meningeal morphology",
+    "Abnormal skeletal muscle morphology",
+    "Abnormal subarachnoid space morphology",
+    "Abnormality of brain morphology",
+    "Arachnoid cyst",
+    "Cerebral calcification",
+    "CSF lymphocytic pleiocytosis",
+    "Functional motor deficit",
+    "Increased anti-parasite IgE antibody level",
+    "Increased circulating immunoglobulin concentration",
+    "Increased CSF protein concentration",
+    "Intracranial cystic lesion",
+    "Seizure",
+    "Somatic sensory dysfunction",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Interstitial cystitis (INTERSTITIAL_CYSTITIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Interstitial cystitis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the bladder",
+    "Abnormality of the genital system",
+    "Abnormality of the labia",
+    "Abnormality of the menstrual cycle",
+    "Abnormality of the urethra",
+    "Dyspareunia",
+    "Dysuria",
+    "Functional abnormality of the bladder",
+    "Nocturia",
+    "Pelvic pain",
+    "Pollakisuria",
+    "Urinary bladder inflammation",
+    "Urinary urgency",
+    "Abnormality of tumor necrosis factor secretion",
+    "Autoimmunity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

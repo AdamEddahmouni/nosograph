@@ -8,8 +8,26 @@ PIPELINE_LABEL = "neonatal systemic lupus erythematosus (NEONATAL_SYSTEMIC_LUPUS
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neonatal systemic lupus erythematosus
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Autoimmune antibody positivity",
+    "Abnormality of blood and blood-forming tissues",
+    "Abnormality of the liver",
+    "Abnormality of the skin",
+    "Abnormal cerebral white matter morphology",
+    "Anemia",
+    "Arrhythmia",
+    "Atrioventricular block",
+    "Cutaneous photosensitivity",
+    "Decreased total neutrophil count",
+    "Dilated cardiomyopathy",
+    "Elevated circulating hepatic transaminase concentration",
+    "Erythematous plaque",
+    "Heart block",
+    "Hepatomegaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

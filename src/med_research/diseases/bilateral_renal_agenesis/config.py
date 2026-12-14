@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (BILATERAL_RENAL_AGENESIS)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Depressed nasal ridge",
+    "Epicanthus",
+    "Hypertelorism",
+    "Low-set ears",
+    "Nonketotic hypoglycemia",
+    "Oligohydramnios",
+    "Pulmonary hypoplasia",
+    "Renal agenesis",
+    "Abnormal cardiovascular system morphology",
+    "Abnormal intestine morphology",
+    "Abnormal sacrum morphology",
+    "Fetal polyuria",
+    "Tracheoesophageal fistula",
+    "Urogenital fistula",
+    "Abnormal morphology of female internal genitalia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

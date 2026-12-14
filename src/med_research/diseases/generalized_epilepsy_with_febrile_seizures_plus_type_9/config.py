@@ -8,8 +8,22 @@ PIPELINE_LABEL = 'generalized epilepsy with febrile seizures plus, type 9 (GENER
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of generalized epilepsy with febrile seizures plus, type 9
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014517.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Febrile seizure (within the age range of 3 months to 6 years)",
+    "Bilateral tonic-clonic seizure",
+    "Tonic seizure",
+    "Generalized non-motor (absence) seizure",
+    "Global developmental delay",
+    "Focal impaired awareness seizure",
+    "Atonic seizure",
+    "Delayed speech and language development",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

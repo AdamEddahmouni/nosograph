@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'phenotype (ARACHNODACTYLY_ABNORMAL_OSSIFICATION_INTELLECTUAL_D
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Aplasia/Hypoplasia of the Epiglottis",
+    "Arachnodactyly",
+    "Delayed cranial suture closure",
+    "Downslanted palpebral fissures",
+    "Feeding difficulties",
+    "Floppy infant",
+    "Frontal bossing",
+    "Global developmental delay",
+    "Intellectual disability",
+    "Micrognathia",
+    "Midface retrusion",
+    "Shallow orbits",
+    "Short nose",
+    "Thin calvarium",
+    "Apnea",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'type 1 interferonopathy (X_LINKED_RETICULATE_PIGMENTARY_DISORD
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of type 1 interferonopathy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010523.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Broad eyebrow",
+    "Failure to thrive in infancy",
+    "Frontal upsweep of hair",
+    "Photophobia",
+    "Recurrent pneumonia",
+    "Reticular hyperpigmentation",
+    "Bronchiectasis",
+    "Hypohidrosis",
+    "Chronic diarrhea",
+    "Colitis",
+    "Corneal scarring",
+    "Urethral stricture",
+    "Clubbing",
+    "Cutis marmorata",
+    "Global developmental delay",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

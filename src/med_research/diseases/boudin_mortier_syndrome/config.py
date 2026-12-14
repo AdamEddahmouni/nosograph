@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (BOUDIN_MORTIER_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859194.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Pseudoepiphyses of the middle phalanges of the hand",
+    "Pseudoepiphyses of the proximal phalanges of the hand",
+    "Pseudoepiphysis of the 1st metacarpal",
+    "Tall stature",
+    "Joint hypermobility",
+    "Aortic root aneurysm",
+    "Long fingers",
+    "Long hallux",
+    "Arachnodactyly",
+    "Clinodactyly",
+    "Elevated alkaline phosphatase of bone origin",
+    "Gait disturbance",
+    "Long thumb",
+    "Long toe",
+    "Malar flattening",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

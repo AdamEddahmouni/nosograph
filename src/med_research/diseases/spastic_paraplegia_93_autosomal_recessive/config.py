@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'spastic paraplegia 93, autosomal recessive (SPASTIC_PARAPLEGIA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of spastic paraplegia 93, autosomal recessive
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0975796.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Acidosis",
+    "Clonus",
+    "Corpus callosum atrophy",
+    "Delayed ability to walk",
+    "Elevated brain choline level by MRS",
+    "Elevated brain lactate level by MRS",
+    "Fever",
+    "Frequent falls",
+    "Gait disturbance",
+    "Hypoesthesia",
+    "Hypotonia",
+    "Loss of ambulation",
+    "Lower limb spasticity",
+    "Paraplegia",
+    "Progressive spastic paraplegia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

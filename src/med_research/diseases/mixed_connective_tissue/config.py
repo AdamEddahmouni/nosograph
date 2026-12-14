@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Mixed connective tissue disease (MIXED_CONNECTIVE_TISSUE)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Mixed connective tissue disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Arthritis",
+    "Autoimmunity",
+    "Chest pain",
+    "Dyspnea",
+    "Elevated erythrocyte sedimentation rate",
+    "Fatigue",
+    "Gastritis",
+    "Gastroesophageal reflux",
+    "Myalgia",
+    "Pulmonary fibrosis",
+    "Scleroderma",
+    "Skin rash",
+    "Anti-cyclic citrullinated peptide antibody positivity",
+    "Anti-dsDNA antibody positivity",
+    "Anti-ribosome Po antibody positivity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'congenital muscular dystrophy with cerebellar involvement (CON
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of congenital muscular dystrophy with cerebellar involvement
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Elevated circulating creatine kinase concentration",
+    "Hypoglycosylation of alpha-dystroglycan",
+    "Muscular dystrophy",
+    "Reduced muscle fiber alpha dystroglycan",
+    "Abnormal brainstem morphology",
+    "Abnormal cerebellum morphology",
+    "Abnormal pyramidal sign",
+    "Abnormality of brain morphology",
+    "Calf muscle pseudohypertrophy",
+    "Cerebellar hypoplasia",
+    "Diffuse white matter abnormalities",
+    "Dilated fourth ventricle",
+    "Global developmental delay",
+    "Gray matter heterotopia",
+    "Hydrocephalus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'skeletal dysplasia with delayed epiphyseal and carpal bone oss
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of skeletal dysplasia with delayed epiphyseal and carpal bone ossification
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0008430.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Broad middle phalanx of finger",
+    "Clinodactyly of the 5th finger",
+    "Cone-shaped epiphysis",
+    "Delayed epiphyseal ossification",
+    "Delayed ossification of carpal bones",
+    "Short 1st metacarpal",
+    "Short middle phalanx of finger",
+    "Short stature",
+    "Skeletal dysplasia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

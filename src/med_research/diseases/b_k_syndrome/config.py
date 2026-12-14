@@ -8,8 +8,21 @@ PIPELINE_LABEL = 'skin disease (B_K_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of skin disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the dentition",
+    "Hyperhidrosis",
+    "Hypodontia",
+    "Premature graying of hair",
+    "Small hand",
+    "Abnormal dermatoglyphics",
+    "Abnormal eyebrow morphology",
+    "Bilateral single transverse palmar creases",
+    "Hypoplastic fingernail",
+    "Narrow palate",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

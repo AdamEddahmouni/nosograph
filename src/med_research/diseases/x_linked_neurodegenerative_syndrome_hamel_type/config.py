@@ -8,8 +8,17 @@ PIPELINE_LABEL = 'X-linked neurodegenerative syndrome, Hamel type (X_LINKED_NEUR
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of X-linked neurodegenerative syndrome, Hamel type
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Blindness",
+    "Death in infancy",
+    "Global developmental delay",
+    "Intellectual disability, severe",
+    "Seizure",
+    "Spasticity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

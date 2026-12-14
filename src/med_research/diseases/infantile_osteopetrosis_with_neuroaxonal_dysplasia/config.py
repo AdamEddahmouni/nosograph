@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'skeletal system disease (INFANTILE_OSTEOPETROSIS_WITH_NEUROAXO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of skeletal system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal myelination",
+    "Agenesis of corpus callosum",
+    "Brain atrophy",
+    "Cerebral atrophy",
+    "Cranial nerve paralysis",
+    "Global developmental delay",
+    "Hypoplastic hippocampus",
+    "Increased skull ossification",
+    "Partial agenesis of the corpus callosum",
+    "Peripheral neuropathy",
+    "Seizure",
+    "Ventriculomegaly",
+    "Conductive hearing impairment",
+    "Fetal distress",
+    "Pneumonia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

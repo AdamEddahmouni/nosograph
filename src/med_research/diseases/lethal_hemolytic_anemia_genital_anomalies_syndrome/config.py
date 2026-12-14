@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'hematologic disease (LETHAL_HEMOLYTIC_ANEMIA_GENITAL_ANOMALIES
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hematologic disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal skull morphology",
+    "Abnormality of the ureter",
+    "Anemia",
+    "Hypoplasia of penis",
+    "Oligohydramnios",
+    "Respiratory insufficiency",
+    "Sandal gap",
+    "Abnormality of coagulation",
+    "Aplasia/Hypoplasia of the lungs",
+    "Ascites",
+    "Depressed nasal ridge",
+    "Hypospadias",
+    "Hypotonia",
+    "Microcephaly",
+    "Micrognathia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

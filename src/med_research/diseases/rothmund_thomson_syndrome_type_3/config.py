@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'skin disease (ROTHMUND_THOMSON_SYNDROME_TYPE_3)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of skin disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014347.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anteverted nares",
+    "Brachydactyly",
+    "Decreased body weight",
+    "Depressed nasal bridge",
+    "Frontal bossing",
+    "High forehead",
+    "Microcephaly",
+    "Osteopenia",
+    "Proptosis",
+    "Severe short stature",
+    "Short distal phalanx of finger",
+    "Small for gestational age",
+    "Sparse eyebrow",
+    "Sparse scalp hair",
+    "Talipes equinovarus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

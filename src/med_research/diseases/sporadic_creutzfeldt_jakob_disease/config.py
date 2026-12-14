@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'sporadic Creutzfeldt-Jakob disease (SPORADIC_CREUTZFELDT_JAKOB
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of sporadic Creutzfeldt-Jakob disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Akinetic mutism",
+    "Cerebral cortex with spongiform changes",
+    "Dementia",
+    "Hyperintensity of cerebral white matter on MRI",
+    "Neuronal loss in central nervous system",
+    "Astrocytosis",
+    "Ataxia",
+    "Atypical behavior",
+    "Cerebral atrophy",
+    "Cognitive impairment",
+    "Confusion",
+    "Gliosis",
+    "Hypsarrhythmia",
+    "Increased CSF protein concentration",
+    "Memory impairment",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

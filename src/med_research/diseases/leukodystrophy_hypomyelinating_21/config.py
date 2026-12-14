@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'leukodystrophy, hypomyelinating, 21 (LEUKODYSTROPHY_HYPOMYELIN
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of leukodystrophy, hypomyelinating, 21
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0030263.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Ataxia",
+    "Cerebellar atrophy",
+    "Corpus callosum atrophy",
+    "Cryptorchidism",
+    "Dystonia",
+    "Failure to thrive",
+    "Feeding difficulties in infancy",
+    "Growth delay",
+    "Mental deterioration",
+    "Microcephaly",
+    "Motor regression",
+    "Nystagmus",
+    "Absent speech",
+    "Athetosis",
+    "Coma",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

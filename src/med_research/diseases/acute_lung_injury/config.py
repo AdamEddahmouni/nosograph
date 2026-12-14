@@ -8,8 +8,26 @@ PIPELINE_LABEL = "acute lung injury (ACUTE_LUNG_INJURY)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of acute lung injury
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of serum cytokine level",
+    "Dyspnea",
+    "Elevated circulating C-reactive protein concentration",
+    "Hypoxemia",
+    "Increased circulating interleukin 6 concentration",
+    "Increased circulating surfactant protein level",
+    "Pneumonia",
+    "Pulmonary infiltrates",
+    "Respiratory distress",
+    "Respiratory failure",
+    "Tachypnea",
+    "Abnormal pulmonary interstitial morphology",
+    "Abnormality of tumor necrosis factor secretion",
+    "Acute pancreatitis",
+    "Alcoholism",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'infantile liver failure syndrome 3 (INFANTILE_LIVER_FAILURE_SY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of infantile liver failure syndrome 3
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032844.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormality of the epiphysis of the femoral head",
+    "Beaking of vertebral bodies",
+    "Hepatomegaly",
+    "Hypoplastic vertebral bodies",
+    "Prolonged prothrombin time",
+    "Abnormal acetabulum morphology",
+    "Hepatic steatosis",
+    "Splenomegaly",
+    "Death in childhood",
+    "Hepatic bridging fibrosis",
+    "Platyspondyly",
+    "Talipes equinovarus",
+    "Acute hepatic failure",
+    "Cholestasis",
+    "Elevated circulating hepatic transaminase concentration",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Joubert syndrome 3 (JOUBERT_SYNDROME_3)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Joubert syndrome 3
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012078.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Ataxia",
+    "Cerebellar vermis hypoplasia",
+    "Hypotonia",
+    "Intellectual disability",
+    "Oculomotor apraxia",
+    "Frontal polymicrogyria",
+    "Thin corpus callosum",
+    "Atrial septal defect",
+    "Lateral ventricle dilatation",
+    "Abnormal electroretinogram",
+    "Anteverted nares",
+    "Central apnea",
+    "Delayed ability to walk",
+    "Elongated superior cerebellar peduncle",
+    "Enlarged fossa interpeduncularis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

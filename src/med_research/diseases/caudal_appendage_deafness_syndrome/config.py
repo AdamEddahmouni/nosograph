@@ -8,8 +8,18 @@ PIPELINE_LABEL = 'age (CAUDAL_APPENDAGE_DEAFNESS_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of age
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal digit morphology",
+    "Abnormal facial shape",
+    "Caudal appendage",
+    "Cryptorchidism",
+    "Infantile sensorineural hearing impairment",
+    "Intellectual disability",
+    "Short stature",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

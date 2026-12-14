@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'autosomal recessive disease (IMMUNODEFICIENCY_CENTROMERIC_INST
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of autosomal recessive disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of chromosome stability",
+    "Decreased circulating antibody level",
+    "Immunodeficiency",
+    "Micrognathia",
+    "Recurrent respiratory infections",
+    "Short stature",
+    "Abnormality of neutrophils",
+    "Anemia",
+    "Cellular immunodeficiency",
+    "Communicating hydrocephalus",
+    "Depressed nasal bridge",
+    "Global developmental delay",
+    "Intellectual disability",
+    "Lymphopenia",
+    "Macrocephaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

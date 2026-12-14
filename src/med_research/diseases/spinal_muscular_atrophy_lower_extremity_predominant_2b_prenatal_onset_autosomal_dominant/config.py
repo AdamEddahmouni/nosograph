@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'spinal muscular atrophy, lower extremity-predominant, 2B, pren
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of spinal muscular atrophy, lower extremity-predominant, 2B, prenatal onset, autosomal dominant
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032660.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Multiple joint contractures",
+    "Talipes equinovarus",
+    "Adducted thumb",
+    "Arthrogryposis multiplex congenita",
+    "Central apnea",
+    "Cerebellar hypoplasia",
+    "Cerebellar vermis hypoplasia",
+    "Decreased fetal movement",
+    "Extra-axial cerebrospinal fluid accumulation",
+    "Feeding difficulties",
+    "Femur fracture",
+    "Hand clenching",
+    "Hip dislocation",
+    "Hypoplasia of the corpus callosum",
+    "Lateral ventricle dilatation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'infectious disease (INFECTION_RELATED_HEMOLYTIC_UREMIC_SYNDROM
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of infectious disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Acute kidney injury",
+    "Fatigue",
+    "Hemolytic anemia",
+    "Pallor",
+    "Severe infection",
+    "Thrombocytopenia",
+    "Abdominal cramps",
+    "Abdominal pain",
+    "Abnormality of chemokine secretion",
+    "Abnormality of interferon secretion",
+    "Abnormality of the nervous system",
+    "Acute colitis",
+    "Decreased urine output",
+    "Diarrhea",
+    "Fever",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

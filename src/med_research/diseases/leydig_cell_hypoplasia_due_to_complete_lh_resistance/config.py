@@ -8,8 +8,11 @@ PIPELINE_LABEL = 'genetic disorder (LEYDIG_CELL_HYPOPLASIA_DUE_TO_COMPLETE_LH_RE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+SYMPTOMS = [
+    "Increased circulating gonadotropin level",
+    "Hypergonadotropic hypogonadism",
+    "Autosomal recessive inheritance",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

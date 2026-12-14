@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (TRISOMY_4P)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal hair pattern",
+    "Abnormal palate morphology",
+    "Abnormality of chromosome segregation",
+    "Abnormality of the antihelix",
+    "Abnormality of the dentition",
+    "Carious teeth",
+    "Cognitive impairment",
+    "Depressed nasal bridge",
+    "Hypertelorism",
+    "Hypotonia",
+    "Low anterior hairline",
+    "Macrotia",
+    "Microcephaly",
+    "Posteriorly rotated ears",
+    "Round face",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

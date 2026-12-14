@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'ring chromosome 18 (RING_CHROMOSOME_18)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of ring chromosome 18
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cognitive impairment",
+    "Global developmental delay",
+    "Intellectual disability",
+    "Microcephaly",
+    "Short stature",
+    "Abnormal internal genitalia",
+    "Cleft lip",
+    "Delayed myelination",
+    "Hypothyroidism",
+    "Hypotonia",
+    "Intrauterine growth retardation",
+    "Language impairment",
+    "Seizure",
+    "Talipes equinovarus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

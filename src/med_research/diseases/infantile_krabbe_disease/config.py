@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'peripheral neuropathy (INFANTILE_KRABBE_DISEASE)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of peripheral neuropathy
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal enzyme/coenzyme activity",
+    "Abnormality of visual evoked potentials",
+    "Functional motor deficit",
+    "Hyperpyrexia",
+    "Inappropriate crying",
+    "Increased CSF protein concentration",
+    "Irritability",
+    "Mental deterioration",
+    "Progressive neurologic deterioration",
+    "Reduced galactocerebrosidase activity",
+    "Sensorimotor neuropathy",
+    "Spasticity",
+    "Unexplained fevers",
+    "Abnormal periventricular white matter morphology",
+    "Axial hypotonia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

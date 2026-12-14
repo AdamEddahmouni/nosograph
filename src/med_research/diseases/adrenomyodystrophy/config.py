@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'adrenal gland disease (ADRENOMYODYSTROPHY)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of adrenal gland disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal intestine morphology",
+    "Abnormality of the urinary system",
+    "EMG abnormality",
+    "Failure to thrive",
+    "Hypotonia",
+    "Megacystis",
+    "Megalocornea",
+    "Myopathy",
+    "Primary adrenal insufficiency",
+    "Severe global developmental delay",
+    "Delayed skeletal maturation",
+    "Generalized hyperpigmentation",
+    "Hepatic steatosis",
+    "Reduced bone mineral density",
+    "Seizure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

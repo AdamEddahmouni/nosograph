@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'skin disease (ECTODERMAL_DYSPLASIA_AND_IMMUNODEFICIENCY_2)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of skin disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012806.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anhidrotic ectodermal dysplasia",
+    "Chronic diarrhea",
+    "Conical tooth",
+    "Dry skin",
+    "Failure to thrive",
+    "Hepatomegaly",
+    "Recurrent respiratory infections",
+    "Sparse scalp hair",
+    "Splenomegaly",
+    "Anhidrosis",
+    "Aplasia of the sweat glands",
+    "Concave nasal ridge",
+    "Defective production of NFKB1-dependent cytokines",
+    "Frontal bossing",
+    "Heat intolerance",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

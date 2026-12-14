@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Neurodevelopmental disorder (DEVELOPMENTAL_AND_EPILEPTIC_ENCEP
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Neurodevelopmental disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014916.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "EEG abnormality",
+    "Epileptic encephalopathy",
+    "Global developmental delay",
+    "Myoclonic seizure",
+    "Cerebral atrophy",
+    "Delayed CNS myelination",
+    "Focal tonic seizure",
+    "Generalized tonic seizure",
+    "Hypoplasia of the corpus callosum",
+    "Myoclonic status epilepticus",
+    "Profound intellectual disability",
+    "Axial hypotonia",
+    "Babinski sign",
+    "Bilateral tonic-clonic seizure",
+    "Delayed eruption of teeth",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

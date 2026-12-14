@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'thrombocytopenia 11 with multiple congenital anomalies and dys
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of thrombocytopenia 11 with multiple congenital anomalies and dysmorphic facies
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0958000.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cavum septum pellucidum",
+    "Cerebellar vermis hypoplasia",
+    "Decreased total leukocyte count",
+    "Dry skin",
+    "Global developmental delay",
+    "Gray matter heterotopia",
+    "Hippocampal malrotation",
+    "Hypotonia",
+    "Joint hypermobility",
+    "Mild intellectual disability",
+    "Obesity",
+    "Reduced circulating growth hormone concentration",
+    "Renal hypoplasia",
+    "Secondary microcephaly",
+    "Thin corpus callosum",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

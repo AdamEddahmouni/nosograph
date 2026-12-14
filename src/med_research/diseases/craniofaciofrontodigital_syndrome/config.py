@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'eye adnexa disease (CRANIOFACIOFRONTODIGITAL_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of eye adnexa disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Coarse facial features",
+    "Congenital, generalized hypertrichosis",
+    "Hypertrichosis",
+    "Thick hair",
+    "Cardiomegaly",
+    "Cutis laxa",
+    "Depressed nasal bridge",
+    "Dyspnea",
+    "Edema",
+    "Exercise intolerance",
+    "Gastroesophageal reflux",
+    "Global developmental delay",
+    "Headache",
+    "Hyperintensity of cerebral white matter on MRI",
+    "Hypotonia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

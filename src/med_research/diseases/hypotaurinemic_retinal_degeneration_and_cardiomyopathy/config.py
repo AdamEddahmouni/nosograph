@@ -8,8 +8,27 @@ PIPELINE_LABEL = 'hypotaurinemic retinal degeneration and cardiomyopathy (HYPOTA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hypotaurinemic retinal degeneration and cardiomyopathy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0007777.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Attenuation of retinal blood vessels",
+    "Dilated cardiomyopathy",
+    "High hypermetropia",
+    "Hypotaurinemia",
+    "Left ventricular systolic dysfunction",
+    "Macular atrophy",
+    "Nystagmus",
+    "Peripheral retinal atrophy",
+    "Peripheral visual field loss",
+    "Photoreceptor layer loss on macular OCT",
+    "Retinal thinning on OCT",
+    "Retinal pigment epithelial mottling",
+    "Mitral valve prolapse",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

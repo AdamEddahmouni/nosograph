@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (ROD_CONE_DYSTROPHY_SENSORINEURAL_DEAFNESS_AN
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010000.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Renal Fanconi syndrome",
+    "Rod-cone dystrophy",
+    "Visual impairment",
+    "Hearing impairment",
+    "Rickets",
+    "Stage 5 chronic kidney disease",
+    "Bilateral sensorineural hearing impairment",
+    "Cataract",
+    "Delayed speech and language development",
+    "Glycosuria",
+    "Optic atrophy",
+    "Optic disc pallor",
+    "Peripheral visual field loss",
+    "Recurrent fractures",
+    "Sensorineural hearing impairment",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'spastic paraplegia 30B, autosomal recessive (SPASTIC_PARAPLEGI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of spastic paraplegia 30B, autosomal recessive
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0971149.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Babinski sign",
+    "Difficulty running",
+    "Gait disturbance",
+    "Leg muscle stiffness",
+    "Lower limb hyperreflexia",
+    "Lower limb spasticity",
+    "Spasticity",
+    "Distal amyotrophy",
+    "Impaired distal vibration sensation",
+    "Impaired pain sensation",
+    "Muscle weakness",
+    "Ankle clonus",
+    "Sensorimotor neuropathy",
+    "Distal peripheral sensory neuropathy",
+    "Scissor gait",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

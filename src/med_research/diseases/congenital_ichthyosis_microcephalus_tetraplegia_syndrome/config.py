@@ -8,8 +8,19 @@ PIPELINE_LABEL = 'skin disease (CONGENITAL_ICHTHYOSIS_MICROCEPHALUS_TETRAPLEGIA_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of skin disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the face",
+    "Abnormality of the musculature",
+    "Dry skin",
+    "Hyperreflexia",
+    "Ichthyosis",
+    "Microcephaly",
+    "Pain insensitivity",
+    "Tetraplegia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

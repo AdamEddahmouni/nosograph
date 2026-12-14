@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neurodegeneration, infantile-onset, with optic atrophy and bra
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurodegeneration, infantile-onset, with optic atrophy and brain abnormalities
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0975837.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal nonverbal communicative behavior",
+    "Absent patellar reflexes",
+    "Absent speech",
+    "Aspiration",
+    "Axial hypotonia",
+    "Babinski sign",
+    "Brisk reflexes",
+    "Cerebellar atrophy",
+    "Cerebral atrophy",
+    "Cerebral visual impairment",
+    "Chronic otitis media",
+    "CNS hypomyelination",
+    "Delayed ability to sit",
+    "Delayed speech and language development",
+    "Enlarged cisterna magna",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

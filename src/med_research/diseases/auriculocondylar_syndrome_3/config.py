@@ -8,8 +8,24 @@ PIPELINE_LABEL = 'auriculocondylar syndrome 3 (AURICULOCONDYLAR_SYNDROME_3)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of auriculocondylar syndrome 3
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014312.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Question mark ear",
+    "Micrognathia",
+    "Retrognathia",
+    "Bifid uvula",
+    "Bilateral conductive hearing impairment",
+    "Ectropion",
+    "Glossoptosis",
+    "Laryngeal cleft",
+    "Stenosis of the external auditory canal",
+    "Full cheeks",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

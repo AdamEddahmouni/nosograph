@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Cushing syndrome due to macronodular adrenal hyperplasia (ACTH
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Cushing syndrome due to macronodular adrenal hyperplasia
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0020735.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Adrenal hyperplasia",
+    "Agitation",
+    "Anxiety",
+    "Bruising susceptibility",
+    "Decreased circulating ACTH concentration",
+    "Depression",
+    "Emotional lability",
+    "Hypertension",
+    "Increased circulating cortisol level",
+    "Kyphosis",
+    "Macronodular adrenal hyperplasia",
+    "Mental deterioration",
+    "Neoplasm",
+    "Osteopenia",
+    "Osteoporosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

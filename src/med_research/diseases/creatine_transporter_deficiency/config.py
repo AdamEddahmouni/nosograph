@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (CREATINE_TRANSPORTER_DEFICIENCY)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010305.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Elevated circulating creatine concentration",
+    "Global developmental delay",
+    "Intellectual disability",
+    "Reduced brain creatine level by MRS",
+    "Microcephaly",
+    "Speech apraxia",
+    "Delayed speech and language development",
+    "Prolonged QT interval",
+    "Axial hypotonia",
+    "Broad-based gait",
+    "Failure to thrive",
+    "Hypertonia",
+    "Hypotonia",
+    "Aganglionic megacolon",
+    "Aggressive behavior",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

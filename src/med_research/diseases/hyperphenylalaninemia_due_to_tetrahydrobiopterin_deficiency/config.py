@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'autosomal recessive disease (HYPERPHENYLALANINEMIA_DUE_TO_TETR
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of autosomal recessive disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Hyperphenylalaninemia",
+    "Abnormal circulating biopterin concentration",
+    "Abnormal circulating neopterin concentration",
+    "Abnormal urinary nitrogen compound level",
+    "Atypical behavior",
+    "Decreased CSF homovanillic acid concentration",
+    "Excessive salivation",
+    "Hypotonia",
+    "Neurodevelopmental delay",
+    "Basal ganglia calcification",
+    "Cognitive impairment",
+    "Decreased circulating catecholamine concentration",
+    "Delayed speech and language development",
+    "Dystonia",
+    "Elevated urinary 7-biopterin level",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

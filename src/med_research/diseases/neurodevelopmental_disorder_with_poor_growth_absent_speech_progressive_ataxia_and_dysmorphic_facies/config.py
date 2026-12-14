@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neurodevelopmental disorder with poor growth, absent speech, p
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurodevelopmental disorder with poor growth, absent speech, progressive ataxia, and dysmorphic facies
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0976130.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Ataxia",
+    "Babinski sign",
+    "Bilateral tonic-clonic seizure",
+    "Broad-based gait",
+    "Clonus",
+    "Decreased body weight",
+    "Delayed speech and language development",
+    "Falls",
+    "Gait ataxia",
+    "Global developmental delay",
+    "Moderate intellectual disability",
+    "Motor delay",
+    "Poor suck",
+    "Severe intellectual disability",
+    "Shawl scrotum",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

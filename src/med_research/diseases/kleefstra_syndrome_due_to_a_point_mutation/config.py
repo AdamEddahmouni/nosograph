@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (KLEEFSTRA_SYNDROME_DUE_TO_A_POINT_MUTATION)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal facial shape",
+    "Global developmental delay",
+    "Intellectual disability",
+    "Abnormal heart morphology",
+    "Abnormality of the genital system",
+    "Atypical behavior",
+    "Brain imaging abnormality",
+    "Overgrowth",
+    "Recurrent infections",
+    "Abnormal cerebral white matter morphology",
+    "Abnormal shape of the palpebral fissure",
+    "Abnormality of the kidney",
+    "Abnormality of the musculoskeletal system",
+    "Autistic behavior",
+    "Cerebellar hypoplasia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

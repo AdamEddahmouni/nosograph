@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Axenfeld-Rieger syndrome type 3 (AXENFELD_RIEGER_SYNDROME_TYPE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Axenfeld-Rieger syndrome type 3
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011233.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Ectopia pupillae",
+    "Hypoplasia of the iris",
+    "Posterior embryotoxon",
+    "Hypertelorism",
+    "Malar flattening",
+    "Microdontia",
+    "Posterior synechiae of the anterior chamber",
+    "Glaucoma",
+    "Atrial septal defect",
+    "Cerebellar vermis hypoplasia",
+    "Concave nasal ridge",
+    "Hypodontia",
+    "Midface retrusion",
+    "Patent ductus arteriosus",
+    "Proptosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

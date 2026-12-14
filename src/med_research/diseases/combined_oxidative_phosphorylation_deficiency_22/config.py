@@ -8,8 +8,27 @@ PIPELINE_LABEL = 'combined oxidative phosphorylation deficiency 22 (COMBINED_OXI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of combined oxidative phosphorylation deficiency 22
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0020727.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Decreased activity of mitochondrial complex I",
+    "Decreased activity of mitochondrial complex III",
+    "Decreased activity of mitochondrial complex IV",
+    "Depletion of mitochondrial DNA in muscle tissue",
+    "Hyperalaninemia",
+    "Hypotonia",
+    "Microcephaly",
+    "Congestive heart failure",
+    "Encephalopathy",
+    "Failure to thrive",
+    "Intrauterine growth retardation",
+    "Pulmonary arterial hypertension",
+    "Seizure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

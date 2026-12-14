@@ -8,8 +8,26 @@ PIPELINE_LABEL = "congenital myasthenic syndromes with glycosylation defect (CON
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of congenital myasthenic syndromes with glycosylation defect
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal peripheral nervous system synaptic transmission",
+    "Areflexia",
+    "EMG: decremental response of compound muscle action potential to repetitive nerve stimulation",
+    "Fatigable weakness",
+    "Favorable response of weakness to acetylcholine esterase inhibitors",
+    "Generalized hypotonia",
+    "High palate",
+    "Increased jitter at single fibre EMG",
+    "Limb-girdle muscle weakness",
+    "Motor delay",
+    "Muscle fiber tubular inclusions",
+    "Myopathy",
+    "Pes planus",
+    "Proximal muscle weakness",
+    "Difficulty climbing stairs",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

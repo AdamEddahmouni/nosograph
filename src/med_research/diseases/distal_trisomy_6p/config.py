@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (DISTAL_TRISOMY_6P)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal eyelash morphology",
+    "Abnormal hair quantity",
+    "Abnormality of chromosome segregation",
+    "Blepharophimosis",
+    "Dry skin",
+    "Fine hair",
+    "Global developmental delay",
+    "Intrauterine growth retardation",
+    "Micrognathia",
+    "Narrow mouth",
+    "Pointed chin",
+    "Prominent nasal bridge",
+    "Ptosis",
+    "Sacral dimple",
+    "Short neck",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

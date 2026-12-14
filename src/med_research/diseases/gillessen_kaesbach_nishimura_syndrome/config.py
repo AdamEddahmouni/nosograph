@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Gillessen-Kaesbach-Nishimura syndrome (GILLESSEN_KAESBACH_NISH
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Gillessen-Kaesbach-Nishimura syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009890.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal lung lobation",
+    "Bicornuate uterus",
+    "Convex nasal ridge",
+    "Low-set ears",
+    "Metaphyseal widening",
+    "Micrognathia",
+    "Narrow greater sciatic notch",
+    "Posteriorly rotated ears",
+    "Pulmonary hypoplasia",
+    "Retrognathia",
+    "Short long bone",
+    "Short neck",
+    "Smooth philtrum",
+    "Thickened nuchal skin fold",
+    "Ulnar deviation of the hand",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

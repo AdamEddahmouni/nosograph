@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'COACH syndrome 3 (COACH_SYNDROME_3)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of COACH syndrome 3
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0030862.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anemia",
+    "Ataxia",
+    "Generalized hypotonia",
+    "Global developmental delay",
+    "Molar tooth sign on MRI",
+    "Nephronophthisis",
+    "Oculomotor apraxia",
+    "Renal insufficiency",
+    "Renal interstitial fibrosis",
+    "Renal interstitial inflammation",
+    "Renal tubular atrophy",
+    "Stage 5 chronic kidney disease",
+    "Autistic behavior",
+    "Portal fibrosis",
+    "Ptosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

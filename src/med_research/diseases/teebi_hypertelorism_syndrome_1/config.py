@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (TEEBI_HYPERTELORISM_SYNDROME_1)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0800025.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Preauricular pit",
+    "Thin upper lip vermilion",
+    "Ventricular septal defect",
+    "Small hand",
+    "Hypertelorism",
+    "Natal tooth",
+    "Anteverted nares",
+    "Anxiety",
+    "Aortic root aneurysm",
+    "Atrial septal defect",
+    "Autistic behavior",
+    "Bicornuate uterus",
+    "Bilateral ptosis",
+    "Coronal craniosynostosis",
+    "Dental crowding",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

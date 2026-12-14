@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'MHC class II deficiency 4 (MHC_CLASS_II_DEFICIENCY_4)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of MHC class II deficiency 4
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0971015.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Brain atrophy",
+    "Decreased circulating IgA concentration",
+    "Decreased circulating IgG concentration",
+    "Decreased total CD4+ T cell proportion",
+    "Impaired phytohemagglutinin-induced T lymphocyte transformation",
+    "Inverted CD4:CD8 ratio",
+    "Postnatal growth retardation",
+    "Protracted diarrhea",
+    "Recurrent Candida infection",
+    "Recurrent pneumonia",
+    "Splenomegaly",
+    "Failure to thrive",
+    "Hypotonia",
+    "Decreased circulating IgM concentration",
+    "Ataxia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

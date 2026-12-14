@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'radiation proctitis (RADIATION_PROCTITIS)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of radiation proctitis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal vascular morphology",
+    "Abnormality of connective tissue",
+    "Abnormality of gastrointestinal vasculature",
+    "Abnormality of the rectum",
+    "Abnormality of the vasculature",
+    "Colitis",
+    "Rectal abscess",
+    "Rectal fistula",
+    "Abdominal pain",
+    "Anal pain",
+    "Constipation",
+    "Ulcerative colitis",
+    "Arteritis",
+    "Intestinal obstruction",
+    "Sepsis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

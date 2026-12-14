@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'nervous system disease (PROGRESSIVE_MYOCLONIC_EPILEPSY_WITH_DY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal pyramidal sign",
+    "Dystonia",
+    "Myoclonus",
+    "Recurrent upper respiratory tract infections",
+    "Delayed CNS myelination",
+    "Developmental regression",
+    "EEG with irregular generalized spike and wave complexes",
+    "Epileptic encephalopathy",
+    "Feeding difficulties",
+    "Generalized myoclonic seizure",
+    "Generalized neonatal hypotonia",
+    "Microcephaly",
+    "Status epilepticus",
+    "Abnormality of extrapyramidal motor function",
+    "Diffuse cerebellar atrophy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

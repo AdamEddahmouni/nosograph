@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'ring chromosome 2 (RING_CHROMOSOME_2)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of ring chromosome 2
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Epicanthus",
+    "Intrauterine growth retardation",
+    "Microcephaly",
+    "Postnatal growth retardation",
+    "Clinodactyly of the 5th finger",
+    "Feeding difficulties in infancy",
+    "Global developmental delay",
+    "Highly arched eyebrow",
+    "Hypertelorism",
+    "Long philtrum",
+    "Low-set ears",
+    "Micrognathia",
+    "Narrow forehead",
+    "Oligohydramnios",
+    "Short neck",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

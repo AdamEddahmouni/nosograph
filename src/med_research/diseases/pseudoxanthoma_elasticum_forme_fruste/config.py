@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'pseudoxanthoma elasticum, forme fruste (PSEUDOXANTHOMA_ELASTIC
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of pseudoxanthoma elasticum, forme fruste
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0008333.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal sternum morphology",
+    "Angina pectoris",
+    "Angioid streaks",
+    "Arteriosclerosis",
+    "Blue sclerae",
+    "Calcification of falx cerebri",
+    "Cerebral hemorrhage",
+    "Gastrointestinal hemorrhage",
+    "High palate",
+    "High, narrow palate",
+    "Kyphosis",
+    "Macular degeneration",
+    "Medial calcification of large arteries",
+    "Medial calcification of medium-sized arteries",
+    "Mitral valve prolapse",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

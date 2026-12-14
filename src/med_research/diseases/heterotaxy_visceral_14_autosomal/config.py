@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'heterotaxy, visceral, 14, autosomal (HETEROTAXY_VISCERAL_14_AU
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of heterotaxy, visceral, 14, autosomal
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0976135.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abdominal situs ambiguus",
+    "Abdominal situs inversus",
+    "Asthma",
+    "Bronchomalacia",
+    "Clinodactyly",
+    "Cyanosis",
+    "Cystic hygroma",
+    "Depressed nasal bridge",
+    "Downslanted palpebral fissures",
+    "High palate",
+    "Hydrocele testis",
+    "Hydronephrosis",
+    "Hypertension",
+    "Inguinal hernia",
+    "Left atrial isomerism",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neurodegenerative disease (NEURONAL_CEROID_LIPOFUSCINOSIS_10)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurodegenerative disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012414.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Apnea",
+    "Ataxia",
+    "Cerebellar atrophy",
+    "Cerebral atrophy",
+    "Mental deterioration",
+    "Retinal atrophy",
+    "Rod-cone dystrophy",
+    "Severe intellectual disability",
+    "Low-set ears",
+    "Microcephaly",
+    "Seizure",
+    "Spasticity",
+    "Sensory axonal neuropathy",
+    "Vascular granular osmiophilic material deposition",
+    "Myoclonic seizure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'congenital disorder of glycosylation, type IIcc (CONGENITAL_DI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of congenital disorder of glycosylation, type IIcc
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0980705.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent speech",
+    "Ambiguous genitalia",
+    "Anxiety",
+    "Aspiration",
+    "Atrial septal defect",
+    "Attention deficit hyperactivity disorder",
+    "Autism",
+    "Autistic behavior",
+    "Bicuspid aortic valve",
+    "Bilateral cleft lip",
+    "Bilateral superior vena cava",
+    "Bilateral tonic-clonic seizure",
+    "Breech presentation",
+    "Cardiomegaly",
+    "Central apnea",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'immunodysregulation with variable immunodeficiency and autoimm
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of immunodysregulation with variable immunodeficiency and autoimmunity
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0979233.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anti-dsDNA antibody positivity",
+    "Arthralgia",
+    "Arthritis",
+    "Autoimmune thrombocytopenia",
+    "Bronchiectasis",
+    "Chronic diarrhea",
+    "Cutaneous photosensitivity",
+    "Decreased body weight",
+    "Decreased circulating IgA concentration",
+    "Decreased circulating IgG4 concentration",
+    "Decreased naive CD8+ T cell proportion",
+    "Decreased total leukocyte count",
+    "Follicular hyperplasia",
+    "Hypothyroidism",
+    "Immunodeficiency",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

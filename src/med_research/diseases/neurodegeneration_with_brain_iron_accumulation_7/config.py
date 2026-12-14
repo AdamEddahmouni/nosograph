@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neurodegeneration with brain iron accumulation 7 (NEURODEGENER
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurodegeneration with brain iron accumulation 7
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0054763.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Ataxia",
+    "Cerebellar atrophy",
+    "Delayed speech and language development",
+    "Hypoplasia of the corpus callosum",
+    "Iron accumulation in brain",
+    "Loss of ambulation",
+    "Axial hypotonia",
+    "Brisk reflexes",
+    "Cerebral atrophy",
+    "Dysarthria",
+    "Dysmetria",
+    "Dysphagia",
+    "Dystonia",
+    "Hypotonia",
+    "Increased circulating very long-chain fatty acid concentration",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

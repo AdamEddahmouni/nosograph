@@ -8,8 +8,26 @@ PIPELINE_LABEL = "renal nutcracker syndrome (RENAL_NUTCRACKER_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of renal nutcracker syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Depression",
+    "Dilatation of mesenteric artery",
+    "Flank pain",
+    "Hematuria",
+    "Low back pain",
+    "Proteinuria",
+    "Renal artery stenosis",
+    "Varicocele",
+    "Varicose veins",
+    "Anemia",
+    "Dysuria",
+    "Fatigue",
+    "Microscopic hematuria",
+    "Pelvic pain",
+    "Vulval varicose vein",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neurodevelopmental disorder with variable familial hypercholan
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurodevelopmental disorder with variable familial hypercholanemia
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0975877.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Breath-holding spell",
+    "Camptodactyly",
+    "Clonus",
+    "Delayed ability to sit",
+    "Delayed speech and language development",
+    "Failure to thrive",
+    "Hypotonia",
+    "Increased serum bile acid concentration",
+    "Intellectual disability",
+    "Myoclonic seizure",
+    "Elevated circulating alkaline phosphatase concentration",
+    "Delayed ability to walk",
+    "Global developmental delay",
+    "Deep philtrum",
+    "Low-grade vesicoureteral reflux",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

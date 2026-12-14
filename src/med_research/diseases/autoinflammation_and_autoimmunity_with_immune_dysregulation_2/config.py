@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'autoinflammation and autoimmunity with immune dysregulation 2 
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of autoinflammation and autoimmunity with immune dysregulation 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0700392.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anti-myeloperoxidase antibody positivity",
+    "Antinuclear antibody positivity",
+    "Arrhythmia",
+    "Cerebral hemorrhage",
+    "Cholangitis",
+    "Chronic kidney disease",
+    "Cytokine storm",
+    "Decreased hemoglobin concentration",
+    "Elevated gamma-glutamyltransferase level",
+    "Epistaxis",
+    "Glomerular sclerosis",
+    "Glomerulonephritis",
+    "Hematochezia",
+    "Hemiparesis",
+    "Hyperechogenic kidneys",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

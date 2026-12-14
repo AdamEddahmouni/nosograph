@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'glucocorticoid deficiency 2 (GLUCOCORTICOID_DEFICIENCY_2)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of glucocorticoid deficiency 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011826.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bilateral cryptorchidism",
+    "Brain atrophy",
+    "Decreased circulating cortisol level",
+    "Focal motor seizure",
+    "Hyperpigmentation of the skin",
+    "Hypoglycemia",
+    "Increased circulating ACTH level",
+    "Microcephaly",
+    "Myoclonic seizure",
+    "Myoclonus",
+    "Profound intellectual disability",
+    "Recurrent hypoglycemia",
+    "Recurrent pneumonia",
+    "Severe global developmental delay",
+    "Spastic tetraparesis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

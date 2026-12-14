@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'bone development disease (PROGRESSIVE_NON_INFECTIOUS_ANTERIOR_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of bone development disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal intervertebral disk morphology",
+    "Abnormality of the vertebral column",
+    "Brachycephaly",
+    "Depressed nasal bridge",
+    "Downslanted palpebral fissures",
+    "Flat face",
+    "Hemivertebrae",
+    "Hypertelorism",
+    "Kyphosis",
+    "Large hands",
+    "Micrognathia",
+    "Round face",
+    "Scoliosis",
+    "Short philtrum",
+    "Thickened skin",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

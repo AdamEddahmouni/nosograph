@@ -8,8 +8,26 @@ PIPELINE_LABEL = "hepatitis D virus infection (HEPATITIS_D)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hepatitis D virus infection
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cirrhosis",
+    "Elevated circulating alanine aminotransferase concentration",
+    "Hepatitis",
+    "Abdominal pain",
+    "Abnormal bleeding",
+    "Anorexia",
+    "Bruising susceptibility",
+    "Confusion",
+    "Elevated circulating aspartate aminotransferase concentration",
+    "Fatigue",
+    "Fever",
+    "Fulminant hepatitis",
+    "Hepatic failure",
+    "Jaundice",
+    "Malaise",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

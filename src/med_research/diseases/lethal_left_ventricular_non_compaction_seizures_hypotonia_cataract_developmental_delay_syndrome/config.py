@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'lethal left ventricular non-compaction-seizures-hypotonia-cata
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of lethal left ventricular non-compaction-seizures-hypotonia-cataract-developmental delay syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014976.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Failure to thrive",
+    "Global developmental delay",
+    "Hyperalaninemia",
+    "Hypertrophic cardiomyopathy",
+    "Hypotonia",
+    "Increased circulating lactate concentration",
+    "Increased intramyocellular lipid droplets",
+    "Lactic acidosis",
+    "Left ventricular noncompaction",
+    "Seizure",
+    "Increased variability in muscle fiber diameter",
+    "Feeding difficulties",
+    "Microcephaly",
+    "Cataract",
+    "Anteverted nares",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

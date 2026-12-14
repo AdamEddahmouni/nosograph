@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'PAICS deficiency (PAICS_DEFICIENCY)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of PAICS deficiency
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859003.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bilateral cryptorchidism",
+    "Brachycephaly",
+    "Coronal hypospadias",
+    "Depressed nasal bridge",
+    "Esophageal atresia",
+    "Flat face",
+    "Low-set ears",
+    "Neonatal death",
+    "Polyhydramnios",
+    "Short neck",
+    "Short nose",
+    "Anteverted nares",
+    "Bilateral choanal atresia",
+    "Choanal atresia",
+    "Choanal stenosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

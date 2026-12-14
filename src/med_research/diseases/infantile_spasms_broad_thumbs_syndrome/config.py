@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'nervous system disease (INFANTILE_SPASMS_BROAD_THUMBS_SYNDROME
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the fontanelles or cranial sutures",
+    "Aplasia/Hypoplasia of the corpus callosum",
+    "Broad thumb",
+    "Cataract",
+    "Cerebral cortical atrophy",
+    "Convex nasal ridge",
+    "Downslanted palpebral fissures",
+    "EEG abnormality",
+    "Hypertelorism",
+    "Hypertrophic cardiomyopathy",
+    "Microcephaly",
+    "Micrognathia",
+    "Optic disc pallor",
+    "Seizure",
+    "Vaginal hernia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

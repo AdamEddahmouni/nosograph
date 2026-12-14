@@ -8,8 +8,17 @@ PIPELINE_LABEL = 'urinary system disease (EPISPADIAS)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of urinary system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Displacement of the urethral meatus",
+    "Epispadias",
+    "Abnormality of pelvic girdle bone morphology",
+    "Urinary incontinence",
+    "Vesicoureteral reflux",
+    "Bifid clitoris",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

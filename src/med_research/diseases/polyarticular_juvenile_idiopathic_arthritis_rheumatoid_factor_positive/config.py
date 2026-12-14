@@ -8,8 +8,26 @@ PIPELINE_LABEL = "polyarticular juvenile idiopathic arthritis, rheumatoid factor
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of polyarticular juvenile idiopathic arthritis, rheumatoid factor positive
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Arthralgia",
+    "Arthritis",
+    "Polyarticular arthritis",
+    "Rheumatoid factor positive",
+    "Abnormal circulating interleukin concentration",
+    "Abnormality of epiphysis morphology",
+    "Abnormality of limb bone morphology",
+    "Elevated circulating C-reactive protein concentration",
+    "Elevated erythrocyte sedimentation rate",
+    "Interphalangeal joint erosions",
+    "Joint swelling",
+    "Limitation of joint mobility",
+    "Progressive joint destruction",
+    "Symetrical distal arthritis",
+    "Synovitis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

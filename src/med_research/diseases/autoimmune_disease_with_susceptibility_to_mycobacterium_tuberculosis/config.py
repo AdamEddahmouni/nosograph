@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'autoimmune disease with susceptibility to mycobacterium tuberc
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of autoimmune disease with susceptibility to mycobacterium tuberculosis
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0975847.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anti-insulin antibody positivity",
+    "Arthritis",
+    "Bone marrow hypocellularity",
+    "Diffuse alveolar hemorrhage",
+    "Extrapulmonary tuberculosis",
+    "Ground-glass opacification",
+    "Hepatomegaly",
+    "Hypothyroidism",
+    "Immune dysregulation",
+    "Increased circulating IgA concentration",
+    "Increased circulating IgG concentration",
+    "Peritoneal abscess",
+    "Positive bloodstream tuberculosis-induced T-cell-based interferon-gamma release assay",
+    "Recurrent otitis media",
+    "Respiratory failure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

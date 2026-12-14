@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'mitochondrial dna depletion syndrome 14A (encephalomyopathic t
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of mitochondrial dna depletion syndrome 14A (encephalomyopathic type)
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0980967.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Delayed ability to sit",
+    "Dyspnea",
+    "EEG with burst suppression",
+    "Encephalopathy",
+    "Global developmental delay",
+    "Hyperkinetic movements",
+    "Hypotonia",
+    "Increased circulating lactate concentration",
+    "Increased CSF lactate",
+    "Intrauterine growth retardation",
+    "Lower limb spasticity",
+    "Motor regression",
+    "Myoclonic status epilepticus",
+    "Peripheral axonal neuropathy",
+    "Poor head control",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

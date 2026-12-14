@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Stevens-Johnson syndrome (STEVENS_JOHNSON_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Stevens-Johnson syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal blistering of the skin",
+    "Acantholysis",
+    "Diarrhea",
+    "Erythema",
+    "Fatigue",
+    "Fever",
+    "Macule",
+    "Nausea and vomiting",
+    "Weight loss",
+    "Abnormality of neutrophils",
+    "Dysphagia",
+    "Excessive salivation",
+    "Abdominal pain",
+    "Abnormal myocardium morphology",
+    "Abnormality of the pleura",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

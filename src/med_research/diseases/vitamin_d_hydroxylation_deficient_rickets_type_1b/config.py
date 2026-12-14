@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'vitamin D hydroxylation-deficient rickets, type 1B (VITAMIN_D_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of vitamin D hydroxylation-deficient rickets, type 1B
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010810.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Decreased circulating calcifediol concentration",
+    "Elevated circulating alkaline phosphatase concentration",
+    "Hypocalcemia",
+    "Hypophosphatemia",
+    "Bone pain",
+    "Bowing of the legs",
+    "Bulging epiphyses",
+    "Bulging of the costochondral junction",
+    "Deformed rib cage",
+    "Delayed epiphyseal ossification",
+    "Difficulty standing",
+    "Enlargement of the ankles",
+    "Enlargement of the costochondral junction",
+    "Enlargement of the wrists",
+    "Failure to thrive",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

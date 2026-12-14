@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'congenital myopathy 4A, autosomal dominant (CONGENITAL_MYOPATH
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of congenital myopathy 4A, autosomal dominant
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0800341.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bulbar palsy",
+    "Centrally nucleated skeletal muscle fibers",
+    "Congenital hip dislocation",
+    "Decreased fetal movement",
+    "Dilated cardiomyopathy",
+    "Dysphagia",
+    "Facial palsy",
+    "Failure to thrive",
+    "Feeding difficulties",
+    "Generalized muscle weakness",
+    "High palate",
+    "Limb joint contracture",
+    "Long face",
+    "Lumbar hyperlordosis",
+    "Narrow face",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

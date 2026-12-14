@@ -8,8 +8,20 @@ PIPELINE_LABEL = 'genetic disorder (X_LINKED_COMPLICATED_SPASTIC_PARAPLEGIA_TYPE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Spastic paraplegia",
+    "Cognitive impairment",
+    "Intellectual disability, mild",
+    "Intellectual disability, moderate",
+    "Lower limb muscle weakness",
+    "Upper motor neuron dysfunction",
+    "Adducted thumb",
+    "Ataxia",
+    "Mental deterioration",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

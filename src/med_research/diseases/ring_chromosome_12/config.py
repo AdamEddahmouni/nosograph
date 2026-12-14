@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (RING_CHROMOSOME_12)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal dermatoglyphics",
+    "Clinodactyly",
+    "Microcephaly",
+    "Abnormality of the 5th finger",
+    "Acne",
+    "Breast hypoplasia",
+    "Cryptorchidism",
+    "Dystrophic toenail",
+    "Esotropia",
+    "Glandular hypospadias",
+    "Hemangioma",
+    "High, narrow palate",
+    "Hirsutism",
+    "Hypothyroidism",
+    "Low-set ears",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

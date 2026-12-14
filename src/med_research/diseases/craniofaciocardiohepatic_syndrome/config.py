@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'craniofaciocardiohepatic syndrome (CRANIOFACIOCARDIOHEPATIC_SY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of craniofaciocardiohepatic syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0978295.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormality of the coagulation cascade",
+    "Accelerated skeletal maturation",
+    "Acute kidney injury",
+    "Acute respiratory distress syndrome",
+    "Allergy",
+    "Anal atresia",
+    "Anisocoria",
+    "Asthma",
+    "Atrial septal defect",
+    "Attention deficit hyperactivity disorder",
+    "Autism",
+    "Bicoronal synostosis",
+    "Bifid uvula",
+    "Bilateral alveolar cleft of maxilla",
+    "Bilateral cleft lip",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

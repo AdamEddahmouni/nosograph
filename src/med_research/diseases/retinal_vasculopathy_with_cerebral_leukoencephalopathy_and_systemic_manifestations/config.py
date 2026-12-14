@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'ocular vascular disease (RETINAL_VASCULOPATHY_WITH_CEREBRAL_LE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of ocular vascular disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0008641.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Migraine",
+    "Dementia",
+    "Raynaud phenomenon",
+    "Seizure",
+    "Gastrointestinal hemorrhage",
+    "Abnormal periventricular white matter morphology",
+    "Apraxia",
+    "Atypical behavior",
+    "Central nervous system degeneration",
+    "Diminished ability to concentrate",
+    "Dysarthria",
+    "Edema",
+    "Elevated circulating hepatic transaminase concentration",
+    "Elevated erythrocyte sedimentation rate",
+    "Hematuria",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

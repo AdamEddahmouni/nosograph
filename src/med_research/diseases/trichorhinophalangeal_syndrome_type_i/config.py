@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'trichorhinophalangeal syndrome type I (TRICHORHINOPHALANGEAL_S
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of trichorhinophalangeal syndrome type I
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0008596.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Brachydactyly",
+    "Bulbous nose",
+    "Long philtrum",
+    "Protruding ear",
+    "Short stature",
+    "Sparse scalp hair",
+    "Thin upper lip vermilion",
+    "Clinodactyly",
+    "Abnormally low-pitched voice",
+    "Accelerated bone age after puberty",
+    "Arthralgia",
+    "Avascular necrosis of the capital femoral epiphysis",
+    "Carious teeth",
+    "Chin with horizontal crease",
+    "Concave nail",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (HUPPKE_BRENDEL_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013772.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent speech",
+    "Cerebellar atrophy",
+    "Cerebral atrophy",
+    "CNS hypomyelination",
+    "Death in childhood",
+    "Decreased circulating ceruloplasmin concentration",
+    "Decreased circulating copper concentration",
+    "Developmental cataract",
+    "Hearing impairment",
+    "Inability to walk",
+    "Severe global developmental delay",
+    "Widened subarachnoid space",
+    "Nystagmus",
+    "Seizure",
+    "Hypotonia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

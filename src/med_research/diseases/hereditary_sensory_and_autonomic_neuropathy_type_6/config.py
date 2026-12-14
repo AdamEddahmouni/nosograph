@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'peripheral neuropathy (HEREDITARY_SENSORY_AND_AUTONOMIC_NEUROP
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of peripheral neuropathy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013839.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Flexion contracture",
+    "Hypotonia",
+    "Neonatal hypotonia",
+    "Apnea",
+    "Blotching pigmentation of the skin",
+    "Bradycardia",
+    "Breech presentation",
+    "Corneal scarring",
+    "Erythema",
+    "Generalized hypotonia",
+    "Neonatal respiratory distress",
+    "Open mouth",
+    "Profound global developmental delay",
+    "Absent corneal reflex",
+    "Alacrima",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

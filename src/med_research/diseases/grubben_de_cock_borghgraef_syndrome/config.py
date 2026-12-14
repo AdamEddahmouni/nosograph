@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'Grubben-de Cock-Borghgraef syndrome (GRUBBEN_DE_COCK_BORGHGRAE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Grubben-de Cock-Borghgraef syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of eye movement",
+    "Abnormality of the dentition",
+    "Blue sclerae",
+    "Delayed speech and language development",
+    "Deviation of finger",
+    "Dry skin",
+    "Eczematoid dermatitis",
+    "Global developmental delay",
+    "Hypotonia",
+    "Partial agenesis of the corpus callosum",
+    "Reduced tendon reflexes",
+    "Round face",
+    "Seizure",
+    "Short neck",
+    "Small hand",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

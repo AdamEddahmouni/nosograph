@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'autosomal recessive disease (JOUBERT_SYNDROME_WITH_JEUNE_ASPHY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of autosomal recessive disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cerebellar hypoplasia",
+    "Elongated superior cerebellar peduncle",
+    "Failure to thrive",
+    "Frontal bossing",
+    "Generalized hypotonia",
+    "Hyperechogenic kidneys",
+    "Molar tooth sign on MRI",
+    "Oculomotor apraxia",
+    "Tachypnea",
+    "Ventriculomegaly",
+    "Abnormal basal ganglia morphology",
+    "Abnormal cerebellum morphology",
+    "Abnormal corpus callosum morphology",
+    "Abnormality of the 5th metacarpal",
+    "Abnormality of the acetabulum",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

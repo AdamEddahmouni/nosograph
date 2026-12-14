@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'neurodegenerative disease (PELIZAEUS_MERZBACHER_DISEASE_IN_FEM
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurodegenerative disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal corpus callosum morphology",
+    "Abnormality of speech or vocalization",
+    "Abnormality of the lower urinary tract",
+    "Anomia",
+    "Babinski sign",
+    "CNS hypomyelination",
+    "Decreased vigilance",
+    "Deeply set eye",
+    "Developmental regression",
+    "Gait disturbance",
+    "Generalized-onset seizure",
+    "Growth delay",
+    "Hand apraxia",
+    "Horizontal nystagmus",
+    "Hyperintensity of cerebral white matter on MRI",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

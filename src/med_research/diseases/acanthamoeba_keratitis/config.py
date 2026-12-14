@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Acanthamoeba keratitis (ACANTHAMOEBA_KERATITIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Acanthamoeba keratitis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal cornea morphology",
+    "Abnormal corneal epithelium morphology",
+    "Ocular pain",
+    "Photophobia",
+    "Punctate opacification of the cornea",
+    "Abnormality of the posterior segment of the globe",
+    "Anterior uveitis",
+    "Cataract",
+    "Corneal perforation",
+    "Decreased corneal sensation",
+    "Iris atrophy",
+    "Scleritis",
+    "Abnormal anterior chamber morphology",
+    "Corneal stromal edema",
+    "Corneal ulceration",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

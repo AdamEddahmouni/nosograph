@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Diamond-Blackfan anemia 7 (DIAMOND_BLACKFAN_ANEMIA_7)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Diamond-Blackfan anemia 7
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012938.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Atresia of the external auditory canal",
+    "Choanal atresia",
+    "Cleft palate",
+    "Decreased circulating vitamin D concentration",
+    "Decreased total neutrophil count",
+    "Esophagitis",
+    "Fetal distress",
+    "Growth delay",
+    "Hearing impairment",
+    "Horseshoe kidney",
+    "Increased mean corpuscular volume",
+    "Intrauterine growth retardation",
+    "Macrocytic anemia",
+    "Osteopenia",
+    "Osteoporosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

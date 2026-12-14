@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (BREASTS_AND_OR_NIPPLES_APLASIA_OR_HYPOPLASIA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014450.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent nipple",
+    "Anteverted nares",
+    "Broad nasal tip",
+    "Highly arched eyebrow",
+    "Smooth philtrum",
+    "Cryptorchidism",
+    "Male urethral meatus stenosis",
+    "Bilateral single transverse palmar creases",
+    "Hypoplastic areola",
+    "Hypoplastic nipples",
+    "Small earlobe",
+    "Widely spaced teeth",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

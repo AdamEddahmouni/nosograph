@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'neuromuscular disease (MUSCLE_EYE_BRAIN_DISEASE_WITH_BILATERAL
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neuromuscular disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal brainstem morphology",
+    "Abnormality of the pons",
+    "Absent speech",
+    "Agyria",
+    "Cerebellar cyst",
+    "Cerebellar vermis hypoplasia",
+    "Delayed ability to sit",
+    "Delayed ability to walk",
+    "EEG with focal spike waves",
+    "Elevated circulating creatine kinase concentration",
+    "Floppy infant",
+    "Hypoglycosylation of alpha-dystroglycan",
+    "Hypoplasia of the corpus callosum",
+    "Intellectual disability, severe",
+    "Leukodystrophy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

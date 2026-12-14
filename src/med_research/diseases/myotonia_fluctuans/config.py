@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (MYOTONIA_FLUCTUANS)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "EMG: myotonic discharges",
+    "Muscle stiffness",
+    "Exercise-induced muscle stiffness",
+    "Myotonia of the lower limb",
+    "Myotonia of the upper limb",
+    "Spasticity of facial muscles",
+    "Blurred vision",
+    "Diplopia",
+    "Fatigue",
+    "Handgrip myotonia",
+    "Myalgia",
+    "Myotonia of the face",
+    "Apnea",
+    "Choking episodes",
+    "Gait disturbance",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

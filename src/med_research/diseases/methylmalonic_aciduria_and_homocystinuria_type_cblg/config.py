@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'methylmalonic aciduria and homocystinuria type cblG (METHYLMAL
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of methylmalonic aciduria and homocystinuria type cblG
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009609.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Decreased methionine synthase activity",
+    "Global developmental delay",
+    "Homocystinuria",
+    "Hyperhomocystinemia",
+    "Hypomethioninemia",
+    "Lethargy",
+    "Megaloblastic anemia",
+    "Short stature",
+    "Vomiting",
+    "Hypotonia",
+    "Microcephaly",
+    "Rotary nystagmus",
+    "Severe global developmental delay",
+    "Seizure",
+    "Nystagmus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

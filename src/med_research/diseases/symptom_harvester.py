@@ -52,7 +52,7 @@ def _write_config_symptoms(
     if n == 0:
         logger.warning("Could not find SYMPTOMS block in %s", config_path)
         return
-    config_path.write_text(new_text, encoding="utf-8")
+    config_path.write_text(new_text, encoding="utf-8", newline="\n")
 
 
 def _frequency_score(value: object) -> float | None:

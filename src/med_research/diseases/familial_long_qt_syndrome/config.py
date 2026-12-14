@@ -8,8 +8,23 @@ PIPELINE_LABEL = "familial long QT syndrome (FAMILIAL_LONG_QT_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of familial long QT syndrome
-SYMPTOMS = []
+SYMPTOMS = [
+    "Ventricular flutter",
+    "Autosomal dominant inheritance",
+    "MONDO_0015193",
+    "Prolonged QT interval",
+    "Nonimmune hydrops fetalis",
+    "Neonatal onset",
+    "MONDO_0005478",
+    "Juvenile onset",
+    "Reduced left ventricular ejection fraction",
+    "T-wave alternans",
+    "Late young adult onset",
+    "Notched T wave",
+    "Early young adult onset",
+    "Atrioventricular block",
+    "Abnormal U wave",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

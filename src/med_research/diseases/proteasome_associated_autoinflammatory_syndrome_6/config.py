@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'proteasome-associated autoinflammatory syndrome 6 (PROTEASOME_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of proteasome-associated autoinflammatory syndrome 6
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0968983.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Basal ganglia calcification",
+    "Decreased gamma-delta T cell proportion",
+    "Elevated circulating alanine aminotransferase concentration",
+    "Elevated circulating aspartate aminotransferase concentration",
+    "Elevated circulating C-reactive protein concentration",
+    "Elevated circulating creatine kinase activity",
+    "Elevated circulating D-dimer concentration",
+    "Elevated circulating myoglobin concentration",
+    "Elevated circulating sCD25 concentration",
+    "Fever",
+    "Increased circulating ferritin concentration",
+    "Increased circulating interferon-gamma concentration",
+    "Increased circulating interleukin 18 concentration",
+    "Increased circulating interleukin 6 concentration",
+    "Increased circulating lactate dehydrogenase concentration",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

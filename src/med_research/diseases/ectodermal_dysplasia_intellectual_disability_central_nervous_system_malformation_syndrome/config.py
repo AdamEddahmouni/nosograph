@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'skin disease (ECTODERMAL_DYSPLASIA_INTELLECTUAL_DISABILITY_CEN
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of skin disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of dental enamel",
+    "Abnormality of immune system physiology",
+    "Agenesis of corpus callosum",
+    "Aplasia/Hypoplasia of the cerebellum",
+    "Aplasia/Hypoplasia of the eyebrow",
+    "Depressed nasal bridge",
+    "Downslanted palpebral fissures",
+    "Dry skin",
+    "Feeding difficulties in infancy",
+    "Fine hair",
+    "Frontal bossing",
+    "Gait disturbance",
+    "Hydrocephalus",
+    "Hypertelorism",
+    "Hypohidrosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

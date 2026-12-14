@@ -8,8 +8,27 @@ PIPELINE_LABEL = 'mitochondrial complex III deficiency nuclear type 4 (MITOCHOND
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of mitochondrial complex III deficiency nuclear type 4
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014065.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormality of extrapyramidal motor function",
+    "Ataxia",
+    "Athetosis",
+    "Axial hypotonia",
+    "Decreased activity of mitochondrial complex III",
+    "Dystonia",
+    "Global developmental delay",
+    "Hyperreflexia",
+    "Inability to walk",
+    "Increased circulating lactate concentration",
+    "Restlessness",
+    "Severe intellectual disability",
+    "Absent speech",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

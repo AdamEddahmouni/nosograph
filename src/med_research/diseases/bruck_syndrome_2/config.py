@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Bruck syndrome 2 (BRUCK_SYNDROME_2)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Bruck syndrome 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012217.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cervical C6/C7 vertebrae fusion",
+    "Elbow flexion contracture",
+    "Femoral bowing",
+    "Flexion contracture",
+    "Hydroxyprolinuria",
+    "Increased susceptibility to fractures",
+    "Inguinal hernia",
+    "Knee flexion contracture",
+    "Metaphyseal undermodelling",
+    "Osteopenia",
+    "Pectus carinatum",
+    "Platyspondyly",
+    "Pterygium",
+    "Short stature",
+    "Talipes equinovarus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

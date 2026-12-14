@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'oculopharyngodistal myopathy 1 (OCULOPHARYNGODISTAL_MYOPATHY_1
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of oculopharyngodistal myopathy 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0020793.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bilateral ptosis",
+    "Brain atrophy",
+    "Distal amyotrophy",
+    "Dysarthria",
+    "Dysphonia",
+    "Hypertrophic cardiomyopathy",
+    "Muscle spasm",
+    "Muscle weakness",
+    "Myopathic facies",
+    "Respiratory distress",
+    "Rimmed vacuoles",
+    "Ptosis",
+    "EMG: myopathic abnormalities",
+    "Ophthalmoparesis",
+    "External ophthalmoplegia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

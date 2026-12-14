@@ -8,8 +8,24 @@ PIPELINE_LABEL = 'van Bogaert-Hozay syndrome (VAN_BOGAERT_HOZAY_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of van Bogaert-Hozay syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010175.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal hair morphology",
+    "Abnormal pinna morphology",
+    "Astigmatism",
+    "Depressed nasal bridge",
+    "Distal ulnar hypoplasia",
+    "Micrognathia",
+    "Mild intellectual disability",
+    "Myopia",
+    "Osteolytic defects of the phalanges of the hand",
+    "Tooth malposition",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

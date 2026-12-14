@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'brain small vessel disease 6 with leukoencephalopathy (BRAIN_S
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of brain small vessel disease 6 with leukoencephalopathy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0980711.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent Achilles reflex",
+    "Broad-based gait",
+    "Cerebral infarct",
+    "Deep cerebral white matter hyperintensities",
+    "Delayed brainstem auditory evoked response conduction time",
+    "Depression",
+    "Dysarthria",
+    "Dysdiadochokinesis",
+    "Dysmetria",
+    "Dysphagia",
+    "Gait ataxia",
+    "Hearing impairment",
+    "Hypometric saccades",
+    "Impaired executive functioning",
+    "Impaired vibration sensation in the lower limbs",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

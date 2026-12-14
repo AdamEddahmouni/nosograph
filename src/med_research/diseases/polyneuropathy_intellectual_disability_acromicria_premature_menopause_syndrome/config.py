@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'phenotype (POLYNEUROPATHY_INTELLECTUAL_DISABILITY_ACROMICRIA_P
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Brachydactyly",
+    "Decreased nerve conduction velocity",
+    "EMG abnormality",
+    "Gait disturbance",
+    "Intellectual disability",
+    "Micromelia",
+    "Muscle weakness",
+    "Reduced tendon reflexes",
+    "Short stature",
+    "Camptodactyly of finger",
+    "Truncal obesity",
+    "Ulnar deviation of finger",
+    "Abnormality of pelvic girdle bone morphology",
+    "Arrhythmia",
+    "Furrowed tongue",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

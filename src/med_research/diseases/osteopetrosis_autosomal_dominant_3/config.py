@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'osteopetrosis, autosomal dominant 3 (OSTEOPETROSIS_AUTOSOMAL_D
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of osteopetrosis, autosomal dominant 3
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0020848.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anemia",
+    "Asthenia",
+    "Fatigue",
+    "Gingivitis",
+    "Hepatomegaly",
+    "Hyperparathyroidism",
+    "Osteopenia",
+    "Pectus carinatum",
+    "Premature loss of teeth",
+    "Recurrent fractures",
+    "Splenomegaly",
+    "Thickened calvaria",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

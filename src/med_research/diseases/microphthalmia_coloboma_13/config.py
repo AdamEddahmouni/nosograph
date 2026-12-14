@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'microphthalmia/coloboma 13 (MICROPHTHALMIA_COLOBOMA_13)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of microphthalmia/coloboma 13
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0975809.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anophthalmia",
+    "Blindness",
+    "Chorioretinal atrophy",
+    "Coloboma",
+    "Esotropia",
+    "Glaucoma",
+    "Global developmental delay",
+    "High myopia",
+    "Microcornea",
+    "Microphthalmia",
+    "Myopia",
+    "Nuclear cataract",
+    "Nystagmus",
+    "Optic disc coloboma",
+    "Retinal atrophy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

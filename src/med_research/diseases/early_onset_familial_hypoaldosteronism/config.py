@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'early-onset familial hypoaldosteronism (EARLY_ONSET_FAMILIAL_H
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of early-onset familial hypoaldosteronism
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Failure to thrive",
+    "Hyperkalemia",
+    "Hyponatremia",
+    "Hypotension",
+    "Postnatal growth retardation",
+    "Renal sodium wasting",
+    "Abnormality of circulating corticosterone level",
+    "Decreased circulating aldosterone level",
+    "Dehydration",
+    "Elevated serum 11-deoxycortisol",
+    "Feeding difficulties",
+    "Generalized hypotonia",
+    "Increased circulating renin level",
+    "Orthostatic hypotension",
+    "Vomiting",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

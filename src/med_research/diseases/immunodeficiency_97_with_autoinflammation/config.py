@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'immunodeficiency 97 with autoinflammation (IMMUNODEFICIENCY_97
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of immunodeficiency 97 with autoinflammation
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0030717.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abdominal pain",
+    "Autoimmune hemolytic anemia",
+    "Autoimmune neutropenia",
+    "Bronchiolitis obliterans organizing pneumonia",
+    "Colitis",
+    "Decreased CD8+ TEMRA T cell proportion",
+    "Decreased circulating IgA concentration",
+    "Decreased circulating IgM concentration",
+    "Decreased circulating immunoglobulin concentration",
+    "Decreased regulatory T cell proportion",
+    "Decreased total CD8+ T cell proportion",
+    "Decreased total lymphocyte count",
+    "Decreased total monocyte count",
+    "Diarrhea",
+    "Eczematoid dermatitis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

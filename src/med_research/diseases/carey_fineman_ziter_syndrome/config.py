@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (CAREY_FINEMAN_ZITER_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Anteverted nares",
+    "Aplasia/Hypoplasia of the tongue",
+    "Brachydactyly",
+    "Downslanted palpebral fissures",
+    "Epicanthus",
+    "Facial palsy",
+    "Hypotonia",
+    "Impaired ocular abduction",
+    "Long philtrum",
+    "Micrognathia",
+    "Pierre-Robin sequence",
+    "Ptosis",
+    "Short nose",
+    "Skeletal muscle atrophy",
+    "Thin vermilion border",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

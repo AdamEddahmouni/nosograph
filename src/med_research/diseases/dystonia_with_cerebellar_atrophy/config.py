@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'dystonia with cerebellar atrophy (DYSTONIA_WITH_CEREBELLAR_ATR
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of dystonia with cerebellar atrophy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012712.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormality of the eye",
+    "Brisk reflexes",
+    "Cerebellar atrophy",
+    "Craniofacial dystonia",
+    "Dysarthria",
+    "Dysphagia",
+    "Dysphonia",
+    "Dystonia",
+    "Gaze-evoked horizontal nystagmus",
+    "Progressive cerebellar ataxia",
+    "Torticollis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

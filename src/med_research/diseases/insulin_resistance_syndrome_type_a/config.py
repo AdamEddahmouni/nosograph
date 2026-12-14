@@ -8,8 +8,20 @@ PIPELINE_LABEL = "insulin-resistance syndrome type A (INSULIN_RESISTANCE_SYNDROM
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of insulin-resistance syndrome type A
-SYMPTOMS = []
+SYMPTOMS = [
+    "Amenorrhea",
+    "Insulin-resistant diabetes mellitus",
+    "Hirsutism",
+    "Impaired fasting glucose",
+    "Fasting hyperinsulinemia",
+    "Impaired glucose tolerance",
+    "Polycystic ovaries",
+    "Acanthosis nigricans",
+    "Epidermal acanthosis",
+    "Increased circulating androgen concentration",
+    "Insulin resistance",
+    "Autosomal dominant inheritance",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

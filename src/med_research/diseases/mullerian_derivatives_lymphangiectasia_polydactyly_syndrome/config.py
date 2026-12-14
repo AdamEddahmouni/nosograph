@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'hematologic disease (MULLERIAN_DERIVATIVES_LYMPHANGIECTASIA_PO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hematologic disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009333.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abdominal distention",
+    "Alveolar ridge overgrowth",
+    "Ascites",
+    "Cleft palate",
+    "Cryptorchidism",
+    "Death in infancy",
+    "Downslanted palpebral fissures",
+    "Flat occiput",
+    "Generalized hypotonia",
+    "Hepatic failure",
+    "Hepatomegaly",
+    "High palate",
+    "Hydronephrosis",
+    "Hypertelorism",
+    "Hypertrichosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

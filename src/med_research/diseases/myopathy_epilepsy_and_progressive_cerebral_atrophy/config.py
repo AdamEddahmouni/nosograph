@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (MYOPATHY_EPILEPSY_AND_PROGRESSIVE_CEREBRAL_A
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0033619.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cerebral atrophy",
+    "Death in infancy",
+    "Decreased fetal movement",
+    "Severe muscular hypotonia",
+    "Delayed CNS myelination",
+    "Congenital contracture",
+    "EEG with burst suppression",
+    "Neonatal respiratory distress",
+    "Blepharophimosis",
+    "Feeding difficulties in infancy",
+    "Hypsarrhythmia",
+    "Polyhydramnios",
+    "Scaphocephaly",
+    "Turricephaly",
+    "Type 1 muscle fiber atrophy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

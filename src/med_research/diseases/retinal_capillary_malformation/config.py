@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (RETINAL_CAPILLARY_MALFORMATION)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Reduced visual acuity",
+    "Retinal capillary hemangioma",
+    "Amblyopia",
+    "Anisometropia",
+    "Blindness",
+    "Blurred vision",
+    "Central fundal arteriolar microaneurysms",
+    "Epiretinal membrane",
+    "Glaucoma",
+    "Hyphema",
+    "Myopia",
+    "Pain",
+    "Paracentral scotoma",
+    "Photopsia",
+    "Progressive visual loss",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

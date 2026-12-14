@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'vitamin metabolic disorder (METHYLMALONIC_ACIDEMIA_WITH_HOMOCY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of vitamin metabolic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013925.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Decreased total neutrophil count",
+    "Elevated circulating propionylcarnitine concentration",
+    "Failure to thrive",
+    "Feeding difficulties",
+    "Global developmental delay",
+    "Homocystinuria",
+    "Hyperhomocystinemia",
+    "Hypotonia",
+    "Inguinal hernia",
+    "Methylmalonic acidemia",
+    "Methylmalonic aciduria",
+    "Normochromic anemia",
+    "Atrial septal defect",
+    "Bell-shaped thorax",
+    "Cerebral atrophy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

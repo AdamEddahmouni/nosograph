@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'delayed speech-facial asymmetry-strabismus-ear lobe creases sy
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of delayed speech-facial asymmetry-strabismus-ear lobe creases syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0008445.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anterior creases of earlobe",
+    "Delayed speech and language development",
+    "Facial asymmetry",
+    "Long philtrum",
+    "Low-set ears",
+    "Specific learning disability",
+    "Strabismus",
+    "Unilateral narrow palpebral fissure",
+    "Unilateral ptosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

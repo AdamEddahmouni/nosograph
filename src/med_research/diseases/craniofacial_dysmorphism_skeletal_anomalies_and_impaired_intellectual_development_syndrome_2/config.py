@@ -8,8 +8,24 @@ PIPELINE_LABEL = 'craniofacial dysmorphism, skeletal anomalies, and impaired int
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of craniofacial dysmorphism, skeletal anomalies, and impaired intellectual development syndrome 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859567.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent speech",
+    "Bilateral cleft lip",
+    "Cavum septum pellucidum",
+    "Flat face",
+    "Low-set ears",
+    "Pectus excavatum",
+    "Severe intellectual disability",
+    "Shield chest",
+    "Short neck",
+    "Thoracic scoliosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

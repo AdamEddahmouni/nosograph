@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'congenital contractures of the limbs and face, hypotonia, and 
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of congenital contractures of the limbs and face, hypotonia, and developmental delay
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014556.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Adducted thumb",
+    "Camptodactyly",
+    "Delayed speech and language development",
+    "Drooling",
+    "Enlarged naris",
+    "Long philtrum",
+    "Motor delay",
+    "Short columella",
+    "Wide nasal bridge",
+    "Full cheeks",
+    "Micrognathia",
+    "Prominent nasolabial fold",
+    "Anteverted nares",
+    "Downslanted palpebral fissures",
+    "Global developmental delay",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

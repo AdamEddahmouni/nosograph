@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Ritscher-Schinzel syndrome 2 (RITSCHER_SCHINZEL_SYNDROME_2)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Ritscher-Schinzel syndrome 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010499.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Broad forehead",
+    "Broad hallux",
+    "Broad neck",
+    "Camptodactyly",
+    "Camptodactyly of finger",
+    "Clinodactyly of the 5th finger",
+    "Delayed ability to walk",
+    "Global developmental delay",
+    "Hypertelorism",
+    "Hypotonia",
+    "Low posterior hairline",
+    "Overlapping toe",
+    "Poor speech",
+    "Postnatal growth retardation",
+    "Prominent fingertip pads",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

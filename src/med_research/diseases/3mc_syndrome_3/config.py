@@ -8,8 +8,29 @@ PIPELINE_LABEL = '3MC syndrome 3 (3MC_SYNDROME_3)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of 3MC syndrome 3
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009554.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Blepharophimosis",
+    "Epicanthus inversus",
+    "Highly arched eyebrow",
+    "Cleft palate",
+    "Cleft upper lip",
+    "Diastasis recti",
+    "Sacral dimple",
+    "Cryptorchidism",
+    "Micropenis",
+    "Abnormal pinna morphology",
+    "Hypertelorism",
+    "Radioulnar synostosis",
+    "Short stature",
+    "Auricular pit",
+    "Clinodactyly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

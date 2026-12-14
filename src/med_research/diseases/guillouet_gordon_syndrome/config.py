@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Guillouet-Gordon syndrome (GUILLOUET_GORDON_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Guillouet-Gordon syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0979227.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal cortical gyration",
+    "Absent speech",
+    "Aggressive behavior",
+    "Anal atresia",
+    "Anxiety",
+    "Ataxia",
+    "Attention deficit hyperactivity disorder",
+    "Autistic behavior",
+    "Axial hypotonia",
+    "Bilateral cleft palate",
+    "Blindness",
+    "Camptodactyly",
+    "Capillary hemangioma",
+    "Cavum septum pellucidum",
+    "Central apnea",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

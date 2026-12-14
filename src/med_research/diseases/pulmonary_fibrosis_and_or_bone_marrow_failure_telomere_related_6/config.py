@@ -8,8 +8,27 @@ PIPELINE_LABEL = 'pulmonary fibrosis and/or bone marrow failure, telomere-relate
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of pulmonary fibrosis and/or bone marrow failure, telomere-related, 6
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0030690.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Short telomere length",
+    "Pulmonary fibrosis",
+    "Abnormally low T cell receptor excision circle level",
+    "Bone marrow hypocellularity",
+    "Decreased circulating immunoglobulin concentration",
+    "Decreased total lymphocyte count",
+    "Myelodysplasia",
+    "Nail dystrophy",
+    "Oral leukoplakia",
+    "Pancytopenia",
+    "Premature graying of hair",
+    "Restrictive ventilatory defect",
+    "Reticular hyperpigmentation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

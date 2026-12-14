@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'phenotype (PTERYGIUM_COLLI_INTELLECTUAL_DISABILITY_DIGITAL_ANO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the epiphysis of the distal phalanx of the thumb",
+    "Brachycephaly",
+    "Broad distal phalanx of finger",
+    "Enlarged interphalangeal joints",
+    "Epicanthus inversus",
+    "Generalized hypotonia",
+    "Highly arched eyebrow",
+    "Hypertelorism",
+    "Intellectual disability",
+    "Palmar edema",
+    "Plantar edema",
+    "Posteriorly rotated ears",
+    "Proximal placement of thumb",
+    "Ptosis",
+    "Upslanted palpebral fissure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,18 @@ PIPELINE_LABEL = "mucous membrane pemphigoid (MUCOUS_MEMBRANE_PEMPHIGOID)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of mucous membrane pemphigoid
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Autoimmunity",
+    "Oral mucosal blisters",
+    "Atypical scarring of skin",
+    "Gingivitis",
+    "Abnormal blistering of the skin",
+    "Blindness",
+    "Corneal opacity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

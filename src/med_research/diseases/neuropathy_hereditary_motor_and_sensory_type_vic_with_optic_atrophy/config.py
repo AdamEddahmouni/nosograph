@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neuropathy, hereditary motor and sensory, type VIc, with optic
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neuropathy, hereditary motor and sensory, type VIc, with optic atrophy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032792.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Areflexia",
+    "Color vision defect",
+    "Hammertoe",
+    "Impaired distal vibration sensation",
+    "Impaired pain sensation",
+    "Lower limb amyotrophy",
+    "Lower limb muscle weakness",
+    "Optic atrophy",
+    "Optic disc pallor",
+    "Pes cavus",
+    "Positive Romberg sign",
+    "Reduced visual acuity",
+    "Upper limb muscle weakness",
+    "Claw hand deformity",
+    "Progressive",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

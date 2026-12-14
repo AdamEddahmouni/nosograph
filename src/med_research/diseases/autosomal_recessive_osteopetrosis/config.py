@@ -8,8 +8,23 @@ PIPELINE_LABEL = "autosomal recessive osteopetrosis (AUTOSOMAL_RECESSIVE_OSTEOPE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of autosomal recessive osteopetrosis
-SYMPTOMS = []
+SYMPTOMS = [
+    "Reticulocytosis",
+    "Macrocephaly",
+    "Mandibular prognathia",
+    "Elevated circulating alkaline phosphatase concentration",
+    "Facial paralysis",
+    "Frontal bossing",
+    "Blindness",
+    "Persistence of primary teeth",
+    "Visual loss",
+    "Increased bone mineral density",
+    "Flared metaphysis",
+    "Cranial nerve compression",
+    "Hydrocephalus",
+    "Ophthalmoparesis",
+    "Pancytopenia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

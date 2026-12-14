@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (PSEUDOPROGERIA_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Alopecia",
+    "Bird-like facies",
+    "Convex nasal ridge",
+    "Cranium bifidum occultum",
+    "Decreased body weight",
+    "Failure to thrive",
+    "Glaucoma",
+    "Growth delay",
+    "Joint stiffness",
+    "Microcephaly",
+    "Narrow nasal tip",
+    "Progressive spastic quadriplegia",
+    "Short stature",
+    "Sparse eyebrow",
+    "Sparse hair",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

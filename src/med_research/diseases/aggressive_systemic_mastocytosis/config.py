@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'aggressive systemic mastocytosis (AGGRESSIVE_SYSTEMIC_MASTOCYT
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of aggressive systemic mastocytosis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal mast cell morphology",
+    "Abdominal cramps",
+    "Abdominal pain",
+    "Anaphylactic shock",
+    "Anorexia",
+    "Arthralgia",
+    "Bone pain",
+    "Constitutional symptom",
+    "Diarrhea",
+    "Elevated circulating alkaline phosphatase concentration",
+    "Fatigue",
+    "Flushing",
+    "Hepatosplenomegaly",
+    "Hypotension",
+    "Increased proportion of CD25+ mast cells",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

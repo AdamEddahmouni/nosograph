@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'metabolic disease (MITOCHONDRIAL_COMPLEX_III_DEFICIENCY)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of metabolic disease
-SYMPTOMS = []
+SYMPTOMS = [
+    "Small for gestational age",
+    "Paraparesis",
+    "Elevated circulating aspartate aminotransferase concentration",
+    "Neurodevelopmental abnormality",
+    "Apraxia",
+    "MONDO_0005712",
+    "Developmental regression",
+    "Cryptorchidism",
+    "Dysmetria",
+    "Abnormal circulating creatine kinase activity",
+    "Intrauterine growth retardation",
+    "Elevated gamma-glutamyltransferase level",
+    "Cognitive regression",
+    "Encephalopathy",
+    "Dysarthria",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'brain disease (SYMPTOMATIC_FORM_OF_COFFIN_LOWRY_SYNDROME_IN_FE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of brain disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Large hands",
+    "Tapered finger",
+    "Abnormal cardiovascular system morphology",
+    "Anodontia",
+    "Bipolar affective disorder",
+    "Depression",
+    "Downslanted palpebral fissures",
+    "Everted lower lip vermilion",
+    "Frontal bossing",
+    "Hypertelorism",
+    "Hypotonia",
+    "Kyphosis",
+    "Obesity",
+    "Oligodontia",
+    "Pectus carinatum",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

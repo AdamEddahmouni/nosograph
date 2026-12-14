@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'ring chromosome 3 (RING_CHROMOSOME_3)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of ring chromosome 3
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Microcephaly",
+    "Postnatal growth retardation",
+    "Abnormal pinna morphology",
+    "Brachydactyly",
+    "Clinodactyly",
+    "Downturned corners of mouth",
+    "Epicanthus",
+    "Intellectual disability",
+    "Intrauterine growth retardation",
+    "Long philtrum",
+    "Microretrognathia",
+    "Short stature",
+    "Triangular face",
+    "Wide nasal bridge",
+    "Failure to thrive in infancy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (PERIVENTRICULAR_NODULAR_HETEROTOPIA_9)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0030061.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Broad-based gait",
+    "Clinodactyly of the 5th finger",
+    "Epicanthus",
+    "Everted upper lip vermilion",
+    "Gingival overgrowth",
+    "Global developmental delay",
+    "Gray matter heterotopia",
+    "High palate",
+    "Hirsutism",
+    "Hypoplastic philtrum",
+    "Microcephaly",
+    "Microtia",
+    "Posteriorly rotated ears",
+    "Prominent fingertip pads",
+    "Prominent metopic ridge",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

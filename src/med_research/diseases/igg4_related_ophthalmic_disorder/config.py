@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'immune system disease (IGG4_RELATED_OPHTHALMIC_DISORDER)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of immune system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal fifth cranial nerve morphology",
+    "Abnormal lacrimal gland morphology",
+    "Abnormality of infra-orbital nerve",
+    "Abnormality of the orbital region",
+    "Allergy",
+    "Antinuclear antibody positivity",
+    "Dacryocystitis",
+    "Elevated circulating C-reactive protein concentration",
+    "Enlarged lacrimal glands",
+    "Increased circulating IgE concentration",
+    "Increased circulating IgG4 level",
+    "Increased total eosinophil count",
+    "Lymphadenopathy",
+    "Pancreatitis",
+    "Periorbital edema",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

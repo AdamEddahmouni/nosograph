@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (MITOCHONDRIAL_DNA_DEPLETION_SYNDROME_6_HEPAT
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009747.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent Achilles reflex",
+    "Acute hepatic failure",
+    "Ankle weakness",
+    "Appendicular hypotonia",
+    "Axial hypotonia",
+    "Bradycardia",
+    "Brittle hair",
+    "Cholelithiasis",
+    "Cholestasis",
+    "Claw toe deformity",
+    "Constipation",
+    "Decreased Achilles reflex",
+    "Decreased activity of mitochondrial complex III",
+    "Decreased number of peripheral myelinated nerve fibers",
+    "Dehydration",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

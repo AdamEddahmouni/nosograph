@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'cardiovascular disease (CAPILLARY_MALFORMATION_ARTERIOVENOUS_M
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of cardiovascular disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Capillary malformation",
+    "Vascular skin abnormality",
+    "Abnormal bleeding",
+    "Abnormality of the lymphatic system",
+    "Abnormality of the musculature of the limbs",
+    "Arteriovenous fistula",
+    "Arteriovenous malformation",
+    "Cerebral arteriovenous malformation",
+    "Cerebral ischemia",
+    "Epistaxis",
+    "High-output congestive heart failure",
+    "Lymphedema",
+    "Macule",
+    "Peripheral arteriovenous fistula",
+    "Telangiectasia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

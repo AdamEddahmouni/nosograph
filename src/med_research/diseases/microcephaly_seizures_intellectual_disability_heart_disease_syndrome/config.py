@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'microcephaly-seizures-intellectual disability-heart disease sy
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of microcephaly-seizures-intellectual disability-heart disease syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Atrial septal defect",
+    "Congenital hypothyroidism",
+    "Congenital nystagmus",
+    "Floppy infant",
+    "Global developmental delay",
+    "Intellectual disability",
+    "Micropenis",
+    "Seizure",
+    "Abnormal rib morphology",
+    "Abnormal sternum morphology",
+    "Broad ribs",
+    "Cryptorchidism",
+    "Epicanthus",
+    "Esotropia",
+    "Hypoplasia of the corpus callosum",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

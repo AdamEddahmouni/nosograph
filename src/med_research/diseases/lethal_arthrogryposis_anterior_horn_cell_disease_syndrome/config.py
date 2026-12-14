@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (LETHAL_ARTHROGRYPOSIS_ANTERIOR_HORN_CELL_DIS
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012750.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal anterior horn cell morphology",
+    "Areflexia of lower limbs",
+    "Arthrogryposis multiplex congenita",
+    "Brisk reflexes",
+    "Cerebral atrophy",
+    "Cryptorchidism",
+    "Downslanted palpebral fissures",
+    "Dysarthria",
+    "Dystonia",
+    "Facial diplegia",
+    "Feeding difficulties",
+    "Fetal akinesia sequence",
+    "Gait disturbance",
+    "Generalized hypotonia",
+    "Hand clenching",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'musculoskeletal system disease (BRACHYTELEPHALANGY_DYSMORPHISM
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of musculoskeletal system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal metacarpal morphology",
+    "Abnormality of the nares",
+    "Aplastic/hypoplastic toenail",
+    "Brachydactyly",
+    "Broad forehead",
+    "Hypertelorism",
+    "Hypopigmented skin patches",
+    "Hypoplasia of the zygomatic bone",
+    "Short distal phalanx of finger",
+    "Short nose",
+    "Telecanthus",
+    "Thin upper lip vermilion",
+    "Anosmia",
+    "Bifid scrotum",
+    "Genu valgum",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

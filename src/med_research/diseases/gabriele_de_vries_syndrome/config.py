@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Gabriele de Vries syndrome (GABRIELE_DE_VRIES_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Gabriele de Vries syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0044738.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Broad forehead",
+    "Delayed speech and language development",
+    "Intellectual disability",
+    "Motor delay",
+    "Feeding difficulties",
+    "Malar flattening",
+    "Thick lower lip vermilion",
+    "Facial asymmetry",
+    "Simple ear",
+    "Periorbital fullness",
+    "Posteriorly rotated ears",
+    "Broad nasal tip",
+    "Downslanted palpebral fissures",
+    "Pointed chin",
+    "Strabismus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

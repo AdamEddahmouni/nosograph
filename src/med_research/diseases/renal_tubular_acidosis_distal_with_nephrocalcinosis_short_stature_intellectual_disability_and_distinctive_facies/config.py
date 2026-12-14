@@ -8,8 +8,28 @@ PIPELINE_LABEL = 'renal tubular acidosis, distal, with nephrocalcinosis, short s
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of renal tubular acidosis, distal, with nephrocalcinosis, short stature, intellectual disability, and distinctive facies
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012692.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal CNS myelination",
+    "Beta 2-microglobulinuria",
+    "Delayed skeletal maturation",
+    "Medullary nephrocalcinosis",
+    "Metabolic acidosis",
+    "Osteopenia",
+    "Proteinuria",
+    "Reduced renal corticomedullary differentiation",
+    "Renal cortical hyperechogenicity",
+    "Renal hypoplasia",
+    "Scoliosis",
+    "Short stature",
+    "Ventriculomegaly",
+    "Avascular necrosis of the capital femoral epiphysis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

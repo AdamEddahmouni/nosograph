@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'complex cortical dysplasia with other brain malformations 2 (C
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of complex cortical dysplasia with other brain malformations 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014116.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent speech",
+    "Arthrogryposis multiplex congenita",
+    "Clonic seizure",
+    "Fetal akinesia sequence",
+    "Hypertonia",
+    "Hypoplasia of the corpus callosum",
+    "Intrauterine growth retardation",
+    "Microcephaly",
+    "Motor stereotypy",
+    "Polymicrogyria",
+    "Secondary microcephaly",
+    "Seizure",
+    "Self-injurious behavior",
+    "Severe intellectual disability",
+    "Short foot",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

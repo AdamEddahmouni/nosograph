@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'nervous system disease (EXERCISE_INDUCED_MALIGNANT_HYPERTHERMI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the nervous system",
+    "Malignant hyperthermia",
+    "Abnormal pulse pressure",
+    "Fatigue",
+    "Headache",
+    "Nausea",
+    "Sinus tachycardia",
+    "Tachypnea",
+    "Vertigo",
+    "Abnormal bleeding",
+    "Abnormal T-wave",
+    "Abnormality of the coagulation cascade",
+    "Ataxia",
+    "Confusion",
+    "Crackles",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

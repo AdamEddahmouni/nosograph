@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Meier-Gorlin syndrome 3 (MEIER_GORLIN_SYNDROME_3)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Meier-Gorlin syndrome 3
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013430.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Birth length less than 3rd percentile",
+    "Breast hypoplasia",
+    "Cryptorchidism",
+    "Hypoplasia of the maxilla",
+    "Intrauterine growth retardation",
+    "Micrognathia",
+    "Microtia",
+    "Slender long bone",
+    "Thick vermilion border",
+    "Delayed skeletal maturation",
+    "Microcephaly",
+    "Patellar aplasia",
+    "Feeding difficulties",
+    "Narrow mouth",
+    "Patellar hypoplasia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

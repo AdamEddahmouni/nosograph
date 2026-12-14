@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'blood coagulation disease (SYMPTOMATIC_FORM_OF_HEMOPHILIA_A_IN
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of blood coagulation disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Bruising susceptibility",
+    "Reduced factor VIII activity",
+    "Abnormal bleeding",
+    "Epistaxis",
+    "Menorrhagia",
+    "Post-partum hemorrhage",
+    "Prolonged bleeding after dental extraction",
+    "Prolonged bleeding after surgery",
+    "Prolonged bleeding following procedure",
+    "Joint hemorrhage",
+    "Prolonged partial thromboplastin time",
+    "Spontaneous hematomas",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

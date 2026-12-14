@@ -8,8 +8,22 @@ PIPELINE_LABEL = 'central nervous system disease (ABETAL34V_AMYLOIDOSIS)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of central nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cerebral hemorrhage",
+    "Coma",
+    "Dementia",
+    "Global developmental delay",
+    "Intellectual disability",
+    "Paresthesia",
+    "Somatic sensory dysfunction",
+    "Stroke",
+    "Abnormality of the cerebral vasculature",
+    "Atypical behavior",
+    "Migraine",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

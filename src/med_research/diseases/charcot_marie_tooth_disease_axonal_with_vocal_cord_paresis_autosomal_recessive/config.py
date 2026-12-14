@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Charcot-Marie-Tooth disease, axonal, with vocal cord paresis, 
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Charcot-Marie-Tooth disease, axonal, with vocal cord paresis, autosomal recessive
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011898.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Areflexia",
+    "Impaired distal tactile sensation",
+    "Impaired distal vibration sensation",
+    "Impaired pain sensation",
+    "Onion bulb formation",
+    "Proximal lower limb muscle weakness",
+    "Proximal upper limb muscle weakness",
+    "Hoarse voice",
+    "Flexion contracture",
+    "Neuropathic spinal arthropathy",
+    "Ulnar claw",
+    "Decreased distal sensory nerve action potential",
+    "Decreased motor nerve conduction velocity",
+    "Decreased number of peripheral myelinated nerve fibers",
+    "Distal amyotrophy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

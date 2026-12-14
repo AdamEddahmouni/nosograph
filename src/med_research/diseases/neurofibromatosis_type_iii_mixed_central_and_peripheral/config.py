@@ -8,8 +8,20 @@ PIPELINE_LABEL = 'neurofibromatosis, type III, mixed central and peripheral (NEU
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurofibromatosis, type III, mixed central and peripheral
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0008080.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bilateral vestibular schwannoma",
+    "Few cafe-au-lait spots",
+    "Lisch nodules",
+    "Meningioma",
+    "Palmar neurofibroma",
+    "Paraspinal neurofibroma",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

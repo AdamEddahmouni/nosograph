@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'Martinez-Frias syndrome (MARTINEZ_FRIAS_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Martinez-Frias syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011042.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Annular pancreas",
+    "Duodenal atresia",
+    "Extrahepatic biliary duct atresia",
+    "Hypoplasia of the gallbladder",
+    "Hypospadias",
+    "Intestinal hypoplasia",
+    "Intestinal malrotation",
+    "Intrauterine growth retardation",
+    "Jejunal atresia",
+    "Pancreatic hypoplasia",
+    "Tracheoesophageal fistula",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

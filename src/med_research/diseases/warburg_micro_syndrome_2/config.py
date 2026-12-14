@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Warburg micro syndrome 2 (WARBURG_MICRO_SYNDROME_2)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Warburg micro syndrome 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013641.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent speech",
+    "Asymmetry of the ears",
+    "Brachycephaly",
+    "Cataract",
+    "Clinodactyly of the 4th toe",
+    "Clinodactyly of the 5th toe",
+    "Deeply set eye",
+    "Global brain atrophy",
+    "Global developmental delay",
+    "Hypoplasia of the corpus callosum",
+    "Hypotonia",
+    "Macrotia",
+    "Microcephaly",
+    "Microphthalmia",
+    "Polymicrogyria",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

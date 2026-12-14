@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Noonan syndrome 9 (NOONAN_SYNDROME_9)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Noonan syndrome 9
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014691.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cryptorchidism",
+    "Prolonged prothrombin time",
+    "Short neck",
+    "Webbed neck",
+    "Curly hair",
+    "Sparse eyebrow",
+    "Keratosis pilaris",
+    "Prominent corneal nerve fibers",
+    "Short stature",
+    "Global developmental delay",
+    "Coarctation of aorta",
+    "Hydroureter",
+    "Pulmonic stenosis",
+    "Ventricular septal defect",
+    "Downslanted palpebral fissures",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

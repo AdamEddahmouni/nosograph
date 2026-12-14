@@ -8,8 +8,26 @@ PIPELINE_LABEL = "polymyositis (POLYMYOSITIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of polymyositis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal muscle fiber morphology",
+    "Arthralgia",
+    "Autoimmunity",
+    "Cough",
+    "Elevated circulating aldolase concentration",
+    "Elevated circulating creatine kinase concentration",
+    "EMG abnormality",
+    "Hypotonia",
+    "Proximal muscle weakness",
+    "Abnormal pulmonary interstitial morphology",
+    "Anorexia",
+    "Anti-alanyl-tRNA synthetase antibody positivity",
+    "Anti-aminoacyl-tRNA synthetase antibody positivity",
+    "Anti-asparaginyl-tRNA synthetase antibody positivity",
+    "Anti-glycyl tRNA-synthetase antibody positivity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

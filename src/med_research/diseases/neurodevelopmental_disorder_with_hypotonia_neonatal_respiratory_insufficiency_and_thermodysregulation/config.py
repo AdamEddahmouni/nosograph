@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'nervous system disease (NEURODEVELOPMENTAL_DISORDER_WITH_HYPOT
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032921.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent speech",
+    "Gastrostomy tube feeding in infancy",
+    "Hypoplasia of the corpus callosum",
+    "Hypotonia",
+    "Motor delay",
+    "Neonatal respiratory distress",
+    "Poor head control",
+    "Recurrent viral infections",
+    "Severe global developmental delay",
+    "Infantile spasms",
+    "Anteverted nares",
+    "Cerebral visual impairment",
+    "Gingival overgrowth",
+    "Spasticity",
+    "Thick eyebrow",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

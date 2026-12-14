@@ -8,8 +8,28 @@ PIPELINE_LABEL = 'immunodeficiency, common variable, 12 (IMMUNODEFICIENCY_COMMON
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of immunodeficiency, common variable, 12
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014697.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Combined immunodeficiency",
+    "Recurrent pneumonia",
+    "Chronic pulmonary obstruction",
+    "Alopecia",
+    "Recurrent sinusitis",
+    "Thrombocytopenia",
+    "Autoimmune hemolytic anemia",
+    "Bronchiectasis",
+    "Recurrent sinopulmonary infections",
+    "Atrophic gastritis",
+    "Pyoderma gangrenosum",
+    "Recurrent skin infections",
+    "Decreased circulating immunoglobulin concentration",
+    "Recurrent infections",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

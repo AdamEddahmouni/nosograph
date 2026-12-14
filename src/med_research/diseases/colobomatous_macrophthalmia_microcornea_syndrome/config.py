@@ -8,8 +8,27 @@ PIPELINE_LABEL = 'colobomatous macrophthalmia-microcornea syndrome (COLOBOMATOUS
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of colobomatous macrophthalmia-microcornea syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011239.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Chorioretinal coloboma",
+    "Flat cornea",
+    "Increased axial length of the globe",
+    "Iris coloboma",
+    "Microcornea",
+    "Myopia",
+    "Shallow anterior chamber",
+    "Optic disc coloboma",
+    "Macular atrophy",
+    "Nystagmus",
+    "Ocular hypertension",
+    "Reduced visual acuity",
+    "Strabismus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

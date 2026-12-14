@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'Perrault syndrome 7 (PERRAULT_SYNDROME_7)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Perrault syndrome 7
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0976232.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bilateral sensorineural hearing impairment",
+    "Elevated circulating follicle stimulating hormone level",
+    "Elevated circulating luteinizing hormone level",
+    "Global developmental delay",
+    "Mild intellectual disability",
+    "Premature ovarian insufficiency",
+    "Short stature",
+    "Streak ovary",
+    "Primary amenorrhea",
+    "Hypoglycemia",
+    "Lactic acidosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

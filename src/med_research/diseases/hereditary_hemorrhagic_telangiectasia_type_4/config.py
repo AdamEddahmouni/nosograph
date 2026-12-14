@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'hereditary hemorrhagic telangiectasia type 4 (HEREDITARY_HEMOR
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hereditary hemorrhagic telangiectasia type 4
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012532.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Arteriovenous fistulas of celiac and mesenteric vessels",
+    "Cerebral arteriovenous malformation",
+    "Cerebral hemorrhage",
+    "Conjunctival telangiectasia",
+    "Cyanosis",
+    "Dilatation of celiac artery",
+    "Dilatation of mesenteric artery",
+    "Dyspnea",
+    "High-output congestive heart failure",
+    "Ischemic stroke",
+    "Lip telangiectasia",
+    "Migraine",
+    "Nasal mucosa telangiectasia",
+    "Palate telangiectasia",
+    "Pulmonary arteriovenous malformation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

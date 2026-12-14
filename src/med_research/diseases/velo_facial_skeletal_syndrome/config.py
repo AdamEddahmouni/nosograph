@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'velo-facial-skeletal syndrome (VELO_FACIAL_SKELETAL_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of velo-facial-skeletal syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Clinodactyly of the 5th finger",
+    "Epicanthus",
+    "High, narrow palate",
+    "Long face",
+    "Short palm",
+    "Short stature",
+    "Wide nasal bridge",
+    "Abnormal thumb morphology",
+    "Abnormality of the dentition",
+    "Delayed skeletal maturation",
+    "Facial asymmetry",
+    "Hypertelorism",
+    "Large hands",
+    "Narrow face",
+    "Premature birth",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

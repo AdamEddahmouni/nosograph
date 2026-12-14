@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Noonan syndrome 11 (NOONAN_SYNDROME_11)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Noonan syndrome 11
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032786.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bilateral sensorineural hearing impairment",
+    "Bulbous nose",
+    "Delayed ability to walk",
+    "Delayed speech and language development",
+    "Depressed nasal bridge",
+    "Downslanted palpebral fissures",
+    "Feeding difficulties in infancy",
+    "Global developmental delay",
+    "Hypertelorism",
+    "Low-set ears",
+    "Posteriorly rotated ears",
+    "Relative macrocephaly",
+    "Thick vermilion border",
+    "Hypertrophic cardiomyopathy",
+    "Short stature",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

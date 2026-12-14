@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'neuroendocrine neoplasm (NEUROENDOCRINE_TUMOR_OF_THE_ANAL_CANA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neuroendocrine neoplasm
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abdominal pain",
+    "Anorexia",
+    "Atypical pulmonary carcinoid tumor",
+    "Bloody diarrhea",
+    "Chronic noninfectious lymphadenopathy",
+    "Constipation",
+    "Elevated circulating hepatic transaminase concentration",
+    "Hematochezia",
+    "Hepatomegaly",
+    "Hypoactive bowel sounds",
+    "Tenesmus",
+    "Weight loss",
+    "Abnormal pulmonary valve cusp morphology",
+    "Bowel urgency",
+    "Bronchoconstriction",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

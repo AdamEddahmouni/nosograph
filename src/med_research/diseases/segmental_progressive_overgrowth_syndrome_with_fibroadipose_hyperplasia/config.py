@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'phenotype (SEGMENTAL_PROGRESSIVE_OVERGROWTH_SYNDROME_WITH_FIBR
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Capillary malformation",
+    "Hyperostosis",
+    "Increased adipose tissue",
+    "Lipoatrophy",
+    "Lipoma",
+    "Vascular skin abnormality",
+    "Constipation",
+    "Cutaneous syndactyly",
+    "Epidermal nevus",
+    "Epididymal cyst",
+    "Hydrocele testis",
+    "Lower limb asymmetry",
+    "Polydactyly",
+    "Overgrowth",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

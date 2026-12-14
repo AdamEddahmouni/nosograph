@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'myasthenic syndrome, congenital, 23, presynaptic (MYASTHENIC_S
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of myasthenic syndrome, congenital, 23, presynaptic
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032596.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Easy fatigability",
+    "Fatigable weakness",
+    "Increased jitter at single fiber EMG",
+    "Global developmental delay",
+    "Ptosis",
+    "Agenesis of corpus callosum",
+    "Bulbar palsy",
+    "Calf muscle hypertrophy",
+    "Hyporeflexia",
+    "Pes cavus",
+    "Poor suck",
+    "Delayed ability to walk",
+    "Frequent falls",
+    "Motor delay",
+    "Muscle weakness",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,28 @@ PIPELINE_LABEL = 'hypoproteinemia, hypercatabolic (HYPOPROTEINEMIA_HYPERCATABOLI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hypoproteinemia, hypercatabolic
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009434.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bronchiectasis",
+    "Decreased circulating beta-2-microglobulin concentration",
+    "Decreased circulating IgG concentration",
+    "Decreased specific antibody response to unconjugated polysaccharide vaccine",
+    "Hypoalbuminemia",
+    "Hypoproteinemia",
+    "Decreased total B cell count",
+    "Lung abscess",
+    "Organizing pneumonia",
+    "Reduced total natural killer cell count",
+    "Subcutaneous nodule",
+    "Hypoplasia of the ulna",
+    "Radial bowing",
+    "Recurrent respiratory infections",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

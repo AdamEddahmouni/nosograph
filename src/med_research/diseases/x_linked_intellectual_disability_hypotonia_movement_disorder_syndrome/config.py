@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'central nervous system disease (X_LINKED_INTELLECTUAL_DISABILI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of central nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of vision",
+    "Aggressive behavior",
+    "Autistic behavior",
+    "Broad-based gait",
+    "Dyskinesia",
+    "Generalized hypotonia",
+    "Hyperactivity",
+    "Microcephaly",
+    "Spasticity",
+    "Abnormal facial shape",
+    "Abnormality of skin pigmentation",
+    "Cortical dysplasia",
+    "Global developmental delay",
+    "Hearing impairment",
+    "Hypoplasia of the corpus callosum",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

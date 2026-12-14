@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (EHLERS_DANLOS_SYNDROME_SPONDYLODYSPLASTIC_TY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Aortic valve stenosis",
+    "Arachnodactyly",
+    "Cryptorchidism",
+    "Cutis laxa",
+    "Epicanthus",
+    "Flexion contracture",
+    "Gingivitis",
+    "Global developmental delay",
+    "Growth delay",
+    "Hyperextensible skin",
+    "Hypotonia",
+    "Lipodystrophy",
+    "Long toe",
+    "Macrocephaly",
+    "Palmoplantar cutis gyrata",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,23 @@ PIPELINE_LABEL = "noise-induced hearing loss (NOISE_INDUCED_HEARING_LOSS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of noise-induced hearing loss
-SYMPTOMS = []
+SYMPTOMS = [
+    "Micropenis",
+    "Depressed nasal bridge",
+    "Narrow mouth",
+    "Progressive cerebellar ataxia",
+    "Reduced eye contact",
+    "Impulsivity",
+    "Velopharyngeal insufficiency",
+    "Moderate intellectual disability",
+    "Strabismus",
+    "Short stature",
+    "Bilateral tonic-clonic seizure",
+    "MONDO_0000156",
+    "Micrognathia",
+    "MONDO_0011918",
+    "Chronic constipation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

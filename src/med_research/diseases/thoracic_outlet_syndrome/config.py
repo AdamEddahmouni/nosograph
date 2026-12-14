@@ -8,8 +8,22 @@ PIPELINE_LABEL = "thoracic outlet syndrome (THORACIC_OUTLET_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of thoracic outlet syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Paresthesia",
+    "Abnormal rib morphology",
+    "Arthralgia",
+    "Edema",
+    "Muscle weakness",
+    "Myalgia",
+    "EMG abnormality",
+    "Muscle spasm",
+    "Sensory neuropathy",
+    "Varicose veins",
+    "Venous thrombosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

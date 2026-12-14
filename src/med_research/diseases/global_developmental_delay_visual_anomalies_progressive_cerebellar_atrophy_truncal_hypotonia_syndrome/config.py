@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'nervous system disease (GLOBAL_DEVELOPMENTAL_DELAY_VISUAL_ANOM
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal facial shape",
+    "Corpus callosum atrophy",
+    "Deeply set eye",
+    "Delayed speech and language development",
+    "Diffuse cerebellar atrophy",
+    "Global developmental delay",
+    "Retrognathia",
+    "Abnormality of visual evoked potentials",
+    "Cerebral atrophy",
+    "Dystonic gait",
+    "Gingival overgrowth",
+    "Hyporeflexia",
+    "Intellectual disability, profound",
+    "Limb hypertonia",
+    "Progressive microcephaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

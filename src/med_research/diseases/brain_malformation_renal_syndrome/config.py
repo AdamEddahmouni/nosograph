@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'brain malformation renal syndrome (BRAIN_MALFORMATION_RENAL_SY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of brain malformation renal syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0975799.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anemia",
+    "Anhydramnios",
+    "Aplasia of the inferior half of the cerebellar vermis",
+    "Bone marrow hypocellularity",
+    "Decreased total neutrophil count",
+    "Enlarged posterior fossa",
+    "Hyperechogenic kidneys",
+    "Membranoproliferative glomerulonephritis",
+    "Oligohydramnios",
+    "Pancytopenia",
+    "Peters anomaly",
+    "Pulmonary hypoplasia",
+    "Renal tubular atrophy",
+    "Severe global developmental delay",
+    "Stage 5 chronic kidney disease",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

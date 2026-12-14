@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'reproductive system disease (6Q16_DELETION_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of reproductive system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal facial shape",
+    "Delayed speech and language development",
+    "Global developmental delay",
+    "Obesity",
+    "Abnormal temper tantrums",
+    "Almond-shaped palpebral fissure",
+    "Full cheeks",
+    "Macrocephaly",
+    "Narrow forehead",
+    "Neonatal hypotonia",
+    "Polyphagia",
+    "Poor suck",
+    "Specific learning disability",
+    "Strabismus",
+    "Upslanted palpebral fissure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

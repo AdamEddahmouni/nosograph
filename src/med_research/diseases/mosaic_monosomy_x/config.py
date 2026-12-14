@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'ovarian dysfunction (MOSAIC_MONOSOMY_X)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of ovarian dysfunction
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal forearm bone morphology",
+    "Abnormality of the ovary",
+    "Aplasia/Hypoplasia of the nipples",
+    "Cubitus valgus",
+    "Delayed puberty",
+    "Delayed skeletal maturation",
+    "Enlarged thorax",
+    "Female infertility",
+    "Growth delay",
+    "High urinary gonadotropins (primary hypogonadism)",
+    "Increased circulating gonadotropin level",
+    "Increased upper to lower segment ratio",
+    "Intrauterine growth retardation",
+    "Osteopenia",
+    "Osteoporosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

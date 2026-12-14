@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Sezary's disease (SEZARYS_DISEASE)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Sezary's disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal lymphocyte morphology",
+    "Abnormal T cell morphology",
+    "Cutaneous T-cell lymphoma",
+    "Dry skin",
+    "Erythroderma",
+    "Lichenification",
+    "Lymphadenopathy",
+    "Lymphoma",
+    "Neoplasm of the skin",
+    "Pruritus",
+    "Alopecia",
+    "Hepatomegaly",
+    "Immunodeficiency",
+    "Increased CD4:CD8 ratio",
+    "Nail dystrophy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

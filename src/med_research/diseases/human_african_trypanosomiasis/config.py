@@ -8,8 +8,26 @@ PIPELINE_LABEL = "human african trypanosomiasis (HUMAN_AFRICAN_TRYPANOSOMIASIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of human african trypanosomiasis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the nervous system",
+    "Excessive daytime somnolence",
+    "Narcolepsy",
+    "Periodic fever",
+    "Sleep abnormality",
+    "Sleep-wake cycle disturbance",
+    "Abnormal basal ganglia MRI signal intensity",
+    "Abnormal cerebral white matter morphology",
+    "Abnormal EKG",
+    "Abnormal rapid eye movement sleep",
+    "Abnormality of central motor function",
+    "Apathy",
+    "Brain imaging abnormality",
+    "Fatigue",
+    "Gait disturbance",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

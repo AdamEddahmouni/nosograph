@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neuropathy, hereditary sensory and autonomic, type 1A (NEUROPA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neuropathy, hereditary sensory and autonomic, type 1A
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0008086.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cataract",
+    "Decreased motor nerve conduction velocity",
+    "Distal muscle weakness",
+    "Frequent falls",
+    "Hand tremor",
+    "Impaired distal proprioception",
+    "Impaired distal tactile sensation",
+    "Skeletal muscle atrophy",
+    "Tongue fasciculations",
+    "Acral ulceration",
+    "Areflexia",
+    "Autoamputation of foot",
+    "Chronic axonal neuropathy",
+    "Decreased number of large peripheral myelinated nerve fibers",
+    "Decreased sensory nerve conduction velocity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (LOEYS_DIETZ_SYNDROME_1)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012212.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Chronic fatigue",
+    "Dural ectasia",
+    "Facial asymmetry",
+    "Hypoplasia of the musculature",
+    "Inguinal hernia",
+    "Pectus excavatum",
+    "Pes planus",
+    "Strabismus",
+    "Striae distensae",
+    "Supernumerary ribs",
+    "Aortic root aneurysm",
+    "Bifid uvula",
+    "Micrognathia",
+    "Hypertelorism",
+    "High palate",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

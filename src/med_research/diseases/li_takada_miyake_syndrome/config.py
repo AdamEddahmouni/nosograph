@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Li-Takada-Miyake syndrome (LI_TAKADA_MIYAKE_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Li-Takada-Miyake syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0978303.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cerebellar vermis hypoplasia",
+    "Choroid thickening",
+    "Craniosynostosis",
+    "Delayed speech and language development",
+    "Dysarthria",
+    "Enuresis",
+    "Everted lower lip vermilion",
+    "Everted upper lip vermilion",
+    "Febrile seizure (within the age range of 3 months to 6 years)",
+    "Global developmental delay",
+    "Hepatomegaly",
+    "High forehead",
+    "Hyperactivity",
+    "Hypermobility of interphalangeal joints",
+    "Hypoplasia of the corpus callosum",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

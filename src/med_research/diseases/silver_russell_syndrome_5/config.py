@@ -8,8 +8,22 @@ PIPELINE_LABEL = 'genetic disorder (SILVER_RUSSELL_SYNDROME_5)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0020795.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Birth length less than 3rd percentile",
+    "Delayed skeletal maturation",
+    "Feeding difficulties in infancy",
+    "Intrauterine growth retardation",
+    "Prominent forehead",
+    "Relative macrocephaly",
+    "Small for gestational age",
+    "Triangular face",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

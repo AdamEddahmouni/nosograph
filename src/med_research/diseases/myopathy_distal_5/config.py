@@ -8,8 +8,24 @@ PIPELINE_LABEL = 'myopathy, distal, 5 (MYOPATHY_DISTAL_5)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of myopathy, distal, 5
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014877.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Distal amyotrophy",
+    "Distal lower limb muscle weakness",
+    "Distal upper limb muscle weakness",
+    "Hyporeflexia of lower limbs",
+    "Mildly elevated creatine kinase",
+    "Muscle fiber splitting",
+    "Myopathy",
+    "Weakness of facial musculature",
+    "Rimmed vacuoles",
+    "Slowly progressive",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

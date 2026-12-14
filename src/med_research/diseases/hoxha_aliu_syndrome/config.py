@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Hoxha-Aliu syndrome (HOXHA_ALIU_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Hoxha-Aliu syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0958005.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent fifth metatarsal",
+    "Absent toe phalanx flexion crease",
+    "Astigmatism",
+    "Atrial septal defect",
+    "Brachycephaly",
+    "Brachydactyly",
+    "Broad foot",
+    "Clinodactyly of the 5th finger",
+    "Contracture of the proximal interphalangeal joint of the 4th finger",
+    "Deep-set nails",
+    "Delayed speech and language development",
+    "Epicanthus",
+    "Flat forehead",
+    "Global developmental delay",
+    "High palate",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

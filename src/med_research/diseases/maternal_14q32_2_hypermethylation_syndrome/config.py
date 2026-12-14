@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (MATERNAL_14Q32_2_HYPERMETHYLATION_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Coat hanger sign of ribs",
+    "Feeding difficulties in infancy",
+    "Global developmental delay",
+    "Intellectual disability, mild",
+    "Large placenta",
+    "Polyhydramnios",
+    "Thoracic hypoplasia",
+    "Diastasis recti",
+    "Hypotonia",
+    "Large for gestational age",
+    "Poor suck",
+    "Postnatal growth retardation",
+    "Abnormal heart morphology",
+    "Delayed gross motor development",
+    "Omphalocele",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

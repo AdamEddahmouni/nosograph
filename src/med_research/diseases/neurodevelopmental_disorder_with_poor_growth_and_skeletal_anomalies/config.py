@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neurodevelopmental disorder with poor growth and skeletal anom
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurodevelopmental disorder with poor growth and skeletal anomalies
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859252.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Intellectual disability",
+    "Microcephaly",
+    "Hypotonia",
+    "Seizure",
+    "Prominent nasal bridge",
+    "Broad thumb",
+    "Cerebral cortical atrophy",
+    "Clinodactyly",
+    "High, narrow palate",
+    "Metopic synostosis",
+    "Swan neck-like deformities of the fingers",
+    "Synophrys",
+    "Ulnar deviated club hands",
+    "Epicanthus",
+    "Esotropia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

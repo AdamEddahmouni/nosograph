@@ -8,8 +8,24 @@ PIPELINE_LABEL = 'chromosome 1q21.1 duplication syndrome (CHROMOSOME_1Q21_1_DUPL
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of chromosome 1q21.1 duplication syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012915.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Autism",
+    "Frontal bossing",
+    "Hypertelorism",
+    "Hypoplasia of the corpus callosum",
+    "Macrocephaly",
+    "Mild intellectual disability",
+    "Schizophrenia",
+    "Seizure",
+    "Specific learning disability",
+    "Typified by incomplete penetrance",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

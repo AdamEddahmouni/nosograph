@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (CEREBELLAR_ATAXIA_BRAIN_ABNORMALITIES_AND_CA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859200.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Astigmatism",
+    "Ataxia",
+    "Cerebellar atrophy",
+    "Cerebral cortical atrophy",
+    "CNS hypomyelination",
+    "Complete right bundle branch block",
+    "Dysarthria",
+    "Dysphagia",
+    "Esotropia",
+    "Feeding difficulties",
+    "Generalized hypotonia",
+    "Global developmental delay",
+    "Growth delay",
+    "Horizontal nystagmus",
+    "Hyperreflexia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

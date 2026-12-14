@@ -8,8 +8,14 @@ PIPELINE_LABEL = "loose anagen syndrome (LOOSE_ANAGEN_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of loose anagen syndrome
-SYMPTOMS = []
+SYMPTOMS = [
+    "Loose anagen hair",
+    "Sparse hair",
+    "Autosomal dominant inheritance",
+    "Childhood onset",
+    "Fair hair",
+    "Juvenile onset",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

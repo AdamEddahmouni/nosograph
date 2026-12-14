@@ -8,8 +8,27 @@ PIPELINE_LABEL = 'metabolic disease (HISTIDINURIA_DUE_TO_A_RENAL_TUBULAR_DEFECT)
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of metabolic disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009346.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Thin upper lip vermilion",
+    "Generalized myoclonic seizure",
+    "Histidinuria",
+    "Hypoplastic toenails",
+    "Impaired histidine renal tubular absorption",
+    "Intellectual disability",
+    "Long philtrum",
+    "Macrotia",
+    "Rounded middle phalanx of finger",
+    "Sensorineural hearing impairment",
+    "Short middle phalanx of finger",
+    "Smooth philtrum",
+    "Wide nasal bridge",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

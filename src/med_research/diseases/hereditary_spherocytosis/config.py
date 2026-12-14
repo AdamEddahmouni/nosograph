@@ -8,8 +8,26 @@ PIPELINE_LABEL = "hereditary spherocytosis (HEREDITARY_SPHEROCYTOSIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hereditary spherocytosis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Increased red cell osmotic fragility",
+    "Anemia",
+    "Cholelithiasis",
+    "Hepatomegaly",
+    "Hyperbilirubinemia",
+    "Hypercoagulability",
+    "Hypofibrinogenemia",
+    "Increased mean corpuscular hemoglobin concentration",
+    "Jaundice",
+    "Muscle weakness",
+    "Pallor",
+    "Reticulocytosis",
+    "Spherocytosis",
+    "Splenomegaly",
+    "Spontaneous hemolytic crises",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'central nervous system disease (NEURODEVELOPMENTAL_DISORDER_WI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of central nervous system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859312.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Delayed speech and language development",
+    "Hypotonia",
+    "Intellectual disability",
+    "Narrow palpebral fissure",
+    "Postnatal growth retardation",
+    "Short stature",
+    "Long face",
+    "Secondary microcephaly",
+    "Clinodactyly of the 4th toe",
+    "Clinodactyly of the 5th toe",
+    "Hypoplasia of the corpus callosum",
+    "Medial flaring of the eyebrow",
+    "Motor delay",
+    "Pointed chin",
+    "Absent speech",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

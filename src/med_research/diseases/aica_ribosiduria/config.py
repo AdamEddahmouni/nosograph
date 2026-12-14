@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (AICA_RIBOSIDURIA)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012099.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anteverted nares",
+    "Brachycephaly",
+    "Clitoral hypertrophy",
+    "Congenital blindness",
+    "Elevated erythrocyte AICA-ribotide concentration",
+    "Elevated urinary 5-amino-4-imidazolecarboxamide-riboside level",
+    "Esotropia",
+    "Fused labia minora",
+    "Hypoglycemia",
+    "Hyponatremia",
+    "Hypotonia",
+    "Low-set ears",
+    "Optic atrophy",
+    "Profound intellectual disability",
+    "Prominent forehead",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

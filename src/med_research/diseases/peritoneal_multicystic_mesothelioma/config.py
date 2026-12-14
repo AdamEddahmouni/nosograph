@@ -8,8 +8,20 @@ PIPELINE_LABEL = 'Peritoneal Multicystic Mesothelioma (PERITONEAL_MULTICYSTIC_ME
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Peritoneal Multicystic Mesothelioma
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abdominal distention",
+    "Abdominal pain",
+    "Constipation",
+    "Neoplasm",
+    "Peritonitis",
+    "Dyspareunia",
+    "Menorrhagia",
+    "Metrorrhagia",
+    "Weight loss",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,24 @@ PIPELINE_LABEL = 'epiphyseal dysplasia, multiple, 7 (EPIPHYSEAL_DYSPLASIA_MULTIP
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of epiphyseal dysplasia, multiple, 7
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0054680.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Advanced ossification of carpal bones",
+    "Epiphyseal dysplasia",
+    "Flat acetabular roof",
+    "Genu varum",
+    "Hypoplasia of the capital femoral epiphysis",
+    "Mild short stature",
+    "Monkey wrench femoral neck",
+    "Platyspondyly",
+    "Short femoral neck",
+    "Vertebral wedging",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

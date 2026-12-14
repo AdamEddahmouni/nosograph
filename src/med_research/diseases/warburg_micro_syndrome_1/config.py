@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'autosomal recessive disease (WARBURG_MICRO_SYNDROME_1)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of autosomal recessive disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010822.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cerebellar hypoplasia",
+    "Enlarged sylvian cistern",
+    "Perisylvian polymicrogyria",
+    "Cerebellar vermis hypoplasia",
+    "Delayed CNS myelination",
+    "Hypertrichosis",
+    "Low-set ears",
+    "Narrow mouth",
+    "Anteverted nares",
+    "Hypotonia",
+    "Narrow forehead",
+    "Optic atrophy",
+    "Wide nasal bridge",
+    "Agenesis of corpus callosum",
+    "Cerebral atrophy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'VIPoma (VIPOMA)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of VIPoma
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Hypokalemia",
+    "Neoplasm of the pancreas",
+    "Secretory diarrhea",
+    "Anorexia",
+    "Chronic fatigue",
+    "Dehydration",
+    "Diabetes mellitus",
+    "Episodic abdominal pain",
+    "Erythema",
+    "Generalized muscle weakness",
+    "Hepatomegaly",
+    "Hypercalcemia",
+    "Malabsorption",
+    "Muscle spasm",
+    "Nausea and vomiting",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

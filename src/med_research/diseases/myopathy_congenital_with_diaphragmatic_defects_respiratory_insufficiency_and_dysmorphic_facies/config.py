@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'musculoskeletal system disease (MYOPATHY_CONGENITAL_WITH_DIAPH
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of musculoskeletal system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0033548.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cleft palate",
+    "Clinodactyly",
+    "Dental malocclusion",
+    "Distal arthrogryposis",
+    "Downslanted palpebral fissures",
+    "Esotropia",
+    "Failure to thrive in infancy",
+    "Generalized hypotonia",
+    "High palate",
+    "Low-set ears",
+    "Mandibular prognathia",
+    "Motor delay",
+    "Myopathy",
+    "Narrow chest",
+    "Narrow jaw",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

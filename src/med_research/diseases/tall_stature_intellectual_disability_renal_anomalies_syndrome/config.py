@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (TALL_STATURE_INTELLECTUAL_DISABILITY_RENAL_A
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014918.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bifid ureter",
+    "Downslanted palpebral fissures",
+    "Global developmental delay",
+    "Inguinal hernia",
+    "Long palpebral fissure",
+    "Macrocephaly",
+    "Macroglossia",
+    "Mitral valve prolapse",
+    "Overgrowth",
+    "Pedal edema",
+    "Protruding ear",
+    "Renal malrotation",
+    "Retinal coloboma",
+    "Thick vermilion border",
+    "Transiently decreased total neutrophil count",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

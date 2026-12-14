@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (COG6_CONGENITAL_DISORDER_OF_GLYCOSYLATION)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013810.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Elevated circulating hepatic transaminase concentration",
+    "Global developmental delay",
+    "Hypohidrosis",
+    "Recurrent infections",
+    "Thrombocytopenia",
+    "Type II transferrin isoform profile",
+    "Microcephaly",
+    "Splenomegaly",
+    "Atrial septal defect",
+    "Growth delay",
+    "Hepatomegaly",
+    "Chronic diarrhea",
+    "Death in infancy",
+    "Hyperkeratosis",
+    "Cholestasis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

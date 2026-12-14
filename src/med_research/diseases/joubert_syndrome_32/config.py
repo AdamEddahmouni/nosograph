@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Joubert syndrome 32 (JOUBERT_SYNDROME_32)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Joubert syndrome 32
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0033309.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Ataxia",
+    "Depressed nasal bridge",
+    "Frontal bossing",
+    "Global developmental delay",
+    "Hypertelorism",
+    "Mild intellectual disability",
+    "Molar tooth sign on MRI",
+    "Oculomotor apraxia",
+    "Hypotonia",
+    "Postaxial hand polydactyly",
+    "Tall stature",
+    "Enlarged cisterna magna",
+    "Hypertrophic cardiomyopathy",
+    "Macrocephaly",
+    "Nystagmus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

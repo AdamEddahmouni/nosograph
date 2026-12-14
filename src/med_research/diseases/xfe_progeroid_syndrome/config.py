@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (XFE_PROGEROID_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012590.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormally high-pitched voice",
+    "Absence of subcutaneous fat",
+    "Ascites",
+    "Attenuation of retinal blood vessels",
+    "Blindness",
+    "Cachexia",
+    "Convex nasal ridge",
+    "Corneal scarring",
+    "Cutaneous photosensitivity",
+    "Death in adolescence",
+    "Deeply set eye",
+    "Defective DNA repair after ultraviolet radiation damage",
+    "Dermal atrophy",
+    "Dry skin",
+    "Elevated circulating hepatic transaminase concentration",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'neurodegenerative disease (HYPOTONIA_INFANTILE_WITH_PSYCHOMOTO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurodegenerative disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Absent speech",
+    "Delayed speech and language development",
+    "Esotropia",
+    "Floppy infant",
+    "Global developmental delay",
+    "Intellectual disability, severe",
+    "Motor delay",
+    "Strabismus",
+    "Tapered distal phalanges of finger",
+    "Abnormal facial shape",
+    "Anteverted nares",
+    "Arachnodactyly",
+    "Cachexia",
+    "Constipation",
+    "Downslanted palpebral fissures",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

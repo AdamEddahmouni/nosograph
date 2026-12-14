@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'mosaic trisomy 7 (MOSAIC_TRISOMY_7)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of mosaic trisomy 7
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Depigmentation/hyperpigmentation of skin",
+    "Intrauterine growth retardation",
+    "Macular hypopigmentation",
+    "Postnatal growth retardation",
+    "Abnormal heart morphology",
+    "Cleft palate",
+    "Enamel hypoplasia",
+    "Facial asymmetry",
+    "Fetal cystic hygroma",
+    "Hypertension",
+    "Hypertrichosis",
+    "Inguinal hernia",
+    "Macrocephaly",
+    "Micrognathia",
+    "Mild global developmental delay",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

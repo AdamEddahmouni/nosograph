@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (MOSAIC_TRISOMY_20)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Floppy infant",
+    "Abnormality of the spinal cord",
+    "Chronic constipation",
+    "Depigmentation/hyperpigmentation of skin",
+    "Down-sloping shoulders",
+    "Hypopigmented streaks",
+    "Mild global developmental delay",
+    "Retrognathia",
+    "Abnormal mitral valve morphology",
+    "Abnormality of the kidney",
+    "Cleft lip",
+    "Cleft palate",
+    "Clinodactyly",
+    "Craniofacial asymmetry",
+    "Cryptorchidism",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

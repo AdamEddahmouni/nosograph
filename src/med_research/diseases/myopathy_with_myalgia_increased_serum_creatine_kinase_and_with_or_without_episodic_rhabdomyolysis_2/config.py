@@ -8,8 +8,28 @@ PIPELINE_LABEL = 'myopathy with myalgia, increased serum creatine kinase, and wi
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of myopathy with myalgia, increased serum creatine kinase, and with or without episodic rhabdomyolysis 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0975830.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Elevated circulating creatine kinase activity",
+    "Fatty replacement of skeletal muscle",
+    "Centrally nucleated skeletal muscle fibers",
+    "Myalgia",
+    "Exercise intolerance",
+    "Increased variability in muscle fiber diameter",
+    "Increased endomysial connective tissue",
+    "Muscle weakness",
+    "Myositis",
+    "Autistic behavior",
+    "Specific learning disability",
+    "Rhabdomyolysis",
+    "Type 1 muscle fiber predominance",
+    "Attention deficit hyperactivity disorder",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

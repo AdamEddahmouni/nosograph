@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Martsolf syndrome 1 (MARTSOLF_SYNDROME_1)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Martsolf syndrome 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:8000008.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Avascular necrosis of the capital femoral epiphysis",
+    "Brachycephaly",
+    "Cataract",
+    "Clonus",
+    "Cryptorchidism",
+    "Delayed ability to sit",
+    "Delayed ability to walk",
+    "Delayed speech and language development",
+    "Developmental cataract",
+    "Diminished deep tendon reflex",
+    "Enlarged sylvian cistern",
+    "Feeding difficulties in infancy",
+    "Finger joint hypermobility",
+    "Global developmental delay",
+    "Hypoplasia of the maxilla",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

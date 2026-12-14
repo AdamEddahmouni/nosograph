@@ -10,8 +10,25 @@ PIPELINE_LABEL = (
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of epidermolysis bullosa
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal blistering of the skin",
+    "Abnormality of skin pigmentation",
+    "Aplasia cutis congenita",
+    "Atrophic scars",
+    "Milia",
+    "Oral mucosal blisters",
+    "Scarring alopecia of scalp",
+    "Sparse body hair",
+    "Anemia",
+    "Anonychia",
+    "Nail dystrophy",
+    "Enamel hypoplasia",
+    "Growth delay",
+    "Palmoplantar keratoderma",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (MITOCHONDRIAL_DNA_DEPLETION_SYNDROME_12A_CAR
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014959.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Decreased activity of mitochondrial complex III",
+    "Decreased activity of mitochondrial complex IV",
+    "Depletion of mitochondrial DNA in muscle tissue",
+    "Increased CSF lactate",
+    "Lactic acidosis",
+    "Decreased activity of mitochondrial complex I",
+    "Hypertrophic cardiomyopathy",
+    "Death in infancy",
+    "Hyporeflexia",
+    "Organic aciduria",
+    "Neonatal death",
+    "Seizure",
+    "Generalized hypotonia",
+    "Inability to walk",
+    "Respiratory insufficiency due to muscle weakness",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'immunodeficiency 133 with ectodermal dysplasia with or without
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of immunodeficiency 133 with ectodermal dysplasia with or without peripheral neuropathy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0979570.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal intestine morphology",
+    "Abnormal TCR repertoire",
+    "Anorexia",
+    "Areflexia",
+    "Aspiration",
+    "Asthma",
+    "Autism",
+    "B-cell lymphoma",
+    "Bacteremia",
+    "Brittle hair",
+    "Bronchiectasis",
+    "Bronchitis",
+    "Chronic constipation",
+    "Combined immunodeficiency",
+    "Conical incisor",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

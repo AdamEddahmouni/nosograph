@@ -8,8 +8,24 @@ PIPELINE_LABEL = 'pheochromocytoma/paraganglioma syndrome 2 (PHEOCHROMOCYTOMA_PA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of pheochromocytoma/paraganglioma syndrome 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011121.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Chemodectoma",
+    "Cranial nerve paralysis",
+    "Glomus jugular tumor",
+    "Glomus tympanicum paraganglioma",
+    "Hoarse voice",
+    "Loss of voice",
+    "Neoplasm",
+    "Pulsatile tinnitus",
+    "Vagal paraganglioma",
+    "Vocal cord paralysis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

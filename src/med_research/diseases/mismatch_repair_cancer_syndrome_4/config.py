@@ -8,8 +8,22 @@ PIPELINE_LABEL = 'mismatch repair cancer syndrome 4 (MISMATCH_REPAIR_CANCER_SYND
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of mismatch repair cancer syndrome 4
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0030843.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Agenesis of corpus callosum",
+    "Gray matter heterotopia",
+    "Astrocytoma",
+    "Adenomatous colonic polyposis",
+    "Colon cancer",
+    "Glioblastoma multiforme",
+    "Multiple cafe-au-lait spots",
+    "Non-Hodgkin lymphoma",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

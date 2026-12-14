@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'bone disease (TALL_STATURE_SCOLIOSIS_MACRODACTYLY_OF_THE_GREAT
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of bone disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014401.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal circulating beta-CTX concentration",
+    "Arachnodactyly",
+    "Broad hallux",
+    "Elevated alkaline phosphatase of bone origin",
+    "Fifth finger distal phalanx clinodactyly",
+    "Increased urinary type 1 collagen N-terminal telopeptide level",
+    "Long hallux",
+    "Osteopenia",
+    "Scoliosis",
+    "Tall stature",
+    "Epiphyseal dysplasia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

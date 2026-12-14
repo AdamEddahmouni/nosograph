@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'amastia, bilateral, with ureteral triplication and dysmorphism
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of amastia, bilateral, with ureteral triplication and dysmorphism
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0007090.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent nipple",
+    "Congenital hip dislocation",
+    "Cubitus valgus",
+    "Depressed nasal bridge",
+    "Downslanted palpebral fissures",
+    "Epicanthus",
+    "Hemivertebrae",
+    "High palate",
+    "Hydrocephalus",
+    "Hydronephrosis",
+    "Hypertelorism",
+    "Low-set ears",
+    "Mitral valve prolapse",
+    "Patent ductus arteriosus",
+    "Pectus excavatum",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

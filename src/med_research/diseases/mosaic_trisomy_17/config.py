@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (MOSAIC_TRISOMY_17)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Attention deficit hyperactivity disorder",
+    "Cerebellar hypoplasia",
+    "Delayed speech and language development",
+    "Global developmental delay",
+    "Hearing impairment",
+    "Hypertelorism",
+    "Hypotonia",
+    "Intellectual disability",
+    "Intrauterine growth retardation",
+    "Microcephaly",
+    "Microretrognathia",
+    "Postnatal growth retardation",
+    "Seizure",
+    "Single umbilical artery",
+    "Ventricular septal defect",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

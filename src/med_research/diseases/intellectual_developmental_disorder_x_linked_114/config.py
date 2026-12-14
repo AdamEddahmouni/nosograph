@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'intellectual developmental disorder, X-linked 114 (INTELLECTUA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of intellectual developmental disorder, X-linked 114
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0975828.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Agenesis of corpus callosum",
+    "Cerebellar atrophy",
+    "Delayed speech and language development",
+    "Global developmental delay",
+    "Motor delay",
+    "Lateral ventricle dilatation",
+    "Partial agenesis of the corpus callosum",
+    "Reduced cerebral white matter volume",
+    "Short attention span",
+    "Ataxia",
+    "Colpocephaly",
+    "Moderate intellectual disability",
+    "Vertigo",
+    "Emotional lability",
+    "Borderline intellectual disability",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

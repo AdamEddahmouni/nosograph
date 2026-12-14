@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (MUSCULAR_DYSTROPHY_DYSTROGLYCANOPATHY_CONGEN
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013160.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cerebellar vermis hypoplasia",
+    "Cerebral cortical atrophy",
+    "Generalized muscle weakness",
+    "Hypotonia",
+    "Inability to walk",
+    "Microcephaly",
+    "Muscular dystrophy",
+    "Severe intellectual disability",
+    "Myopia",
+    "Pigmentary retinopathy",
+    "Strabismus",
+    "Areflexia",
+    "Cerebellar hypoplasia",
+    "Cryptorchidism",
+    "Elevated circulating creatine kinase activity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Thyroid Gland Undifferentiated (Anaplastic) Carcinoma (THYROID
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Thyroid Gland Undifferentiated (Anaplastic) Carcinoma
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Broad neck",
+    "Goiter",
+    "Hoarse voice",
+    "Nodular goiter",
+    "Dysphagia",
+    "Laryngotracheal stenosis",
+    "Lymphadenopathy",
+    "Neoplasm of the lung",
+    "Pain",
+    "Respiratory distress",
+    "Upper airway obstruction",
+    "Vocal cord paralysis",
+    "Abnormal skeletal muscle morphology",
+    "Cough",
+    "Dysphonia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

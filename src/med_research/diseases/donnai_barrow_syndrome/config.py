@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (DONNAI_BARROW_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009104.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Agenesis of corpus callosum",
+    "Aplasia/Hypoplasia of the corpus callosum",
+    "Hearing impairment",
+    "High myopia",
+    "Proteinuria",
+    "Sensorineural hearing impairment",
+    "Global developmental delay",
+    "Wide anterior fontanel",
+    "Short nose",
+    "Hypertelorism",
+    "Downslanted palpebral fissures",
+    "Congenital diaphragmatic hernia",
+    "Posteriorly rotated ears",
+    "Partial agenesis of the corpus callosum",
+    "Iris coloboma",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

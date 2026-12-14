@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'intellectual disability-seizures-macrocephaly-obesity syndrome
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of intellectual disability-seizures-macrocephaly-obesity syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal dental morphology",
+    "Abnormal foot morphology",
+    "Abnormality of the pineal gland",
+    "Amblyopia",
+    "Astigmatism",
+    "Broad-based gait",
+    "Constipation",
+    "Delayed eruption of teeth",
+    "Delayed speech and language development",
+    "Downslanted palpebral fissures",
+    "Eczematoid dermatitis",
+    "Enuresis",
+    "Exotropia",
+    "Failure to thrive",
+    "Generalized hypotonia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

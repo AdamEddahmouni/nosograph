@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'musculoskeletal system disease (ALPHA_MANNOSIDOSIS_INFANTILE_F
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of musculoskeletal system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal enzyme/coenzyme activity",
+    "Abnormality of skeletal morphology",
+    "Delayed speech and language development",
+    "Dysostosis multiplex",
+    "Immunodeficiency",
+    "Intellectual disability",
+    "Oligosacchariduria",
+    "Otitis media",
+    "Recurrent infections",
+    "Specific learning disability",
+    "Asthenia",
+    "Ataxia",
+    "Cataract",
+    "Coarse facial features",
+    "Facial shape deformation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

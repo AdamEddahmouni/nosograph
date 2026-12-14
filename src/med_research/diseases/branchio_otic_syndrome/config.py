@@ -8,8 +8,26 @@ PIPELINE_LABEL = "auditory system disease (BRANCHIO_OTIC_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of auditory system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Hearing impairment",
+    "Preauricular pit",
+    "Abnormality of the inner ear",
+    "Abnormality of the outer ear",
+    "Atresia of the external auditory canal",
+    "Branchial fistula",
+    "Conductive hearing impairment",
+    "Morphological abnormality of the middle ear",
+    "Sensorineural hearing impairment",
+    "Abnormal nasolacrimal system morphology",
+    "Cleft palate",
+    "Facial asymmetry",
+    "Facial palsy",
+    "Lip pit",
+    "Micrognathia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

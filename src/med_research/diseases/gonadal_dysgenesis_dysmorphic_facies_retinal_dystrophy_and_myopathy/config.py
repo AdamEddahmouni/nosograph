@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (GONADAL_DYSGENESIS_DYSMORPHIC_FACIES_RETINAL
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032738.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Clitoral hypoplasia",
+    "Convex nasal ridge",
+    "Cutaneous finger syndactyly",
+    "Delayed skeletal maturation",
+    "Dry skin",
+    "Epicanthus",
+    "Flat face",
+    "Frontal upsweep of hair",
+    "Gonadal dysgenesis",
+    "Highly arched eyebrow",
+    "Hypodontia",
+    "Hypoplasia of the lacrimal punctum",
+    "Hypoplasia of the uterus",
+    "Hypoplastic labia majora",
+    "Limited elbow extension",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

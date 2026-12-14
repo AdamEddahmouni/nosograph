@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'fetal akinesia deformation sequence 4 (FETAL_AKINESIA_DEFORMAT
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of fetal akinesia deformation sequence 4
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0100104.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Arthrogryposis multiplex congenita",
+    "Cryptorchidism",
+    "Decreased fetal movement",
+    "High palate",
+    "Low-set ears",
+    "Micrognathia",
+    "Posteriorly rotated ears",
+    "Retrognathia",
+    "Wide nasal bridge",
+    "11 pairs of ribs",
+    "Prenatal death",
+    "Camptodactyly",
+    "Skeletal muscle atrophy",
+    "Polyhydramnios",
+    "Broad neck",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

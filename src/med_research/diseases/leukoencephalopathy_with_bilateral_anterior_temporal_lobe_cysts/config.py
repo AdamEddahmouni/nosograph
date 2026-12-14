@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'leukoencephalopathy with bilateral anterior temporal lobe cyst
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of leukoencephalopathy with bilateral anterior temporal lobe cysts
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Global developmental delay",
+    "Intellectual disability",
+    "Intracranial cystic lesion",
+    "Leukoencephalopathy",
+    "Lower limb spasticity",
+    "Motor delay",
+    "Absent speech",
+    "Axial hypotonia",
+    "Babinski sign",
+    "Clonus",
+    "Functional motor deficit",
+    "Microcephaly",
+    "Sensorineural hearing impairment",
+    "Strabismus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

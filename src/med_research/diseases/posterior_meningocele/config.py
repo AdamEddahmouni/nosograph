@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'spinal cord disease (POSTERIOR_MENINGOCELE)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of spinal cord disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Meningocele",
+    "Neural tube defect",
+    "Hyperreflexia",
+    "Absent Achilles reflex",
+    "Bowel incontinence",
+    "Chiari malformation",
+    "Enuresis",
+    "Gait disturbance",
+    "Hydrocephalus",
+    "Hydromyelia",
+    "Hypertonia",
+    "Hypokinesia",
+    "Increased head circumference",
+    "Limitation of neck motion",
+    "Lipomyelomeningocele",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

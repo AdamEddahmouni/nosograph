@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (MACROCEPHALY_SPASTIC_PARAPLEGIA_DYSMORPHISM_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Broad forehead",
+    "Intellectual disability",
+    "Macrocephaly",
+    "Seizure",
+    "Spasticity",
+    "Coarse facial features",
+    "Deeply set eye",
+    "Everted lower lip vermilion",
+    "Gait disturbance",
+    "High forehead",
+    "Hyperreflexia",
+    "Prominent supraorbital ridges",
+    "Short philtrum",
+    "Thin upper lip vermilion",
+    "Truncal obesity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

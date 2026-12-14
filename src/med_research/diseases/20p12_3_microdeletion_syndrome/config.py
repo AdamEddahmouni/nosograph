@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (20P12_3_MICRODELETION_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Global developmental delay",
+    "Hypertelorism",
+    "Downslanted palpebral fissures",
+    "Epicanthus",
+    "Hypoplasia of the maxilla",
+    "Macrocephaly",
+    "Malar flattening",
+    "Narrow mouth",
+    "Short stature",
+    "Wolff-Parkinson-White syndrome",
+    "Atrial septal defect",
+    "Broad hallux phalanx",
+    "Broad thumb",
+    "Depressed nasal bridge",
+    "Full cheeks",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

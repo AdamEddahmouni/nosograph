@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (SILVER_RUSSELL_SYNDROME_DUE_TO_7P11_2P13_MIC
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Blue sclerae",
+    "Clinodactyly of the 5th finger",
+    "Delayed skeletal maturation",
+    "Downturned corners of mouth",
+    "Frontal bossing",
+    "Pointed chin",
+    "Postnatal growth retardation",
+    "Relative macrocephaly",
+    "Short chin",
+    "Short stature",
+    "Small for gestational age",
+    "Thin upper lip vermilion",
+    "Facial asymmetry",
+    "Feeding difficulties in infancy",
+    "Fine hair",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

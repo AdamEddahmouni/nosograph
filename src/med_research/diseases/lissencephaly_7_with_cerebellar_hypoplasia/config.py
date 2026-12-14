@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'lissencephaly 7 with cerebellar hypoplasia (LISSENCEPHALY_7_WI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of lissencephaly 7 with cerebellar hypoplasia
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014596.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Agenesis of corpus callosum",
+    "Agyria",
+    "Areflexia",
+    "Arthrogryposis multiplex congenita",
+    "Cerebellar hypoplasia",
+    "Downturned corners of mouth",
+    "EEG with burst suppression",
+    "Full cheeks",
+    "Hand clenching",
+    "Hirsutism",
+    "Lissencephaly",
+    "Low anterior hairline",
+    "Lymphedema",
+    "Micrognathia",
+    "Persistent head lag",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

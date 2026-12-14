@@ -8,8 +8,23 @@ PIPELINE_LABEL = "branchiootic syndrome (BRANCHIOOTIC_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of branchiootic syndrome
-SYMPTOMS = []
+SYMPTOMS = [
+    "Abnormal pinna morphology",
+    "Lacrimal duct stenosis",
+    "Hypoplasia of the cochlea",
+    "Branchial cyst",
+    "Preauricular pit",
+    "MONDO_0020678",
+    "Typified by incomplete penetrance",
+    "Branchial fistula",
+    "Dilatated internal auditory canal",
+    "Commissural lip pit",
+    "Variable expressivity",
+    "Microtia",
+    "Low-set ears",
+    "Retrognathia",
+    "Cupped ear",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

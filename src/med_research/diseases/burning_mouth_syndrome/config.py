@@ -8,8 +8,26 @@ PIPELINE_LABEL = "burning mouth syndrome (BURNING_MOUTH_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of burning mouth syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Burning mouth",
+    "Abnormality of taste sensation",
+    "Anxiety",
+    "Depression",
+    "Parageusia",
+    "Abnormal fifth cranial nerve morphology",
+    "Abnormality of somatosensory evoked potentials",
+    "Abnormality of the gingiva",
+    "Dysesthesia",
+    "Emotional lability",
+    "Headache",
+    "Impaired temperature sensition",
+    "Sleep abnormality",
+    "Smooth tongue",
+    "Strawberry tongue",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

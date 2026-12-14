@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'fanconi anemia, complementation group 10 (FANCONI_ANEMIA_COMPL
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of fanconi anemia, complementation group 10
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0979241.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "2-3 toe cutaneous syndactyly",
+    "Absent thumb",
+    "Anemia",
+    "Bradycardia",
+    "Cellular hypersensitivity to mitomycin C",
+    "Clinodactyly of the 5th finger",
+    "Cryptorchidism",
+    "Decreased total leukocyte count",
+    "Decreased total neutrophil count",
+    "Duodenal atresia",
+    "Failure to thrive",
+    "Hypopituitarism",
+    "Hypotonia",
+    "Increased mean corpuscular volume",
+    "Increased RBC distribution width",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

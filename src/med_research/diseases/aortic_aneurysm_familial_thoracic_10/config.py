@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'aortic aneurysm, familial thoracic 10 (AORTIC_ANEURYSM_FAMILIA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of aortic aneurysm, familial thoracic 10
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014950.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Aortic root aneurysm",
+    "Ascending tubular aorta aneurysm",
+    "Bicuspid aortic valve",
+    "Aortic arch aneurysm",
+    "Ascending aortic dissection",
+    "Thoracic aortic aneurysm",
+    "Joint hypermobility",
+    "Coronary artery atherosclerosis",
+    "Disproportionate tall stature",
+    "Fusiform ascending tubular aorta aneurysm",
+    "High palate",
+    "Left ventricular hypertrophy",
+    "Mitral regurgitation",
+    "Pectus excavatum",
+    "Scoliosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

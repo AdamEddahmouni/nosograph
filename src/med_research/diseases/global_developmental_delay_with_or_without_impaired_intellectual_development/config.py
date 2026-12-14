@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'global developmental delay with or without impaired intellectu
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of global developmental delay with or without impaired intellectual development
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032680.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Delayed speech and language development",
+    "Global developmental delay",
+    "Motor delay",
+    "Intellectual disability",
+    "Hypotonia",
+    "Bulbous nose",
+    "Frontal bossing",
+    "Hypospadias",
+    "Patent ductus arteriosus",
+    "Poor fine motor coordination",
+    "Short stature",
+    "Atrial septal defect",
+    "Broad forehead",
+    "Hypotelorism",
+    "Lateral ventricle dilatation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'phenotype (APHONIA_DEAFNESS_RETINAL_DYSTROPHY_BIFID_HALLUCES_I
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Bilateral ptosis",
+    "Broad thumb",
+    "Downslanted palpebral fissures",
+    "Duplication of distal phalanx of toe",
+    "Duplication of phalanx of hallux",
+    "Feeding difficulties",
+    "Flexion contracture of the 2nd finger",
+    "Flexion contracture of thumb",
+    "Full cheeks",
+    "Hallux valgus",
+    "Hypoplastic labia majora",
+    "Intellectual disability, severe",
+    "Intrauterine growth retardation",
+    "Inverted nipples",
+    "Joint contracture of the 5th finger",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

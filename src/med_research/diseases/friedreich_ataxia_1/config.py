@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Friedreich ataxia 1 (FRIEDREICH_ATAXIA_1)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Friedreich ataxia 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0100340.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal EKG",
+    "Abnormality of the cardiovascular system",
+    "Abnormality of visual evoked potentials",
+    "Areflexia of lower limbs",
+    "Ataxia",
+    "Babinski sign",
+    "Congestive heart failure",
+    "Decreased amplitude of sensory action potentials",
+    "Decreased pyruvate carboxylase activity",
+    "Decreased sensory nerve conduction velocity",
+    "Diabetes mellitus",
+    "Dysarthria",
+    "Gait ataxia",
+    "Hypertrophic cardiomyopathy",
+    "Impaired proprioception",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

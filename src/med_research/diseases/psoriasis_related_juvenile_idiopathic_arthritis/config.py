@@ -8,8 +8,26 @@ PIPELINE_LABEL = "psoriasis-related juvenile idiopathic arthritis (PSORIASIS_REL
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of psoriasis-related juvenile idiopathic arthritis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of tumor necrosis factor secretion",
+    "Antinuclear antibody positivity",
+    "Arthralgia",
+    "Arthritis",
+    "Autoimmunity",
+    "Enthesitis",
+    "Finger dactylitis",
+    "Nail pits",
+    "Oligoarthritis",
+    "Polyarticular arthritis",
+    "Pruritus",
+    "Psoriasiform dermatitis",
+    "Toe dactylitis",
+    "Abnormality of the knee",
+    "Abnormality of the shoulder",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

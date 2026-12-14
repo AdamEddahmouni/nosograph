@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'midline interhemispheric variant of holoprosencephaly (MIDLINE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of midline interhemispheric variant of holoprosencephaly
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the eye",
+    "Failure to thrive",
+    "Feeding difficulties",
+    "Growth delay",
+    "Hypotelorism",
+    "Poor suck",
+    "Short stature",
+    "Abnormal brainstem morphology",
+    "Abnormal hypothalamus physiology",
+    "Abnormal morphology of the olfactory bulb",
+    "Abnormal pattern of respiration",
+    "Abnormality of central motor function",
+    "Abnormality of the autonomic nervous system",
+    "Absent speech",
+    "Anxiety",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

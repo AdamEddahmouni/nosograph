@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'dracunculiasis (DRACUNCULIASIS)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of dracunculiasis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal blistering of the skin",
+    "Diarrhea",
+    "Low-grade fever",
+    "Nausea and vomiting",
+    "Pruritus",
+    "Skin rash",
+    "Skin ulcer",
+    "Subcutaneous nodule",
+    "Arthritis",
+    "Cellulitis",
+    "Immunologic hypersensitivity",
+    "Limitation of joint mobility",
+    "Recurrent cutaneous abscess formation",
+    "Flexion contracture",
+    "Gangrene",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'familial cardiomyopathy (NOONAN_SYNDROME_LIKE_DISORDER_WITH_LO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of familial cardiomyopathy
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Delayed skeletal maturation",
+    "Low posterior hairline",
+    "Posteriorly rotated ears",
+    "Short nose",
+    "Short stature",
+    "Sparse scalp hair",
+    "Webbed neck",
+    "Anteverted nares",
+    "Aplasia/Hypoplasia of the eyebrow",
+    "Deep philtrum",
+    "Epicanthus",
+    "Hydrocephalus",
+    "Hypertrophic cardiomyopathy",
+    "Macrotia",
+    "Pectus excavatum",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

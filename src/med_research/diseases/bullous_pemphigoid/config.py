@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Bullous pemphigoid (BULLOUS_PEMPHIGOID)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Bullous pemphigoid
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal blistering of the skin",
+    "Autoimmunity",
+    "Diabetes mellitus",
+    "Eczematoid dermatitis",
+    "Erythema",
+    "Macule",
+    "Recurrent infections",
+    "Urticaria",
+    "Weight loss",
+    "Anti-BP180 antibody positivity",
+    "Anti-BP230 antibody positivity",
+    "Elevated circulating D-dimer concentration",
+    "Pruritus",
+    "Psoriasiform dermatitis",
+    "Oral mucosal blisters",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

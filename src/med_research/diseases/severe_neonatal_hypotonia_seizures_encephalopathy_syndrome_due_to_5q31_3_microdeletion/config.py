@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (SEVERE_NEONATAL_HYPOTONIA_SEIZURES_ENCEPHALO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Brain atrophy",
+    "Brain imaging abnormality",
+    "Deep philtrum",
+    "Delayed myelination",
+    "Delayed speech and language development",
+    "Depressed nasal bridge",
+    "EEG abnormality",
+    "Feeding difficulties in infancy",
+    "High palate",
+    "Intellectual disability, severe",
+    "Micrognathia",
+    "Motor delay",
+    "Narrow forehead",
+    "Neonatal hypotonia",
+    "Prominent metopic ridge",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

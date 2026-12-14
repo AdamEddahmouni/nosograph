@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'Xq12-q13.3 duplication syndrome (XQ12_Q13_3_DUPLICATION_SYNDRO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Xq12-q13.3 duplication syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "2-3 toe syndactyly",
+    "Abnormal basal ganglia MRI signal intensity",
+    "Abnormality of visual evoked potentials",
+    "Agitation",
+    "Anterior creases of earlobe",
+    "Atypical behavior",
+    "Autistic behavior",
+    "Bulimia",
+    "Cleft earlobe",
+    "Cryptorchidism",
+    "Cutaneous finger syndactyly",
+    "Decreased circulating alkaline phosphatase activity",
+    "Decreased serum insulin-like growth factor 1",
+    "Delayed speech and language development",
+    "Depressed nasal bridge",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

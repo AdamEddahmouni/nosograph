@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'bone development disease (TRIGONOCEPHALY_1)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of bone development disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0008603.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Delayed speech and language development",
+    "Epicanthus",
+    "High, narrow palate",
+    "Hypotelorism",
+    "Long philtrum",
+    "Metopic synostosis",
+    "Short nose",
+    "Trigonocephaly",
+    "Upslanted palpebral fissure",
+    "Wide nasal bridge",
+    "Craniosynostosis",
+    "Long penis",
+    "Lumbar hemivertebrae",
+    "Meckel diverticulum",
+    "Microcephaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

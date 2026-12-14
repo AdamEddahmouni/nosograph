@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'STAT3-related early-onset multisystem autoimmune disease (STAT
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of STAT3-related early-onset multisystem autoimmune disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014414.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Autoimmune hemolytic anemia",
+    "Type I diabetes mellitus",
+    "Short stature",
+    "Hepatosplenomegaly",
+    "Autoimmune thrombocytopenia",
+    "Autoimmune neutropenia",
+    "Abnormality of the dentition",
+    "Celiac disease",
+    "Eczematoid dermatitis",
+    "Exocrine pancreatic insufficiency",
+    "Abnormal intestine morphology",
+    "Decreased circulating immunoglobulin concentration",
+    "Interstitial pneumonitis",
+    "Delayed puberty",
+    "Desquamative interstitial pneumonitis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

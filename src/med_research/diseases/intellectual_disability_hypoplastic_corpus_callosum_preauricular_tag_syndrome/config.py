@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'phenotype (INTELLECTUAL_DISABILITY_HYPOPLASTIC_CORPUS_CALLOSUM
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of immune system physiology",
+    "Delayed skeletal maturation",
+    "Growth delay",
+    "Hypertonia",
+    "Hypoplasia of the corpus callosum",
+    "Intellectual disability, severe",
+    "Microcephaly",
+    "Preauricular skin tag",
+    "Protruding ear",
+    "Recurrent pneumonia",
+    "Ventriculomegaly",
+    "Abnormal palate morphology",
+    "Camptodactyly of finger",
+    "Death in infancy",
+    "Intrauterine growth retardation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (15Q_OVERGROWTH_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal facial shape",
+    "Abnormal renal morphology",
+    "Abnormality of the outer ear",
+    "Arachnodactyly",
+    "Coarse facial features",
+    "Congenital stationary night blindness",
+    "Contracture of the proximal interphalangeal joint of the 2nd finger",
+    "Contracture of the proximal interphalangeal joint of the 3rd finger",
+    "Craniosynostosis",
+    "Disproportionate tall stature",
+    "Downslanted palpebral fissures",
+    "High palate",
+    "High, narrow palate",
+    "Horseshoe kidney",
+    "Hydronephrosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

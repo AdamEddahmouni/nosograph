@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'hypotonia, ataxia, and delayed development syndrome (HYPOTONIA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hypotonia, ataxia, and delayed development syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0015021.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Broad-based gait",
+    "Dysphagia",
+    "Generalized hypotonia",
+    "Micropenis",
+    "Weakness of facial musculature",
+    "Global developmental delay",
+    "Intellectual disability",
+    "Motor delay",
+    "Strabismus",
+    "Delayed speech and language development",
+    "High forehead",
+    "Prominent nasal bridge",
+    "Gait ataxia",
+    "Decreased fetal movement",
+    "Motor stereotypy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

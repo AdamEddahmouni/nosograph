@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'encephalopathy, neonatal severe, with lactic acidosis and brai
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of encephalopathy, neonatal severe, with lactic acidosis and brain abnormalities
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0060562.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent speech",
+    "Axial hypotonia",
+    "Delayed gross motor development",
+    "Elevated brain lactate level by MRS",
+    "Encephalopathy",
+    "Feeding difficulties",
+    "Global developmental delay",
+    "Hyperalaninemia",
+    "Increased circulating lactate concentration",
+    "Profound global developmental delay",
+    "Ventriculomegaly",
+    "Death in infancy",
+    "Hyperglycinemia",
+    "Hypotonia",
+    "Lactic acidosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

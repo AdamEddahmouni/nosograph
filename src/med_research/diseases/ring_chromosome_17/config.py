@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (RING_CHROMOSOME_17)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cafe-au-lait spot",
+    "Global developmental delay",
+    "Intellectual disability",
+    "Retinal flecks",
+    "Seizure",
+    "Short stature",
+    "Clinodactyly",
+    "Delayed speech and language development",
+    "Epicanthus",
+    "Growth delay",
+    "Hypotonia",
+    "Intrauterine growth retardation",
+    "Lissencephaly",
+    "Microcephaly",
+    "Micrognathia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

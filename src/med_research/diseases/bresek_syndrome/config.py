@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'BRESEK syndrome (BRESEK_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of BRESEK syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of brain morphology",
+    "Alopecia",
+    "Cryptorchidism",
+    "Global developmental delay",
+    "Growth delay",
+    "Hydrocephalus",
+    "Hypoplasia of the bladder",
+    "Intellectual disability, severe",
+    "Low-set ears",
+    "Microcephaly",
+    "Optic nerve hypoplasia",
+    "Protruding ear",
+    "Renal hypoplasia",
+    "Aganglionic megacolon",
+    "Cleft palate",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

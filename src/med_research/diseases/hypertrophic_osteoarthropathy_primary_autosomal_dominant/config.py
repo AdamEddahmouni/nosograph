@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'hypertrophic osteoarthropathy, primary, autosomal dominant (HY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hypertrophic osteoarthropathy, primary, autosomal dominant
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0008172.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Acne",
+    "Clubbing of fingers",
+    "Elevated urinary prostaglandin E2 level",
+    "Knee pain",
+    "Periosteal thickening of long tubular bones",
+    "Seborrheic dermatitis",
+    "Thickened skin",
+    "Hyperhidrosis",
+    "Secretory diarrhea",
+    "Cutis gyrata of scalp",
+    "Ptosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

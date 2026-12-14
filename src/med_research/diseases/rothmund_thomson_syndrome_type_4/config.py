@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Rothmund-Thomson syndrome type 4 (ROTHMUND_THOMSON_SYNDROME_TY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Rothmund-Thomson syndrome type 4
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0970950.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cataract",
+    "Cutaneous photosensitivity",
+    "Decreased body weight",
+    "Decreased circulating insulin-like growth factor 1 concentration",
+    "Delayed skeletal maturation",
+    "Depressed nasal bridge",
+    "Flared metaphysis",
+    "Frontal bossing",
+    "Intrauterine growth retardation",
+    "Micropenis",
+    "Platyspondyly",
+    "Poikiloderma",
+    "Reduced circulating growth hormone concentration",
+    "Reduced visual acuity",
+    "Short metacarpal",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

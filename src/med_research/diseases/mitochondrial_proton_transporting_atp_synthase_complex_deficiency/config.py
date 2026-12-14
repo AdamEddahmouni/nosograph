@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'metabolic disease (MITOCHONDRIAL_PROTON_TRANSPORTING_ATP_SYNTH
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of metabolic disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "3-Methylglutaconic aciduria",
+    "Arrhythmia",
+    "Ataxia",
+    "Dilated cardiomyopathy",
+    "Encephalopathy",
+    "Hyperalaninemia",
+    "Hyperammonemia",
+    "Hypertrophic cardiomyopathy",
+    "Hypotonia",
+    "Lactic acidosis",
+    "Motor delay",
+    "Muscle weakness",
+    "Neurodevelopmental delay",
+    "Peripheral neuropathy",
+    "Respiratory distress",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

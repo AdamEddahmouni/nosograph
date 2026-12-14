@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'metabolic disease (INHERITED_GLUTATHIONE_SYNTHETASE_DEFICIENCY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of metabolic disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of immune system physiology",
+    "Abnormality of the nervous system",
+    "Chronic metabolic acidosis",
+    "Glutathione synthetase deficiency",
+    "Hemolytic anemia",
+    "Increased level of L-pyroglutamic acid in urine",
+    "Reduced erythrocyte glutathione concentration",
+    "Feeding difficulties in infancy",
+    "Intellectual disability",
+    "Jaundice",
+    "Recurrent bacterial infections",
+    "Seizure",
+    "Ataxia",
+    "Spasticity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

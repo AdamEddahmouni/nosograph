@@ -8,8 +8,29 @@ PIPELINE_LABEL = '46,XX sex reversal 2 (46_XX_SEX_REVERSAL_2)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of 46,XX sex reversal 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010218.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Azoospermia",
+    "Decreased serum testosterone concentration",
+    "Elevated circulating follicle stimulating hormone level",
+    "Elevated circulating luteinizing hormone level",
+    "Infertility",
+    "Non-obstructive azoospermia",
+    "Sex reversal",
+    "Bifid scrotum",
+    "Hypoplasia of the uterus",
+    "Hypoplasia of the vagina",
+    "Micropenis",
+    "Ovotestis",
+    "Perineal hypospadias",
+    "Small scrotum",
+    "True hermaphroditism",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

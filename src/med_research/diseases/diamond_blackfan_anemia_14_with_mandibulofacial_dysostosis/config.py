@@ -8,8 +8,27 @@ PIPELINE_LABEL = 'Diamond-Blackfan anemia 14 with mandibulofacial dysostosis (DI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Diamond-Blackfan anemia 14 with mandibulofacial dysostosis
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010493.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cleft palate",
+    "Conductive hearing impairment",
+    "Downslanted palpebral fissures",
+    "Increased mean corpuscular volume",
+    "Micrognathia",
+    "Microtia",
+    "Midface retrusion",
+    "Persistence of hemoglobin F",
+    "Sparse eyelashes",
+    "Atresia of the external auditory canal",
+    "Macrocytic anemia",
+    "Unilateral cryptorchidism",
+    "Elevated red cell adenosine deaminase activity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

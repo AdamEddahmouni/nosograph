@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'microphthalmia, syndromic 1 (MICROPHTHALMIA_SYNDROMIC_1)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of microphthalmia, syndromic 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010671.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anophthalmia",
+    "Clinodactyly",
+    "Generalized hypotonia",
+    "High palate",
+    "Intellectual disability",
+    "Iris coloboma",
+    "Motor delay",
+    "Pectus excavatum",
+    "Prominent fingertip pads",
+    "Scoliosis",
+    "Syndactyly",
+    "Seizure",
+    "Abnormal palmar dermatoglyphics",
+    "Abnormal pinna morphology",
+    "Aganglionic megacolon",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

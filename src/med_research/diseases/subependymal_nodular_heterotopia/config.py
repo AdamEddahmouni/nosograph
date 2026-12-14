@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'subependymal nodular heterotopia (SUBEPENDYMAL_NODULAR_HETEROT
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of subependymal nodular heterotopia
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal bone structure",
+    "Abnormality of ethmoid bone",
+    "Abnormality of neuronal migration",
+    "Focal aware seizure",
+    "Focal cortical dysplasia",
+    "Focal-onset seizure",
+    "Gray matter heterotopia",
+    "Limb myoclonus",
+    "Nasofrontal encephalocele",
+    "Occipital encephalocele",
+    "Polymicrogyria",
+    "Seizure",
+    "Abnormality of movement",
+    "Abnormality of the forehead",
+    "Acroparesthesia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

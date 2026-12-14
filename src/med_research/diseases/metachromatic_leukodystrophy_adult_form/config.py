@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'mental or behavioural disorder (METACHROMATIC_LEUKODYSTROPHY_A
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of mental or behavioural disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal glycosphingolipid metabolism",
+    "Abnormal social behavior",
+    "Clumsiness",
+    "Decreased nerve conduction velocity",
+    "Delusion",
+    "Dementia",
+    "Developmental regression",
+    "Dysarthria",
+    "Dystonia",
+    "Emotional lability",
+    "Frequent falls",
+    "Gait disturbance",
+    "Generalized hypotonia",
+    "Hallucinations",
+    "Hyporeflexia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,19 @@ PIPELINE_LABEL = 'breasts and/or nipples, aplasia or hypoplasia of, 1 (BREASTS_A
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of breasts and/or nipples, aplasia or hypoplasia of, 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0100490.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent nipple",
+    "Aplasia/Hypoplasia of the breasts",
+    "Aplasia/Hypoplasia of the nipples",
+    "Choanal atresia",
+    "Hypoplastic areola",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

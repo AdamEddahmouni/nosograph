@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'phenotype (GLOBAL_DEVELOPMENTAL_DELAY_OSTEOPENIA_ECTODERMAL_DE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal temper tantrums",
+    "Abnormality of dermal melanosomes",
+    "Abnormality of hair texture",
+    "Aggressive behavior",
+    "Attention deficit hyperactivity disorder",
+    "Atypical behavior",
+    "Depigmentation/hyperpigmentation of skin",
+    "Epidermal thickening",
+    "Hypocalciuria",
+    "Hypoplastic sweat glands",
+    "Impulsivity",
+    "Joint hypermobility",
+    "Orthokeratotic hyperkeratosis",
+    "Osteopenia",
+    "Short attention span",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

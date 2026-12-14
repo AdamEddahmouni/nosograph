@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (LUO_SCHOCH_YAMAMOTO_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859171.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Exotropia",
+    "Feeding difficulties in infancy",
+    "Hypertelorism",
+    "Hypotonia",
+    "Intrauterine growth retardation",
+    "Seizure",
+    "Severe global developmental delay",
+    "Severe intellectual disability",
+    "Strabismus",
+    "Abnormal pinna morphology",
+    "Almond-shaped palpebral fissure",
+    "Anteverted nares",
+    "Astigmatism",
+    "Deeply set eye",
+    "Depressed nasal bridge",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

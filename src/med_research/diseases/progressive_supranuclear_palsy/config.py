@@ -8,8 +8,26 @@ PIPELINE_LABEL = "progressive supranuclear palsy (PROGRESSIVE_SUPRANUCLEAR_PALSY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of progressive supranuclear palsy
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal synaptic transmission",
+    "Dysphagia",
+    "Falls",
+    "Impulsivity",
+    "Neuronal loss in central nervous system",
+    "Postural instability",
+    "Supranuclear gaze palsy",
+    "Supranuclear ophthalmoplegia",
+    "Unsteady gait",
+    "Apathy",
+    "Aphasia",
+    "Blepharospasm",
+    "Bradykinesia",
+    "Cerebral cortical atrophy",
+    "Cognitive impairment",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = "fusariosis (FUSARIOSIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of fusariosis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Positive blood 1,3 beta glucan test",
+    "Decreased total neutrophil count",
+    "Fever",
+    "Immunodeficiency",
+    "Invasive fungal infection",
+    "Onychomycosis",
+    "Pneumonia",
+    "Regional abnormality of skin",
+    "Sinusitis",
+    "Chest pain",
+    "Granuloma",
+    "Ground-glass opacification on pulmonary HRCT",
+    "Hematological neoplasm",
+    "Hemoptysis",
+    "Hypersensitivity pneumonitis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

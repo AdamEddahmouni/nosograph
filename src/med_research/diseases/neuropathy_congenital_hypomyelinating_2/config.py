@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neuropathy, congenital hypomyelinating, 2 (NEUROPATHY_CONGENIT
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neuropathy, congenital hypomyelinating, 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0020765.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Areflexia",
+    "Decreased motor nerve conduction velocity",
+    "Decreased number of peripheral myelinated nerve fibers",
+    "Delayed ability to stand",
+    "Delayed ability to walk",
+    "Distal amyotrophy",
+    "Facial diplegia",
+    "Hyporeflexia",
+    "Hypotonia",
+    "Motor delay",
+    "Muscle weakness",
+    "Onion bulb formation",
+    "Persistent head lag",
+    "Pes planus",
+    "Scoliosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

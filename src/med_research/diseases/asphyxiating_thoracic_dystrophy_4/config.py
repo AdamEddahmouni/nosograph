@@ -8,8 +8,22 @@ PIPELINE_LABEL = 'asphyxiating thoracic dystrophy 4 (ASPHYXIATING_THORACIC_DYSTR
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of asphyxiating thoracic dystrophy 4
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013441.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Brachydactyly",
+    "Narrow chest",
+    "Short long bone",
+    "Stage 5 chronic kidney disease",
+    "Hepatic cysts",
+    "Polydactyly",
+    "Scoliosis",
+    "Short stature",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

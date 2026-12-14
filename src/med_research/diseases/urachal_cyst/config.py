@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'urinary system disease (URACHAL_CYST)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of urinary system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abdominal pain",
+    "Abscess",
+    "Chills",
+    "Dysuria",
+    "Elevated circulating C-reactive protein concentration",
+    "Fever",
+    "Hematuria",
+    "Increased total leukocyte count",
+    "Pyuria",
+    "Severe infection",
+    "Urachus fistula",
+    "Abdominal mass",
+    "Ectopic calcification",
+    "Erythema",
+    "Neoplasm",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

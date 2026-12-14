@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'arthrogryposis, renal dysfunction, and cholestasis 2 (ARTHROGR
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of arthrogryposis, renal dysfunction, and cholestasis 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013255.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Aminoaciduria",
+    "Arthrogryposis multiplex congenita",
+    "Cholestatic liver disease",
+    "Death in infancy",
+    "Glycosuria",
+    "Hepatomegaly",
+    "Metabolic acidosis",
+    "Proteinuria",
+    "Pruritus",
+    "Conjugated hyperbilirubinemia",
+    "Elevated circulating hepatic transaminase concentration",
+    "Failure to thrive",
+    "Generalized hypotonia",
+    "Giant cell hepatitis",
+    "Global developmental delay",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

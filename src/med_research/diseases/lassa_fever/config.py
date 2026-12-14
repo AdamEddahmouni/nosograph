@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Lassa fever (LASSA_FEVER)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Lassa fever
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Asthenia",
+    "Fever",
+    "Increased circulating IgM level",
+    "Menometrorrhagia",
+    "Spontaneous abortion",
+    "Viremia",
+    "Abdominal pain",
+    "Chest pain",
+    "Cough",
+    "Dysphagia",
+    "Headache",
+    "Muscle weakness",
+    "Nausea and vomiting",
+    "Pharyngitis",
+    "Abnormal bleeding",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

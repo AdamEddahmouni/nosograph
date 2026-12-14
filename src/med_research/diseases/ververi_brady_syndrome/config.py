@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'mental or behavioural disorder (VERVERI_BRADY_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of mental or behavioural disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0060707.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Clinodactyly of the 5th finger",
+    "Delayed speech and language development",
+    "Intellectual disability",
+    "Macrotia",
+    "Metaphyseal irregularity",
+    "Prominent nose",
+    "Scoliosis",
+    "Motor delay",
+    "Thin upper lip vermilion",
+    "Wide mouth",
+    "Mildly elevated creatine kinase",
+    "Bulbous nose",
+    "Delayed skeletal maturation",
+    "Feeding difficulties",
+    "High palate",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

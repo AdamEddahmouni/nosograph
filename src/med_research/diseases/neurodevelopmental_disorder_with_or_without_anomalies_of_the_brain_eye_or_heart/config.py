@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neurodevelopmental disorder with or without anomalies of the b
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurodevelopmental disorder with or without anomalies of the brain, eye, or heart
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014857.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anisometropia",
+    "Astigmatism",
+    "Autistic behavior",
+    "Broad thumb",
+    "Cerebral visual impairment",
+    "Chordee",
+    "Focal impaired awareness seizure",
+    "Global developmental delay",
+    "Optic nerve hypoplasia",
+    "Polyhydramnios",
+    "Poor suck",
+    "Renal hypoplasia",
+    "Single transverse palmar crease",
+    "Hypoplasia of the corpus callosum",
+    "Reduced cerebral white matter volume",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

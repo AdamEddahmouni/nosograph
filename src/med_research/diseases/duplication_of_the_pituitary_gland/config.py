@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'endocrine system disease (DUPLICATION_OF_THE_PITUITARY_GLAND)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of endocrine system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal hypothalamus morphology",
+    "Abnormality of joint mobility",
+    "Abnormality of masseter muscle",
+    "Abnormality of midbrain morphology",
+    "Abnormality of the cervical spine",
+    "Abnormality of the odontoid process",
+    "Abnormality of the pituitary gland",
+    "Abnormality of the plantar skin of foot",
+    "Abnormality of the sella turcica",
+    "Abnormality of the tongue",
+    "Agenesis of corpus callosum",
+    "Brachyturricephaly",
+    "Cleft palate",
+    "Congenital stationary night blindness",
+    "Decreased body weight",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'Qazi Markouizos syndrome (QAZI_MARKOUIZOS_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Qazi Markouizos syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Chronic constipation",
+    "Delayed ossification of carpal bones",
+    "Dysharmonic bone age",
+    "EEG abnormality",
+    "Floppy infant",
+    "Severe global developmental delay",
+    "Cryptorchidism",
+    "Recurrent infections",
+    "Seizure",
+    "Tapered finger",
+    "Abdominal distention",
+    "Abnormal dermatoglyphics",
+    "Broad philtrum",
+    "Drooling",
+    "High, narrow palate",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

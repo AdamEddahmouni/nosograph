@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'nervous system disease (SEVERE_CANAVAN_DISEASE)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Absent speech",
+    "Anti-thyroid-stimulating hormone receptor antibody positivity",
+    "Elevated brain N-acetyl aspartate level by MRS",
+    "Functional motor deficit",
+    "Global developmental delay",
+    "Hypotonia",
+    "Inability to walk",
+    "Macrocephaly",
+    "Motor delay",
+    "Poor head control",
+    "Visual fixation instability",
+    "Babinski sign",
+    "Bilateral tonic-clonic seizure",
+    "Cerebral white matter atrophy",
+    "Feeding difficulties",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

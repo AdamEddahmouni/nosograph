@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'microcephaly, progressive, with simplified gyral pattern and c
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of microcephaly, progressive, with simplified gyral pattern and cerebellar hypoplasia
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0980935.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "2-3 toe cutaneous syndactyly",
+    "Agyria",
+    "Astigmatism",
+    "Bilateral tonic-clonic seizure",
+    "Broad nasal tip",
+    "Cafe-au-lait spot",
+    "Cerebellar atrophy",
+    "Cerebellar hypoplasia",
+    "Cerebellar vermis hypoplasia",
+    "Chronic constipation",
+    "Encephalopathy",
+    "Epicanthus",
+    "Hip dislocation",
+    "Hippocampal malrotation",
+    "Hyperreflexia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

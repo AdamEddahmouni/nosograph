@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neuromuscular disease (HEREDITARY_SPASTIC_PARAPLEGIA_48)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neuromuscular disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013342.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Spastic paraplegia",
+    "Thin corpus callosum",
+    "Broad-based gait",
+    "Dysmetria",
+    "Global developmental delay",
+    "Hyperintensity of cerebral white matter on MRI",
+    "Mild intellectual disability",
+    "Periventricular white matter hyperintensities",
+    "Spastic paraparesis",
+    "Tip-toe gait",
+    "Urinary incontinence",
+    "Ataxia",
+    "Hypoplasia of the corpus callosum",
+    "Intellectual disability",
+    "Lower limb muscle weakness",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

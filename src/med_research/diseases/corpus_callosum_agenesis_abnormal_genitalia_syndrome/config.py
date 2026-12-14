@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (CORPUS_CALLOSUM_AGENESIS_ABNORMAL_GENITALIA_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010224.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Agenesis of corpus callosum",
+    "Abnormally large globe",
+    "Broad alveolar ridges",
+    "Coarse facial features",
+    "Cryptorchidism",
+    "Global developmental delay",
+    "High palate",
+    "Hirsutism",
+    "Hyperconvex nail",
+    "Hypospadias",
+    "Intellectual disability",
+    "Limb joint contracture",
+    "Low anterior hairline",
+    "Microcephaly",
+    "Neonatal hypotonia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

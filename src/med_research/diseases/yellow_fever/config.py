@@ -8,8 +8,26 @@ PIPELINE_LABEL = "ankylosing spondylitis (YELLOW_FEVER)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of ankylosing spondylitis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Elevated circulating alanine aminotransferase concentration",
+    "Fever",
+    "Increased circulating IgM level",
+    "Nausea",
+    "Viremia",
+    "Abdominal pain",
+    "Abnormal bleeding",
+    "Acute kidney injury",
+    "Arthralgia",
+    "Bradycardia",
+    "Chills",
+    "Elevated circulating aspartate aminotransferase concentration",
+    "Elevated circulating creatine kinase concentration",
+    "Elevated circulating creatinine concentration",
+    "Excessive bleeding after a venipuncture",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

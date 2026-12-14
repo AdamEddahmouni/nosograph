@@ -8,8 +8,13 @@ PIPELINE_LABEL = 'Koolen-de Vries syndrome due to 17q21.31 microdeletion syndrom
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Koolen-de Vries syndrome due to 17q21.31 microdeletion syndrome
-SYMPTOMS = []
+SYMPTOMS = [
+    "Intellectual disability",
+    "Small for gestational age",
+    "Long face",
+    "Feeding difficulties in infancy",
+    "Hypotonia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

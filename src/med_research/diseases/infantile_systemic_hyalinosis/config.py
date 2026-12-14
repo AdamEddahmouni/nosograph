@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (INFANTILE_SYSTEMIC_HYALINOSIS)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal dental morphology",
+    "Abnormality of the adrenal glands",
+    "Abnormality of the gastrointestinal tract",
+    "Abnormality of the musculature",
+    "Aplasia/Hypoplasia of the thymus",
+    "Brachydactyly",
+    "Camptodactyly of finger",
+    "Chronic diarrhea",
+    "Coarse facial features",
+    "Failure to thrive",
+    "Feeding difficulties",
+    "Gingival overgrowth",
+    "Growth delay",
+    "Hyperpigmentation of the skin",
+    "Hypotonia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

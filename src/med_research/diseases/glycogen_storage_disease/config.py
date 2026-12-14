@@ -8,8 +8,22 @@ PIPELINE_LABEL = "disorder of glycogen metabolism (GLYCOGEN_STORAGE_DISEASE)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of disorder of glycogen metabolism
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cognitive impairment",
+    "Full cheeks",
+    "Hyperlipidemia",
+    "Hyperuricemia",
+    "Hypoglycemia",
+    "Hypotonia",
+    "Recurrent infections",
+    "Recurrent respiratory infections",
+    "Seizure",
+    "Short stature",
+    "Xanthomatosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

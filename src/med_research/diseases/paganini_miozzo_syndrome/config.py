@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Paganini-Miozzo syndrome (PAGANINI_MIOZZO_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Paganini-Miozzo syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0026724.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Deeply set eye",
+    "Delayed ability to walk",
+    "Delayed speech and language development",
+    "Downslanted palpebral fissures",
+    "Downturned corners of mouth",
+    "Febrile seizure (within the age range of 3 months to 6 years)",
+    "Feeding difficulties",
+    "Global developmental delay",
+    "High myopia",
+    "Hyperalaninemia",
+    "Increased circulating lactate concentration",
+    "Large forehead",
+    "Lateral ventricle dilatation",
+    "Low-set ears",
+    "Malar flattening",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

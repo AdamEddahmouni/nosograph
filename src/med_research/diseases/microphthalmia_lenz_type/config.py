@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'eye disease (MICROPHTHALMIA_LENZ_TYPE)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of eye disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Microphthalmia",
+    "Abnormal dental morphology",
+    "Abnormal pinna morphology",
+    "Abnormality of the dentition",
+    "Camptodactyly of finger",
+    "Chorioretinal coloboma",
+    "Clinodactyly of the 5th finger",
+    "Complete duplication of thumb phalanx",
+    "Cryptorchidism",
+    "Finger syndactyly",
+    "Glaucoma",
+    "Hydronephrosis",
+    "Hydroureter",
+    "Hypospadias",
+    "Intellectual disability",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

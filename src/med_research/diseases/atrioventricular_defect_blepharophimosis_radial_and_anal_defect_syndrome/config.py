@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'heart disease (ATRIOVENTRICULAR_DEFECT_BLEPHAROPHIMOSIS_RADIAL
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of heart disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal cardiac septum morphology",
+    "Blepharophimosis",
+    "Intrauterine growth retardation",
+    "Microcephaly",
+    "Ocular albinism",
+    "Abnormality of the genitourinary system",
+    "Absent radius",
+    "Anal atresia",
+    "Anteriorly placed anus",
+    "Aplasia of the 1st metacarpal",
+    "Aplasia/Hypoplasia of the thumb",
+    "Clinodactyly of the 5th finger",
+    "Cupped ear",
+    "Hearing abnormality",
+    "Hypoplasia of the ulna",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

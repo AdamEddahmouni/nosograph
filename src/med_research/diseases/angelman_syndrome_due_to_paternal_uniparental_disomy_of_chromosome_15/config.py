@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'nervous system disease (ANGELMAN_SYNDROME_DUE_TO_PATERNAL_UNIP
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "EEG abnormality",
+    "Feeding difficulties",
+    "Global developmental delay",
+    "Hypopigmentation of hair",
+    "Hypopigmentation of the skin",
+    "Intellectual disability",
+    "Iris hypopigmentation",
+    "Lower limb hyperreflexia",
+    "Poor speech",
+    "Protruding tongue",
+    "Seizure",
+    "Tongue thrusting",
+    "Wide mouth",
+    "Widely spaced teeth",
+    "Abnormality of speech or vocalization",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

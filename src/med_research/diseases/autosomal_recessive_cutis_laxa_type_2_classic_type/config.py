@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'integumentary system disease (AUTOSOMAL_RECESSIVE_CUTIS_LAXA_T
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of integumentary system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal isoelectric focusing of serum transferrin",
+    "Abnormal subcutaneous fat tissue distribution",
+    "Anteverted nares",
+    "Broad nasal tip",
+    "Carious teeth",
+    "Coarse hair",
+    "Cutis laxa",
+    "Decreased muscle mass",
+    "Delayed speech and language development",
+    "Dementia",
+    "Downslanted palpebral fissures",
+    "Excessive wrinkled skin",
+    "Failure to thrive",
+    "Feeding difficulties",
+    "Floppy infant",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

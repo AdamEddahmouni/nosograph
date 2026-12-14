@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (SEVERE_INTELLECTUAL_DISABILITY_SHORT_STATURE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014238.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Aggressive behavior",
+    "Delayed ability to walk",
+    "Delayed speech and language development",
+    "Hyperactivity",
+    "Kyphoscoliosis",
+    "Microcephaly",
+    "Moderate intellectual disability",
+    "Motor stereotypy",
+    "Severe intellectual disability",
+    "Short stature",
+    "Dental malocclusion",
+    "Hallux valgus",
+    "Sleep disturbance",
+    "Anteverted ears",
+    "Deeply set eye",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

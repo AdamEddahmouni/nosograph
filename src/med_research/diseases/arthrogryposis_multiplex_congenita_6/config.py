@@ -8,8 +8,27 @@ PIPELINE_LABEL = 'arthrogryposis multiplex congenita 6 (ARTHROGRYPOSIS_MULTIPLEX
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of arthrogryposis multiplex congenita 6
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0030281.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Akinesia",
+    "Decreased fetal movement",
+    "Nemaline bodies",
+    "Respiratory failure",
+    "Arthrogryposis multiplex congenita",
+    "Polyhydramnios",
+    "Death in infancy",
+    "Neonatal death",
+    "Adducted thumb",
+    "Death in childhood",
+    "Large fontanelles",
+    "Hypospadias",
+    "Increased variability in muscle fiber diameter",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

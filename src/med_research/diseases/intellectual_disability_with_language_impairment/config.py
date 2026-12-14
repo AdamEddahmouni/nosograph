@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'intellectual disability with language impairment (INTELLECTUAL
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of intellectual disability with language impairment
-SYMPTOMS = []
+SYMPTOMS = [
+    "Self-injurious behavior",
+    "Speech apraxia",
+    "Delayed speech and language development",
+    "Enuresis",
+    "Motor stereotypy",
+    "Almond-shaped palpebral fissure",
+    "Attention deficit hyperactivity disorder",
+    "Frontal bossing",
+    "Global developmental delay",
+    "Compulsive behaviors",
+    "Drooling",
+    "Broad eyebrow",
+    "Open mouth",
+    "Prominent fingertip pads",
+    "Seizure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

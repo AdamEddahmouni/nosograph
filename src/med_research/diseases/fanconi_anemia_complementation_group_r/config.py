@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'immune system disease (FANCONI_ANEMIA_COMPLEMENTATION_GROUP_R)
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of immune system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014986.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent thumb",
+    "Agenesis of permanent teeth",
+    "Anal atresia",
+    "Chiari type I malformation",
+    "Chromosomal breakage induced by crosslinking agents",
+    "Delayed ability to walk",
+    "Growth delay",
+    "Hydrocephalus",
+    "Intellectual disability",
+    "Microcephaly",
+    "Microphthalmia",
+    "Nevus",
+    "Pelvic kidney",
+    "Radial ray deficiency",
+    "Scoliosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

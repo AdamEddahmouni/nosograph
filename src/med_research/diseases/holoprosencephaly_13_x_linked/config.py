@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'holoprosencephaly 13, X-linked (HOLOPROSENCEPHALY_13_X_LINKED)
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of holoprosencephaly 13, X-linked
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0026763.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Microcephaly",
+    "Cleft palate",
+    "Hearing impairment",
+    "Hypoplastic left ventricle",
+    "Micrognathia",
+    "Seizure",
+    "Thoracic hemivertebrae",
+    "Ventricular septal defect",
+    "Alobar holoprosencephaly",
+    "Microtia",
+    "Semilobar holoprosencephaly",
+    "Agenesis of corpus callosum",
+    "Aplasia of the nose",
+    "Butterfly vertebrae",
+    "Colpocephaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

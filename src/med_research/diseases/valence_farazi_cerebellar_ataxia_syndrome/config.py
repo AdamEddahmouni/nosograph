@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Valence-Farazi cerebellar ataxia syndrome (VALENCE_FARAZI_CERE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Valence-Farazi cerebellar ataxia syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0980707.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cerebellar dysplasia",
+    "Cerebellar hypoplasia",
+    "Congenital hip dislocation",
+    "Delayed ability to walk",
+    "Global developmental delay",
+    "Hypoplasia of the pons",
+    "Hypotonia",
+    "Mild intellectual disability",
+    "Nystagmus",
+    "Osteomalacia",
+    "Retrograde ejaculation",
+    "Severe periodontitis",
+    "Small posterior fossa",
+    "Specific learning disability",
+    "Thick corpus callosum",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

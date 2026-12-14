@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (SEVERE_FEEDING_DIFFICULTIES_FAILURE_TO_THRIV
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014205.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Autism",
+    "Breech presentation",
+    "Delayed speech and language development",
+    "Depressed nasal bridge",
+    "Epicanthus",
+    "Failure to thrive",
+    "Global developmental delay",
+    "Intellectual disability",
+    "Lateral ventricle dilatation",
+    "Metopic synostosis",
+    "Motor stereotypy",
+    "Nasogastric tube feeding",
+    "Periorbital fullness",
+    "Self-injurious behavior",
+    "Severe global developmental delay",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

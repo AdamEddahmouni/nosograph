@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (8P_INVERTED_DUPLICATION_DELETION_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal facial shape",
+    "Abnormality of chromosome segregation",
+    "Anteverted nares",
+    "Delayed speech and language development",
+    "Everted lower lip vermilion",
+    "Floppy infant",
+    "Frontal balding",
+    "Global developmental delay",
+    "Hypertonia",
+    "Intellectual disability",
+    "Intellectual disability, mild",
+    "Intellectual disability, severe",
+    "Macrotia",
+    "Pectus excavatum",
+    "Prominent forehead",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'laryngeal disease (LARYNGEAL_NEUROENDOCRINE_NEOPLASM)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of laryngeal disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Anorexia",
+    "Chronic fatigue",
+    "Chronic noninfectious lymphadenopathy",
+    "Dysphonia",
+    "Elevated calcitonin",
+    "Exertional dyspnea",
+    "Increased serum serotonin",
+    "Oral-pharyngeal dysphagia",
+    "Weight loss",
+    "Adrenocorticotropic hormone excess",
+    "Elevated carcinoembryonic antigen level",
+    "Inappropriate antidiuretic hormone secretion",
+    "Neoplasm of the larynx",
+    "Neuroendocrine neoplasm",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (VISS_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859177.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Aortic tortuosity",
+    "Arterial tortuosity",
+    "Ascending tubular aorta aneurysm",
+    "Increased circulating IgE concentration",
+    "Increased circulating IgG concentration",
+    "Motor delay",
+    "Aortic root aneurysm",
+    "Retrognathia",
+    "Hypotonia",
+    "Severely increased total eosinophil count",
+    "Decreased circulating IgA concentration",
+    "Dolichocephaly",
+    "Pes planus",
+    "Joint hypermobility",
+    "Global developmental delay",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

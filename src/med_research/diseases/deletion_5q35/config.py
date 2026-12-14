@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'deletion 5q35 (DELETION_5Q35)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of deletion 5q35
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal heart morphology",
+    "Epicanthus",
+    "Failure to thrive in infancy",
+    "Hypertelorism",
+    "Hypoplastic nipples",
+    "Hypotonia",
+    "Increased nuchal translucency",
+    "Kyphoscoliosis",
+    "Large fontanelles",
+    "Macrocephaly",
+    "Motor delay",
+    "Pectus carinatum",
+    "Postnatal growth retardation",
+    "Short neck",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

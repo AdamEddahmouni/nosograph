@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'phenotype (OLIVOPONTOCEREBELLAR_ATROPHY_DEAFNESS_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Ataxia",
+    "Cerebral cortical atrophy",
+    "Hearing impairment",
+    "Hyperreflexia",
+    "Ventriculomegaly",
+    "Nystagmus",
+    "Olivopontocerebellar atrophy",
+    "Abnormality of speech or vocalization",
+    "Chorioretinal coloboma",
+    "EEG abnormality",
+    "Hypertonia",
+    "Optic atrophy",
+    "Seizure",
+    "Strabismus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

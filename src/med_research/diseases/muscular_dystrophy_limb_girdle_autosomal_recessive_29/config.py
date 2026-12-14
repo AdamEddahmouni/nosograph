@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'muscular dystrophy, limb-girdle, autosomal recessive 29 (MUSCU
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of muscular dystrophy, limb-girdle, autosomal recessive 29
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0971171.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal muscle fiber morphology",
+    "Abnormal Z disk morphology",
+    "Accumulation of muscle fiber myotilin",
+    "Areflexia",
+    "Decreased fetal movement",
+    "Difficulty climbing stairs",
+    "Difficulty running",
+    "Elbow contracture",
+    "EMG: myopathic abnormalities",
+    "Hand muscle weakness",
+    "Increased endomysial connective tissue",
+    "Joint contracture",
+    "Proximal lower limb muscle weakness",
+    "Proximal upper limb muscle weakness",
+    "Restrictive ventilatory defect",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'peripheral neuropathy (ATTENUATED_CH_DIAK_HIGASHI_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of peripheral neuropathy
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of coagulation",
+    "Bruising susceptibility",
+    "Epistaxis",
+    "Generalized hypopigmentation",
+    "Gingival bleeding",
+    "Immunodeficiency",
+    "Intellectual disability",
+    "Ocular albinism",
+    "Peripheral neuropathy",
+    "Recurrent respiratory infections",
+    "Skin ulcer",
+    "Abnormality of extrapyramidal motor function",
+    "Abnormality of movement",
+    "Hypertonia",
+    "Incoordination",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

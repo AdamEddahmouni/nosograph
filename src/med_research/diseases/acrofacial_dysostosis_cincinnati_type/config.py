@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'acrofacial dysostosis Cincinnati type (ACROFACIAL_DYSOSTOSIS_C
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of acrofacial dysostosis Cincinnati type
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014651.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anomalous origin of right coronary artery from the pulmonary artery",
+    "Anteverted nares",
+    "Aortic aneurysm",
+    "Aqueductal stenosis",
+    "Aspiration",
+    "Atonic seizure",
+    "Bicuspid aortic valve",
+    "Bilateral choanal atresia",
+    "Bilateral cryptorchidism",
+    "Biventricular hypertrophy",
+    "Broad forehead",
+    "Calvarial skull defect",
+    "Cavum septum pellucidum",
+    "Cleft anterior mitral valve leaflet",
+    "Clinodactyly of the 5th finger",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

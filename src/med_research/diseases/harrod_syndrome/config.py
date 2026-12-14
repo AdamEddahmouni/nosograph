@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'Harrod syndrome (HARROD_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Harrod syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Arachnodactyly",
+    "Dental malocclusion",
+    "Failure to thrive",
+    "High palate",
+    "Hypotelorism",
+    "Intellectual disability",
+    "Intrauterine growth retardation",
+    "Long face",
+    "Long nose",
+    "Microcephaly",
+    "Narrow face",
+    "Narrow mouth",
+    "Pointed chin",
+    "Protruding ear",
+    "Abnormality of pelvic girdle bone morphology",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

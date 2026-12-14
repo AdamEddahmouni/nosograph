@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'inborn disorder of bile acid synthesis (INBORN_DISORDER_OF_BIL
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of inborn disorder of bile acid synthesis
-SYMPTOMS = []
+SYMPTOMS = [
+    "Steatorrhea",
+    "Ataxia",
+    "Autosomal recessive inheritance",
+    "Global developmental delay",
+    "Elevated circulating aspartate aminotransferase concentration",
+    "Dysmetria",
+    "Elevated circulating alanine aminotransferase concentration",
+    "Decreased circulating vitamin D concentration",
+    "Gait ataxia",
+    "Slurred speech",
+    "Vertical supranuclear gaze palsy",
+    "Mild intellectual disability",
+    "Delayed speech and language development",
+    "Hypolipidemia",
+    "Infantile onset",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

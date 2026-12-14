@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'squalene synthase deficiency (SQUALENE_SYNTHASE_DEFICIENCY)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of squalene synthase deficiency
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032566.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cerebral visual impairment",
+    "Constipation",
+    "Cutaneous photosensitivity",
+    "Decreased circulating LDL-C concentration",
+    "Dry skin",
+    "Elevated urinary mevalonate lactone level",
+    "Elevated urine 3-methyladipic acid level",
+    "Elevated urine mesaconic acid level",
+    "Failure to thrive in infancy",
+    "Gastrostomy tube feeding in infancy",
+    "Hypocholesterolemia",
+    "Increased circulating farnesol concentration",
+    "Intrauterine growth retardation",
+    "Irritability",
+    "Profound global developmental delay",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

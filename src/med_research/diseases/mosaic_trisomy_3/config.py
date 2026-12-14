@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'mosaic trisomy 3 (MOSAIC_TRISOMY_3)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of mosaic trisomy 3
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal pinna morphology",
+    "Prominent forehead",
+    "Short stature",
+    "Abnormal heart morphology",
+    "Arthralgia",
+    "Cleft palate",
+    "Coloboma",
+    "Failure to thrive in infancy",
+    "Glaucoma",
+    "Hearing impairment",
+    "Hip dislocation",
+    "Intellectual disability",
+    "Intractable diarrhea",
+    "Intrauterine growth retardation",
+    "Joint hypermobility",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Chagas disease (CHAGAS_DISEASE)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Chagas disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abdominal pain",
+    "Arrhythmia",
+    "Autoimmune antibody positivity",
+    "Cardiomyopathy",
+    "Cough",
+    "Diarrhea",
+    "Dyspnea",
+    "Edema",
+    "Fever",
+    "Headache",
+    "Hepatomegaly",
+    "Localized skin lesion",
+    "Lymphadenopathy",
+    "Myalgia",
+    "Myocarditis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

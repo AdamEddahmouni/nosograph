@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (CHARCOT_MARIE_TOOTH_DISEASE_DOMINANT_INTERME
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0036484.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Hyporeflexia",
+    "Pes cavus",
+    "Lower limb muscle weakness",
+    "Falls",
+    "Gait disturbance",
+    "Hearing impairment",
+    "Lower limb amyotrophy",
+    "Peripheral neuropathy",
+    "Areflexia",
+    "Ataxia",
+    "Babinski sign",
+    "Distal muscle weakness",
+    "Distal sensory impairment",
+    "Elevated circulating creatine kinase activity",
+    "Gowers sign",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'pemphigus vegetans (PEMPHIGUS_VEGETANS)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of pemphigus vegetans
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Anti-desmoglein-1 antibody positivity",
+    "Anti-desmoglein-3 antibody positivity",
+    "Abnormal lip morphology",
+    "Abnormal tongue morphology",
+    "Anti-desmocollin antibody positivity",
+    "Exuberant granulation tissue",
+    "Hyperkeratosis",
+    "Intra-epidermal blistering",
+    "Maceration",
+    "Oral mucosal blisters",
+    "Pain",
+    "Papulovesicular eruption",
+    "Pustule",
+    "Skin erosion",
+    "Skin plaque",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

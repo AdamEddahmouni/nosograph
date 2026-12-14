@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'spondyloepimetaphyseal dysplasia, Li-Shao-Li type (SPONDYLOEPI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of spondyloepimetaphyseal dysplasia, Li-Shao-Li type
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0976230.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal vertebral epiphysis morphology",
+    "Biconcave vertebral bodies",
+    "Broad femoral neck",
+    "Hyperostosis",
+    "Irregular vertebral endplates",
+    "Narrow iliac wing",
+    "Sclerotic vertebral endplates",
+    "Scoliosis",
+    "Short femoral neck",
+    "Waddling gait",
+    "Arthralgia",
+    "Joint swelling",
+    "Limitation of joint mobility",
+    "Platyspondyly",
+    "Reduced bone mineral density",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

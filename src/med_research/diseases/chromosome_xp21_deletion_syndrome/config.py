@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'metabolic disease (CHROMOSOME_XP21_DELETION_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of metabolic disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Adrenal insufficiency",
+    "Elevated circulating creatine kinase concentration",
+    "Global developmental delay",
+    "Growth delay",
+    "Hypertriglyceridemia",
+    "Hypogonadotropic hypogonadism",
+    "Intellectual disability",
+    "Ketoacidosis",
+    "Myopathy",
+    "Nausea and vomiting",
+    "Neonatal hypotonia",
+    "Osteoporosis",
+    "Primary adrenal insufficiency",
+    "Reduced bone mineral density",
+    "Spasticity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

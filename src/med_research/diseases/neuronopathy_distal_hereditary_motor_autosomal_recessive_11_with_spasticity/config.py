@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neuronopathy, distal hereditary motor, autosomal recessive 11,
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neuronopathy, distal hereditary motor, autosomal recessive 11, with spasticity
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0971150.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent Achilles reflex",
+    "Babinski sign",
+    "Distal lower limb amyotrophy",
+    "Distal lower limb muscle weakness",
+    "Distal upper limb muscle weakness",
+    "Elevated circulating creatine kinase activity",
+    "Frequent falls",
+    "Gait disturbance",
+    "Hyperreflexia",
+    "Lower limb spasticity",
+    "Motor delay",
+    "Spastic gait",
+    "Tip-toe gait",
+    "Distal upper limb amyotrophy",
+    "Foot dorsiflexor weakness",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

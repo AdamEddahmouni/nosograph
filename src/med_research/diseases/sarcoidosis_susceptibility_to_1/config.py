@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'sarcoidosis, susceptibility to, 1 (SARCOIDOSIS_SUSCEPTIBILITY_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of sarcoidosis, susceptibility to, 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0008399.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal pulmonary interstitial morphology",
+    "Abnormal salivary gland morphology",
+    "Abnormal T cell physiology",
+    "Anorexia",
+    "Arthritis",
+    "Blurred vision",
+    "Bone cyst",
+    "Bronchiectasis",
+    "Chest pain",
+    "Chorioretinitis",
+    "Clubbing",
+    "Cough",
+    "Dyspnea",
+    "Elevated bronchoalveolar lavage fluid lymphocyte proportion",
+    "Elevated erythrocyte sedimentation rate",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

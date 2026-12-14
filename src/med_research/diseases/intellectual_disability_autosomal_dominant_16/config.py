@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'skeletal system disease (INTELLECTUAL_DISABILITY_AUTOSOMAL_DOM
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of skeletal system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013821.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Global developmental delay",
+    "Hypertrichosis",
+    "Intellectual disability",
+    "Short 5th finger",
+    "Short phalanx of the 5th toe",
+    "Long eyelashes",
+    "Thick lower lip vermilion",
+    "Microcephaly",
+    "Ptosis",
+    "Thick eyebrow",
+    "Hypotonia",
+    "Recurrent infections",
+    "Agenesis of corpus callosum",
+    "Scoliosis",
+    "Depressed nasal bridge",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

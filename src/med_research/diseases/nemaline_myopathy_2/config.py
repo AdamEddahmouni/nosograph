@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'nemaline myopathy 2 (NEMALINE_MYOPATHY_2)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nemaline myopathy 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009725.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Weakness of facial musculature",
+    "Foot dorsiflexor weakness",
+    "Myopathic facies",
+    "Nemaline bodies",
+    "Calf muscle pseudohypertrophy",
+    "Fatty replacement of skeletal muscle",
+    "High palate",
+    "Narrow mouth",
+    "Dysarthria",
+    "Frequent falls",
+    "Easy fatigability",
+    "Gait disturbance",
+    "Increased variability in muscle fiber diameter",
+    "Muscle fiber splitting",
+    "Rimmed vacuoles",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

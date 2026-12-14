@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'myopathy, sarcoplasmic body (MYOPATHY_SARCOPLASMIC_BODY)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of myopathy, sarcoplasmic body
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859530.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Elevated circulating creatine kinase activity",
+    "Proximal lower limb muscle weakness",
+    "Axial muscle weakness",
+    "Skeletal muscle atrophy",
+    "Weakness of the intrinsic hand muscles",
+    "Sarcoplasmic bodies",
+    "Centrally nucleated skeletal muscle fibers",
+    "Increased variability in muscle fiber diameter",
+    "Dysphagia",
+    "Respiratory insufficiency due to muscle weakness",
+    "Type 1 muscle fiber predominance",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

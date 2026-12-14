@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'posterior hypospadias (POSTERIOR_HYPOSPADIAS)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of posterior hypospadias
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Displacement of the urethral meatus",
+    "Cryptorchidism",
+    "Ventral shortening of foreskin",
+    "Abnormality of the endocrine system",
+    "Anal atresia",
+    "Androgen insufficiency",
+    "Anxiety",
+    "Bifid scrotum",
+    "Cleft palate",
+    "Congenital diaphragmatic hernia",
+    "Depression",
+    "Esophageal atresia",
+    "Micropenis",
+    "Omphalocele",
+    "Small for gestational age",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

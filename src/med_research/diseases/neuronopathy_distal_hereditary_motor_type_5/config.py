@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'neuromuscular disease (NEURONOPATHY_DISTAL_HEREDITARY_MOTOR_TY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neuromuscular disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cold-induced hand cramps",
+    "Distal amyotrophy",
+    "Distal lower limb muscle weakness",
+    "First dorsal interossei muscle atrophy",
+    "First dorsal interossei muscle weakness",
+    "Impaired vibratory sensation",
+    "Motor polyneuropathy",
+    "Thenar muscle atrophy",
+    "Thenar muscle weakness",
+    "Unsteady gait",
+    "Upper limb muscle weakness",
+    "Hammertoe",
+    "Hyperreflexia",
+    "Pes cavus",
+    "Pes valgus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

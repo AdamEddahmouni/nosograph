@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (FACIAL_DYSMORPHISM_LENS_DISLOCATION_ANTERIOR
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011106.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Convex nasal ridge",
+    "Dental malocclusion",
+    "Downslanted palpebral fissures",
+    "Ectopia lentis",
+    "Lens subluxation",
+    "Malar flattening",
+    "Prominent nasal bridge",
+    "Prominent nose",
+    "Retrognathia",
+    "Spherophakia",
+    "Visual impairment",
+    "Anterior synechiae of the anterior chamber",
+    "Shallow anterior chamber",
+    "Long face",
+    "Cataract",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'familial colorectal cancer type X (FAMILIAL_COLORECTAL_CANCER_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of familial colorectal cancer type X
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abdominal pain",
+    "Constipation",
+    "Fatigue",
+    "Glioblastoma multiforme",
+    "Malabsorption",
+    "Weight loss",
+    "Anxiety",
+    "Attention deficit hyperactivity disorder",
+    "Atypical behavior",
+    "Depression",
+    "Gastrointestinal hemorrhage",
+    "Hypertonia",
+    "Hypotonia",
+    "Increased intracranial pressure",
+    "Irritability",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

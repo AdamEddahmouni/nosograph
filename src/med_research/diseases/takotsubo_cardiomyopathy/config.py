@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Takotsubo cardiomyopathy (TAKOTSUBO_CARDIOMYOPATHY)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Takotsubo cardiomyopathy
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Mildly reduced ejection fraction",
+    "Chest pain",
+    "Increased circulating troponin T concentration",
+    "Reduced contraction of the left ventricular apex",
+    "ST segment elevation",
+    "T-wave inversion",
+    "Abnormal B-type natriuretic peptide level",
+    "Angina pectoris",
+    "Decreased QRS voltage",
+    "Dilatation of the ventricular cavity",
+    "Dyspnea",
+    "Hypertension",
+    "Hypotension",
+    "Left ventricular apical dyskinesis",
+    "Low-output congestive heart failure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

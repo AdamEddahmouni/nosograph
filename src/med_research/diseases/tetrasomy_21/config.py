@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'tetrasomy 21 (TETRASOMY_21)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of tetrasomy 21
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Brachycephaly",
+    "Brachydactyly",
+    "Global developmental delay",
+    "Hypotonia",
+    "Intellectual disability",
+    "Microcephaly",
+    "Protruding tongue",
+    "Round face",
+    "Single transverse palmar crease",
+    "Thickened nuchal skin fold",
+    "Upslanted palpebral fissure",
+    "Complete atrioventricular canal defect",
+    "Depressed nasal bridge",
+    "Hypertelorism",
+    "Macroglossia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

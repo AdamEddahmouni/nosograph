@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'immune system disease (ECTODERMAL_DYSPLASIA_AND_IMMUNE_DEFICIE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of immune system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal immunoglobulin level",
+    "Conical tooth",
+    "Ectodermal dysplasia",
+    "Failure to thrive",
+    "Growth delay",
+    "Hypohidrosis",
+    "Recurrent bacterial infections",
+    "Sparse hair",
+    "Absent peripheral lymph nodes in presence of infection",
+    "Chronic diarrhea",
+    "Chronic mucocutaneous candidiasis",
+    "Increased B cell count",
+    "Increased T cell count",
+    "Inflammation of the large intestine",
+    "Recurrent mycobacterial infections",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

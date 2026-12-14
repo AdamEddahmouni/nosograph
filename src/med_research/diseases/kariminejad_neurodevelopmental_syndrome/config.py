@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Kariminejad neurodevelopmental syndrome (KARIMINEJAD_NEURODEVE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Kariminejad neurodevelopmental syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0975795.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal facial shape",
+    "Blue sclerae",
+    "Carious teeth",
+    "Cone-shaped epiphysis",
+    "Coxa valga",
+    "Deeply set eye",
+    "Delayed ability to walk",
+    "Delayed skeletal maturation",
+    "Delayed speech and language development",
+    "Diaphyseal undertubulation",
+    "Foam cells",
+    "Global developmental delay",
+    "Highly arched eyebrow",
+    "Hypertriglyceridemia",
+    "Hypotonia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

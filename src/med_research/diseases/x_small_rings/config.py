@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'X small rings (X_SMALL_RINGS)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of X small rings
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal facial shape",
+    "Anteverted nares",
+    "Aortic root aneurysm",
+    "Bicuspid aortic valve",
+    "Coarse facial features",
+    "Congenital stationary night blindness",
+    "Cutaneous syndactyly",
+    "Epicanthus",
+    "Feeding difficulties",
+    "Global developmental delay",
+    "Growth delay",
+    "Hypertelorism",
+    "Intellectual disability",
+    "Intellectual disability, severe",
+    "Long palpebral fissure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (RING_CHROMOSOME_22)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "2-3 toe syndactyly",
+    "Autistic behavior",
+    "Azoospermia",
+    "Bulbous nose",
+    "Delayed speech and language development",
+    "Developmental regression",
+    "Dolichocephaly",
+    "Edema",
+    "Epicanthus",
+    "Full cheeks",
+    "Gait ataxia",
+    "Generalized hypotonia",
+    "Global developmental delay",
+    "Growth delay",
+    "Impaired pain sensation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

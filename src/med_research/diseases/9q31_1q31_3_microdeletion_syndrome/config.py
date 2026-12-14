@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'developmental disorder of mental health (9Q31_1Q31_3_MICRODELE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of developmental disorder of mental health
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal facial shape",
+    "Aortic regurgitation",
+    "Bicuspid aortic valve",
+    "Broad chin",
+    "Broad nasal tip",
+    "Cervical kyphosis",
+    "Dilated cardiomyopathy",
+    "Flat face",
+    "Highly arched eyebrow",
+    "Hypercholesterolemia",
+    "Intellectual disability, mild",
+    "Mandibular prognathia",
+    "Mild global developmental delay",
+    "Overweight",
+    "Renovascular hypertension",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

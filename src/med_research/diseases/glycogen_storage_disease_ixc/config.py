@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'glycogen storage disease IXc (GLYCOGEN_STORAGE_DISEASE_IXC)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of glycogen storage disease IXc
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013091.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cirrhosis",
+    "Growth delay",
+    "Hepatomegaly",
+    "Increased hepatic glycogen content",
+    "Elevated circulating hepatic transaminase concentration",
+    "Hypotonia",
+    "Motor delay",
+    "Hypertriglyceridemia",
+    "Hypoglycemia",
+    "Increased circulating lactate concentration",
+    "Postnatal growth retardation",
+    "Bile duct proliferation",
+    "Fasting hypoglycemia",
+    "Ketosis",
+    "Lactic acidosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

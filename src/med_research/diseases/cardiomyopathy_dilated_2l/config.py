@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'cardiomyopathy, dilated, 2l (CARDIOMYOPATHY_DILATED_2L)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of cardiomyopathy, dilated, 2l
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0979236.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormality of the coagulation cascade",
+    "Cardiomegaly",
+    "Congestive heart failure",
+    "Dilated cardiomyopathy",
+    "Dyspnea",
+    "Elevated circulating aspartate aminotransferase concentration",
+    "Elevated circulating hepatic transaminase concentration",
+    "Feeding difficulties",
+    "Hepatomegaly",
+    "Intercostal retractions",
+    "Left atrial enlargement",
+    "Left ventricular dilatation",
+    "Left ventricular hypertrophy",
+    "Left ventricular noncompaction",
+    "Lethargy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

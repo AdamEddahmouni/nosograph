@@ -8,8 +8,23 @@ PIPELINE_LABEL = "Griscelli syndrome (GRISCELLI_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Griscelli syndrome
-SYMPTOMS = []
+SYMPTOMS = [
+    "Spasticity",
+    "White eyelashes",
+    "Seizure",
+    "Large clumps of pigment irregularly distributed along hair shaft",
+    "Progressive neurologic deterioration",
+    "MONDO_0019290",
+    "Global developmental delay",
+    "Reduced delayed hypersensitivity",
+    "Recurrent tonsillitis",
+    "Intellectual disability",
+    "Immunodeficiency",
+    "Melanin pigment aggregation in hair shafts",
+    "Autosomal recessive inheritance",
+    "Death in childhood",
+    "White eyebrow",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

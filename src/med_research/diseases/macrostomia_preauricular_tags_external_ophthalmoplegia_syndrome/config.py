@@ -8,8 +8,19 @@ PIPELINE_LABEL = 'macrostomia-preauricular tags-external ophthalmoplegia syndrom
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of macrostomia-preauricular tags-external ophthalmoplegia syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of mouth shape",
+    "Ophthalmoplegia",
+    "Preauricular pit",
+    "Preauricular skin tag",
+    "Ptosis",
+    "Hypertelorism",
+    "Underdeveloped tragus",
+    "Wide mouth",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

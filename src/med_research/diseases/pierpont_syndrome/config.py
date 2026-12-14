@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'developmental disorder of mental health (PIERPONT_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of developmental disorder of mental health
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011213.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Broad nasal tip",
+    "Cryptorchidism",
+    "Deep palmar crease",
+    "Deep plantar creases",
+    "Delayed speech and language development",
+    "Hearing impairment",
+    "High anterior hairline",
+    "Hypotonia",
+    "Intellectual disability",
+    "Large fleshy ears",
+    "Malar flattening",
+    "Prominent fingertip pads",
+    "Short finger",
+    "Short stature",
+    "Short toe",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

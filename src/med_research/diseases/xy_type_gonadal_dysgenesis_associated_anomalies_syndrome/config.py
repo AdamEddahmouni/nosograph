@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'endocrine system disease (XY_TYPE_GONADAL_DYSGENESIS_ASSOCIATE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of endocrine system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal hair pattern",
+    "Abnormality of the ureter",
+    "Atresia of the external auditory canal",
+    "Bilateral single transverse palmar creases",
+    "Biparietal narrowing",
+    "Brachydactyly",
+    "Broad thumb",
+    "Delayed skeletal maturation",
+    "Gonadal dysgenesis",
+    "Intellectual disability, mild",
+    "Large hands",
+    "Mild global developmental delay",
+    "Polycystic ovaries",
+    "Preauricular pit",
+    "Umbilical hernia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

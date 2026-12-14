@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Intrahepatic cholestasis of pregnancy (INTRAHEPATIC_CHOLESTASI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Intrahepatic cholestasis of pregnancy
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Increased serum bile acid concentration",
+    "Pruritus",
+    "Abnormality of the digestive system",
+    "Elevated circulating hepatic transaminase concentration",
+    "Insomnia",
+    "Abnormal circulating interleukin concentration",
+    "Abnormal pineal melatonin secretion",
+    "Depression",
+    "Elevated circulating alkaline phosphatase concentration",
+    "Hyperbilirubinemia",
+    "Meconium stained amniotic fluid",
+    "Neonatal respiratory distress",
+    "Palmar pruritus",
+    "Preeclampsia",
+    "Pruritus on foot",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

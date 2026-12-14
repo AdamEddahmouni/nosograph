@@ -8,8 +8,26 @@ PIPELINE_LABEL = "plague (PLAGUE)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of plague
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Fatigue",
+    "Fever",
+    "Lymphadenitis",
+    "Abnormal blistering of the skin",
+    "Anorexia",
+    "Anxiety",
+    "Bacteremia",
+    "Carbuncle",
+    "Chest pain",
+    "Chills",
+    "Conjunctival hyperemia",
+    "Delirium",
+    "Dry skin",
+    "Headache",
+    "Hepatomegaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

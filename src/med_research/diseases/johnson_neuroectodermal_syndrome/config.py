@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'integumentary system disease (JOHNSON_NEUROECTODERMAL_SYNDROME
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of integumentary system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Alopecia",
+    "Atresia of the external auditory canal",
+    "Conductive hearing impairment",
+    "Hypogonadism",
+    "Sparse hair",
+    "Absent eyebrow",
+    "Absent eyelashes",
+    "Carious teeth",
+    "Facial asymmetry",
+    "Facial palsy",
+    "Intellectual disability",
+    "Microtia",
+    "Protruding ear",
+    "Severe short stature",
+    "Anosmia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'motor neuron disease (MADRAS_MOTOR_NEURON_DISEASE)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of motor neuron disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Bulbar palsy",
+    "Sensorineural hearing impairment",
+    "Babinski sign",
+    "Distal amyotrophy",
+    "Distal muscle weakness",
+    "Hyperactive deep tendon reflexes",
+    "Limb fasciculations",
+    "Weak voice",
+    "Abnormal cerebellum morphology",
+    "Dysphagia",
+    "Optic atrophy",
+    "Reduced tendon reflexes",
+    "Schizophrenia",
+    "Tinnitus",
+    "Visual impairment",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

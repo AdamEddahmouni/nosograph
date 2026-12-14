@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'epilepsy (MOWAT_WILSON_SYNDROME_DUE_TO_MONOSOMY_2Q22)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of epilepsy
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal facial shape",
+    "Absent speech",
+    "Expressive language delay",
+    "Happy demeanor",
+    "Intellectual disability",
+    "Abnormal corpus callosum morphology",
+    "Abnormal heart morphology",
+    "Abnormal hippocampus morphology",
+    "Abnormal repetitive mannerisms",
+    "Abnormality of the genitourinary system",
+    "Aganglionic megacolon",
+    "Agenesis of corpus callosum",
+    "Atypical absence seizure",
+    "Bowel incontinence",
+    "Broad eyebrow",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

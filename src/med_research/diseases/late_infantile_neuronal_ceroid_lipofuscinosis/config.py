@@ -10,8 +10,18 @@ PIPELINE_LABEL = (
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of late infantile neuronal ceroid lipofuscinosis
-SYMPTOMS = []
+SYMPTOMS = [
+    "Slowly progressive",
+    "Hyperreflexia",
+    "Babinski sign",
+    "Spastic gait",
+    "Autosomal dominant inheritance",
+    "Abnormal upper motor neuron morphology",
+    "Spastic dysarthria",
+    "Spastic tetraparesis",
+    "Adult onset",
+    "Dysphagia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'epilepsy, X-linked 2, with or without impaired intellectual de
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of epilepsy, X-linked 2, with or without impaired intellectual development and dysmorphic features
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859564.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Intellectual disability",
+    "Micrognathia",
+    "Nystagmus",
+    "Bilateral tonic-clonic seizure",
+    "Narrow mouth",
+    "Down-sloping shoulders",
+    "Cleft palate",
+    "High palate",
+    "Generalized non-motor (absence) seizure",
+    "Long fingers",
+    "Retrognathia",
+    "Short neck",
+    "Low-set ears",
+    "Epileptic spasm",
+    "Focal impaired awareness seizure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

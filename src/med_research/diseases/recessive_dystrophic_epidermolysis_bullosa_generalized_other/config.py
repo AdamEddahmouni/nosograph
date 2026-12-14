@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'epidermolysis bullosa dystrophica (RECESSIVE_DYSTROPHIC_EPIDER
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of epidermolysis bullosa dystrophica
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal blistering of the skin",
+    "Abnormal circulating selenium concentration",
+    "Anemia",
+    "Atypical scarring of skin",
+    "Decreased body weight",
+    "Fragile skin",
+    "Growth delay",
+    "Abnormal esophagus morphology",
+    "Carious teeth",
+    "Chronic cutaneous wound",
+    "Constipation",
+    "Decreased circulating carnitine concentration",
+    "Decreased serum iron",
+    "Decreased serum zinc",
+    "Dysphagia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

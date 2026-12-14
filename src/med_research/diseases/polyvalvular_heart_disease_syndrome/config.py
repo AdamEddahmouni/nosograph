@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'cardiovascular disease (POLYVALVULAR_HEART_DISEASE_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of cardiovascular disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal heart valve morphology",
+    "Delayed skeletal maturation",
+    "Mitral valve prolapse",
+    "Short stature",
+    "Abnormal pinna morphology",
+    "Broad forehead",
+    "Dental crowding",
+    "Dolichocephaly",
+    "High palate",
+    "Intellectual disability",
+    "Long face",
+    "Low-set ears",
+    "Micrognathia",
+    "Prominent nose",
+    "Ptosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

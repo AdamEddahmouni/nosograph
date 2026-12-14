@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'skeletal system disease (FANCONI_ANEMIA_COMPLEMENTATION_GROUP_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of skeletal system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012565.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent thumb",
+    "Aplastic anemia",
+    "Cafe-au-lait spot",
+    "Chromosomal breakage induced by crosslinking agents",
+    "Ectopic kidney",
+    "Epicanthus",
+    "Hypertelorism",
+    "Postnatal growth retardation",
+    "Short neck",
+    "Small for gestational age",
+    "Microcephaly",
+    "Medulloblastoma",
+    "Microphthalmia",
+    "Nephroblastoma",
+    "Short thumb",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

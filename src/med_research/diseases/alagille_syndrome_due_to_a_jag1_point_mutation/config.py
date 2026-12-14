@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'biliary tract disease (ALAGILLE_SYNDROME_DUE_TO_A_JAG1_POINT_M
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of biliary tract disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0016862.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Broad forehead",
+    "Bulbous nose",
+    "Cholestasis",
+    "Concave nasal ridge",
+    "Deeply set eye",
+    "Delayed speech and language development",
+    "Elevated circulating hepatic transaminase concentration",
+    "Frontal bossing",
+    "Hypertelorism",
+    "Hypotonia",
+    "Long nose",
+    "Low-set ears",
+    "Peripheral pulmonary artery stenosis",
+    "Reduced number of intrahepatic bile ducts",
+    "Severe global developmental delay",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

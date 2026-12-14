@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (2P21_MICRODELETION_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cystinuria",
+    "Depressed nasal bridge",
+    "Failure to thrive",
+    "Frontal bossing",
+    "Global developmental delay",
+    "Growth delay",
+    "Hypernasal speech",
+    "Hypogonadism",
+    "Hypotonia",
+    "Intellectual disability, moderate",
+    "Long eyelashes",
+    "Mitochondrial respiratory chain defects",
+    "Nephrolithiasis",
+    "Posteriorly rotated ears",
+    "Hypocalcemia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

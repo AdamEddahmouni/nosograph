@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'immune system disease (LYMPHEDEMA_DISTICHIASIS_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of immune system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0007922.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Distichiasis",
+    "Kyphosis",
+    "Micrognathia",
+    "Cellulitis",
+    "Photophobia",
+    "Chylothorax",
+    "Microphthalmia",
+    "Ventricular septal defect",
+    "Webbed neck",
+    "Cleft palate",
+    "Tetralogy of Fallot",
+    "Ptosis",
+    "Cystic hygroma",
+    "Ectropion",
+    "Nonimmune hydrops fetalis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'autosomal recessive disease (EHLERS_DANLOS_SYNDROME_CLASSIC_LI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of autosomal recessive disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0054813.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Atrophic scars",
+    "Atypical scarring of skin",
+    "Bruising susceptibility",
+    "Cervical C2/C3 vertebral fusion",
+    "Chronic fatigue",
+    "Decreased dermal collagen",
+    "Generalized joint hypermobility",
+    "Hallux valgus",
+    "Hammertoe",
+    "Hip dislocation",
+    "Hyperextensible skin",
+    "Intermittent claudication",
+    "Joint hypermobility",
+    "Knee dislocation",
+    "Long uvula",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

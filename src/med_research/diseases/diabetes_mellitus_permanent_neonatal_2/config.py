@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'glucose metabolism disease (DIABETES_MELLITUS_PERMANENT_NEONAT
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of glucose metabolism disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0030087.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Global developmental delay",
+    "Hypsarrhythmia",
+    "Bilateral ptosis",
+    "Downturned corners of mouth",
+    "Flexion contracture",
+    "Bilateral tonic-clonic seizure",
+    "Myoclonic seizure",
+    "Prominent metopic ridge",
+    "Decreased circulating C-peptide concentration",
+    "Hyperglycemia",
+    "Ketoacidosis",
+    "Type I diabetes mellitus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

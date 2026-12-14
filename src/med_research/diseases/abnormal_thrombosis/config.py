@@ -8,8 +8,23 @@ PIPELINE_LABEL = "phenotype (ABNORMAL_THROMBOSIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+SYMPTOMS = [
+    "Autosomal recessive inheritance",
+    "Early young adult onset",
+    "Cardiac arrest",
+    "T-wave inversion",
+    "MONDO_0005009",
+    "Ventricular tachycardia",
+    "Premature ventricular contraction",
+    "Epsilon wave",
+    "Elevated circulating CK-MB concentration",
+    "Adult onset",
+    "Complete right bundle branch block",
+    "Dilatation of the ventricular cavity",
+    "Prolonged PR interval",
+    "Syncope",
+    "Right ventricular cardiomyopathy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (MICROCEPHALIC_PRIMORDIAL_DWARFISM_DUE_TO_RTT
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0018764.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal pyramidal sign",
+    "Decreased body weight",
+    "EEG abnormality",
+    "Microcephaly",
+    "Seizure",
+    "Short stature",
+    "Dysarthria",
+    "Polymicrogyria",
+    "Cerebellar atrophy",
+    "Flexion contracture",
+    "Spasticity",
+    "Agenesis of corpus callosum",
+    "Dysplastic corpus callosum",
+    "Lissencephaly",
+    "Delayed speech and language development",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

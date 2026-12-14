@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'brain disease (COMPLEX_CORTICAL_DYSPLASIA_WITH_OTHER_BRAIN_MAL
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of brain disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013541.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Delayed speech and language development",
+    "Intellectual disability",
+    "Strabismus",
+    "Axial hypotonia",
+    "Fusion of the caudate and putamen",
+    "Hypoplasia of the brainstem",
+    "Hypoplasia of the corpus callosum",
+    "Thin corpus callosum",
+    "Simplified gyral pattern",
+    "Frontal polymicrogyria",
+    "Nystagmus",
+    "Seizure",
+    "Spasticity",
+    "Agenesis of corpus callosum",
+    "Microcephaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,27 @@ PIPELINE_LABEL = 'chromosome 22q13 duplication syndrome (CHROMOSOME_22Q13_DUPLIC
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of chromosome 22q13 duplication syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014235.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bilateral tonic-clonic seizure",
+    "Anteverted nares",
+    "Attention deficit hyperactivity disorder",
+    "Bipolar affective disorder",
+    "Emotional lability",
+    "Epicanthus inversus",
+    "Global developmental delay",
+    "Impulsivity",
+    "Narrow nasal ridge",
+    "Short attention span",
+    "Status epilepticus",
+    "Upslanted palpebral fissure",
+    "Polyphagia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

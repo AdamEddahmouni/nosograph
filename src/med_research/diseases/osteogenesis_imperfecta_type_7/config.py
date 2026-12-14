@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'osteogenesis imperfecta type 7 (OSTEOGENESIS_IMPERFECTA_TYPE_7
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of osteogenesis imperfecta type 7
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012536.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Blue sclerae",
+    "Bowing of the legs",
+    "Coxa vara",
+    "Multiple prenatal fractures",
+    "Recurrent fractures",
+    "Rhizomelia",
+    "Vertebral compression fracture",
+    "Scoliosis",
+    "Protrusio acetabuli",
+    "Wormian bones",
+    "Absent pulmonary artery",
+    "Breech presentation",
+    "Crumpled long bones",
+    "Death in infancy",
+    "Decreased calvarial ossification",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

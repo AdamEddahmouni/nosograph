@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (DEAFNESS_EPIPHYSEAL_DYSPLASIA_SHORT_STATURE_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of femoral epiphysis",
+    "Hearing impairment",
+    "Short stature",
+    "Abnormal form of the vertebral bodies",
+    "Global developmental delay",
+    "Hyperlordosis",
+    "Inguinal hernia",
+    "Intellectual disability, mild",
+    "Myopia",
+    "Nasolacrimal duct obstruction",
+    "Pointed chin",
+    "Short neck",
+    "Short thorax",
+    "Triangular face",
+    "Umbilical hernia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (SHORT_RIB_THORACIC_DYSPLASIA_10_WITH_OR_WITH
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014284.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bell-shaped thorax",
+    "Brachydactyly",
+    "Cerebellar vermis hypoplasia",
+    "Cholestasis",
+    "Chronic kidney disease",
+    "Cone-shaped epiphyses of the phalanges of the hand",
+    "Genu valgum",
+    "Glucose intolerance",
+    "Hepatic failure",
+    "Hepatic fibrosis",
+    "Hepatomegaly",
+    "Hydrocephalus",
+    "Impaired glucose tolerance",
+    "Intellectual disability",
+    "Lateral clavicle hook",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

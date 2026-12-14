@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'central nervous system disease (9P13_MICRODELETION_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of central nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Anteverted nares",
+    "Attention deficit hyperactivity disorder",
+    "Atypical behavior",
+    "Bruxism",
+    "Microretrognathia",
+    "Mild global developmental delay",
+    "Myoclonus",
+    "Wide nasal bridge",
+    "Abnormality of cartilage of external ear",
+    "Brachycephaly",
+    "Esotropia",
+    "Hand tremor",
+    "Low-set ears",
+    "Short stature",
+    "Absent palmar crease",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

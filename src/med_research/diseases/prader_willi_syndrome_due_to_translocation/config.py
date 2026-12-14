@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'nervous system disease (PRADER_WILLI_SYNDROME_DUE_TO_TRANSLOCA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Feeding difficulties in infancy",
+    "Obesity",
+    "Poor suck",
+    "Weak cry",
+    "Abnormal facial shape",
+    "Abnormal temper tantrums",
+    "Almond-shaped palpebral fissure",
+    "Anterior pituitary hypoplasia",
+    "Decreased response to growth hormone stimulation test",
+    "Downturned corners of mouth",
+    "External genital hypoplasia",
+    "Hypogonadotropic hypogonadism",
+    "Intellectual disability, mild",
+    "Narrow forehead",
+    "Neonatal hypotonia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

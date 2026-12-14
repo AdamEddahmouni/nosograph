@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'nervous system disease (X_LINKED_CEREBRAL_CEREBELLAR_COLOBOMA_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal brainstem morphology",
+    "Abnormality of the cerebral cortex",
+    "Apneic episodes in infancy",
+    "Cerebellar vermis hypoplasia",
+    "Chorioretinal coloboma",
+    "Episodic tachypnea",
+    "Feeding difficulties",
+    "Floppy infant",
+    "Global developmental delay",
+    "Hydrocephalus",
+    "Intellectual disability",
+    "Low-set ears",
+    "Nasogastric tube feeding",
+    "Seizure",
+    "Ventriculomegaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

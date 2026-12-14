@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'tetraploidy syndrome (TETRAPLOIDY_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of tetraploidy syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of chromosome segregation",
+    "Biparietal narrowing",
+    "Convex nasal ridge",
+    "Intrauterine growth retardation",
+    "Microcephaly",
+    "Hypoplasia of the ear cartilage",
+    "Micrognathia",
+    "Radial club hand",
+    "Short philtrum",
+    "Aplasia/Hypoplasia affecting the eye",
+    "Aplasia/Hypoplasia of the lungs",
+    "Aplasia/Hypoplasia of the thymus",
+    "Chiari malformation",
+    "Cleft palate",
+    "Hydronephrosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

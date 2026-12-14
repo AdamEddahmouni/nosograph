@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'chromosome 16p11.2 duplication syndrome (CHROMOSOME_16P11_2_DU
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of chromosome 16p11.2 duplication syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013847.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Delayed speech and language development",
+    "Intellectual disability",
+    "Smooth philtrum",
+    "Microcephaly",
+    "Motor delay",
+    "Congenital diaphragmatic hernia",
+    "Deeply set eye",
+    "Flat face",
+    "Frontal bossing",
+    "Hypertelorism",
+    "Microtia",
+    "Short stature",
+    "Slender finger",
+    "Sparse eyebrow",
+    "Sparse eyelashes",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

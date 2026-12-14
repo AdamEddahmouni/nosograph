@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'pontocerebellar hypoplasia, type 11 (PONTOCEREBELLAR_HYPOPLASI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of pontocerebellar hypoplasia, type 11
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0054669.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cerebellar hypoplasia",
+    "Global developmental delay",
+    "Happy demeanor",
+    "Hypoplasia of the pons",
+    "Macrotia",
+    "Motor stereotypy",
+    "Severe intellectual disability",
+    "Spasticity",
+    "Bulbous nose",
+    "Autistic behavior",
+    "Hypoplasia of the corpus callosum",
+    "Coloboma",
+    "Strabismus",
+    "Pes planus",
+    "Agenesis of corpus callosum",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

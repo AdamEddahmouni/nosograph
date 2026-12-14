@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'peripheral nervous system disease (NEURALGIC_AMYOTROPHY)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of peripheral nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Arthralgia",
+    "EMG abnormality",
+    "Polyneuropathy",
+    "Upper limb amyotrophy",
+    "Upper limb muscle weakness",
+    "Upper limb pain",
+    "Paresthesia",
+    "Scapular winging",
+    "Sprengel anomaly",
+    "Abnormality of speech or vocalization",
+    "Acrocyanosis",
+    "Bifid uvula",
+    "Cleft palate",
+    "Epicanthus",
+    "Hypoesthesia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

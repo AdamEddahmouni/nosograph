@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'disorder of sex development-intellectual disability syndrome (
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of disorder of sex development-intellectual disability syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal hair pattern",
+    "Abnormality of the face",
+    "Deeply set eye",
+    "Downturned corners of mouth",
+    "Genu valgum",
+    "Hypogonadism",
+    "Hypoplasia of penis",
+    "Intellectual disability",
+    "Kyphosis",
+    "Low posterior hairline",
+    "Microtia",
+    "Posteriorly rotated ears",
+    "Reduced bone mineral density",
+    "Severe sensorineural hearing impairment",
+    "Short neck",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

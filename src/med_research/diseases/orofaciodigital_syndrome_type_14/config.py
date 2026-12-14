@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'bone disease (OROFACIODIGITAL_SYNDROME_TYPE_14)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of bone disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014413.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Broad hallux",
+    "Cerebellar vermis hypoplasia",
+    "CNS hypomyelination",
+    "Microcephaly",
+    "Micropenis",
+    "Microretrognathia",
+    "Partial agenesis of the corpus callosum",
+    "Postaxial hand polydactyly",
+    "Severe intellectual disability",
+    "Supernumerary tooth",
+    "Telecanthus",
+    "Trigonocephaly",
+    "Upslanted palpebral fissure",
+    "Aplasia of the epiglottis",
+    "Cleft lip",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

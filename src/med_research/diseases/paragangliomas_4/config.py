@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neoplasm (PARAGANGLIOMAS_4)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neoplasm
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0007273.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Extraadrenal pheochromocytoma",
+    "Paraganglioma of head and neck",
+    "Adrenal pheochromocytoma",
+    "Chemodectoma",
+    "Cranial nerve paralysis",
+    "Elevated urinary catecholamine level",
+    "Episodic paroxysmal anxiety",
+    "Gastrointestinal stroma tumor",
+    "Glomus jugular tumor",
+    "Hyperhidrosis",
+    "Hypertension associated with pheochromocytoma",
+    "Neuroblastoma",
+    "Palpitations",
+    "Paraganglioma",
+    "Pulsatile tinnitus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

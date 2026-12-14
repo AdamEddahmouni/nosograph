@@ -8,8 +8,27 @@ PIPELINE_LABEL = 'pituitary hormone deficiency, combined, 2 (PITUITARY_HORMONE_D
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of pituitary hormone deficiency, combined, 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009878.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Decreased circulating follicle stimulating hormone concentration",
+    "Decreased circulating luteinizing hormone level",
+    "Decreased thyroid-stimulating hormone level",
+    "Reduced circulating growth hormone concentration",
+    "Reduced circulating prolactin concentration",
+    "Adrenal insufficiency",
+    "Hypoglycemic seizures",
+    "Hypogonadism",
+    "Hypothyroidism",
+    "Neonatal hypoglycemia",
+    "Panhypopituitarism",
+    "Seizure",
+    "Short stature",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

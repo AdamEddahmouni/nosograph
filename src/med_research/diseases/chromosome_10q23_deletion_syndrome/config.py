@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (CHROMOSOME_10Q23_DELETION_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012830.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Arachnodactyly",
+    "Autism",
+    "Breast aplasia",
+    "Broad forehead",
+    "Contiguous gene syndrome",
+    "Deeply set eye",
+    "Expressive language delay",
+    "Global developmental delay",
+    "Hypertelorism",
+    "Macrocephaly",
+    "Neurodevelopmental delay",
+    "Receptive language delay",
+    "Smooth philtrum",
+    "Thin upper lip vermilion",
+    "Upslanted palpebral fissure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

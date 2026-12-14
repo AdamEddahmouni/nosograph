@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'deafness (DEAFNESS_CRANIOFACIAL_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of deafness
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal palate morphology",
+    "Bifid tongue",
+    "Facial asymmetry",
+    "Frontal bossing",
+    "Sensorineural hearing impairment",
+    "Short lingual frenulum",
+    "Temporal hypotrichosis",
+    "Underdeveloped nasal alae",
+    "Wide nasal bridge",
+    "Abnormality of the dentition",
+    "Deeply set eye",
+    "Patent ductus arteriosus",
+    "Short philtrum",
+    "Upslanted palpebral fissure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

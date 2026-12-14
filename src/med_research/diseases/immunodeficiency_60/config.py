@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'immunodeficiency 60 (IMMUNODEFICIENCY_60)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of immunodeficiency 60
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032723.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Chronic diarrhea",
+    "Decreased circulating IgA concentration",
+    "Decreased memory B cell proportion",
+    "Decreased total basophil count",
+    "Recurrent sinopulmonary infections",
+    "Bronchiectasis",
+    "Decreased circulating IgE concentration",
+    "Decreased circulating IgG concentration",
+    "Decreased circulating IgM concentration",
+    "Crohn's disease",
+    "Perinuclear antineutrophil antibody positivity",
+    "Ulcerative colitis",
+    "Colitis",
+    "Fever",
+    "Pancytopenia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,28 @@ PIPELINE_LABEL = 'familial Behcet-like autoinflammatory syndrome (FAMILIAL_BEHCE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of familial Behcet-like autoinflammatory syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0800045.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Oral ulcer",
+    "Genital ulcers",
+    "Polyarticular arthritis",
+    "Skin rash",
+    "Anterior uveitis",
+    "Antinuclear antibody positivity",
+    "Lupus anticoagulant",
+    "Colitis",
+    "Decreased total lymphocyte count",
+    "Recurrent fever",
+    "Chorea",
+    "Hemolytic anemia",
+    "Ileal ulcer",
+    "Thrombocytopenia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

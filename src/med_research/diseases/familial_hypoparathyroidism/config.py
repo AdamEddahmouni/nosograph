@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'endocrine system disease (FAMILIAL_HYPOPARATHYROIDISM)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of endocrine system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of calcium-phosphate metabolism",
+    "Hypocalcemia",
+    "Hypoparathyroidism",
+    "Myopathy",
+    "Seizure",
+    "Abnormality of dental enamel",
+    "Arrhythmia",
+    "Cataract",
+    "Cerebral calcification",
+    "Delayed eruption of teeth",
+    "Hyperphosphatemia",
+    "Hypocalcemic tetany",
+    "Muscle spasm",
+    "Muscle weakness",
+    "Cerebellar calcifications",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

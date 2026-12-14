@@ -8,8 +8,22 @@ PIPELINE_LABEL = 'dilatation of the sinus of Valsalva (DILATATION_OF_THE_SINUS_O
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of dilatation of the sinus of Valsalva
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Aortic regurgitation",
+    "Dyspnea",
+    "Heart murmur",
+    "Congestive heart failure",
+    "Cough",
+    "Edema",
+    "Bacterial endocarditis",
+    "Chest pain",
+    "Dilatation of the sinus of Valsalva",
+    "Oliguria",
+    "Stroke",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

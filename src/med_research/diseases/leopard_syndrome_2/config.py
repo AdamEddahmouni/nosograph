@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'LEOPARD syndrome 2 (LEOPARD_SYNDROME_2)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of LEOPARD syndrome 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012691.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal sternum morphology",
+    "Cafe-au-lait spot",
+    "Cubitus valgus",
+    "Curly hair",
+    "Depressed nasal bridge",
+    "Dolichocephaly",
+    "Downslanted palpebral fissures",
+    "Dry skin",
+    "Epicanthus",
+    "Hypertelorism",
+    "Hypertrophic cardiomyopathy",
+    "Low-set ears",
+    "Mandibular prognathia",
+    "Multiple lentigines",
+    "Short neck",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

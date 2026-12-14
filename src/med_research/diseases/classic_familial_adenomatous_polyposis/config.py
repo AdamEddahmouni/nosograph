@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (CLASSIC_FAMILIAL_ADENOMATOUS_POLYPOSIS)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Adenomatous colonic polyposis",
+    "Colon cancer",
+    "Colorectal polyposis",
+    "Congenital hypertrophy of retinal pigment epithelium",
+    "Desmoid tumors",
+    "Neoplasm of the gastrointestinal tract",
+    "Abnormality of the dentition",
+    "Constipation",
+    "Diarrhea",
+    "Duodenal polyposis",
+    "Multiple gastric polyps",
+    "Osteoma",
+    "Thyroid nodule",
+    "Abnormality of the cementum",
+    "Abnormality of the thyroid gland",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

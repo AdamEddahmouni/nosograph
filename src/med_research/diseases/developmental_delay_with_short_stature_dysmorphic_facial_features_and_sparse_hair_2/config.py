@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'developmental delay with short stature, dysmorphic facial feat
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of developmental delay with short stature, dysmorphic facial features, and sparse hair 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0100217.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Delayed gross motor development",
+    "Global developmental delay",
+    "Low-set ears",
+    "Notched primary central incisor",
+    "Prominent forehead",
+    "Short stature",
+    "Sparse scalp hair",
+    "Microcephaly",
+    "Adducted thumb",
+    "Brachydactyly",
+    "Delayed fine motor development",
+    "High anterior hairline",
+    "Hydrocele testis",
+    "Macrocephaly",
+    "Muscular ventricular septal defect",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

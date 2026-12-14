@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neuropathy, hereditary sensory and autonomic, type 2B (NEUROPA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neuropathy, hereditary sensory and autonomic, type 2B
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013142.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Acral ulceration",
+    "Acroosteolysis of distal phalanges (feet)",
+    "Frequent falls",
+    "Hyperactive deep tendon reflexes",
+    "Lower limb muscle weakness",
+    "Peripheral axonal neuropathy",
+    "Scissor gait",
+    "Spasticity",
+    "Distal sensory impairment",
+    "Delayed ability to walk",
+    "Areflexia",
+    "Autoamputation of digits",
+    "Episodic hyperhidrosis",
+    "Hyporeflexia",
+    "Osteolytic defects of the phalanges of the hand",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

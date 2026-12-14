@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'developmental and speech delay due to SOX5 deficiency (DEVELOP
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of developmental and speech delay due to SOX5 deficiency
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Delayed speech and language development",
+    "Hyperplasia of the maxilla",
+    "2-3 toe syndactyly",
+    "Abnormality of brain morphology",
+    "Anxiety",
+    "Dental crowding",
+    "Exaggerated median tongue furrow",
+    "Exotropia",
+    "Frontal bossing",
+    "Hypotonia",
+    "Lumbar hyperlordosis",
+    "Myopia",
+    "Narrow palate",
+    "Optic atrophy",
+    "Pectus carinatum",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

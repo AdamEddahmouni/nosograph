@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'pontocerebellar hypoplasia, type 1D (PONTOCEREBELLAR_HYPOPLASI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of pontocerebellar hypoplasia, type 1D
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0054844.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Generalized hypotonia",
+    "Global developmental delay",
+    "Weak cry",
+    "Axial hypotonia",
+    "Generalized muscle weakness",
+    "High palate",
+    "Poor head control",
+    "Adducted thumb",
+    "Appendicular hypotonia",
+    "Brisk reflexes",
+    "Cerebellar atrophy",
+    "Cerebral cortical atrophy",
+    "Congenital nystagmus",
+    "Decreased fetal movement",
+    "Esotropia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

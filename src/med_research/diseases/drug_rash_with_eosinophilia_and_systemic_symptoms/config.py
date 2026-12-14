@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'drug rash with eosinophilia and systemic symptoms (DRUG_RASH_W
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of drug rash with eosinophilia and systemic symptoms
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Angioedema",
+    "Cardiac arrest",
+    "Erythema",
+    "Erythroderma",
+    "Fever",
+    "Immunologic hypersensitivity",
+    "Infectious encephalitis",
+    "Lymphadenopathy",
+    "Macule",
+    "Skin rash",
+    "Thyroiditis",
+    "Weight loss",
+    "Elevated circulating hepatic transaminase concentration",
+    "Interstitial pneumonitis",
+    "Lymphocytosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

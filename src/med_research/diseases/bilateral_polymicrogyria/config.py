@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'nervous system disease (BILATERAL_POLYMICROGYRIA)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Seizure",
+    "Abnormal pyramidal sign",
+    "Aplasia/Hypoplasia of the brainstem",
+    "Aplasia/Hypoplasia of the cerebral white matter",
+    "Cerebellar ataxia associated with quadrupedal gait",
+    "Cerebellar atrophy",
+    "Cognitive impairment",
+    "Delayed speech and language development",
+    "Dyslexia",
+    "Esotropia",
+    "Focal-onset seizure",
+    "Functional motor deficit",
+    "Global developmental delay",
+    "Intellectual disability, mild",
+    "Intellectual disability, moderate",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

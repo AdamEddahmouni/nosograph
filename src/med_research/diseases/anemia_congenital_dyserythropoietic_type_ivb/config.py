@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'anemia, congenital dyserythropoietic, type IVb (ANEMIA_CONGENI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of anemia, congenital dyserythropoietic, type IVb
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0975829.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Acute pancreatitis",
+    "Anemia",
+    "Anisocytosis",
+    "Anisopoikilocytosis",
+    "Cholelithiasis",
+    "Circulating nucleated red blood cells",
+    "Conjugated hyperbilirubinemia",
+    "Decreased circulating haptoglobin concentration",
+    "Decreased mean corpuscular hemoglobin concentration",
+    "Elevated circulating erythropoietin concentration",
+    "Erythroid dysplasia",
+    "Erythroid hyperplasia",
+    "Fatigue",
+    "Hemoglobin Barts",
+    "Hemolytic anemia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

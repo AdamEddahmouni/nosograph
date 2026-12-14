@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (CHROMOSOME_3Q29_MICRODELETION_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012269.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Aggressive behavior",
+    "Anxiety",
+    "Autism",
+    "Clinodactyly of the 5th finger",
+    "Failure to thrive",
+    "Gait ataxia",
+    "Global developmental delay",
+    "Hyperactivity",
+    "Intellectual disability",
+    "Long face",
+    "Long fingers",
+    "Low-set ears",
+    "Macrotia",
+    "Microcephaly",
+    "Motor stereotypy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

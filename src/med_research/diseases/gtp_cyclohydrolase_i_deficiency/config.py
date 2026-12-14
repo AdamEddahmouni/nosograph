@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'genetic disorder (GTP_CYCLOHYDROLASE_I_DEFICIENCY)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+SYMPTOMS = [
+    "Poor suck",
+    "Excessive salivation",
+    "Increased CSF phenylalanine concentration",
+    "Lethargy",
+    "Global developmental delay",
+    "Tremor",
+    "Abnormality of eye movement",
+    "Generalized hypotonia",
+    "Severe muscular hypotonia",
+    "Hyperphenylalaninemia",
+    "Hypotonia",
+    "Hyperkinetic movements",
+    "Seizure",
+    "Choreoathetosis",
+    "Recurrent fever",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

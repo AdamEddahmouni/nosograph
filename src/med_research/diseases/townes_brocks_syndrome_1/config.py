@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Townes-Brocks syndrome 1 (TOWNES_BROCKS_SYNDROME_1)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Townes-Brocks syndrome 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0054581.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Microtia",
+    "Preauricular skin tag",
+    "Sensorineural hearing impairment",
+    "Broad thumb",
+    "Anal atresia",
+    "Preaxial hand polydactyly",
+    "Triphalangeal thumb",
+    "Global developmental delay",
+    "Atrial septal defect",
+    "Lop ear",
+    "Rectoperineal fistula",
+    "Rectovaginal fistula",
+    "Small for gestational age",
+    "Tethered cord",
+    "Hypospadias",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,22 @@ PIPELINE_LABEL = 'phenotype (CROSSED_POLYSYNDACTYLY)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Finger syndactyly",
+    "Postaxial hand polydactyly",
+    "Abnormal dermatoglyphics",
+    "Abnormality of the outer ear",
+    "Abnormality of the philtrum",
+    "Aplasia/Hypoplasia of the thumb",
+    "Depressed nasal bridge",
+    "Hearing abnormality",
+    "Hypoplasia of penis",
+    "Strabismus",
+    "Upslanted palpebral fissure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

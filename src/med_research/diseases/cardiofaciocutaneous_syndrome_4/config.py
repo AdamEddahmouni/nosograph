@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'cardiofaciocutaneous syndrome 4 (CARDIOFACIOCUTANEOUS_SYNDROME
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of cardiofaciocutaneous syndrome 4
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014114.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal aortic valve morphology",
+    "Cataract",
+    "Cerebellar hypoplasia",
+    "Curly hair",
+    "Decreased response to growth hormone stimulation test",
+    "Epicanthus",
+    "Heat intolerance",
+    "Hyperhidrosis",
+    "Hypotonia",
+    "Long face",
+    "Multiple lentigines",
+    "Myopia",
+    "Narrow face",
+    "Nystagmus",
+    "Optic nerve hypoplasia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Caroli Disease (CAROLI_DISEASE)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Caroli Disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cholestasis",
+    "Abdominal pain",
+    "Cholangitis",
+    "Conjugated hyperbilirubinemia",
+    "Elevated circulating alkaline phosphatase concentration",
+    "Elevated gamma-glutamyltransferase level",
+    "Intrahepatic cholestasis",
+    "Jaundice",
+    "Abdominal rigidity",
+    "Anorexia",
+    "Ascites",
+    "Chills",
+    "Cholelithiasis",
+    "Cirrhosis",
+    "Conjunctival icterus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

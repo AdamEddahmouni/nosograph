@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Marburg hemorrhagic fever (MARBURG_HEMORRHAGIC_FEVER)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Marburg hemorrhagic fever
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Capillary leak",
+    "Increased circulating immunoglobulin concentration",
+    "Leukopenia",
+    "Lymphopenia",
+    "Viremia",
+    "Abdominal pain",
+    "Abnormal bleeding",
+    "Abnormal lymphocyte morphology",
+    "Abnormal number of granulocyte precursors",
+    "Anorexia",
+    "Chills",
+    "Conjunctival hyperemia",
+    "Diarrhea",
+    "Fever",
+    "Headache",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

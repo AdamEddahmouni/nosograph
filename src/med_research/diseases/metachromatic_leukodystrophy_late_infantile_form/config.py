@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (METACHROMATIC_LEUKODYSTROPHY_LATE_INFANTILE_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Clumsiness",
+    "Decreased nerve conduction velocity",
+    "Developmental regression",
+    "Dysarthria",
+    "Dystonia",
+    "EMG: chronic denervation signs",
+    "Frequent falls",
+    "Gait ataxia",
+    "Generalized hypotonia",
+    "Hyporeflexia",
+    "Increased CSF protein concentration",
+    "Leukodystrophy",
+    "Muscle weakness",
+    "Optic atrophy",
+    "Progressive gait ataxia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'microcephaly 31, primary, autosomal recessive (MICROCEPHALY_31
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of microcephaly 31, primary, autosomal recessive
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0980991.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anemia",
+    "Anti-thyroid peroxidase antibody positivity",
+    "Autoimmune hypoparathyroidism",
+    "Celiac disease",
+    "Decreased testicular size",
+    "Postnatal growth retardation",
+    "Secondary microcephaly",
+    "Seizure",
+    "Shawl scrotum",
+    "Short stature",
+    "Intellectual disability",
+    "Specific learning disability",
+    "Elevated circulating thyroid-stimulating hormone concentration",
+    "Abnormal cerebellar peduncle morphology",
+    "Delayed skeletal maturation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

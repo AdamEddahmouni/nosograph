@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'autosomal dominant Parkinson disease 8 (AUTOSOMAL_DOMINANT_PAR
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of autosomal dominant Parkinson disease 8
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011764.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bradykinesia",
+    "Dementia",
+    "Hyposmia",
+    "Lewy bodies",
+    "Parkinsonism",
+    "Parkinsonism with favorable response to dopaminergic medication",
+    "Postural instability",
+    "Resting tremor",
+    "Rigidity",
+    "Slowly progressive",
+    "Substantia nigra gliosis",
+    "Typified by incomplete penetrance",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

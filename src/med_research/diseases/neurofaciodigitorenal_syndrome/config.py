@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'neurofaciodigitorenal syndrome (NEUROFACIODIGITORENAL_SYNDROME
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurofaciodigitorenal syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal metacarpal morphology",
+    "Abnormal oral mucosa morphology",
+    "Abnormal pinna morphology",
+    "Abnormal tragus morphology",
+    "Abnormality of the antitragus",
+    "Atresia of the external auditory canal",
+    "Brachycephaly",
+    "Hypoplasia of the premaxilla",
+    "Hypotonia",
+    "Intellectual disability",
+    "Intrauterine growth retardation",
+    "Low-set ears",
+    "Prominent forehead",
+    "Prominent nasal bridge",
+    "Short stature",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

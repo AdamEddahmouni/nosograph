@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (XEROSIS_AND_GROWTH_FAILURE_WITH_IMMUNE_AND_P
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0957786.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Dry skin",
+    "Erythema",
+    "Feeding difficulties",
+    "Intrauterine growth retardation",
+    "Moderate to late preterm birth",
+    "Postnatal growth retardation",
+    "Atrial septal defect",
+    "Congenital nonbullous ichthyosiform erythroderma",
+    "Ectropion",
+    "Hyperreflexia",
+    "Eclabion",
+    "Encephalopathy",
+    "Long philtrum",
+    "Reduced bone mineral density",
+    "Retinopathy of prematurity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

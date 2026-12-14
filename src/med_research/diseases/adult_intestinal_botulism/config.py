@@ -8,8 +8,20 @@ PIPELINE_LABEL = 'bacterial disease (ADULT_INTESTINAL_BOTULISM)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of bacterial disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cerebral palsy",
+    "Cranial nerve paralysis",
+    "Diaphragmatic paralysis",
+    "Diplopia",
+    "Muscle weakness",
+    "Ptosis",
+    "Diarrhea",
+    "Dyspnea",
+    "Respiratory insufficiency due to muscle weakness",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

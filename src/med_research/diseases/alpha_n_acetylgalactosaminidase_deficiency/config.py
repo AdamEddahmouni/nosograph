@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (ALPHA_N_ACETYLGALACTOSAMINIDASE_DEFICIENCY)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Blindness",
+    "Developmental regression",
+    "Global developmental delay",
+    "Hearing impairment",
+    "Hypotonia",
+    "Intellectual disability",
+    "Oligosacchariduria",
+    "Spasticity",
+    "Cataract",
+    "Cerebellar hypoplasia",
+    "Cerebral cortical atrophy",
+    "Clonus",
+    "Coarse facial features",
+    "Nystagmus",
+    "Peripheral neuropathy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

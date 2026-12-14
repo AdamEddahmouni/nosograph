@@ -8,8 +8,16 @@ PIPELINE_LABEL = "Kimura disease (KIMURA_DISEASE)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Kimura disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Follicular hyperplasia",
+    "Increased circulating IgE concentration",
+    "Increased total eosinophil count",
+    "Lymphadenopathy",
+    "Abnormal salivary gland morphology",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

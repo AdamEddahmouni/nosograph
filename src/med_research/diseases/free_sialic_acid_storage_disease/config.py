@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (FREE_SIALIC_ACID_STORAGE_DISEASE)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal foot morphology",
+    "Abnormal pyramidal sign",
+    "Aplasia/Hypoplasia of the abdominal wall musculature",
+    "Ataxia",
+    "Gait disturbance",
+    "Global developmental delay",
+    "Hypotonia",
+    "Intellectual disability",
+    "Nystagmus",
+    "Spasticity",
+    "Abnormal facial shape",
+    "Abnormality of skin pigmentation",
+    "Abnormality of speech or vocalization",
+    "Abnormality of the upper limb",
+    "Ascites",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,27 @@ PIPELINE_LABEL = 'congenital bile acid synthesis defect 6 (CONGENITAL_BILE_ACID_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of congenital bile acid synthesis defect 6
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0015015.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Decreased circulating vitamin D concentration",
+    "Delayed speech and language development",
+    "Dysmetria",
+    "Elevated circulating alanine aminotransferase concentration",
+    "Elevated circulating aspartate aminotransferase concentration",
+    "Gait ataxia",
+    "Global developmental delay",
+    "Hypolipidemia",
+    "Mild intellectual disability",
+    "Slurred speech",
+    "Steatorrhea",
+    "Vertical supranuclear gaze palsy",
+    "Ataxia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

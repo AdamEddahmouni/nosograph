@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'specific granule deficiency 2 (SPECIFIC_GRANULE_DEFICIENCY_2)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of specific granule deficiency 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0044208.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent neutrophil specific granules",
+    "Amelogenesis imperfecta",
+    "Bone marrow maturation arrest",
+    "Conical tooth",
+    "Decreased total neutrophil count",
+    "Delayed umbilical cord separation",
+    "Failure to thrive",
+    "Intractable diarrhea",
+    "Recurrent pneumonia",
+    "Sepsis",
+    "Tooth malposition",
+    "Low-set ears",
+    "Hirsutism",
+    "Nail dysplasia",
+    "Sandal gap",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

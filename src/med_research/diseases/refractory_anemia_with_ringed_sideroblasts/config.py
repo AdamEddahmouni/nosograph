@@ -10,8 +10,26 @@ PIPELINE_LABEL = (
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of refractory anemia with ringed sideroblasts
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Anemia of inadequate production",
+    "Refractory anemia with ringed sideroblasts",
+    "Erythroid hyperplasia",
+    "Megaloblastic erythroid hyperplasia",
+    "Normochromic anemia",
+    "Normocytic anemia",
+    "Pallor",
+    "Abnormal fingernail morphology",
+    "Abnormal megakaryocyte morphology",
+    "Abnormal number of granulocyte precursors",
+    "Chronic infection",
+    "Dysplastic granulopoesis",
+    "Hepatomegaly",
+    "Hypochromic anemia",
+    "Hyposegmentation of neutrophil nuclei",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

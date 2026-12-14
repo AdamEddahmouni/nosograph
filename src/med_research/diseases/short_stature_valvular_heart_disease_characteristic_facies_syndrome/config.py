@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'phenotype (SHORT_STATURE_VALVULAR_HEART_DISEASE_CHARACTERISTIC
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal heart valve morphology",
+    "Abnormality of the dentition",
+    "Clinodactyly of the 5th finger",
+    "Delayed skeletal maturation",
+    "Dental crowding",
+    "Disproportionate short stature",
+    "High palate",
+    "Joint hypermobility",
+    "Large face",
+    "Mitral valve prolapse",
+    "Ptosis",
+    "Pulmonic stenosis",
+    "Small hand",
+    "Hypotonia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

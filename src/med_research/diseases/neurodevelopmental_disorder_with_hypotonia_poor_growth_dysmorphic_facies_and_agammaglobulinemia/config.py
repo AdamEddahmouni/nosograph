@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neurodevelopmental disorder with hypotonia, poor growth, dysmo
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurodevelopmental disorder with hypotonia, poor growth, dysmorphic facies, and agammaglobulinemia
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0976131.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal facial shape",
+    "Absent speech",
+    "Agammaglobulinemia",
+    "Axial hypotonia",
+    "Central hypothyroidism",
+    "Decreased body weight",
+    "Episodic vomiting",
+    "Global developmental delay",
+    "Hypoplasia of the thymus",
+    "Infantile spasms",
+    "Reduced eye contact",
+    "Respiratory failure",
+    "Respiratory insufficiency",
+    "Sepsis",
+    "Severe global developmental delay",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

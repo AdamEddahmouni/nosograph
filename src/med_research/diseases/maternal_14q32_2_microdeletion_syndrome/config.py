@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (MATERNAL_14Q32_2_MICRODELETION_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Coat hanger sign of ribs",
+    "Feeding difficulties",
+    "Global developmental delay",
+    "Polyhydramnios",
+    "Thoracic hypoplasia",
+    "Diastasis recti",
+    "Flexion contracture",
+    "Inguinal hernia",
+    "Joint hypermobility",
+    "Large placenta",
+    "Postnatal growth retardation",
+    "Respiratory failure",
+    "Umbilical hernia",
+    "Anteverted nares",
+    "Broad forehead",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,19 @@ PIPELINE_LABEL = 'retinopathy (OSTEOGENESIS_IMPERFECTA_RETINOPATHY_SEIZURES_INTE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of retinopathy
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the eye",
+    "Abnormality of vision",
+    "Intellectual disability",
+    "Optic atrophy",
+    "Recurrent fractures",
+    "Seizure",
+    "Severe global developmental delay",
+    "Wormian bones",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

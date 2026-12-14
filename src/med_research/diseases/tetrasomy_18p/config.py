@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'tetrasomy 18p (TETRASOMY_18P)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of tetrasomy 18p
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of neuronal migration",
+    "Abnormality of the face",
+    "Long philtrum",
+    "Microcephaly",
+    "Epicanthus",
+    "Posteriorly rotated ears",
+    "Achalasia",
+    "Downslanted palpebral fissures",
+    "Facial asymmetry",
+    "Gait disturbance",
+    "Intellectual disability",
+    "Large hands",
+    "Narrow mouth",
+    "Scoliosis",
+    "Seizure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

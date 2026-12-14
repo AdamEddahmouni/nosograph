@@ -8,8 +8,28 @@ PIPELINE_LABEL = 'FG syndrome 5 (FG_SYNDROME_5)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of FG syndrome 5
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010366.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anteverted nares",
+    "Chronic constipation",
+    "Depressed nasal bridge",
+    "Diastema",
+    "Epicanthus",
+    "Happy demeanor",
+    "Hypospadias",
+    "Hypotonia",
+    "Long philtrum",
+    "Metopic synostosis",
+    "Short nose",
+    "Strabismus",
+    "Trigonocephaly",
+    "Upslanted palpebral fissure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

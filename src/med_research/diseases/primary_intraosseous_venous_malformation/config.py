@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'epithelial neoplasm (PRIMARY_INTRAOSSEOUS_VENOUS_MALFORMATION)
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of epithelial neoplasm
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011744.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Diastasis recti",
+    "Ectopic tooth eruption",
+    "Facial asymmetry",
+    "Gingival bleeding",
+    "Hypochromic anemia",
+    "Supraumbilical raphe",
+    "Proptosis",
+    "Umbilical hernia",
+    "Visual loss",
+    "Elevated circulating alkaline phosphatase concentration",
+    "Increased intracranial pressure",
+    "Progressive",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'bone disease (CONGENITAL_SIALIDOSIS_TYPE_2)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of bone disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Ascites",
+    "Cataract",
+    "Cherry red spot of the macula",
+    "Coarse facial features",
+    "Dysostosis multiplex",
+    "Edema",
+    "Global developmental delay",
+    "Hearing impairment",
+    "Hepatosplenomegaly",
+    "Hypotonia",
+    "Low-set ears",
+    "Abnormal heart morphology",
+    "Abnormality of the kidney",
+    "Ataxia",
+    "Corneal opacity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

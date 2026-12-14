@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'eye disease (PTOSIS_UPPER_OCULAR_MOVEMENT_LIMITATION_ABSENCE_O
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of eye disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of eye movement",
+    "Absent eyelashes",
+    "Absent lacrimal punctum",
+    "Anteverted nares",
+    "Biparietal narrowing",
+    "Clinodactyly of the 5th finger",
+    "Highly arched eyebrow",
+    "Hypoplasia of the maxilla",
+    "Long philtrum",
+    "Ptosis",
+    "Telecanthus",
+    "Thick eyebrow",
+    "Abnormal pinna morphology",
+    "Microretrognathia",
+    "Posteriorly rotated ears",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

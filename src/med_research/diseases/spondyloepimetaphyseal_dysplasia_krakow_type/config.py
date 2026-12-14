@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'spondyloepimetaphyseal dysplasia, Krakow type (SPONDYLOEPIMETA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of spondyloepimetaphyseal dysplasia, Krakow type
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032571.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "2-3 toe syndactyly",
+    "Allergic rhinitis",
+    "Asthma",
+    "Brachydactyly",
+    "Bruising susceptibility",
+    "Chiari malformation",
+    "Clinodactyly of the 5th finger",
+    "Decreased circulating IgM concentration",
+    "Decreased circulating insulin-like growth factor 1 concentration",
+    "Delayed pubic bone ossification",
+    "Eczematoid dermatitis",
+    "Elbow contracture",
+    "Elevated circulating alkaline phosphatase concentration",
+    "Frontal bossing",
+    "Global developmental delay",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

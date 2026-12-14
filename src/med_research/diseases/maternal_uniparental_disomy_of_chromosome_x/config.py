@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (MATERNAL_UNIPARENTAL_DISOMY_OF_CHROMOSOME_X)
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of chromosome segregation",
+    "Agenesis of corpus callosum",
+    "Camptodactyly of finger",
+    "Congestive heart failure",
+    "Cubitus valgus",
+    "Depressed nasal bridge",
+    "Flexion contracture",
+    "Global developmental delay",
+    "Hepatic failure",
+    "Hypopigmentation of the skin",
+    "Intellectual disability",
+    "Inverted nipples",
+    "Low posterior hairline",
+    "Microcephaly",
+    "Predominantly lower limb lymphedema",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

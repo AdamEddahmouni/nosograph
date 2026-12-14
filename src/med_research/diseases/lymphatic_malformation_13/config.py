@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'lymphatic malformation 13 (LYMPHATIC_MALFORMATION_13)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of lymphatic malformation 13
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859379.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Ascites",
+    "Cavernous hemangioma",
+    "Chronic lung disease",
+    "Coarse facial features",
+    "Nonimmune hydrops fetalis",
+    "Pulmonary arterial hypertension",
+    "Retinopathy of prematurity",
+    "Single umbilical artery",
+    "Unilateral deafness",
+    "Fetal pleural effusion",
+    "Hemangioma",
+    "Atrial septal defect",
+    "Hydrocele testis",
+    "Hypertelorism",
+    "Mitral regurgitation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

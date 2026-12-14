@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'autosomal dominant Robinow syndrome 2 (AUTOSOMAL_DOMINANT_ROBI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of autosomal dominant Robinow syndrome 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014591.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Calvarial osteosclerosis",
+    "Depressed nasal bridge",
+    "Frontal bossing",
+    "Global developmental delay",
+    "High forehead",
+    "High palate",
+    "Hip dislocation",
+    "Hypoplasia of the radius",
+    "Limited hip extension",
+    "Low-set ears",
+    "Macrocephaly",
+    "Micropenis",
+    "Midface retrusion",
+    "Mixed hearing impairment",
+    "Oligodontia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

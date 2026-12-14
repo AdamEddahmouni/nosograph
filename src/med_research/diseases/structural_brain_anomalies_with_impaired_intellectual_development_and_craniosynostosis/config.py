@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (STRUCTURAL_BRAIN_ANOMALIES_WITH_IMPAIRED_INT
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032892.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Intellectual disability",
+    "Bicoronal synostosis",
+    "Strabismus",
+    "Downslanted palpebral fissures",
+    "High forehead",
+    "Hypoplasia of the pons",
+    "Microcephaly",
+    "Ptosis",
+    "Autistic behavior",
+    "Delayed closure of the anterior fontanelle",
+    "Lateral ventricle dilatation",
+    "Scoliosis",
+    "Spina bifida occulta",
+    "Agenesis of corpus callosum",
+    "Dandy-Walker malformation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

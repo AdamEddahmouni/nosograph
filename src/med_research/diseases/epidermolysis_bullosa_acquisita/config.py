@@ -8,8 +8,21 @@ PIPELINE_LABEL = "epidermolysis bullosa acquisita (EPIDERMOLYSIS_BULLOSA_ACQUISI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of epidermolysis bullosa acquisita
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal blistering of the skin",
+    "Abnormality of the hair",
+    "Milia",
+    "Abdominal pain",
+    "Atypical scarring of skin",
+    "Diabetes mellitus",
+    "Hyperpigmentation of the skin",
+    "Inflammation of the large intestine",
+    "Nail dystrophy",
+    "Pruritus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

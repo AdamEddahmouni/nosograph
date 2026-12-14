@@ -10,8 +10,26 @@ PIPELINE_LABEL = (
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of familial isolated restrictive cardiomyopathy
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal left ventricular function",
+    "Interstitial cardiac fibrosis",
+    "Left atrial enlargement",
+    "Pulmonary venous hypertension",
+    "Right atrial enlargement",
+    "Atrial fibrillation",
+    "Dyspnea",
+    "Hepatomegaly",
+    "Hypertrophic cardiomyopathy",
+    "Mitral regurgitation",
+    "Orthopnea",
+    "Peripheral edema",
+    "Postnatal growth retardation",
+    "Pulmonary edema",
+    "Recurrent respiratory infections",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

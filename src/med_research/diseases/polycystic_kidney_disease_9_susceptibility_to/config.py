@@ -8,8 +8,27 @@ PIPELINE_LABEL = 'polycystic kidney disease 9, susceptibility to (POLYCYSTIC_KID
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of polycystic kidney disease 9, susceptibility to
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0976267.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Polycystic kidney dysplasia",
+    "Multicystic kidney dysplasia",
+    "Hypertension",
+    "Stage 3 chronic kidney disease",
+    "Stage 2 chronic kidney disease",
+    "Inguinal hernia",
+    "Renal artery aneurysm",
+    "Ureteropelvic junction obstruction",
+    "Kidney stone",
+    "Hepatic cysts",
+    "Stage 5 chronic kidney disease",
+    "Stage 4 chronic kidney disease",
+    "Proteinuria",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

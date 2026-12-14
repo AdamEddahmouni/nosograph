@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'metabolic disease (CHILDHOOD_ENCEPHALOPATHY_DUE_TO_THIAMINE_PY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of metabolic disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013761.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Increased urine alpha-ketoglutarate concentration",
+    "Dystonia",
+    "Lactic acidosis",
+    "Episodic ataxia",
+    "Global developmental delay",
+    "Increased circulating lactate concentration",
+    "Increased CSF lactate",
+    "Spasticity",
+    "Gait disturbance",
+    "Clonic seizure",
+    "Delayed speech and language development",
+    "Developmental regression",
+    "Dysarthria",
+    "Dysphonia",
+    "Encephalopathy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

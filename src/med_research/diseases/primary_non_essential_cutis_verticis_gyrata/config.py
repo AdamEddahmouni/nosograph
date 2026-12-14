@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'integumentary system disease (PRIMARY_NON_ESSENTIAL_CUTIS_VERT
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of integumentary system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cutis gyrata of scalp",
+    "Abnormality of pattern visual evoked potentials",
+    "Abnormality of the forehead",
+    "Developmental cataract",
+    "Gliosis",
+    "Global developmental delay",
+    "Intellectual disability, borderline",
+    "Periventricular leukomalacia",
+    "Seizure",
+    "Atrial septal defect",
+    "Encephalopathy",
+    "Keloids",
+    "Microcephaly",
+    "Reduced visual acuity",
+    "Scoliosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

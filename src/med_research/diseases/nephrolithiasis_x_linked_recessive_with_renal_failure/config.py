@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'nephrolithiasis, X-linked recessive, with renal failure (NEPHR
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nephrolithiasis, X-linked recessive, with renal failure
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010687.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Chronic kidney disease",
+    "Glomerular sclerosis",
+    "Hypercalciuria",
+    "Kidney stone",
+    "Low-molecular-weight proteinuria",
+    "Microscopic hematuria",
+    "Nephrocalcinosis",
+    "Proximal tubulopathy",
+    "Renal insufficiency",
+    "Renal tubular atrophy",
+    "Tubulointerstitial fibrosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

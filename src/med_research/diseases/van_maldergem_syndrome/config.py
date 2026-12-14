@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (VAN_MALDERGEM_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal facial shape",
+    "Camptodactyly",
+    "Feeding difficulties in infancy",
+    "Floppy infant",
+    "Global developmental delay",
+    "Microtia",
+    "Abnormal trachea morphology",
+    "Conductive hearing impairment",
+    "Gastrostomy tube feeding in infancy",
+    "Intellectual disability, moderate",
+    "Large fontanelles",
+    "Micrognathia",
+    "Osteopenia",
+    "Renal hypoplasia",
+    "Syndactyly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'chromosome 19p13.13 deletion syndrome (CHROMOSOME_19P13_13_DEL
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of chromosome 19p13.13 deletion syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013336.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abdominal pain",
+    "Chiari type I malformation",
+    "Constipation",
+    "Delayed speech and language development",
+    "Diarrhea",
+    "Downslanted palpebral fissures",
+    "Feeding difficulties",
+    "Frontal bossing",
+    "Global developmental delay",
+    "Inverted nipples",
+    "Macrocephaly",
+    "Microcephaly",
+    "Nystagmus",
+    "Optic atrophy",
+    "Optic nerve hypoplasia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

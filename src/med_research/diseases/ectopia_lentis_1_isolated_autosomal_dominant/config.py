@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'eye disease (ECTOPIA_LENTIS_1_ISOLATED_AUTOSOMAL_DOMINANT)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of eye disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0007514.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Microspherophakia",
+    "Shallow anterior chamber",
+    "Ectopia lentis",
+    "Myopia",
+    "Striae distensae",
+    "Joint hypermobility",
+    "Reduced upper to lower segment ratio",
+    "Retinal detachment",
+    "Glaucoma",
+    "Arachnodactyly",
+    "High palate",
+    "Strabismus",
+    "Pectus excavatum",
+    "Tall stature",
+    "Mitral valve prolapse",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

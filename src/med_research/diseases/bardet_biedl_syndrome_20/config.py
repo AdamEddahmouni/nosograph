@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'ciliopathy (BARDET_BIEDL_SYNDROME_20)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of ciliopathy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0023670.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Astigmatism",
+    "Atrial septal defect",
+    "Borderline intellectual disability",
+    "Constriction of peripheral visual field",
+    "Delayed speech and language development",
+    "Elevated circulating hepatic transaminase concentration",
+    "Global developmental delay",
+    "Hypermetropia",
+    "Increased intracranial pressure",
+    "Nyctalopia",
+    "Obesity",
+    "Papilledema",
+    "Postaxial polydactyly",
+    "Proteinuria",
+    "Retinal vascular tortuosity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

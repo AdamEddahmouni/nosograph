@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'genetic disorder (FATAL_MULTIPLE_MITOCHONDRIAL_DYSFUNCTIONS_SY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+SYMPTOMS = [
+    "Strabismus",
+    "MONDO_0005712",
+    "Intrauterine growth retardation",
+    "Decreased activity of mitochondrial complex I",
+    "Ventriculomegaly",
+    "Axial hypotonia",
+    "Polymicrogyria",
+    "Opisthotonus",
+    "Absent speech",
+    "Autosomal recessive inheritance",
+    "MONDO_0001149",
+    "Myoclonus",
+    "Developmental regression",
+    "Facial paralysis",
+    "Hypertrophic cardiomyopathy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

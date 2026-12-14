@@ -8,8 +8,19 @@ PIPELINE_LABEL = 'heart disease (PROGRESSIVE_FAMILIAL_HEART_BLOCK)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of heart disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abdominal pain",
+    "Arrhythmia",
+    "Bundle branch block",
+    "Congestive heart failure",
+    "Dyspnea",
+    "Heart block",
+    "Syncope",
+    "Vertigo",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

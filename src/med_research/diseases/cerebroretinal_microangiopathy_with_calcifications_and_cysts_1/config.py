@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'cerebroretinal microangiopathy with calcifications and cysts 1
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of cerebroretinal microangiopathy with calcifications and cysts 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0024564.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cerebral calcification",
+    "Leukoencephalopathy",
+    "Intrauterine growth retardation",
+    "Pathologic fracture",
+    "Gastrointestinal telangiectasia",
+    "Anemia",
+    "Nail dystrophy",
+    "Premature graying of hair",
+    "Dermal translucency",
+    "Fine hair",
+    "Pulmonary fibrosis",
+    "Abnormal pyramidal sign",
+    "Abnormal pyramidal tract morphology",
+    "Abnormality of extrapyramidal motor function",
+    "Ataxia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

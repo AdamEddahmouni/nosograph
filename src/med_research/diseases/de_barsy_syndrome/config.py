@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (DE_BARSY_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Adducted thumb",
+    "Athetosis",
+    "Brachycephaly",
+    "Congenital hip dislocation",
+    "Corneal opacity",
+    "Coxa vara",
+    "Cutis laxa",
+    "Decreased fetal movement",
+    "Decreased muscle mass",
+    "Deeply set eye",
+    "Delayed closure of the anterior fontanelle",
+    "Delayed eruption of teeth",
+    "Delayed skeletal maturation",
+    "Delayed speech and language development",
+    "Dermal translucency",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

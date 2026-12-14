@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'immunodeficiency 121 with autoinflammation (IMMUNODEFICIENCY_1
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of immunodeficiency 121 with autoinflammation
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0971001.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormally low T cell receptor excision circle level",
+    "Decreased mitogen-induced T-cell proliferation",
+    "Decreased naive CD4+ T cell proportion",
+    "Decreased total B cell count",
+    "Decreased total T cell count",
+    "Diarrhea",
+    "Erythroderma",
+    "Immunodeficiency",
+    "Recurrent infections",
+    "Decreased circulating total IgG concentration",
+    "Failure to thrive",
+    "Increased CD4:CD8 ratio",
+    "Increased total eosinophil count",
+    "Alopecia",
+    "Recurrent oral thrush",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

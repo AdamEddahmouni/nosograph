@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'musculoskeletal system disease (X_LINKED_INTELLECTUAL_DISABILI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of musculoskeletal system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Brachycephaly",
+    "Bradycardia",
+    "Coarse facial features",
+    "Decreased fetal movement",
+    "Delayed speech and language development",
+    "Developmental stagnation",
+    "Diffuse cerebral atrophy",
+    "Flat occiput",
+    "Intellectual disability, moderate",
+    "Intellectual disability, severe",
+    "Microcephaly",
+    "Morning myoclonic jerks",
+    "Plagiocephaly",
+    "Prominent forehead",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

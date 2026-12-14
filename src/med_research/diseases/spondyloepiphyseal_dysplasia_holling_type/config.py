@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'spondyloepiphyseal dysplasia, Holling type (SPONDYLOEPIPHYSEAL
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of spondyloepiphyseal dysplasia, Holling type
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0979899.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bowing of the legs",
+    "Delayed ossification of carpal bones",
+    "Delayed ossification of pubic rami",
+    "Flat acetabular roof",
+    "Genu valgum",
+    "High forehead",
+    "Hypoplastic iliac wing",
+    "Metaphyseal cupping",
+    "Narrow chest",
+    "Narrow greater sciatic notch",
+    "Oligohydramnios",
+    "Ovoid vertebral bodies",
+    "Pectus excavatum",
+    "Platyspondyly",
+    "Postnatal growth retardation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

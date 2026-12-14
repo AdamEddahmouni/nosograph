@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'tuberous sclerosis 2 (TUBEROUS_SCLEROSIS_2)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of tuberous sclerosis 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013199.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absence of renal corticomedullary differentiation",
+    "Adenoma sebaceum",
+    "Dental enamel pits",
+    "Gingival fibromatosis",
+    "Hearing impairment",
+    "Seizure",
+    "Hypomelanotic macule",
+    "Subependymal nodules",
+    "Cortical tubers",
+    "Angiofibromas",
+    "Intellectual disability",
+    "Infantile spasms",
+    "Shagreen patch",
+    "Bradycardia",
+    "Renal angiomyolipoma",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

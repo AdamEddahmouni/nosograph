@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'developmental disorder of mental health (X_LINKED_INTELLECTUAL
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of developmental disorder of mental health
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Absent speech",
+    "Choreoathetosis",
+    "Dyskinesia",
+    "External ophthalmoplegia",
+    "Failure to thrive in infancy",
+    "Floppy infant",
+    "Global developmental delay",
+    "Hearing impairment",
+    "Intellectual disability",
+    "Poor head control",
+    "Poor suck",
+    "Secondary microcephaly",
+    "Short stature",
+    "Spasticity",
+    "Ankle flexion contracture",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

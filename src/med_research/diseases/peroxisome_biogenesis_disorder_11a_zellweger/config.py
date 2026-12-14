@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neuropathy (PEROXISOME_BIOGENESIS_DISORDER_11A_ZELLWEGER)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neuropathy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013949.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anteverted nares",
+    "Apnea",
+    "CNS hypomyelination",
+    "Decreased liver function",
+    "Depressed nasal bridge",
+    "Elevated circulating hepatic transaminase concentration",
+    "Failure to thrive",
+    "Floppy infant",
+    "Global developmental delay",
+    "High forehead",
+    "Large face",
+    "Large fontanelles",
+    "Lissencephaly",
+    "Multiple renal cysts",
+    "Polymicrogyria",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

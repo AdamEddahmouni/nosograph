@@ -8,8 +8,26 @@ PIPELINE_LABEL = "neovascular glaucoma (NEOVASCULAR_GLAUCOMA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neovascular glaucoma
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Iris neovascularization",
+    "Retinal vein occlusion",
+    "Visual loss",
+    "Abnormal optic nerve morphology",
+    "Abnormal uvea morphology",
+    "Abnormality of central retinal artery",
+    "Central retinal vein occlusion",
+    "Ocular hypertension",
+    "Ocular pain",
+    "Photophobia",
+    "Retinopathy",
+    "Visual acuity test abnormality",
+    "Abnormal anterior chamber morphology",
+    "Abnormality of the posterior segment of the globe",
+    "Conjunctival hyperemia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

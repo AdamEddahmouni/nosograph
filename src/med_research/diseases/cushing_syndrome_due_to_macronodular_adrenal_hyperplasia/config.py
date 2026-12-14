@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Cushing syndrome due to macronodular adrenal hyperplasia (CUSH
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Cushing syndrome due to macronodular adrenal hyperplasia
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Decreased circulating ACTH level",
+    "Moon facies",
+    "Abdominal obesity",
+    "Abnormal libido",
+    "Abnormal response to corticotropin releasing hormone stimulation test",
+    "Bruising susceptibility",
+    "Depression",
+    "Dorsocervical fat pad",
+    "Emotional lability",
+    "Glucose intolerance",
+    "Hirsutism",
+    "Hyperlipidemia",
+    "Hypertension",
+    "Increased circulating cortisol level",
+    "Increased urinary cortisol level",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

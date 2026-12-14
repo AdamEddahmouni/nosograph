@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'basal cell nevus syndrome 2 (BASAL_CELL_NEVUS_SYNDROME_2)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of basal cell nevus syndrome 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0958189.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Basal cell carcinoma",
+    "Macrocephaly",
+    "Papule",
+    "Plantar pits",
+    "Palmar pits",
+    "Angiofibromas",
+    "Calcification of falx cerebri",
+    "Frontal bossing",
+    "Hydrocephalus",
+    "Medulloblastoma",
+    "Meningioma",
+    "Migraine",
+    "Neurofibroma",
+    "Nevus",
+    "Vertigo",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'autoinflammation, panniculitis, and dermatosis syndrome, autos
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of autoinflammation, panniculitis, and dermatosis syndrome, autosomal dominant
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0700338.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abscess",
+    "Decreased circulating IgA concentration",
+    "Decreased circulating IgG concentration",
+    "Edema",
+    "Elevated circulating C-reactive protein concentration",
+    "Endocarditis",
+    "Erythema",
+    "Erythema nodosum",
+    "Fasciitis",
+    "Fever",
+    "Granuloma",
+    "Growth delay",
+    "Hepatitis",
+    "Hypotension",
+    "Increased circulating interleukin 1beta concentration",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

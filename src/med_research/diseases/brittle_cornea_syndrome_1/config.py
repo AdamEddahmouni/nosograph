@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'brittle cornea syndrome 1 (BRITTLE_CORNEA_SYNDROME_1)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of brittle cornea syndrome 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0024543.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal cornea morphology",
+    "Atypical scarring of skin",
+    "Blue sclerae",
+    "Congenital hip dislocation",
+    "Decreased corneal thickness",
+    "Dentinogenesis imperfecta",
+    "Disproportionate tall stature",
+    "Epicanthus",
+    "Hearing impairment",
+    "Joint hypermobility",
+    "Keratoconus",
+    "Keratoglobus",
+    "Macrocephaly",
+    "Mitral valve prolapse",
+    "Molluscoid pseudotumors",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

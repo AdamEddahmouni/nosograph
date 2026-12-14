@@ -8,8 +8,28 @@ PIPELINE_LABEL = 'immunodeficiency 14 (IMMUNODEFICIENCY_14)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of immunodeficiency 14
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014222.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Decreased circulating specific pneumococcal antibody concentration",
+    "Recurrent ear infections",
+    "Recurrent respiratory infections",
+    "Decreased circulating IgG2 concentration",
+    "Increased transitional B cell proportion",
+    "Increased circulating IgM concentration",
+    "Bronchiectasis",
+    "Lymphadenopathy",
+    "Decreased total T cell count",
+    "Splenomegaly",
+    "Decreased class-switched memory B cell proportion",
+    "Cellulitis",
+    "Immunodeficiency",
+    "Recurrent sinopulmonary infections",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

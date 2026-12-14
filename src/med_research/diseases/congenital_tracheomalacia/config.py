@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'congenital tracheomalacia (CONGENITAL_TRACHEOMALACIA)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of congenital tracheomalacia
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Anomalous tracheal cartilage",
+    "Tracheomalacia",
+    "Cough",
+    "Decreased peak expiratory flow",
+    "Laryngomalacia",
+    "Recurrent upper respiratory tract infections",
+    "Respiratory insufficiency",
+    "Stridor",
+    "Wheezing",
+    "Abnormal heart morphology",
+    "Abnormal pulmonary artery morphology",
+    "Cutis laxa",
+    "Cyanosis",
+    "Dyspnea",
+    "Esophageal atresia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

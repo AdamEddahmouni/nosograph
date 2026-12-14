@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'movement disorder (INTELLECTUAL_DISABILITY_HYPERKINETIC_MOVEME
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of movement disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cataract",
+    "Chorea",
+    "Exercise-induced muscle fatigue",
+    "Gait disturbance",
+    "Global developmental delay",
+    "Hyperkinetic movements",
+    "Intellectual disability",
+    "Limb-girdle muscular dystrophy",
+    "Myalgia",
+    "Myopathy",
+    "Progressive proximal muscle weakness",
+    "Scoliosis",
+    "Truncal ataxia",
+    "Cerebral atrophy",
+    "Floppy infant",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

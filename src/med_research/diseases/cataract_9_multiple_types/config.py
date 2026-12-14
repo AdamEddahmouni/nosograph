@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'cataract 9 multiple types (CATARACT_9_MULTIPLE_TYPES)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of cataract 9 multiple types
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011413.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Amblyopia",
+    "Cataract",
+    "Developmental cataract",
+    "Glaucoma",
+    "Iris coloboma",
+    "Microcornea",
+    "Microphthalmia",
+    "Nystagmus",
+    "Progressive cataract",
+    "Strabismus",
+    "Visual impairment",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

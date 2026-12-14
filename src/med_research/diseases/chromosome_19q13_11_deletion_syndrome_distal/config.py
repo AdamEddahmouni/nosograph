@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'chromosome 19q13.11 deletion syndrome, distal (CHROMOSOME_19Q1
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of chromosome 19q13.11 deletion syndrome, distal
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0700107.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Aplasia cutis congenita of scalp",
+    "Clinodactyly of the 5th finger",
+    "Feeding difficulties in infancy",
+    "Global developmental delay",
+    "Growth delay",
+    "Hypospadias",
+    "Intellectual disability",
+    "Intrauterine growth retardation",
+    "Microcephaly",
+    "Sparse eyebrow",
+    "Sparse hair",
+    "Cutaneous finger syndactyly",
+    "Nail dysplasia",
+    "Bifid scrotum",
+    "Overlapping toe",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

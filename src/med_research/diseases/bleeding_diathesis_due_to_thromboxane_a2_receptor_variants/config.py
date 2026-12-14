@@ -8,8 +8,17 @@ PIPELINE_LABEL = 'bleeding diathesis due to thromboxane A2 receptor variants (BL
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of bleeding diathesis due to thromboxane A2 receptor variants
-SYMPTOMS = []
+SYMPTOMS = [
+    "Abnormal platelet count",
+    "Autosomal dominant inheritance",
+    "Impaired arachidonic acid-induced platelet aggregation",
+    "Ecchymosis",
+    "Epistaxis",
+    "Impaired thromboxane A2 agonist-induced platelet aggregation",
+    "Infantile onset",
+    "Bruising susceptibility",
+    "Decreased platelet thromboxane A2 receptor",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

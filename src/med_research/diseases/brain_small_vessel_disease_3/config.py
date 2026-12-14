@@ -8,8 +8,24 @@ PIPELINE_LABEL = 'brain small vessel disease 3 (BRAIN_SMALL_VESSEL_DISEASE_3)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of brain small vessel disease 3
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0100105.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cerebral calcification",
+    "Leukoencephalopathy",
+    "Cerebral atrophy",
+    "Global developmental delay",
+    "Hypotonia",
+    "Lacunar stroke",
+    "Porencephalic cyst",
+    "Seizure",
+    "Severe intellectual disability",
+    "Spastic tetraplegia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

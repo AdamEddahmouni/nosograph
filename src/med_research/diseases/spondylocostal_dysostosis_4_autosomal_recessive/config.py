@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'spondylocostal dysostosis 4, autosomal recessive (SPONDYLOCOST
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of spondylocostal dysostosis 4, autosomal recessive
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013366.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anal stenosis",
+    "Aplasia of posterior communicating artery",
+    "Bell-shaped thorax",
+    "Chiari type II malformation",
+    "Ectopic anus",
+    "Hemivertebrae",
+    "Hydrocephalus",
+    "Myelomeningocele",
+    "Neurogenic bladder",
+    "Reduced forced expiratory volume in one second",
+    "Reduced forced vital capacity",
+    "Restrictive ventilatory defect",
+    "Short thorax",
+    "Vertebral artery hypoplasia",
+    "Vertebral fusion",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

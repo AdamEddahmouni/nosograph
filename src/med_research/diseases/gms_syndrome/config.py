@@ -8,8 +8,24 @@ PIPELINE_LABEL = 'GMS syndrome (GMS_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of GMS syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Depressed nasal bridge",
+    "Downslanted palpebral fissures",
+    "Epicanthus",
+    "Intellectual disability",
+    "Microcephaly",
+    "Rieger anomaly",
+    "Short stature",
+    "Feeding difficulties in infancy",
+    "Low-set ears",
+    "Preauricular pit",
+    "Premature birth",
+    "Respiratory insufficiency",
+    "Tricuspid regurgitation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

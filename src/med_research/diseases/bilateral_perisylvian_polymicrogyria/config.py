@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'nervous system disease (BILATERAL_PERISYLVIAN_POLYMICROGYRIA)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of neuronal migration",
+    "Bilateral perisylvian polymicrogyria",
+    "Delayed speech and language development",
+    "Distal arthrogryposis",
+    "EEG with central focal spikes",
+    "EEG with parietal focal spikes",
+    "EEG with polyspike wave complexes",
+    "Flexion contracture",
+    "Floppy infant",
+    "Focal-onset seizure",
+    "Global developmental delay",
+    "Hyperreflexia",
+    "Intellectual disability",
+    "Language impairment",
+    "Perisylvian predominant thick cortex pachygyria",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

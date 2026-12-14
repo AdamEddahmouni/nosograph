@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'ring chromosome 10 (RING_CHROMOSOME_10)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of ring chromosome 10
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the antihelix",
+    "Aganglionic megacolon",
+    "Cachexia",
+    "Downslanted palpebral fissures",
+    "Frontal bossing",
+    "Hypertelorism",
+    "Hypocalcemia",
+    "Hypotonia",
+    "Intellectual disability",
+    "Intrauterine growth retardation",
+    "Large earlobe",
+    "Long philtrum",
+    "Low-set ears",
+    "Micrognathia",
+    "Microphthalmia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

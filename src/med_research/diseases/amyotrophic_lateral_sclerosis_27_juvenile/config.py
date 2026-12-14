@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'amyotrophic lateral sclerosis 27, juvenile (AMYOTROPHIC_LATERA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of amyotrophic lateral sclerosis 27, juvenile
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859529.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Angulated muscle fibers",
+    "Fiber type grouping",
+    "Gait disturbance",
+    "Generalized amyotrophy",
+    "Generalized muscle weakness",
+    "Intrinsic hand muscle atrophy",
+    "Lower limb muscle weakness",
+    "Progressive muscle weakness",
+    "Quadriceps muscle atrophy",
+    "Tongue atrophy",
+    "Tongue fasciculations",
+    "Loss of ambulation",
+    "Gowers sign",
+    "Hyporeflexia",
+    "Impaired executive functioning",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'autosomal recessive cerebellar ataxia - pyramidal signs - nyst
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of autosomal recessive cerebellar ataxia - pyramidal signs - nystagmus - oculomotor apraxia syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal pyramidal sign",
+    "Nystagmus",
+    "Oculomotor apraxia",
+    "Progressive cerebellar ataxia",
+    "Broad-based gait",
+    "Diffuse cerebellar atrophy",
+    "Dysdiadochokinesis",
+    "Dysmetria",
+    "Esotropia",
+    "Gait disturbance",
+    "Generalized hypotonia",
+    "Global developmental delay",
+    "Growth delay",
+    "Horizontal nystagmus",
+    "Hypometric saccades",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

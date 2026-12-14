@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'megalencephalic leukoencephalopathy with subcortical cysts 2A 
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of megalencephalic leukoencephalopathy with subcortical cysts 2A
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013490.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Macrocephaly",
+    "Mental deterioration",
+    "Seizure",
+    "Ataxia",
+    "Dysarthria",
+    "Lower limb spasticity",
+    "Intellectual disability",
+    "Dysphagia",
+    "Motor delay",
+    "Upper limb spasticity",
+    "Delayed speech and language development",
+    "Cerebellar atrophy",
+    "Cerebral atrophy",
+    "Diffuse swelling of cerebral white matter",
+    "Diffuse white matter abnormalities",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

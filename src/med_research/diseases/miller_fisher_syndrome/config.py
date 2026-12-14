@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Miller Fisher syndrome (MILLER_FISHER_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Miller Fisher syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Anti-GQ1b antibody positivity",
+    "Areflexia",
+    "External ophthalmoplegia",
+    "Ataxia",
+    "Diplopia",
+    "EEG with generalized slow activity",
+    "EMG abnormality",
+    "Horizontal nystagmus",
+    "Increased CSF protein concentration",
+    "Internal ophthalmoplegia",
+    "Mydriasis",
+    "Abnormality of ocular abduction",
+    "Anisocoria",
+    "Blurred vision",
+    "Bulbar palsy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

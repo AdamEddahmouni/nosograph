@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'endocrine system disease (MUSCULAR_PSEUDOHYPERTROPHY_HYPOTHYRO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of endocrine system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of speech or vocalization",
+    "Coarse facial features",
+    "Cognitive impairment",
+    "Constipation",
+    "Gait disturbance",
+    "Hypothyroidism",
+    "Jaundice",
+    "Macroglossia",
+    "Muscle weakness",
+    "Myalgia",
+    "Myopathy",
+    "Short stature",
+    "Skeletal muscle hypertrophy",
+    "Sleep abnormality",
+    "Umbilical hernia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

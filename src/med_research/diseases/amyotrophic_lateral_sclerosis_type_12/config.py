@@ -8,8 +8,25 @@ PIPELINE_LABEL = 'amyotrophic lateral sclerosis type 12 (AMYOTROPHIC_LATERAL_SCL
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of amyotrophic lateral sclerosis type 12
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013264.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Amyotrophic lateral sclerosis",
+    "EMG: positive sharp waves",
+    "Muscle weakness",
+    "Dysarthria",
+    "Dysphagia",
+    "Tongue fasciculations",
+    "Respiratory failure",
+    "Loss of ambulation",
+    "Tongue atrophy",
+    "Fasciculations",
+    "Progressive",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'noma (FIBULO_ULNAR_HYPOPLASIA_RENAL_ANOMALIES_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of noma
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Aplasia of the proximal phalanges of the hand",
+    "Aplasia/Hypoplasia of the fibula",
+    "Depressed nasal bridge",
+    "Downslanted palpebral fissures",
+    "Finger syndactyly",
+    "Frontal bossing",
+    "Hypertelorism",
+    "Hypoplasia of the ulna",
+    "Micrognathia",
+    "Polyhydramnios",
+    "Premature birth",
+    "Protruding ear",
+    "Short long bone",
+    "Wide nasal bridge",
+    "Abnormal cardiovascular system morphology",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

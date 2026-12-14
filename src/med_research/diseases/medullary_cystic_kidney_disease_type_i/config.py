@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Medullary Cystic Kidney Disease Type I (MEDULLARY_CYSTIC_KIDNE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Medullary Cystic Kidney Disease Type I
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0020726.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anemia",
+    "Cerebral cortical atrophy",
+    "Decreased glomerular filtration rate",
+    "Elevated circulating creatinine concentration",
+    "Glomerular sclerosis",
+    "Gout",
+    "Hypertension",
+    "Hyperuricemia",
+    "Hypotension",
+    "Impaired renal uric acid clearance",
+    "Renal cortical atrophy",
+    "Renal corticomedullary cysts",
+    "Renal hypoplasia",
+    "Renal salt wasting",
+    "Renal tubular atrophy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

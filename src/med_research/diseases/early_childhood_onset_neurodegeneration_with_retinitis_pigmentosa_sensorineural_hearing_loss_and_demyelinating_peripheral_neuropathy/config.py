@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'early-childhood-onset neurodegeneration with retinitis pigment
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of early-childhood-onset neurodegeneration with retinitis pigmentosa, sensorineural hearing loss, and demyelinating peripheral neuropathy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0700288.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal dentate nucleus morphology",
+    "Ankle flexion contracture",
+    "Babinski sign",
+    "Blindness",
+    "Clonus",
+    "Cubitus valgus",
+    "Decreased nerve conduction velocity",
+    "Elbow flexion contracture",
+    "Gait ataxia",
+    "Gait disturbance",
+    "Knee flexion contracture",
+    "Loss of ambulation",
+    "Lower limb hyperreflexia",
+    "Lower limb muscle weakness",
+    "Mild intellectual disability",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

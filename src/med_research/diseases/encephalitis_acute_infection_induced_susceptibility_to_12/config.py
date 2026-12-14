@@ -8,8 +8,28 @@ PIPELINE_LABEL = 'encephalitis, acute, infection-induced, susceptibility to, 12 
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of encephalitis, acute, infection-induced, susceptibility to, 12
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0957561.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cataract",
+    "Encephalopathy",
+    "Feeding difficulties",
+    "Hypotonia",
+    "Persistent head lag",
+    "Bilateral tonic-clonic seizure",
+    "Clonic seizure",
+    "Developmental stagnation",
+    "Episodic vomiting",
+    "Exophoria",
+    "Narrow mouth",
+    "Obstructive sleep apnea",
+    "Recurrent upper respiratory tract infections",
+    "Respiratory insufficiency",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

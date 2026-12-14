@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'intellectual disability, autosomal dominant 55, with seizures 
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of intellectual disability, autosomal dominant 55, with seizures
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0030921.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Ataxia",
+    "EEG abnormality",
+    "Epileptic encephalopathy",
+    "Intellectual disability",
+    "Seizure",
+    "Tremor",
+    "Bilateral tonic-clonic seizure",
+    "Delayed speech and language development",
+    "Generalized non-motor (absence) seizure",
+    "Global developmental delay",
+    "Autistic behavior",
+    "Dysarthria",
+    "Focal impaired awareness seizure",
+    "Gait ataxia",
+    "Motor delay",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

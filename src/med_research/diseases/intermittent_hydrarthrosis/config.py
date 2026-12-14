@@ -8,8 +8,16 @@ PIPELINE_LABEL = 'musculoskeletal system disease (INTERMITTENT_HYDRARTHROSIS)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of musculoskeletal system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Joint swelling",
+    "Abnormality of the knee",
+    "Arthralgia",
+    "Knee joint hypermobility",
+    "Chondrocalcinosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

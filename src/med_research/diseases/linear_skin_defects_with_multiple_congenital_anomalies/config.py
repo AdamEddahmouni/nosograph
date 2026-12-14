@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'microphthalmia (LINEAR_SKIN_DEFECTS_WITH_MULTIPLE_CONGENITAL_A
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of microphthalmia
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of skin pigmentation",
+    "Anophthalmia",
+    "Aplasia/Hypoplasia of the skin",
+    "Congenital diaphragmatic hernia",
+    "Corneal opacity",
+    "Dermal atrophy",
+    "Erythema",
+    "Hyperpigmentation of the skin",
+    "Microphthalmia",
+    "Midface retrusion",
+    "Sclerocornea",
+    "Abnormal cardiac septum morphology",
+    "Abnormal eyelash morphology",
+    "Abnormal eyelid morphology",
+    "Abnormal facial shape",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

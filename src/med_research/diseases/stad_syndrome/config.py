@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'STAD syndrome (STAD_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of STAD syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0980973.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Accelerated skeletal maturation",
+    "Agenesis of premolar",
+    "Amelogenesis imperfecta",
+    "Aortic regurgitation",
+    "Aplasia cutis congenita over the scalp vertex",
+    "Ascending tubular aorta aneurysm",
+    "Atopic dermatitis",
+    "Atrial septal defect",
+    "Brachydactyly",
+    "Cerebellar dysplasia",
+    "Cerebellar hypoplasia",
+    "Cleft palate",
+    "CNS demyelination",
+    "Cone-shaped epiphysis",
+    "Curly hair",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

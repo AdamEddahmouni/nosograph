@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'tubulointerstitial nephritis and uveitis syndrome (TUBULOINTER
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of tubulointerstitial nephritis and uveitis syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Beta 2-microglobulinuria",
+    "Nongranulomatous uveitis",
+    "Renal interstitial edema",
+    "Renal lymphocytic tubulitis",
+    "Renal neutrophilic tubulitis",
+    "Tubulointerstitial nephritis",
+    "Anterior uveitis",
+    "Decreased glomerular filtration rate",
+    "Elevated circulating creatinine concentration",
+    "Fatigue",
+    "Fever",
+    "Microscopic hematuria",
+    "Mild proteinuria",
+    "Ocular pain",
+    "Papilledema",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

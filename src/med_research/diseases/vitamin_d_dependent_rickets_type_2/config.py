@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'nutritional deficiency disease (VITAMIN_D_DEPENDENT_RICKETS_TY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nutritional deficiency disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal bone structure",
+    "Bone cyst",
+    "Bone pain",
+    "Hyperparathyroidism",
+    "Hypocalcemia",
+    "Hypophosphatemia",
+    "Joint dislocation",
+    "Osteolysis",
+    "Osteomalacia",
+    "Recurrent fractures",
+    "Rough bone trabeculation",
+    "Abnormal adipose tissue morphology",
+    "Abnormal form of the vertebral bodies",
+    "Abnormal metaphysis morphology",
+    "Abnormal thorax morphology",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

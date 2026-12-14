@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'nervous system disease (HYDRANENCEPHALY)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal corpus striatum morphology",
+    "Blindness",
+    "Cerebral cortical atrophy",
+    "Global developmental delay",
+    "Infantile sensorineural hearing impairment",
+    "Intrauterine growth retardation",
+    "Postnatal growth retardation",
+    "Abnormal cerebral artery morphology",
+    "Abnormal dura mater morphology",
+    "Abnormal internal carotid artery morphology",
+    "Abnormality of fontanelles",
+    "Antenatal intracerebral hemorrhage",
+    "Atrophic pituitary gland",
+    "Dilatation of the ventricular cavity",
+    "Dysgenesis of the thalamus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

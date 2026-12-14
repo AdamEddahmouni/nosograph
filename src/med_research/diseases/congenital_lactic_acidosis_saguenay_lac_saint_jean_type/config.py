@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'peripheral neuropathy (CONGENITAL_LACTIC_ACIDOSIS_SAGUENAY_LAC
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of peripheral neuropathy
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009069.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Decreased activity of mitochondrial complex IV",
+    "Global developmental delay",
+    "Increased circulating lactate concentration",
+    "Increased CSF lactate",
+    "Lactic acidosis",
+    "Feeding difficulties",
+    "Hypotonia",
+    "Death in infancy",
+    "Fetal distress",
+    "Hypoglycemia",
+    "Dysphagia",
+    "Hirsutism",
+    "Hypospadias",
+    "Micrognathia",
+    "Thickened nuchal skin fold",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

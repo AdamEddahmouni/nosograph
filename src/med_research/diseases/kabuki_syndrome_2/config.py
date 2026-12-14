@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Kabuki syndrome 2 (KABUKI_SYNDROME_2)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Kabuki syndrome 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010465.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Areolar fullness",
+    "Global developmental delay",
+    "Intellectual disability",
+    "Long palpebral fissure",
+    "Postnatal growth retardation",
+    "Prominent fingertip pads",
+    "Short stature",
+    "Macrotia",
+    "Feeding difficulties in infancy",
+    "Eversion of lateral third of lower eyelids",
+    "Depressed nasal tip",
+    "High palate",
+    "Hip dislocation",
+    "Short columella",
+    "Blue sclerae",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

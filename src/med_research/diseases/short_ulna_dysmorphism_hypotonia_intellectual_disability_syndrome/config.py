@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'phenotype (SHORT_ULNA_DYSMORPHISM_HYPOTONIA_INTELLECTUAL_DISAB
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014067.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Broad forehead",
+    "Clinodactyly",
+    "Coarse facial features",
+    "Decreased body weight",
+    "Downslanted palpebral fissures",
+    "Downturned corners of mouth",
+    "Everted lower lip vermilion",
+    "Flat occiput",
+    "Generalized hypotonia",
+    "Global developmental delay",
+    "High forehead",
+    "Hirsutism",
+    "Hypertelorism",
+    "Hypoplasia of the ulna",
+    "Intellectual disability",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

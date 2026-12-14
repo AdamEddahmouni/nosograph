@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (ANGELMAN_SYNDROME_DUE_TO_MATERNAL_15Q11Q13_D
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cessation of head growth",
+    "EEG abnormality",
+    "EEG with abnormally slow frequencies",
+    "Global developmental delay",
+    "Neurodevelopmental delay",
+    "Secondary microcephaly",
+    "Seizure",
+    "Abnormal eating behavior",
+    "Abnormality of speech or vocalization",
+    "Autistic behavior",
+    "Constipation",
+    "Delayed myelination",
+    "Drooling",
+    "Feeding difficulties",
+    "Flat occiput",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

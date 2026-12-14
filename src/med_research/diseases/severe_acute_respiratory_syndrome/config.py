@@ -8,8 +8,26 @@ PIPELINE_LABEL = "severe acute respiratory syndrome (SEVERE_ACUTE_RESPIRATORY_SY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of severe acute respiratory syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cough",
+    "Dyspnea",
+    "Fever",
+    "Headache",
+    "Immunodeficiency",
+    "Myalgia",
+    "Respiratory distress",
+    "Abnormality of the cardiovascular system",
+    "Acute infectious pneumonia",
+    "Chronic lung disease",
+    "Diabetes mellitus",
+    "Hypoxemia",
+    "Neoplasm",
+    "Pharyngitis",
+    "Respiratory failure requiring assisted ventilation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

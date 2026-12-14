@@ -8,8 +8,19 @@ PIPELINE_LABEL = 'integumentary system disease (CONTRACTURES_ECTODERMAL_DYSPLASI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of integumentary system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Arthrogryposis multiplex congenita",
+    "Cleft palate",
+    "Cognitive impairment",
+    "Global developmental delay",
+    "Hypohidrosis",
+    "Lacrimation abnormality",
+    "Limitation of joint mobility",
+    "Non-midline cleft of the upper lip",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

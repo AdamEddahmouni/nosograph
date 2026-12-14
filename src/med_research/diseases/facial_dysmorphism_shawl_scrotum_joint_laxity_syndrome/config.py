@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'phenotype (FACIAL_DYSMORPHISM_SHAWL_SCROTUM_JOINT_LAXITY_SYNDR
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cryptorchidism",
+    "Downslanted palpebral fissures",
+    "Epicanthus",
+    "Genu valgum",
+    "Hypertelorism",
+    "Hypoplasia of the zygomatic bone",
+    "Low-set ears",
+    "Nevus",
+    "Protruding ear",
+    "Ptosis",
+    "Shawl scrotum",
+    "Smooth philtrum",
+    "Telecanthus",
+    "Wide nasal bridge",
+    "Abnormality of coagulation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

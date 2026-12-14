@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (VISSERS_BODMER_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0033618.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Global developmental delay",
+    "Delayed speech and language development",
+    "Motor delay",
+    "Generalized hypotonia",
+    "Intellectual disability",
+    "Short stature",
+    "Dysarthria",
+    "Sleep disturbance",
+    "Seizure",
+    "Intrauterine growth retardation",
+    "Decreased head circumference",
+    "Decreased body weight",
+    "Premature birth",
+    "Holoprosencephaly",
+    "Tapered finger",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

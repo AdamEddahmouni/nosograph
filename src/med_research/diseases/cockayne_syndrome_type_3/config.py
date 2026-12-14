@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'autosomal recessive disease (COCKAYNE_SYNDROME_TYPE_3)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of autosomal recessive disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal myelination",
+    "Astrocytosis",
+    "Basal ganglia calcification",
+    "Dense calcifications in the cerebellar dentate nucleus",
+    "Subcortical white matter calcifications",
+    "Abnormality of peripheral nerve conduction",
+    "Adult onset sensorineural hearing impairment",
+    "Areflexia",
+    "Brain atrophy",
+    "Cerebral white matter atrophy",
+    "Cutaneous photosensitivity",
+    "Demyelinating peripheral neuropathy",
+    "Functional motor deficit",
+    "Gait disturbance",
+    "Hyperreflexia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

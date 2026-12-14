@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (DISTAL_MONOSOMY_7Q36)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of immune system physiology",
+    "Abnormality of the calvaria",
+    "Bilateral single transverse palmar creases",
+    "Bulbous nose",
+    "Flat face",
+    "Full cheeks",
+    "Hypertonia",
+    "Hypoplasia of penis",
+    "Hypotonia",
+    "Intellectual disability, borderline",
+    "Large face",
+    "Microcephaly",
+    "Micrognathia",
+    "Short neck",
+    "Short stature",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

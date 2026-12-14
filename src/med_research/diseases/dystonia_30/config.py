@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'dystonia 30 (DYSTONIA_30)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of dystonia 30
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0025691.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Dystonia",
+    "Torticollis",
+    "Globus pallidus hypointensity on susceptibility-weighted imaging",
+    "Diffuse cerebral atrophy",
+    "Arm dystonia",
+    "Leg dystonia",
+    "Loss of ambulation",
+    "Moderate intellectual disability",
+    "Oromandibular dystonia",
+    "Writer's cramp",
+    "Impulsivity",
+    "Mild intellectual disability",
+    "Seizure",
+    "Hypothalamic hamartoma",
+    "Aggressive behavior",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

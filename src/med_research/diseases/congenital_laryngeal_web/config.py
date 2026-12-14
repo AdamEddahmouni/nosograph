@@ -8,8 +8,17 @@ PIPELINE_LABEL = 'congenital laryngeal web (CONGENITAL_LARYNGEAL_WEB)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of congenital laryngeal web
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal cardiac septum morphology",
+    "Hoarse voice",
+    "Laryngomalacia",
+    "Short stature",
+    "Respiratory distress",
+    "Stridor",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'peripheral nervous system disease (OPTIC_ATROPHY_ATAXIA_PERIPH
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of peripheral nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Delayed fine motor development",
+    "Delayed gross motor development",
+    "Delayed speech and language development",
+    "Failure to thrive",
+    "Global developmental delay",
+    "Optic atrophy",
+    "Abnormal mitochondrial shape",
+    "Ataxia",
+    "Developmental regression",
+    "Hypotonia",
+    "Poor speech",
+    "Spasticity",
+    "Visual impairment",
+    "Abnormal basal ganglia morphology",
+    "Abnormal corpus callosum morphology",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

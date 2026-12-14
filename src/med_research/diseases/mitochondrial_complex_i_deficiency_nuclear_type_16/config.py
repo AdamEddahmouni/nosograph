@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'mitochondrial complex I deficiency, nuclear type 16 (MITOCHOND
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of mitochondrial complex I deficiency, nuclear type 16
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032621.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Adrenal insufficiency",
+    "Agenesis of corpus callosum",
+    "Aplasia of the left hemidiaphragm",
+    "Caudate atrophy",
+    "Choreoathetosis",
+    "Decreased activity of mitochondrial complex I",
+    "Dystonia",
+    "Global developmental delay",
+    "Increased CSF lactate",
+    "Intrauterine growth retardation",
+    "Lactic acidosis",
+    "Moderate intellectual disability",
+    "Scoliosis",
+    "Spastic tetraplegia",
+    "Spasticity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

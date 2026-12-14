@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'hydrocephalus, nonsyndromic, autosomal recessive 2 (HYDROCEPHA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hydrocephalus, nonsyndromic, autosomal recessive 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014085.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Hydrocephalus",
+    "Lissencephaly",
+    "Ventriculomegaly",
+    "Chorioretinal coloboma",
+    "Macrocephaly",
+    "Seizure",
+    "Agenesis of corpus callosum",
+    "Alternating esotropia",
+    "Atrial septal defect",
+    "Hypotonia",
+    "Microcephaly",
+    "Right atrial enlargement",
+    "Rotary nystagmus",
+    "Visual impairment",
+    "Abnormal facial shape",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

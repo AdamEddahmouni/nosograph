@@ -8,8 +8,22 @@ PIPELINE_LABEL = 'testicular anomalies with or without congenital heart disease 
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of testicular anomalies with or without congenital heart disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014239.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cryptorchidism",
+    "Inguinal hernia",
+    "Ambiguous genitalia",
+    "Corpus cavernosum hypoplasia",
+    "Microphallus",
+    "Perineal hypospadias",
+    "Tetralogy of Fallot",
+    "Dysplastic testis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

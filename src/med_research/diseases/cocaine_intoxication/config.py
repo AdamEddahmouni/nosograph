@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'poisoning (COCAINE_INTOXICATION)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of poisoning
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Agitation",
+    "Chest pain",
+    "Fever",
+    "Hyperhidrosis",
+    "Hypertension",
+    "Mania",
+    "Mydriasis",
+    "Paranoia",
+    "Psychosis",
+    "Psychotic episodes",
+    "Tachycardia",
+    "Abdominal pain",
+    "Auditory hallucinations",
+    "Cough",
+    "Delirium",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

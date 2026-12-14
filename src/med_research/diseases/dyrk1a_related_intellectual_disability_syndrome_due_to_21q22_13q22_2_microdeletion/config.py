@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'mental or behavioural disorder (DYRK1A_RELATED_INTELLECTUAL_DI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of mental or behavioural disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal facial shape",
+    "Brain imaging abnormality",
+    "Feeding difficulties",
+    "Gait disturbance",
+    "Global developmental delay",
+    "Intellectual disability",
+    "2-4 toe cutaneous syndactyly",
+    "Abnormal foot morphology",
+    "Abnormality of the eye",
+    "Abnormality of the genitourinary system",
+    "Abnormality of toe",
+    "Absent speech",
+    "Ataxia",
+    "Broad-based gait",
+    "CNS hypomyelination",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

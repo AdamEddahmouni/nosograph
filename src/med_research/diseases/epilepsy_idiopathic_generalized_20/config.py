@@ -8,8 +8,24 @@ PIPELINE_LABEL = 'epilepsy, idiopathic generalized 20 (EPILEPSY_IDIOPATHIC_GENER
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of epilepsy, idiopathic generalized 20
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0980988.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "EEG with central sharp slow waves",
+    "EEG with focal sharp slow waves",
+    "EEG with frontal sharp slow waves",
+    "EEG with occipital sharp slow waves",
+    "EEG with temporal sharp slow waves",
+    "Focal impaired awareness seizure",
+    "Global developmental delay",
+    "Infantile spasms",
+    "Simple febrile seizure",
+    "Status epilepticus without prominent motor symptoms",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

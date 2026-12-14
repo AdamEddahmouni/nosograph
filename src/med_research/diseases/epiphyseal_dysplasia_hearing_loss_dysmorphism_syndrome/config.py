@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'hearing loss (EPIPHYSEAL_DYSPLASIA_HEARING_LOSS_DYSMORPHISM_SY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hearing loss
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal dermatoglyphics",
+    "Abnormal thumb morphology",
+    "Abnormality of the wrist",
+    "Anteverted nares",
+    "Atypical behavior",
+    "Delayed skeletal maturation",
+    "Depressed nasal bridge",
+    "Epicanthus",
+    "Facial asymmetry",
+    "Hypertelorism",
+    "Hypopigmented skin patches",
+    "Intellectual disability",
+    "Proximal placement of thumb",
+    "Seizure",
+    "Sensorineural hearing impairment",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

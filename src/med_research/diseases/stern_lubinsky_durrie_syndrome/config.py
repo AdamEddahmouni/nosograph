@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'skin disease (STERN_LUBINSKY_DURRIE_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of skin disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of dental enamel",
+    "Absent fingernail",
+    "Brachydactyly",
+    "Carious teeth",
+    "Corneal dystrophy",
+    "Palmoplantar keratoderma",
+    "Photophobia",
+    "Severe short stature",
+    "Short palm",
+    "Thickened skin",
+    "Abnormal fingernail morphology",
+    "Abnormal metacarpal morphology",
+    "Abnormality of finger",
+    "Abnormality of the hand",
+    "Erythema",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

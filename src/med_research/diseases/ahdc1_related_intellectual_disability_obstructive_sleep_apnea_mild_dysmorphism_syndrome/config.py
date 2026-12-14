@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'AHDC1-related intellectual disability-obstructive sleep apnea-
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of AHDC1-related intellectual disability-obstructive sleep apnea-mild dysmorphism syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014358.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal corpus callosum morphology",
+    "Abnormal curvature of the vertebral column",
+    "Abnormality of the cochlear nerve",
+    "Abnormality of the head",
+    "Amblyopia",
+    "Ankle clonus",
+    "Astigmatism",
+    "Babinski sign",
+    "Bicoronal synostosis",
+    "Bilateral tonic-clonic seizure",
+    "Brachydactyly",
+    "Bradykinesia",
+    "Broad-based gait",
+    "Cerebral atrophy",
+    "Chronic otitis media",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

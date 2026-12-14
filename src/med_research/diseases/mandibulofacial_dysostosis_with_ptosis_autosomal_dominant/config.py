@@ -8,8 +8,27 @@ PIPELINE_LABEL = 'mandibulofacial dysostosis with ptosis, autosomal dominant (MA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of mandibulofacial dysostosis with ptosis, autosomal dominant
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012001.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anotia",
+    "Atresia of the external auditory canal",
+    "Camptodactyly",
+    "Conductive hearing impairment",
+    "Congenital bilateral ptosis",
+    "Dental malocclusion",
+    "Downslanted palpebral fissures",
+    "Joint contracture of the hand",
+    "Malar flattening",
+    "Mandibulofacial dysostosis",
+    "Micrognathia",
+    "Small nail",
+    "Stenosis of the external auditory canal",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

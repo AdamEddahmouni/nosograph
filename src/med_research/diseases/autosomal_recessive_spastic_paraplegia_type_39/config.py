@@ -8,8 +8,20 @@ PIPELINE_LABEL = "metabolic disease (AUTOSOMAL_RECESSIVE_SPASTIC_PARAPLEGIA_TYPE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of metabolic disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Spastic paraplegia",
+    "Clonus",
+    "Limb hypertonia",
+    "Lower limb hyperreflexia",
+    "Lower limb spasticity",
+    "Nystagmus",
+    "Spastic gait",
+    "Talipes equinovarus",
+    "Intellectual disability",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

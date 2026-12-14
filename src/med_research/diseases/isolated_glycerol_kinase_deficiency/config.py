@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'metabolic disease (ISOLATED_GLYCEROL_KINASE_DEFICIENCY)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of metabolic disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of speech or vocalization",
+    "Adrenocortical hypoplasia",
+    "Elevated circulating creatine kinase concentration",
+    "EMG abnormality",
+    "Global developmental delay",
+    "Hypotonia",
+    "Intellectual disability",
+    "Metabolic acidosis",
+    "Myopathy",
+    "Reduced tendon reflexes",
+    "Short stature",
+    "Cryptorchidism",
+    "EEG abnormality",
+    "Hyperlordosis",
+    "Osteoporosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

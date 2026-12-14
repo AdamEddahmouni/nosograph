@@ -8,8 +8,16 @@ PIPELINE_LABEL = "urinary system disease (IDIOPATHIC_HYPERCALCIURIA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of urinary system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Calcium oxalate nephrolithiasis",
+    "Osteopenia",
+    "Osteoporosis",
+    "Hypercalciuria",
+    "Renal calcium wasting",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

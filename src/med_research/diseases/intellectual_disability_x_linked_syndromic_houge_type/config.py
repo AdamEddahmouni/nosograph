@@ -8,8 +8,27 @@ PIPELINE_LABEL = 'intellectual disability, X-linked, syndromic, Houge type (INTE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of intellectual disability, X-linked, syndromic, Houge type
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0030909.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Delayed speech and language development",
+    "Attention deficit hyperactivity disorder",
+    "Hyperactivity",
+    "Global developmental delay",
+    "Seizure",
+    "Continuous spike and waves during slow sleep",
+    "Delayed ability to walk",
+    "Absent speech",
+    "Febrile seizure (within the age range of 3 months to 6 years)",
+    "Specific learning disability",
+    "Cerebral cortical atrophy",
+    "Periventricular white matter hyperintensities",
+    "Impulsivity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

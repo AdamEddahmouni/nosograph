@@ -8,8 +8,28 @@ PIPELINE_LABEL = 'nephronophthisis 13 (NEPHRONOPHTHISIS_13)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nephronophthisis 13
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013718.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Global glomerulosclerosis",
+    "Glomerular subepithelial immune-complex deposits",
+    "Intrahepatic bile duct dilatation",
+    "Multilamellation of medullary peritubular capillary basement membranes",
+    "Proteinuria",
+    "Stage 5 chronic kidney disease",
+    "Renal hypoplasia",
+    "Glomerular sclerosis",
+    "Hepatic cysts",
+    "Renal interstitial fibrosis",
+    "Growth delay",
+    "Mild proteinuria",
+    "Pancreatic cysts",
+    "Nephronophthisis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

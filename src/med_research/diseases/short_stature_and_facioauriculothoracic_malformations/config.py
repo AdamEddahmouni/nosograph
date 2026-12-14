@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'short stature and Facioauriculothoracic malformations (SHORT_S
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of short stature and Facioauriculothoracic malformations
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012329.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal odontoid process morphology",
+    "Cervical ribs",
+    "Cleft palate",
+    "Cleft upper lip",
+    "Cupped ear",
+    "High palate",
+    "Low-set ears",
+    "Microcephaly",
+    "Microtia",
+    "Overfolded helix",
+    "Pectus carinatum",
+    "Pectus excavatum",
+    "Proportionate short stature",
+    "Ptosis",
+    "Short neck",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

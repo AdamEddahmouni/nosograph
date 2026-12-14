@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (MATERNAL_UNIPARENTAL_DISOMY_OF_CHROMOSOME_6)
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal electroretinogram",
+    "Cleft palate",
+    "Cleft upper lip",
+    "Eczematoid dermatitis",
+    "Hydrocele testis",
+    "Immunodeficiency",
+    "Inguinal hernia",
+    "Intellectual disability",
+    "Intrauterine growth retardation",
+    "Progressive visual loss",
+    "Rod-cone dystrophy",
+    "Slender long bone",
+    "Spontaneous abortion",
+    "Thrombocytopenia",
+    "Triangular face",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

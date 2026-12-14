@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'phenotype (CEREBELLAR_HYPOPLASIA_INTELLECTUAL_DISABILITY_CONGE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0035819.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Delayed speech and language development",
+    "Microcephaly",
+    "Motor delay",
+    "Severe global developmental delay",
+    "Severe intellectual disability",
+    "Sleep disturbance",
+    "Visual impairment",
+    "Dystonia",
+    "Hypotonia",
+    "Developmental cataract",
+    "Hepatomegaly",
+    "Spasticity",
+    "Feeding difficulties",
+    "Retinal dystrophy",
+    "Ataxia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

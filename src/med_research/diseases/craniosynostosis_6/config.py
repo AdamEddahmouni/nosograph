@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'bone development disease (CRANIOSYNOSTOSIS_6)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of bone development disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014705.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Craniosynostosis",
+    "Bicoronal synostosis",
+    "Strabismus",
+    "High forehead",
+    "Hypotonia",
+    "Microcephaly",
+    "Ptosis",
+    "Delayed cranial suture closure",
+    "Lateral ventricle dilatation",
+    "Low anterior hairline",
+    "Scoliosis",
+    "Agenesis of corpus callosum",
+    "Brachycephaly",
+    "Dandy-Walker malformation",
+    "Hypertelorism",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

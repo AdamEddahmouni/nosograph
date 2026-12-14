@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'congenital myopathy 22A, classic (CONGENITAL_MYOPATHY_22A_CLAS
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of congenital myopathy 22A, classic
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0957247.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Axial muscle weakness",
+    "Bilateral ptosis",
+    "Bradycardia",
+    "Centrally nucleated skeletal muscle fibers",
+    "Decreased activity of mitochondrial complex I",
+    "Esodeviation",
+    "External ophthalmoplegia",
+    "Fatigue",
+    "Generalized amyotrophy",
+    "Generalized muscle weakness",
+    "Gynecomastia",
+    "Hypotonia",
+    "Increased variability in muscle fiber diameter",
+    "Limb muscle weakness",
+    "Mildly elevated creatine kinase",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

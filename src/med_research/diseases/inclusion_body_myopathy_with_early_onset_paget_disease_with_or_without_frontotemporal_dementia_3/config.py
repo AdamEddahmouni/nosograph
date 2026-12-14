@@ -8,8 +8,28 @@ PIPELINE_LABEL = 'inclusion body myopathy with early-onset Paget disease with or
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia 3
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014179.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abdominal wall muscle weakness",
+    "Elevated circulating creatine kinase activity",
+    "Foot dorsiflexor weakness",
+    "Proximal lower limb muscle weakness",
+    "Muscle fiber inclusion bodies",
+    "Rimmed vacuoles",
+    "Elevated circulating alkaline phosphatase concentration",
+    "Loss of ambulation",
+    "Exercise-induced myalgia",
+    "Centrally nucleated skeletal muscle fibers",
+    "Increased endomysial connective tissue",
+    "Increased variability in muscle fiber diameter",
+    "Limb-girdle muscular dystrophy",
+    "Myopathy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

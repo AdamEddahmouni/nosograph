@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'mosaic trisomy 2 (MOSAIC_TRISOMY_2)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of mosaic trisomy 2
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Delayed gross motor development",
+    "Hernia",
+    "Hypertelorism",
+    "Intrauterine growth retardation",
+    "Microcephaly",
+    "Midface retrusion",
+    "Oligohydramnios",
+    "Postnatal growth retardation",
+    "Abnormal heart morphology",
+    "Aganglionic megacolon",
+    "Cleft lip",
+    "Cleft palate",
+    "Dolichocephaly",
+    "Hypoplasia of the radius",
+    "Hypoplasia of the ulna",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

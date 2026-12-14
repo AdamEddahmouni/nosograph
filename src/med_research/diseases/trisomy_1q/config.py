@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (TRISOMY_1Q)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Depressed nasal bridge",
+    "Low-set ears",
+    "Wide nose",
+    "Anophthalmia",
+    "Arachnodactyly",
+    "Camptodactyly of finger",
+    "Cystic hygroma",
+    "Frontal bossing",
+    "Increased nuchal translucency",
+    "Long foot",
+    "Microretrognathia",
+    "Multicystic kidney dysplasia",
+    "Narrow mouth",
+    "Polyhydramnios",
+    "Ventriculomegaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

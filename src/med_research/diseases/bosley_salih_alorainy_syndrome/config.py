@@ -8,8 +8,16 @@ PIPELINE_LABEL = 'genetic disorder (BOSLEY_SALIH_ALORAINY_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+SYMPTOMS = [
+    "Central hypoventilation",
+    "Delayed gross motor development",
+    "Horizontal supranuclear gaze palsy",
+    "Autosomal recessive inheritance",
+    "Seizure",
+    "Internal carotid artery hypoplasia",
+    "Duane anomaly",
+    "MONDO_0020678",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'hypopituitarism (PITUITARY_HORMONE_DEFICIENCY_COMBINED_1)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hypopituitarism
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0024464.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anterior pituitary hypoplasia",
+    "Concave nasal ridge",
+    "Decreased circulating free T3",
+    "Decreased circulating free T4 concentration",
+    "Decreased thyroid-stimulating hormone level",
+    "Failure to thrive",
+    "Feeding difficulties",
+    "Hoarse voice",
+    "Hypopituitarism",
+    "Hypothyroidism",
+    "Impaired growth-hormone response to insulin stimulation test",
+    "Pretibial myxedema",
+    "Reduced circulating growth hormone concentration",
+    "Reduced circulating prolactin concentration",
+    "Reduced TSH response to thyrotrophin-releasing hormone stimulation test",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

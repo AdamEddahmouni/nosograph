@@ -8,8 +8,26 @@ PIPELINE_LABEL = "endocardial fibroelastosis (ENDOCARDIAL_FIBROELASTOSIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of endocardial fibroelastosis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal cardiovascular system morphology",
+    "Abnormal helix morphology",
+    "Abnormal palate morphology",
+    "Cognitive impairment",
+    "Congestive heart failure",
+    "Hypoglycemia",
+    "Micrognathia",
+    "Posteriorly rotated ears",
+    "Restrictive cardiomyopathy",
+    "Sandal gap",
+    "Telecanthus",
+    "Anterior hypopituitarism",
+    "Cryptorchidism",
+    "Hypoplasia of penis",
+    "Seizure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

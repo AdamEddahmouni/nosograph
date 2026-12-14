@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'lymphatic system disease (HEMOPHAGOCYTIC_LYMPHOHISTIOCYTOSIS_F
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of lymphatic system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0033557.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anemia",
+    "Decreased total leukocyte count",
+    "Decreased total lymphocyte count",
+    "Decreased total monocyte count",
+    "Decreased total neutrophil count",
+    "Elevated circulating alanine aminotransferase concentration",
+    "Elevated circulating aspartate aminotransferase concentration",
+    "Elevated circulating sCD25 concentration",
+    "Elevated circulating tumor necrosis factor alpha concentration",
+    "Elevated gamma-glutamyltransferase level",
+    "Hemophagocytosis",
+    "Hepatitis",
+    "Hepatomegaly",
+    "Hypertriglyceridemia",
+    "Hypofibrinogenemia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

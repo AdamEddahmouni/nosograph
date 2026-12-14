@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'cone-rod dystrophy 13 (CONE_ROD_DYSTROPHY_13)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of cone-rod dystrophy 13
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011987.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal electroretinogram",
+    "Abnormal fundus pigmentation",
+    "Color vision defect",
+    "Constriction of peripheral visual field",
+    "Hypermetropia",
+    "Macular degeneration",
+    "Myopia",
+    "Photophobia",
+    "Progressive visual loss",
+    "Reduced visual acuity",
+    "Nyctalopia",
+    "Nystagmus",
+    "Moderately reduced visual acuity",
+    "Macular atrophy",
+    "Spicular pigmentation of the retina",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

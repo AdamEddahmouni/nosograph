@@ -8,8 +8,24 @@ PIPELINE_LABEL = 'skin disease (FOCAL_FACIAL_DERMAL_DYSPLASIA_TYPE_II)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of skin disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Bitemporal forceps marks",
+    "Curved linear dimple below the lower lip",
+    "Distichiasis",
+    "Low-set ears",
+    "Sparse eyebrow",
+    "Trichiasis",
+    "Ectropion of lower eyelids",
+    "Generalized hypertrichosis",
+    "Horizontal nystagmus",
+    "Small earlobe",
+    "Abnormal pinna morphology",
+    "Absent earlobe",
+    "Lop ear",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

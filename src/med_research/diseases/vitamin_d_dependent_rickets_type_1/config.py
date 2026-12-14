@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'vitamin metabolic disorder (VITAMIN_D_DEPENDENT_RICKETS_TYPE_1
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of vitamin metabolic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Bone pain",
+    "Deformed rib cage",
+    "Delayed epiphyseal ossification",
+    "Elevated alkaline phosphatase of bone origin",
+    "Elevated circulating parathyroid hormone level",
+    "Enlargement of the ankles",
+    "Enlargement of the costochondral junction",
+    "Enlargement of the wrists",
+    "Failure to thrive",
+    "Femoral bowing",
+    "Flat occiput",
+    "Generalized aminoaciduria",
+    "Genu varum",
+    "Hypophosphatemia",
+    "Increased susceptibility to fractures",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

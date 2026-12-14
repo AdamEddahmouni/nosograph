@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'congenital myopathy 10b, mild variant (CONGENITAL_MYOPATHY_10B
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of congenital myopathy 10b, mild variant
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859515.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal circulating creatine kinase activity",
+    "Areflexia",
+    "Axial hypotonia",
+    "Axial muscle weakness",
+    "Difficulty climbing stairs",
+    "Dysphagia",
+    "Elbow contracture",
+    "Elevated circulating creatine kinase activity",
+    "Fatty replacement of skeletal muscle",
+    "Gait disturbance",
+    "Generalized limb muscle atrophy",
+    "Generalized muscle weakness",
+    "High palate",
+    "Hyperlordosis",
+    "Hypernasal speech",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

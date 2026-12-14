@@ -8,8 +8,22 @@ PIPELINE_LABEL = 'Bonnemann-Meinecke-Reich syndrome (BONNEMANN_MEINECKE_REICH_SY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Bonnemann-Meinecke-Reich syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cerebral calcification",
+    "Decreased response to growth hormone stimulation test",
+    "Dolichocephaly",
+    "EEG abnormality",
+    "Intellectual disability, mild",
+    "Microcephaly",
+    "Short stature",
+    "Spasticity",
+    "Ventriculomegaly",
+    "Micrognathia",
+    "Visual impairment",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

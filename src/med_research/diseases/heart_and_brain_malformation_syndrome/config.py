@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'heart and brain malformation syndrome (HEART_AND_BRAIN_MALFORM
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of heart and brain malformation syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014833.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Ventricular septal defect",
+    "Hand clenching",
+    "Axial hypotonia",
+    "Dandy-Walker malformation",
+    "Growth delay",
+    "Anteverted nares",
+    "Camptodactyly of finger",
+    "Cleft lip",
+    "Depressed nasal bridge",
+    "Everted lower lip vermilion",
+    "High, narrow palate",
+    "Hypertelorism",
+    "Low-set ears",
+    "Microcephaly",
+    "Narrow forehead",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'myopathy due to myoadenylate deaminase deficiency (MYOPATHY_DU
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of myopathy due to myoadenylate deaminase deficiency
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014220.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Areflexia",
+    "Muscle weakness",
+    "Myopathy",
+    "Skeletal muscle atrophy",
+    "Exercise-induced myalgia",
+    "Hypotonia",
+    "Rhabdomyolysis",
+    "Increased muscle fatiguability",
+    "Reduced muscle myoadenylate deaminase activity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'musculoskeletal system disease (MECKEL_SYNDROME_TYPE_6)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of musculoskeletal system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012848.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cystic liver disease",
+    "Hepatic cysts",
+    "Hepatic fibrosis",
+    "Occipital encephalocele",
+    "Postaxial foot polydactyly",
+    "Pulmonary hypoplasia",
+    "Renal cyst",
+    "Talipes equinovarus",
+    "Postaxial hand polydactyly",
+    "Cleft palate",
+    "Cleft upper lip",
+    "Anencephaly",
+    "Absent gallbladder",
+    "Aplasia of the bladder",
+    "Bilobed right lung",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

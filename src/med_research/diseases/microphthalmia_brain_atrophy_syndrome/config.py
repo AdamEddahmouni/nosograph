@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'eye disease (MICROPHTHALMIA_BRAIN_ATROPHY_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of eye disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Bilateral microphthalmos",
+    "Blindness",
+    "Atrophy/Degeneration affecting the brainstem",
+    "Corpus callosum atrophy",
+    "Developmental regression",
+    "Diffuse cerebral atrophy",
+    "Diffuse demyelination of the cerebral white matter",
+    "Inappropriate crying",
+    "Lateral ventricle dilatation",
+    "Microcephaly",
+    "Multifocal seizures",
+    "Spasticity",
+    "Vomiting",
+    "Abnormality of the pons",
+    "Cerebellar vermis atrophy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

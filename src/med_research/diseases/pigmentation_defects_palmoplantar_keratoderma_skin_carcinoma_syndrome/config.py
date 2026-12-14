@@ -8,8 +8,27 @@ PIPELINE_LABEL = 'pigmentation defects-palmoplantar keratoderma-skin carcinoma s
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of pigmentation defects-palmoplantar keratoderma-skin carcinoma syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0018657.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Alopecia",
+    "Alopecia of scalp",
+    "Hypermelanotic macule",
+    "Nail dystrophy",
+    "Squamous cell carcinoma",
+    "Conjunctival telangiectasia",
+    "Dry skin",
+    "Freckling",
+    "Hypomelanotic macule",
+    "Multinodular goiter",
+    "Palmoplantar keratoderma",
+    "Premature loss of teeth",
+    "Scaling skin",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

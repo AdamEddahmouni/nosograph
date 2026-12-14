@@ -8,8 +8,16 @@ PIPELINE_LABEL = 'short stature-advanced bone age-early-onset osteoarthritis syn
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of short stature-advanced bone age-early-onset osteoarthritis syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Brachydactyly",
+    "Developmental stagnation",
+    "Midface retrusion",
+    "Short thumb",
+    "Osteoarthritis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

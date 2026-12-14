@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'nervous system disease (BETA_MANNOSIDOSIS)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009562.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Decreased circulating beta-mannosidase activity",
+    "Hyperactivity",
+    "Intellectual disability",
+    "Reduced tissue beta-mannosidase activity",
+    "Abnormal facial shape",
+    "Abnormal speech pattern",
+    "Aggressive behavior",
+    "Angiokeratoma",
+    "Demyelinating peripheral neuropathy",
+    "Generalized hypotonia",
+    "Hearing impairment",
+    "Hypotonia",
+    "Increased urinary disaccharide excretion",
+    "Recurrent infections",
+    "Seizure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Multiple system atrophy (MULTIPLE_SYSTEM_ATROPHY)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Multiple system atrophy
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal autonomic nervous system physiology",
+    "Abnormal brain FDG positron emission tomography",
+    "Abnormal pyramidal sign",
+    "Abnormal rapid eye movement sleep",
+    "Autonomic bladder dysfunction",
+    "Autonomic erectile dysfunction",
+    "Axial dystonia",
+    "Bradykinesia",
+    "Camptocormia",
+    "Central sleep apnea",
+    "Constipation",
+    "Dysarthria",
+    "Female anorgasmia",
+    "Frequent falls",
+    "Gait ataxia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

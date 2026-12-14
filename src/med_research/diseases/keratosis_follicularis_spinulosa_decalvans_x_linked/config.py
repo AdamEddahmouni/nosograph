@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'keratosis follicularis spinulosa decalvans, X-linked (KERATOSI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of keratosis follicularis spinulosa decalvans, X-linked
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010637.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Blepharitis",
+    "Conjunctivitis",
+    "Corneal dystrophy",
+    "Dry skin",
+    "Dystrophic fingernails",
+    "Ectropion",
+    "Facial erythema",
+    "Follicular hyperkeratosis",
+    "Folliculitis",
+    "Keratitis",
+    "Keratosis pilaris",
+    "Nail dystrophy",
+    "Palmoplantar keratoderma",
+    "Perifollicular fibrosis",
+    "Photophobia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

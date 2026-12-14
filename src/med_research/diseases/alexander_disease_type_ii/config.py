@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'nervous system disease (ALEXANDER_DISEASE_TYPE_II)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the medulla oblongata",
+    "Cervical spinal cord atrophy",
+    "Abnormal autonomic nervous system physiology",
+    "Abnormal periventricular white matter morphology",
+    "Ataxia",
+    "Babinski sign",
+    "Dysarthria",
+    "Dysphagia",
+    "Dysphonia",
+    "Hyperreflexia",
+    "Limb muscle weakness",
+    "Nystagmus",
+    "Palatal myoclonus",
+    "Periventricular cysts",
+    "Spastic paraparesis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

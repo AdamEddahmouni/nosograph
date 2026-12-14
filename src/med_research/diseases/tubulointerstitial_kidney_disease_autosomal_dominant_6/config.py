@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'tubulointerstitial kidney disease, autosomal dominant 6 (TUBUL
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of tubulointerstitial kidney disease, autosomal dominant 6
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0976234.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal Bowman capsule morphology",
+    "Chronic kidney disease",
+    "Decreased glomerular filtration rate",
+    "Glomerular sclerosis",
+    "Gout",
+    "Hypercholesterolemia",
+    "Hypertension",
+    "Stage 5 chronic kidney disease",
+    "Renal tubular atrophy",
+    "Glomerular basement membrane wrinkling",
+    "Renal interstitial inflammation",
+    "Renal interstitial fibrosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

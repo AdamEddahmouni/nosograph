@@ -8,8 +8,27 @@ PIPELINE_LABEL = 'PERCHING syndrome (PERCHING_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of PERCHING syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014890.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Camptodactyly",
+    "Depressed nasal bridge",
+    "Dysphagia",
+    "Feeding difficulties",
+    "Fever",
+    "High palate",
+    "Full cheeks",
+    "Joint contracture",
+    "Rod-cone dystrophy",
+    "Intellectual disability",
+    "Cold-induced sweating",
+    "Cyanosis",
+    "Respiratory distress",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = "refractory celiac disease (REFRACTORY_CELIAC_DISEASE)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of refractory celiac disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Autoimmune antibody positivity",
+    "Increased proportion of HLA DR+ T cells",
+    "Abdominal pain",
+    "Chronic diarrhea",
+    "Elevated circulating hepatic transaminase concentration",
+    "Hypoalbuminemia",
+    "Hypoproteinemia",
+    "Inflammatory abnormality of the skin",
+    "Iron deficiency anemia",
+    "Jejunitis",
+    "Malabsorption",
+    "Malnutrition",
+    "Microcytic anemia",
+    "Weight loss",
+    "Abnormal spleen physiology",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

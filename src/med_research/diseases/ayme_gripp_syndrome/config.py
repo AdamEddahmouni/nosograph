@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'Ayme-Gripp syndrome (AYME_GRIPP_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Ayme-Gripp syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010992.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Hearing impairment",
+    "Intellectual disability",
+    "Midface retrusion",
+    "Developmental cataract",
+    "Short nose",
+    "Brachydactyly",
+    "Seizure",
+    "Depressed nasal bridge",
+    "High forehead",
+    "Long philtrum",
+    "Narrow mouth",
+    "Thin upper lip vermilion",
+    "Hypertelorism",
+    "Broad eyebrow",
+    "Abnormality of the dentition",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

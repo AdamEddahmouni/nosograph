@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'nervous system disease (DEVELOPMENTAL_AND_EPILEPTIC_ENCEPHALOP
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0030695.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal conjugate eye movement",
+    "Acral blistering",
+    "Aspiration",
+    "Bilateral camptodactyly",
+    "Brachydactyly",
+    "Brain atrophy",
+    "Broad nasal tip",
+    "Central sleep apnea",
+    "Chronic constipation",
+    "Decreased fetal movement",
+    "Depressed nasal bridge",
+    "EEG with photoparoxysmal response",
+    "Elbow flexion contracture",
+    "Enamel hypoplasia",
+    "Esotropia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

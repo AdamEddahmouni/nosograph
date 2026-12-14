@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'intellectual developmental disorder, autosomal dominant 75 (IN
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of intellectual developmental disorder, autosomal dominant 75
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0975838.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Cerebellar atrophy",
+    "Epicanthus",
+    "Feeding difficulties",
+    "Gastroesophageal reflux",
+    "Global developmental delay",
+    "Hypertelorism",
+    "Low-set ears",
+    "Narrow palpebral fissure",
+    "Noncompaction cardiomyopathy",
+    "Retrognathia",
+    "Short stature",
+    "Small for gestational age",
+    "Smooth philtrum",
+    "Thin upper lip vermilion",
+    "Upslanted palpebral fissure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

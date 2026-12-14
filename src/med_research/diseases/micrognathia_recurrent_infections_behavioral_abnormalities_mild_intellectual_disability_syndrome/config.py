@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'brain disease (MICROGNATHIA_RECURRENT_INFECTIONS_BEHAVIORAL_AB
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of brain disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014892.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Delayed speech and language development",
+    "Intellectual disability",
+    "Motor delay",
+    "Recurrent infections",
+    "Dental crowding",
+    "Fatigue",
+    "High forehead",
+    "Microcephaly",
+    "Dysphagia",
+    "Attention deficit hyperactivity disorder",
+    "Feeding difficulties",
+    "Autistic behavior",
+    "Hyperreflexia",
+    "Kyphosis",
+    "Periorbital fullness",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

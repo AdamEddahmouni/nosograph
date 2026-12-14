@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'leukoencephalopathy, acute reversible, with increased urinary 
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of leukoencephalopathy, acute reversible, with increased urinary alpha-ketoglutarate
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032716.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Ataxia",
+    "Drowsiness",
+    "Dysarthria",
+    "Progressive neurologic deterioration",
+    "Abnormal cerebral white matter morphology",
+    "Cerebellar atrophy",
+    "CSF pleocytosis",
+    "Dysmetria",
+    "Elevated CSF alpha-ketoglutarate concentration",
+    "Elevated urine N-acetylaspartic acid level",
+    "Febrile seizure (within the age range of 3 months to 6 years)",
+    "Generalized hypotonia",
+    "Increased CSF lactate",
+    "Increased urine alpha-ketoglutarate concentration",
+    "Increased urine succinate level",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

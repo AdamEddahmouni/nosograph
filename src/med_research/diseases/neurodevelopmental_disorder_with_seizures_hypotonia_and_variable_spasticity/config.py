@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'neurodevelopmental disorder with seizures, hypotonia, and vari
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurodevelopmental disorder with seizures, hypotonia, and variable spasticity
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0980968.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Arm dystonia",
+    "Axial hypotonia",
+    "Bilateral tonic-clonic seizure",
+    "Clonus",
+    "Delayed speech and language development",
+    "Febrile seizure (within the age range of 3 months to 6 years)",
+    "Lower limb spasticity",
+    "Seizure",
+    "Severe global developmental delay",
+    "Severe intellectual disability",
+    "Torticollis",
+    "Upper limb spasticity",
+    "Thin corpus callosum",
+    "Large earlobe",
+    "Limb hypertonia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

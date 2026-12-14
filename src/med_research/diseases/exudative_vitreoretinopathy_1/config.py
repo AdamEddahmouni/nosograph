@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'exudative vitreoretinopathy 1 (EXUDATIVE_VITREORETINOPATHY_1)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of exudative vitreoretinopathy 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0007589.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Avascular peripheral retina",
+    "Reduced visual acuity",
+    "Vitreous floaters",
+    "Esotropia",
+    "Exudative vitreoretinopathy",
+    "Retinal detachment",
+    "Ectopic fovea",
+    "Falciform retinal fold",
+    "Retinal hole",
+    "Retinal exudate",
+    "Blindness",
+    "Posterior vitreous detachment",
+    "Recurrent fractures",
+    "Slowly progressive",
+    "Subcapsular cataract",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

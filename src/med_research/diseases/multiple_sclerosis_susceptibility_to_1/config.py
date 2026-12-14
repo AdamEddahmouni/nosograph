@@ -8,8 +8,24 @@ PIPELINE_LABEL = 'multiple sclerosis, susceptibility to 1 (MULTIPLE_SCLEROSIS_SU
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of multiple sclerosis, susceptibility to 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0021571.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "CNS demyelination",
+    "Depression",
+    "Diplopia",
+    "Emotional lability",
+    "Incoordination",
+    "Muscle weakness",
+    "Paresthesia",
+    "Spasticity",
+    "Urinary hesitancy",
+    "Urinary incontinence",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

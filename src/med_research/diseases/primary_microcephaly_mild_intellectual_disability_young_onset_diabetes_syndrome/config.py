@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'phenotype (PRIMARY_MICROCEPHALY_MILD_INTELLECTUAL_DISABILITY_Y
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Diabetes mellitus",
+    "Intellectual disability",
+    "Microcephaly",
+    "Primary microcephaly",
+    "Proportionate short stature",
+    "Small for gestational age",
+    "Abnormal facial shape",
+    "Decreased body weight",
+    "Delayed puberty",
+    "Global developmental delay",
+    "Hypoglycemia",
+    "Intrauterine growth retardation",
+    "Poor speech",
+    "Seizure",
+    "Abnormally high-pitched voice",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

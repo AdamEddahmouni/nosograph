@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'bone disease (ALPHA_MANNOSIDOSIS_ADULT_FORM)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of bone disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Intellectual disability, mild",
+    "Oligosacchariduria",
+    "Asthenia",
+    "Ataxia",
+    "Recurrent infections",
+    "Anxiety",
+    "Atypical behavior",
+    "Cataract",
+    "Cerebellar atrophy",
+    "Cerebral cortical atrophy",
+    "Clumsiness",
+    "Confusion",
+    "Delayed speech and language development",
+    "Delusion",
+    "Depression",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

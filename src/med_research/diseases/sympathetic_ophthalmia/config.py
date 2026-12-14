@@ -8,8 +8,26 @@ PIPELINE_LABEL = "sympathetic ophthalmia (SYMPATHETIC_OPHTHALMIA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of sympathetic ophthalmia
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Reduced visual acuity",
+    "Anterior chamber cells",
+    "Cataract",
+    "Corneal keratic precipitates",
+    "Glaucoma",
+    "Retinal detachment",
+    "Scleral thickening",
+    "Vitritis",
+    "Alopecia",
+    "Dalen Fuchs nodules",
+    "Depigmented fundus",
+    "Erythema",
+    "Headache",
+    "Hearing impairment",
+    "Macular edema",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

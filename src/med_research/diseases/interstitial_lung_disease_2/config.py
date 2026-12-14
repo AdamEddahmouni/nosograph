@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'interstitial lung disease 2 (INTERSTITIAL_LUNG_DISEASE_2)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of interstitial lung disease 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0800497.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Pulmonary fibrosis",
+    "Alveolar cell carcinoma",
+    "Cirrhosis",
+    "Clubbing of fingers",
+    "Cough",
+    "Decreased DLCO",
+    "Dyspnea",
+    "Elevated bronchoalveolar lavage fluid neutrophil proportion",
+    "Exertional dyspnea",
+    "Increased circulating immunoglobulin concentration",
+    "Pulmonary arterial hypertension",
+    "Usual interstitial pneumonia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

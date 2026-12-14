@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (DUPLICATION_INVERSION_15Q11)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Autistic behavior",
+    "Drooling",
+    "Generalized hypotonia",
+    "Joint hypermobility",
+    "Abnormal repetitive mannerisms",
+    "Echolalia",
+    "Feeding difficulties",
+    "Hyperactivity",
+    "Neurodevelopmental delay",
+    "Seizure",
+    "Self-biting",
+    "Severe expressive language delay",
+    "Severe receptive language delay",
+    "2-3 toe syndactyly",
+    "Abnormal facial shape",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

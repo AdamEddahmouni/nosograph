@@ -8,8 +8,21 @@ PIPELINE_LABEL = 'spermatogenic failure, X-linked, 5 (SPERMATOGENIC_FAILURE_X_LI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of spermatogenic failure, X-linked, 5
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859477.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Coiled sperm flagella",
+    "Irregularly shaped sperm tail",
+    "Male infertility",
+    "Reduced progressive sperm motility",
+    "Reduced sperm motility",
+    "Short sperm flagella",
+    "Absent sperm flagella",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'nervous system disease (TUBULINOPATHY_ASSOCIATED_DYSGYRIA)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal brainstem morphology",
+    "Abnormal corpus callosum morphology",
+    "Abnormality of thalamus morphology",
+    "Abnormality of the internal capsule",
+    "Cerebellar vermis hypoplasia",
+    "Dysgyria",
+    "Global developmental delay",
+    "Hypoplasia of the pons",
+    "Microcephaly",
+    "Abnormal involuntary eye movements",
+    "Abnormal morphology of the olfactory bulb",
+    "Agyria",
+    "Attention deficit hyperactivity disorder",
+    "Oculomotor apraxia",
+    "Pachygyria",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

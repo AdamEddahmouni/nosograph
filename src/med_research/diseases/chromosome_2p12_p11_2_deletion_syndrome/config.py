@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'chromosome 2p12-p11.2 deletion syndrome (CHROMOSOME_2P12_P11_2
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of chromosome 2p12-p11.2 deletion syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0013309.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Aggressive behavior",
+    "Anteverted nares",
+    "Blepharophimosis",
+    "Clinodactyly of the 4th finger",
+    "Conductive hearing impairment",
+    "Coronal hypospadias",
+    "Cryptorchidism",
+    "Downslanted palpebral fissures",
+    "Feeding difficulties",
+    "Gait ataxia",
+    "Global developmental delay",
+    "High palate",
+    "Highly arched eyebrow",
+    "Intrauterine growth retardation",
+    "Large fontanelles",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

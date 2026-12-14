@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'genetic disorder (BARAITSER_WINTER_SYNDROME_1)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009470.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Thin upper lip vermilion",
+    "Agenesis of corpus callosum",
+    "Anteverted nares",
+    "Aortic valve stenosis",
+    "Bicuspid aortic valve",
+    "Chorioretinal coloboma",
+    "Cleft upper lip",
+    "Cryptorchidism",
+    "Duplication of phalanx of hallux",
+    "Epicanthus",
+    "Failure to thrive",
+    "Generalized hypotonia",
+    "Global developmental delay",
+    "Highly arched eyebrow",
+    "Hypertelorism",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

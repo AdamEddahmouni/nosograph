@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'nervous system disease (BARAITSER_WINTER_CEREBROFRONTOFACIAL_S
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Aphasia",
+    "Coarse facial features",
+    "Depressed nasal tip",
+    "Downslanted palpebral fissures",
+    "Echolalia",
+    "Epicanthus",
+    "Euryblepharon",
+    "Failure to thrive",
+    "Feeding difficulties",
+    "Full cheeks",
+    "Global developmental delay",
+    "Growth delay",
+    "Highly arched eyebrow",
+    "Hypertelorism",
+    "Intellectual disability",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,28 @@ PIPELINE_LABEL = 'epilepsy, familial temporal lobe, 1 (EPILEPSY_FAMILIAL_TEMPORA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of epilepsy, familial temporal lobe, 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0700090.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bilateral tonic-clonic seizure",
+    "Focal aware seizure",
+    "Focal sensory seizure with auditory features",
+    "Focal autonomic seizure with epigastric sensation/nausea/vomiting/other gastrointestinal phenomena",
+    "Focal aware sensory seizure with auditory features",
+    "Focal impaired awareness seizure",
+    "Focal sensory seizure with cephalic sensation",
+    "Focal sensory seizure with visual features",
+    "Deja vu aura",
+    "Focal automatism seizure",
+    "Focal autonomic seizure with palpitations/tachycardia/bradycardia/asystole",
+    "Focal clonic seizure",
+    "Focal sensory seizure with olfactory features",
+    "Focal sensory seizure with vestibular features",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

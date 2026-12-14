@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'midface hypoplasia, hearing impairment, elliptocytosis, and ne
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of midface hypoplasia, hearing impairment, elliptocytosis, and nephrocalcinosis
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010516.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Anemia",
+    "Bifid uvula",
+    "Cleft hard palate",
+    "Conductive hearing impairment",
+    "Delayed speech and language development",
+    "Depressed nasal bridge",
+    "Downslanted palpebral fissures",
+    "Elliptocytosis",
+    "Flat face",
+    "Micrognathia",
+    "Narrow mouth",
+    "Nephrocalcinosis",
+    "Patent ductus arteriosus",
+    "Patent foramen ovale",
+    "Polyhydramnios",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

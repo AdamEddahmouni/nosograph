@@ -8,8 +8,21 @@ PIPELINE_LABEL = 'genetic disorder (CATARACT_ABERRANT_ORAL_FRENULA_GROWTH_DELAY_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Accessory oral frenulum",
+    "Cataract",
+    "Cavernous hemangioma",
+    "Epicanthus",
+    "High hypermetropia",
+    "Inguinal hernia",
+    "Posteriorly rotated ears",
+    "Ptosis",
+    "Short stature",
+    "Umbilical hernia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

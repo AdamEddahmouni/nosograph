@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'nervous system disease (EARLY_ONSET_PROGRESSIVE_DIFFUSE_BRAIN_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0044646.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent smooth pursuit",
+    "Delayed speech and language development",
+    "Global developmental delay",
+    "Intellectual disability",
+    "Lower limb spasticity",
+    "Muscle weakness",
+    "Secondary microcephaly",
+    "Brisk reflexes",
+    "Hypoplasia of the corpus callosum",
+    "Scoliosis",
+    "Seizure",
+    "Upper limb spasticity",
+    "Developmental regression",
+    "Growth delay",
+    "Hypotonia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

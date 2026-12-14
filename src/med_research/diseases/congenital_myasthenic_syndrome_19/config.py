@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'congenital myasthenic syndrome 19 (CONGENITAL_MYASTHENIC_SYNDR
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of congenital myasthenic syndrome 19
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014745.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Axial muscle weakness",
+    "Distal muscle weakness",
+    "EMG: decremental response of compound muscle action potential to repetitive nerve stimulation",
+    "Exercise intolerance",
+    "Feeding difficulties",
+    "High palate",
+    "Increased jitter at single fiber EMG",
+    "Low-set ears",
+    "Micrognathia",
+    "Pectus carinatum",
+    "Ptosis",
+    "Recurrent lower respiratory tract infections",
+    "Bulbar palsy",
+    "Distal joint hypermobility",
+    "Facial palsy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'mitochondrial dna depletion syndrome 21 (MITOCHONDRIAL_DNA_DEP
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of mitochondrial dna depletion syndrome 21
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0976132.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abdominal pain",
+    "Asthma",
+    "Autism",
+    "Bilateral ptosis",
+    "Centrally nucleated skeletal muscle fibers",
+    "Chronic fatigue",
+    "Cytochrome C oxidase-negative muscle fibers",
+    "Decreased activity of mitochondrial complex I",
+    "Decreased activity of mitochondrial complex III",
+    "Decreased activity of mitochondrial complex IV",
+    "Dysphagia",
+    "Elevated circulating creatine kinase activity",
+    "Failure to thrive",
+    "Hepatic steatosis",
+    "High palate",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

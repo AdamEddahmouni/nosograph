@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'phenotype (METHYLMALONIC_ACIDURIA_AND_HOMOCYSTINURIA)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Amblyopia",
+    "Failure to thrive",
+    "Fatigue",
+    "Feeding difficulties",
+    "Global developmental delay",
+    "Hypotonia",
+    "Intellectual disability",
+    "Lethargy",
+    "Megaloblastic bone marrow",
+    "Microcephaly",
+    "Retinopathy",
+    "Seizure",
+    "Abnormal cardiovascular system morphology",
+    "Abnormality of movement",
+    "Atypical behavior",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

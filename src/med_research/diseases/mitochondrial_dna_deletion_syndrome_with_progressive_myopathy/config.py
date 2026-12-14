@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'progressive external ophthalmoplegia (MITOCHONDRIAL_DNA_DELETI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of progressive external ophthalmoplegia
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014062.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Gait disturbance",
+    "Multiple mitochondrial DNA deletions",
+    "Progressive external ophthalmoplegia",
+    "Pelvic girdle muscle weakness",
+    "Ptosis",
+    "Exertional dyspnea",
+    "Gowers sign",
+    "Decreased facial expression",
+    "Depression",
+    "Difficulty climbing stairs",
+    "Dyspnea",
+    "Elevated circulating creatine kinase activity",
+    "Falls",
+    "Generalized amyotrophy",
+    "Hyperlordosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

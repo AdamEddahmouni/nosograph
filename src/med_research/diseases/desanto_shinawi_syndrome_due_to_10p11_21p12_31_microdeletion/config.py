@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'genetic disorder (DESANTO_SHINAWI_SYNDROME_DUE_TO_10P11_21P12_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal heart morphology",
+    "Abnormality of brain morphology",
+    "Attention deficit hyperactivity disorder",
+    "Atypical behavior",
+    "Delayed speech and language development",
+    "Global developmental delay",
+    "Intellectual disability",
+    "Motor delay",
+    "Visual impairment",
+    "Aggressive behavior",
+    "Anxiety",
+    "Astigmatism",
+    "Constipation",
+    "Feeding difficulties",
+    "Full cheeks",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

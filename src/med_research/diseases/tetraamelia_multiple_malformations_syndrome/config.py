@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'bone disease (TETRAAMELIA_MULTIPLE_MALFORMATIONS_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of bone disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Aplasia/Hypoplasia involving the nose",
+    "Aplasia/Hypoplasia involving the pelvis",
+    "Aplasia/Hypoplasia of the lungs",
+    "Hydrocephalus",
+    "Microtia",
+    "Orofacial cleft",
+    "Polyhydramnios",
+    "Tetraamelia",
+    "Abnormal cardiac septum morphology",
+    "Abnormal lung lobation",
+    "Abnormal rib morphology",
+    "Abnormality of the larynx",
+    "Abnormally ossified vertebrae",
+    "Acromelia of the lower limbs",
+    "Agenesis of corpus callosum",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

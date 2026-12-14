@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'blood coagulation disease (MULTIPLE_SCLEROSIS_ICHTHYOSIS_FACTO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of blood coagulation disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal leukocyte morphology",
+    "Abnormal pyramidal sign",
+    "Abnormality of coagulation",
+    "Ataxia",
+    "Diplopia",
+    "Gait disturbance",
+    "Ichthyosis",
+    "Optic atrophy",
+    "Retrobulbar optic neuritis",
+    "Sensory neuropathy",
+    "Vertigo",
+    "Hemiplegia/hemiparesis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

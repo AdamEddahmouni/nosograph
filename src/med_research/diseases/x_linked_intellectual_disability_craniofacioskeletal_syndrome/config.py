@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'mental or behavioural disorder (X_LINKED_INTELLECTUAL_DISABILI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of mental or behavioural disorder
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0010412.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Absent gallbladder",
+    "Atrial septal defect",
+    "Barrel-shaped chest",
+    "Blepharophimosis",
+    "Brachydactyly",
+    "Cerebellar hypoplasia",
+    "Choanal atresia",
+    "Cleft palate",
+    "Clinodactyly of the 5th finger",
+    "Cryptorchidism",
+    "Downslanted palpebral fissures",
+    "Global developmental delay",
+    "Hydronephrosis",
+    "Hypocalcemia",
+    "Hypoplastic frontal sinuses",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

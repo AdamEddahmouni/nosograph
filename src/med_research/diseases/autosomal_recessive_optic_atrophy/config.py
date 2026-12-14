@@ -8,8 +8,17 @@ PIPELINE_LABEL = 'autosomal recessive optic atrophy (AUTOSOMAL_RECESSIVE_OPTIC_A
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of autosomal recessive optic atrophy
-SYMPTOMS = []
+SYMPTOMS = [
+    "Autosomal recessive inheritance",
+    "Optic disc pallor",
+    "Childhood onset",
+    "Juvenile onset",
+    "Visual impairment",
+    "Red-green dyschromatopsia",
+    "Reduced visual acuity",
+    "Paracentral scotoma",
+    "MONDO_0003608",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

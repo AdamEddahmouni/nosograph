@@ -8,8 +8,26 @@ PIPELINE_LABEL = "genetic disorder (DEFICIENCY_IN_ANTERIOR_PITUITARY_FUNCTION_VA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Adrenocorticotropin deficient adrenal insufficiency",
+    "Decreased circulating ACTH level",
+    "Decreased circulating antibody level",
+    "Decreased circulating cortisol level",
+    "Fatigue",
+    "Hypoglycemic coma",
+    "Hyponatremia",
+    "Hypotension",
+    "Recurrent bronchitis",
+    "Recurrent hypoglycemia",
+    "Recurrent otitis media",
+    "Recurrent pharyngitis",
+    "Recurrent pneumonia",
+    "Recurrent sinusitis",
+    "Recurrent upper respiratory tract infections",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

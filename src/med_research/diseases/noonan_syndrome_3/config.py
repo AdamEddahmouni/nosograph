@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'vascular disease (NOONAN_SYNDROME_3)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of vascular disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0012371.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Global developmental delay",
+    "Hypertelorism",
+    "Intellectual disability",
+    "Relative macrocephaly",
+    "Short neck",
+    "Pectus excavatum",
+    "Short stature",
+    "Low-set ears",
+    "Ptosis",
+    "Strabismus",
+    "Downslanted palpebral fissures",
+    "Webbed neck",
+    "Chiari type I malformation",
+    "Cystic hygroma",
+    "Dolichocephaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'immunodeficiency 63 with lymphoproliferation and autoimmunity 
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of immunodeficiency 63 with lymphoproliferation and autoimmunity
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032782.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Diarrhea",
+    "Failure to thrive",
+    "Increased circulating IgG concentration",
+    "Lymphocytic interstitial pneumonia",
+    "Persistent CMV viremia",
+    "Autoimmune hemolytic anemia",
+    "Inverted CD4:CD8 ratio",
+    "Autoimmunity",
+    "Decreased fetal movement",
+    "Hepatomegaly",
+    "Ichthyosis",
+    "Immunodeficiency",
+    "Lymphadenopathy",
+    "Recurrent otitis media",
+    "Recurrent respiratory infections",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

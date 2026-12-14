@@ -4,7 +4,29 @@ PIPELINE_LABEL = "ATOPIC_DERMATITIS"
 DEFAULT_SAMPLE_SIZE = 50
 
 # Minimal symptom list
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0004980.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormality of metabolism/homeostasis",
+    "Allergic rhinitis",
+    "Asthma",
+    "Atopic dermatitis",
+    "Cataract",
+    "Conjunctivitis",
+    "Dry skin",
+    "Eczematoid dermatitis",
+    "Facial erythema",
+    "Flexural lichenification",
+    "Food intolerance",
+    "Ichthyosis",
+    "Infra-orbital fold",
+    "Keratoconus",
+    "Keratosis pilaris",
+]
 
 PUBMED_QUERIES = []
 TRIAL_QUERY = "ATOPIC_DERMATITIS"

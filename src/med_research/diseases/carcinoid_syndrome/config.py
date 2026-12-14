@@ -8,8 +8,26 @@ PIPELINE_LABEL = "carcinoid syndrome (CARCINOID_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of carcinoid syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Episodic abdominal pain",
+    "Erythematous plaque",
+    "Intestinal carcinoid",
+    "Night sweats",
+    "Protracted diarrhea",
+    "Small intestine carcinoid",
+    "Abnormal B-type natriuretic peptide level",
+    "Asthma",
+    "Bronchoconstriction",
+    "Chronic noninfectious lymphadenopathy",
+    "Elevated circulating hepatic transaminase concentration",
+    "Epiphora",
+    "Facial telangiectasia",
+    "Heart murmur",
+    "Increased serum serotonin",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

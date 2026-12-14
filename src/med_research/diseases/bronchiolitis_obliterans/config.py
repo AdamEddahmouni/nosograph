@@ -8,8 +8,26 @@ PIPELINE_LABEL = "bronchiolitis obliterans (BRONCHIOLITIS_OBLITERANS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of bronchiolitis obliterans
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Airway obstruction",
+    "Bronchiolitis obliterans",
+    "Cough",
+    "Decreased forced expiratory flow 25-75%",
+    "Dyspnea",
+    "Hypoxemia",
+    "Reduced FEV1/FVC ratio",
+    "Reduced forced expiratory volume in one second",
+    "Reduced forced vital capacity",
+    "Decreased DLCO",
+    "Nonproductive cough",
+    "Pneumonia",
+    "Respiratory tract infection",
+    "Autoimmunity",
+    "Bronchiectasis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

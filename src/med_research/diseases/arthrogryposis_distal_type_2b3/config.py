@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'musculoskeletal system disease (ARTHROGRYPOSIS_DISTAL_TYPE_2B3
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of musculoskeletal system disease
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0032751.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Adducted thumb",
+    "Camptodactyly",
+    "Downslanted palpebral fissures",
+    "Narrow mouth",
+    "Ulnar deviation of the hand",
+    "Hallux valgus",
+    "Overlapping fingers",
+    "Ptosis",
+    "Scoliosis",
+    "Short stature",
+    "Talipes equinovarus",
+    "Triangular face",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

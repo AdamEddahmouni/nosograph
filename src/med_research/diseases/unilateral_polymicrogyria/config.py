@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'nervous system disease (UNILATERAL_POLYMICROGYRIA)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cortical dysplasia",
+    "Generalized tonic seizure",
+    "Hemiparesis",
+    "Intellectual disability",
+    "Poor fine motor coordination",
+    "Pseudobulbar paralysis",
+    "Seizure",
+    "Spastic tetraplegia",
+    "Abnormal facial shape",
+    "Abnormal posturing",
+    "Apnea",
+    "Appendicular hypotonia",
+    "Axial hypotonia",
+    "Cyanosis",
+    "Delayed speech and language development",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

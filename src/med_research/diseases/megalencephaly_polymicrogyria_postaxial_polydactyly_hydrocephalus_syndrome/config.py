@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'musculoskeletal system disease (MEGALENCEPHALY_POLYMICROGYRIA_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of musculoskeletal system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Hydrocephalus",
+    "Macrocephaly",
+    "Megalencephaly",
+    "Polymicrogyria",
+    "Postaxial hand polydactyly",
+    "Abnormal cardiac septum morphology",
+    "Abnormal localization of kidney",
+    "Abnormal nasal morphology",
+    "Depressed nasal bridge",
+    "High forehead",
+    "Hypertelorism",
+    "Mitral regurgitation",
+    "Narrow mouth",
+    "Seizure",
+    "Telecanthus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

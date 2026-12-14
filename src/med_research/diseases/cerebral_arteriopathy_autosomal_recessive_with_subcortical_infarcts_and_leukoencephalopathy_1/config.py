@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'cerebral arteriopathy, autosomal recessive, with subcortical i
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of cerebral arteriopathy, autosomal recessive, with subcortical infarcts and leukoencephalopathy 1
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0979867.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal circulating creatine kinase activity",
+    "Abnormal dentate nucleus morphology",
+    "Abnormal diffusion weighted cerebral MRI morphology",
+    "Abnormal pyramidal sign",
+    "Anger",
+    "Aphasia",
+    "Appendicular spasticity",
+    "Attention deficit hyperactivity disorder",
+    "Auditory hallucination",
+    "Axial hypotonia",
+    "Babinski sign",
+    "Brain atrophy",
+    "Brisk reflexes",
+    "Caesarean section",
+    "Cavitation of the basal ganglia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

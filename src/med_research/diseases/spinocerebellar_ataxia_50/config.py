@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'spinocerebellar ataxia 50 (SPINOCEREBELLAR_ATAXIA_50)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of spinocerebellar ataxia 50
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0859334.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Ataxia",
+    "Nystagmus",
+    "Cerebellar atrophy",
+    "Cerebellar vermis atrophy",
+    "Myoclonus",
+    "Diplopia",
+    "Hearing impairment",
+    "Apraxia",
+    "Impaired executive functioning",
+    "Ptosis",
+    "Memory impairment",
+    "Action tremor",
+    "Chorea",
+    "Froment sign",
+    "Head tremor",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

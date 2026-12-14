@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'congenital heart disease (DEXTRO_LOOPED_TRANSPOSITION_OF_THE_G
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of congenital heart disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal ventriculoarterial connection",
+    "Abnormality of blood circulation",
+    "Cardiac shunt",
+    "Cyanosis",
+    "Heart murmur",
+    "Hypoxemia",
+    "Tachycardia",
+    "Abnormal aortic arch morphology",
+    "Abnormal coronary artery morphology",
+    "Abnormal mitral valve morphology",
+    "Abnormal pulmonary valve morphology",
+    "Abnormal QRS complex",
+    "Anomalous pulmonary venous return",
+    "Atrial septal defect",
+    "Biventricular hypertrophy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

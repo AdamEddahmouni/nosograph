@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'bone development disease (CRANIOSYNOSTOSIS_HERRMANN_OPITZ_TYPE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of bone development disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Brachycephaly",
+    "Cognitive impairment",
+    "Finger syndactyly",
+    "Hypertelorism",
+    "Intrauterine growth retardation",
+    "Micrognathia",
+    "Micromelia",
+    "Short stature",
+    "Split hand",
+    "Turricephaly",
+    "Abnormal rib morphology",
+    "Abnormality of the antihelix",
+    "Abnormality of the upper urinary tract",
+    "Abnormality of the urethra",
+    "Aplasia/Hypoplasia of the lungs",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

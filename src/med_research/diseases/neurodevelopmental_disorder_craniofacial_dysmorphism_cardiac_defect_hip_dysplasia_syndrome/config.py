@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'musculoskeletal system disease (NEURODEVELOPMENTAL_DISORDER_CR
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of musculoskeletal system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal heart morphology",
+    "Abnormal helix morphology",
+    "Abnormality of the genitourinary system",
+    "Coarse facial features",
+    "Delayed speech and language development",
+    "Hydronephrosis",
+    "Hypotonia",
+    "Intellectual disability",
+    "Long face",
+    "Long palpebral fissure",
+    "Motor delay",
+    "Poor speech",
+    "Wide nasal bridge",
+    "Abnormal autonomic nervous system physiology",
+    "Cleft palate",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

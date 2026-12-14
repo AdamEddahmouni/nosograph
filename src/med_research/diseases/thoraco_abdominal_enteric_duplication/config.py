@@ -8,8 +8,23 @@ PIPELINE_LABEL = 'gastrointestinal disease (THORACO_ABDOMINAL_ENTERIC_DUPLICATIO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of gastrointestinal disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal dermatoglyphics",
+    "Abnormal tricuspid valve morphology",
+    "Asymmetric growth",
+    "Camptodactyly of finger",
+    "Dextrocardia",
+    "Diastomatomyelia",
+    "Duodenal stenosis",
+    "Hepatomegaly",
+    "Intestinal malrotation",
+    "Meningocele",
+    "Missing ribs",
+    "Respiratory insufficiency",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

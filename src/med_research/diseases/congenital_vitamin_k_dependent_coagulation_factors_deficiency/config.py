@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'congenital vitamin K-dependent coagulation factors deficiency 
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of congenital vitamin K-dependent coagulation factors deficiency
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal bleeding",
+    "Bruising susceptibility",
+    "Decreased level of heparin co-factor II",
+    "Prolonged partial thromboplastin time",
+    "Prolonged prothrombin time",
+    "Reduced factor IX activity",
+    "Reduced factor VII activity",
+    "Reduced factor X activity",
+    "Reduced protein C activity",
+    "Reduced protein S activity",
+    "Angioid streaks of the fundus",
+    "Atherosclerosis",
+    "Cephalohematoma",
+    "Cutis laxa",
+    "Ecchymosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

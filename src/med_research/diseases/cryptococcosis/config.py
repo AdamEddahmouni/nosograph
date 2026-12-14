@@ -8,8 +8,26 @@ PIPELINE_LABEL = "cryptococcosis (CRYPTOCOCCOSIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of cryptococcosis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cough",
+    "Fever",
+    "Immunodeficiency",
+    "Nodular pattern on pulmonary HRCT",
+    "Abnormality of the eye",
+    "Abnormality of vision",
+    "Atypical behavior",
+    "Autoimmunity",
+    "Cerebral cortical atrophy",
+    "Chest pain",
+    "Cirrhosis",
+    "Dyspnea",
+    "Headache",
+    "Hydrocephalus",
+    "Increased intracranial pressure",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

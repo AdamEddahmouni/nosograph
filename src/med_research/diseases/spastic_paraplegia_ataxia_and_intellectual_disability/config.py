@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'spastic paraplegia, ataxia, and intellectual disability (SPAST
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of spastic paraplegia, ataxia, and intellectual disability
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0011858.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormality of eye movement",
+    "Ankle clonus",
+    "Ataxia",
+    "Babinski sign",
+    "Cerebellar atrophy",
+    "Dysarthria",
+    "Dystonia",
+    "Hyperreflexia",
+    "Impaired vibration sensation in the lower limbs",
+    "Intellectual disability",
+    "Knee clonus",
+    "Lower limb muscle weakness",
+    "Lower limb spasticity",
+    "Spastic gait",
+    "Spastic paraplegia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

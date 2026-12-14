@@ -8,8 +8,27 @@ PIPELINE_LABEL = 'chondroitin-6-sulfaturia, defective cellular immunity, nephrot
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of chondroitin-6-sulfaturia, defective cellular immunity, nephrotic syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0008976.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Abnormal T cell morphology",
+    "Abnormality of the respiratory system",
+    "Cor pulmonale",
+    "Decreased circulating IgA concentration",
+    "Generalized bone demineralization",
+    "Immunodeficiency",
+    "Macronodular cirrhosis",
+    "Mucopolysacchariduria",
+    "Nephrotic syndrome",
+    "Opacification of the corneal stroma",
+    "Proteinuria",
+    "Short stature",
+    "Small for gestational age",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

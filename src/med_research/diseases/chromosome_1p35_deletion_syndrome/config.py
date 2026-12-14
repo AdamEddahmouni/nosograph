@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'chromosome 1p35 deletion syndrome (CHROMOSOME_1P35_DELETION_SY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of chromosome 1p35 deletion syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0060677.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Almond-shaped palpebral fissure",
+    "Feeding difficulties",
+    "Global developmental delay",
+    "Hearing impairment",
+    "Hypermetropia",
+    "Myopathic facies",
+    "Narrow mouth",
+    "Prominent forehead",
+    "Thin upper lip vermilion",
+    "Absent speech",
+    "Anterior creases of earlobe",
+    "Breech presentation",
+    "Clinodactyly of the 5th finger",
+    "Congenital hypothyroidism",
+    "Cough",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

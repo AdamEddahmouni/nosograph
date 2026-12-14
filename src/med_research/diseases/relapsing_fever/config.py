@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'relapsing fever (RELAPSING_FEVER)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of relapsing fever
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Elevated circulating C-reactive protein concentration",
+    "Fever",
+    "Increased total bilirubin",
+    "Thrombocytopenia",
+    "Anemia",
+    "Elevated circulating hepatic transaminase concentration",
+    "Headache",
+    "Increased circulating lactate dehydrogenase concentration",
+    "Increased total leukocyte count",
+    "Jaundice",
+    "Myalgia",
+    "Abdominal pain",
+    "Abnormal bleeding",
+    "Abnormality of the urinary system",
+    "Acute kidney injury",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

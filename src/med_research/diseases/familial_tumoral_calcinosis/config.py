@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'familial tumoral calcinosis (FAMILIAL_TUMORAL_CALCINOSIS)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of familial tumoral calcinosis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Bone pain",
+    "Calcification of muscles",
+    "Periarticular subcutaneous nodules",
+    "Subcutaneous nodule",
+    "Erythema",
+    "Hyperostosis",
+    "Skin rash",
+    "Abnormal palate morphology",
+    "Abnormality of the dentition",
+    "Abnormality of the gingiva",
+    "Gingivitis",
+    "Hepatomegaly",
+    "Hoarse voice",
+    "Hyperhidrosis",
+    "Hypopigmented skin patches",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

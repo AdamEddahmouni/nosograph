@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'glossopharyngeal neuralgia (GLOSSOPHARYNGEAL_NEURALGIA)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of glossopharyngeal neuralgia
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal glossopharyngeal nerve morphology",
+    "Anxiety",
+    "Cranial nerve compression",
+    "Depression",
+    "Ear pain",
+    "Episodic pain",
+    "Jaw claudication",
+    "Mandibular pain",
+    "Tongue pain",
+    "Abnormal palate morphology",
+    "Abnormality of the cervical spine",
+    "Autoimmunity",
+    "Bradycardia",
+    "Chiari type I malformation",
+    "Dilatation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

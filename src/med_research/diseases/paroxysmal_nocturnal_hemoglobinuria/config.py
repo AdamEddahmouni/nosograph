@@ -8,8 +8,26 @@ PIPELINE_LABEL = "paroxysmal nocturnal hemoglobinuria (PAROXYSMAL_NOCTURNAL_HEMO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of paroxysmal nocturnal hemoglobinuria
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Anemia",
+    "Asthenia",
+    "Hemoglobinuria",
+    "Hemolytic anemia",
+    "Chest pain",
+    "Chronic kidney disease",
+    "Conjunctival icterus",
+    "Decreased serum iron",
+    "Deep venous thrombosis",
+    "Dyspnea",
+    "Episodic abdominal pain",
+    "Erythromelalgia",
+    "Headache",
+    "Hemosiderinuria",
+    "Increased blood urea nitrogen",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

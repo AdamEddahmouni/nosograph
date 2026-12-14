@@ -8,8 +8,26 @@ PIPELINE_LABEL = 'pancreas disease (DEND_SYNDROME)'
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of pancreas disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Elevated hemoglobin A1c",
+    "Axial hypotonia",
+    "Mild global developmental delay",
+    "Muscle weakness",
+    "Seizure",
+    "Anteverted nares",
+    "Bilateral ptosis",
+    "Clinodactyly of the 4th finger",
+    "Dehydration",
+    "Downturned corners of mouth",
+    "Hypsarrhythmia",
+    "Long philtrum",
+    "Peripheral neuropathy",
+    "Prominent metopic ridge",
+    "Short nose",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

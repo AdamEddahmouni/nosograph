@@ -10,8 +10,23 @@ PIPELINE_LABEL = (
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of 3-methylcrotonyl-CoA carboxylase deficiency
-SYMPTOMS = []
+SYMPTOMS = [
+    "Jaundice",
+    "Skeletal muscle atrophy",
+    "EEG with parietal focal spike waves",
+    "Ketoacidosis",
+    "EEG with frontal focal spikes",
+    "Opisthotonus",
+    "Adult onset",
+    "Acute hyperammonemia",
+    "Decreased circulating carnitine concentration",
+    "Incoordination",
+    "Generalized dystonia",
+    "Elevated circulating 3-hydroxyisovalerylcarnitine concentration",
+    "MONDO_0002280",
+    "Autosomal recessive inheritance",
+    "Abnormal CNS myelination",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

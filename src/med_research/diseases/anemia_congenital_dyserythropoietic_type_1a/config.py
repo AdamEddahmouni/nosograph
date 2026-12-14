@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'anemia, congenital dyserythropoietic, type 1a (ANEMIA_CONGENIT
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of anemia, congenital dyserythropoietic, type 1a
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0009135.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Bite cells",
+    "Erythroid hyperplasia",
+    "Hemolytic anemia",
+    "Hepatomegaly",
+    "Hyperbilirubinemia",
+    "Increased circulating lactate dehydrogenase concentration",
+    "Schistocytosis",
+    "Small for gestational age",
+    "Anemia of inadequate production",
+    "Anisocytosis",
+    "Endopolyploidy on chromosome studies of bone marrow",
+    "Hydrops fetalis",
+    "Macrocytic dyserythropoietic anemia",
+    "Mild postnatal growth retardation",
+    "Poikilocytosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

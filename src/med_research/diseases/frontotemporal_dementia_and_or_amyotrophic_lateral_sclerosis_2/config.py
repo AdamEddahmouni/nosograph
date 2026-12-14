@@ -8,8 +8,29 @@ PIPELINE_LABEL = 'frontotemporal dementia and/or amyotrophic lateral sclerosis 2
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of frontotemporal dementia and/or amyotrophic lateral sclerosis 2
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014395.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Areflexia",
+    "Dysarthria",
+    "Frontotemporal dementia",
+    "Cognitive impairment",
+    "Babinski sign",
+    "Dysphagia",
+    "Ataxia",
+    "Proximal muscle weakness",
+    "Sensorineural hearing impairment",
+    "Cerebral cortical atrophy",
+    "Neurogenic bladder",
+    "Ptosis",
+    "Amyotrophic lateral sclerosis",
+    "Bulbar palsy",
+    "Frontal lobe dementia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [
