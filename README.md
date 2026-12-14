@@ -91,9 +91,9 @@ Evidence records support claims; they are not automatic proof. Supporting, contr
 
 | Repository-backed measure | Value |
 |---|---:|
-| Discoverable modules | 10,404 |
-| On-disk module directories | 10,406 |
-| Harvest catalog entries | 10,391 |
+| Discoverable modules | 19,889 |
+| On-disk module directories | 19,891 |
+| Harvest catalog entries | 19,878 |
 | Strict L2-validated modules (n=500 sample) | 88 |
 | L3 curated literature consensus (n=500 sample) | 2 |
 | Expression-consensus membership | 23 |

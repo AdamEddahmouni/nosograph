@@ -991,7 +991,7 @@ def get_vina_status_text() -> str:
     """Human-readable Vina availability status for reports."""
     status = get_docking_status()
     if status["docking_possible"]:
-        return f"active ({status['vina_binary']})"
+        return f"available ({status['vina_binary']})"
     parts = []
     if not status["vina_available"]:
         parts.append("Vina binary not found")

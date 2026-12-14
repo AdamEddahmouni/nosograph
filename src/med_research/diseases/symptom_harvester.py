@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import re
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from functools import lru_cache
 from pathlib import Path
 from typing import Optional
 
@@ -67,6 +68,12 @@ def _frequency_score(value: object) -> float | None:
 
 def _symptom_source_comments(symptom_source: str, mondo_id: str | None) -> list[str]:
     """Build the HPO attribution required for public symptom labels."""
+    if symptom_source == "orphanet":
+        return [
+            "# Source: Orphanet HPO phenotype annotations (en_product4.xml).",
+            "# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.",
+            "# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.",
+        ]
     if symptom_source != "biomed_hpoa" or not mondo_id:
         return []
     mondo_curie = (
@@ -225,6 +232,9 @@ def _resolve_symptoms(
         symptoms = _hpo_symptoms_from_biomed(mondo_id, max_symptoms)
         if symptoms:
             return symptoms, "biomed_hpoa"
+        symptoms = _orphanet_symptoms(mondo_id, max_symptoms)
+        if symptoms:
+            return symptoms, "orphanet"
 
     if efo_id and store.is_available():
         symptoms = store.get_phenotypes(efo_id, limit=max_symptoms)
@@ -232,6 +242,45 @@ def _resolve_symptoms(
             return symptoms, "ot_phenotype"
 
     return [], "none"
+
+
+@lru_cache(maxsize=1)
+def _orphanet_for_mondo() -> dict[str, str]:
+    """MONDO -> ORPHA code from the imported MONDO cross-references."""
+    try:
+        import sqlite3
+
+        from med_research.web.config import BIOMEDICAL_DB_PATH
+
+        if not BIOMEDICAL_DB_PATH.is_file():
+            return {}
+        database_uri = f"{BIOMEDICAL_DB_PATH.resolve().as_uri()}?mode=ro"
+        with sqlite3.connect(database_uri, uri=True) as conn:
+            rows = conn.execute(
+                "SELECT m.subject_curie, m.object_curie FROM entity_mappings m "
+                "JOIN resource_snapshots s ON s.id = m.snapshot_id "
+                "WHERE s.resource_name = 'mondo' AND m.subject_curie LIKE 'MONDO:%' "
+                "AND m.object_curie LIKE 'ORPHANET:%'"
+            ).fetchall()
+        return {str(mondo): str(orpha).split(":", 1)[1] for mondo, orpha in rows if mondo and orpha}
+    except Exception as exc:  # noqa: BLE001 - a missing store degrades to no symptoms
+        logger.debug("Orphanet mapping skipped: %s", exc)
+        return {}
+
+
+def _orphanet_symptoms(mondo_id: str, limit: int) -> list[str]:
+    """Phenotype labels from Orphanet for one MONDO id, or an empty list."""
+    if limit <= 0:
+        return []
+    orpha = _orphanet_for_mondo().get(mondo_id)
+    if not orpha:
+        return []
+    from med_research.diseases.orphanet import load_orphanet_phenotypes
+
+    disorder = load_orphanet_phenotypes().get(orpha)
+    if disorder is None:
+        return []
+    return list(disorder.phenotypes[:limit])
 
 
 def harvest_symptoms_for_disease(
