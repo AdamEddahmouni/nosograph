@@ -8,7 +8,7 @@ from dataclasses import dataclass, field
 from difflib import SequenceMatcher
 from functools import lru_cache
 from pathlib import Path
-from typing import Any, Optional
+from typing import Any, Iterable, Mapping, Optional
 
 from med_research.diseases.bulk_store import (
     OpenTargetsBulkStore,
@@ -82,9 +82,6 @@ def _load_mondo_efo_xrefs(
             return {}, {}, {}
         repo = BiomedicalRepository(path)
         repo.initialize()
-        snapshot = repo.get_active_snapshot("mondo")
-        if snapshot is None:
-            return {}, {}, {}
         efo_to_mondo: dict[str, str] = {}
         mondo_to_efo_exact: dict[str, str] = {}
         mondo_to_efo_close: dict[str, str] = {}
@@ -92,11 +89,12 @@ def _load_mondo_efo_xrefs(
             for relation in ("exact", "close"):
                 rows = conn.execute(
                     """
-                    SELECT subject_curie, object_curie FROM entity_mappings
-                    WHERE snapshot_id = ? AND relation = ?
-                      AND (object_curie LIKE 'EFO_%' OR object_curie LIKE 'EFO:%')
+                    SELECT m.subject_curie, m.object_curie FROM entity_mappings m
+                    JOIN resource_snapshots s ON s.id = m.snapshot_id
+                    WHERE s.resource_name = 'mondo' AND m.relation = ?
+                      AND (m.object_curie LIKE 'EFO_%' OR m.object_curie LIKE 'EFO:%')
                     """,
-                    (str(snapshot.id), relation),
+                    (relation,),
                 ).fetchall()
                 for row in rows:
                     mondo = row["subject_curie"]
@@ -172,6 +170,86 @@ def _lookup_mondo_by_name(
     return None, 0.0, "none"
 
 
+def _load_ot_efo_mondo_xrefs(
+    store: OpenTargetsBulkStore, xref_to_mondo: Mapping[str, set[str]]
+) -> dict[str, str]:
+    """EFO -> MONDO for EFO-keyed OT rows, voted through shared xrefs.
+
+    Open Targets does not link EFO to MONDO directly, but both sides carry
+    OMIM/DOID/Orphanet/NCIt/UMLS cross-references. Each shared xref votes for a
+    MONDO term and a unique winner is accepted; a tie stays unresolved. Values
+    use the MONDO colon form expected by callers.
+    """
+    if not store.is_available():
+        return {}
+    try:
+        rows = store._read_table("disease")
+    except Exception as exc:  # noqa: BLE001 - a missing bulk table must not break resolution
+        logger.debug("OT xref load skipped: %s", exc)
+        return {}
+    return _bridge_efo_via_xrefs(rows, xref_to_mondo)
+
+
+def _normalize_xref(value: object) -> str:
+    """Uppercase the namespace of a cross-reference, keeping the id as-is."""
+    text = str(value or "").strip()
+    if ":" not in text:
+        return text.upper()
+    prefix, suffix = text.split(":", 1)
+    return f"{prefix.strip().upper()}:{suffix.strip()}"
+
+
+def _load_xref_to_mondo(biomed_db: Optional[Path] = None) -> dict[str, set[str]]:
+    """MONDO's own cross-references, inverted: xref -> MONDO terms."""
+    try:
+        from med_research.biomed.repository import BiomedicalRepository
+        from med_research.web.config import BIOMEDICAL_DB_PATH
+
+        path = biomed_db or BIOMEDICAL_DB_PATH
+        if not path.exists():
+            return {}
+        repo = BiomedicalRepository(path)
+        repo.initialize()
+        with repo.database.connect() as conn:
+            rows = conn.execute(
+                "SELECT m.subject_curie, m.object_curie FROM entity_mappings m "
+                "JOIN resource_snapshots s ON s.id = m.snapshot_id "
+                "WHERE s.resource_name = 'mondo' AND m.subject_curie LIKE 'MONDO:%'"
+            ).fetchall()
+        inverted: dict[str, set[str]] = {}
+        for row in rows:
+            mondo = str(row["subject_curie"] or "")
+            xref = _normalize_xref(row["object_curie"])
+            if mondo and xref:
+                inverted.setdefault(xref, set()).add(mondo)
+        return inverted
+    except Exception as exc:  # noqa: BLE001 - resolution degrades, never crashes
+        logger.debug("MONDO xref inversion skipped: %s", exc)
+        return {}
+
+
+def _bridge_efo_via_xrefs(
+    rows: Iterable[Mapping[str, Any]], xref_to_mondo: Mapping[str, set[str]]
+) -> dict[str, str]:
+    """Vote MONDO candidates for EFO rows through their shared cross-references."""
+    bridge: dict[str, str] = {}
+    for row in rows:
+        row_id = normalize_disease_id(str(row.get("id") or ""))
+        if not row_id.startswith("EFO_"):
+            continue
+        votes: dict[str, int] = {}
+        for xref in row.get("dbXRefs") or []:
+            for mondo in xref_to_mondo.get(_normalize_xref(xref), ()):
+                votes[mondo] = votes.get(mondo, 0) + 1
+        if not votes:
+            continue
+        best = max(votes.values())
+        winners = [mondo for mondo, count in votes.items() if count == best]
+        if len(winners) == 1:
+            bridge[row_id] = winners[0]
+    return bridge
+
+
 class DiseaseIdResolver:
     """Resolve disease identifiers via registry → MONDO xref → OT parquet → fuzzy."""
 
@@ -185,6 +263,9 @@ class DiseaseIdResolver:
         self._efo_to_mondo, self._mondo_to_efo_exact, self._mondo_to_efo_close = (
             _load_mondo_efo_xrefs(biomed_db)
         )
+        xref_to_mondo = _load_xref_to_mondo(biomed_db)
+        for efo, mondo in _load_ot_efo_mondo_xrefs(self.bulk_store, xref_to_mondo).items():
+            self._efo_to_mondo.setdefault(efo, mondo)
         self._mondo_labels = _load_mondo_labels(biomed_db)
 
     def _efo_for_mondo(self, mondo_id: str) -> tuple[Optional[str], str]:
