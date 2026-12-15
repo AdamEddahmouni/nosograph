@@ -24,6 +24,7 @@ from pathlib import Path
 
 import duckdb
 
+from med_research.diseases.registry_quality import should_refuse_new_scaffold
 from med_research.diseases.scaffold import (
     load_disease_registry,
     sanitize_id,
@@ -101,6 +102,8 @@ def collect_candidates(bulk_root: Path) -> list[dict[str, str]]:
             continue
         seen_names.add(_name_key(name))
         slug = sanitize_id(name)
+        if should_refuse_new_scaffold(slug):
+            continue
         if slug in known_slugs:
             slug = f"{slug}_{prefix.lower()}"
         known_slugs.add(slug)

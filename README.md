@@ -93,7 +93,7 @@ Evidence records support claims; they are not automatic proof. Supporting, contr
 |---|---:|
 | Discoverable modules | 20,342 |
 | On-disk module directories | 20,344 |
-| Harvest catalog entries | 20,331 |
+| Harvest catalog entries | 20,329 |
 | Strict L2-validated modules (n=500 sample) | 88 |
 | L3 curated literature consensus (n=500 sample) | 2 |
 | Expression-consensus membership | 23 |
