@@ -1,0 +1,160 @@
+/* ==========================================================================
+   Public documentation refresh - a docs-only visual layer.
+
+   Loaded after home.css. It never edits tokens.css, because that file is a
+   kept-in-sync pair with the dashboard and tests/test_design_tokens.py enforces
+   parity. Everything here is additive: no text colour is changed, so contrast
+   stays at the audited token values.
+   ========================================================================== */
+
+:root {
+  --ng-refresh-line: color-mix(in srgb, var(--ng-ink) 10%, transparent);
+  --ng-refresh-accent-line: color-mix(in srgb, var(--ng-teal) 45%, var(--ng-border));
+  --ng-refresh-radius: 16px;
+  --ng-refresh-lift: 0 14px 40px rgba(8, 20, 45, 0.14);
+}
+
+[data-md-color-scheme="slate"] {
+  --ng-refresh-line: color-mix(in srgb, var(--ng-ink) 14%, transparent);
+  --ng-refresh-lift: 0 16px 44px rgba(0, 0, 0, 0.42);
+}
+
+/* ---- Homepage hero: measured field + tightened display type --------------- */
+
+.ng-homepage .ng-hero {
+  position: relative;
+  isolation: isolate;
+}
+
+.ng-homepage .ng-hero::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(var(--ng-refresh-line) 1px, transparent 1px) 0 0 / 100% 96px,
+    linear-gradient(90deg, var(--ng-refresh-line) 1px, transparent 1px) 0 0 / 96px 100%;
+  opacity: 0.55;
+  content: "";
+}
+
+.ng-homepage .ng-hero-title {
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.ng-homepage .ng-hero-title::after {
+  display: block;
+  width: 96px;
+  height: 3px;
+  margin-top: 28px;
+  border-radius: var(--ng-radius-pill);
+  background: var(--ng-brand-gradient);
+  content: "";
+}
+
+/* ---- Metrics: instrument readout instead of a flat table ----------------- */
+
+.ng-homepage .ng-metric {
+  transition: background var(--ng-fast) var(--ng-ease);
+}
+
+.ng-homepage .ng-metric:hover {
+  background: var(--ng-hover);
+}
+
+.ng-homepage .ng-metric dd {
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---- Capability cards: gradient reveal + lifted hover --------------------- */
+
+.ng-homepage .ng-cap-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--ng-refresh-radius);
+}
+
+.ng-homepage .ng-cap-card::before {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 3px;
+  background: var(--ng-brand-gradient);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--ng-normal) var(--ng-ease);
+  content: "";
+}
+
+.ng-homepage .ng-cap-card:hover::before,
+.ng-homepage .ng-cap-card:focus-visible::before {
+  transform: scaleX(1);
+}
+
+.ng-homepage .ng-cap-card:hover,
+.ng-homepage .ng-cap-card:focus-visible {
+  border-color: var(--ng-refresh-accent-line);
+  box-shadow: var(--ng-refresh-lift);
+  transform: translateY(-3px);
+}
+
+/* ---- Evidence pipeline: numbered chips ------------------------------------ */
+
+.ng-homepage .ng-pipeline-index {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  margin-bottom: 20px;
+  border: 1px solid var(--ng-refresh-accent-line);
+  border-radius: var(--ng-radius-pill);
+  background: var(--ng-surface);
+}
+
+/* ---- Content pages: editorial rhythm -------------------------------------- */
+
+.md-typeset {
+  font-feature-settings: "kern", "liga";
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.md-typeset a:not(.md-button) {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+.md-typeset table:not([class]) th {
+  font-family: var(--ng-font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.md-typeset .admonition,
+.md-typeset details {
+  border-radius: 12px;
+}
+
+/* ---- Theme chrome --------------------------------------------------------- */
+
+.md-header {
+  box-shadow: 0 1px 0 var(--ng-refresh-line);
+}
+
+.md-tabs__link {
+  font-weight: 550;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ng-homepage .ng-cap-card,
+  .ng-homepage .ng-cap-card::before,
+  .ng-homepage .ng-metric {
+    transition: none;
+  }
+}
