@@ -1,0 +1,58 @@
+{
+  "relationships": [
+    {
+      "source": "IL13",
+      "target": "il1-inflammasome",
+      "type": "PARTICIPATES_IN",
+      "description": "IL13 is a component of the IL-1 / Inflammasome Pathway pathway."
+    },
+    {
+      "source": "IL13",
+      "target": "il4-il13",
+      "type": "PARTICIPATES_IN",
+      "description": "IL13 is a component of the IL-4 / IL-13 (Th2) Pathway pathway."
+    },
+    {
+      "source": "IL4",
+      "target": "il4-il13",
+      "type": "PARTICIPATES_IN",
+      "description": "IL4 is a component of the IL-4 / IL-13 (Th2) Pathway pathway."
+    },
+    {
+      "source": "TNF",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TNF is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "TNF",
+      "target": "neuroschistosomiasis (NEUROSCHISTOSOMIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNF is associated with neuroschistosomiasis (NEUROSCHISTOSOMIASIS). Open Targets association score 0.00"
+    },
+    {
+      "source": "NGF",
+      "target": "neuroschistosomiasis (NEUROSCHISTOSOMIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NGF is associated with neuroschistosomiasis (NEUROSCHISTOSOMIASIS). Open Targets association score 0.00"
+    },
+    {
+      "source": "TAC1",
+      "target": "neuroschistosomiasis (NEUROSCHISTOSOMIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TAC1 is associated with neuroschistosomiasis (NEUROSCHISTOSOMIASIS). Open Targets association score 0.00"
+    },
+    {
+      "source": "IL13",
+      "target": "neuroschistosomiasis (NEUROSCHISTOSOMIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL13 is associated with neuroschistosomiasis (NEUROSCHISTOSOMIASIS). Open Targets association score 0.00"
+    },
+    {
+      "source": "IL4",
+      "target": "neuroschistosomiasis (NEUROSCHISTOSOMIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL4 is associated with neuroschistosomiasis (NEUROSCHISTOSOMIASIS). Open Targets association score 0.00"
+    }
+  ]
+}

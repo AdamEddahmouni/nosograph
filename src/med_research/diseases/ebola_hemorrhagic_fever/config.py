@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Ebola hemorrhagic fever (EBOLA_HEMORRHAGIC_FEVER)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Ebola hemorrhagic fever
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Chest pain",
+    "Diarrhea",
+    "Fever",
+    "Increased circulating immunoglobulin concentration",
+    "Viremia",
+    "Abdominal pain",
+    "Abnormal bleeding",
+    "Chills",
+    "Cough",
+    "Dysphagia",
+    "Gastrointestinal hemorrhage",
+    "Headache",
+    "Hepatitis",
+    "Leukopenia",
+    "Lymphopenia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,22 @@ PIPELINE_LABEL = "Linear IgA Dermatosis (LINEAR_IGA_DERMATOSIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Linear IgA Dermatosis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal blistering of the skin",
+    "Autoimmunity",
+    "Papule",
+    "Anti-LABD97 antibody positivity",
+    "anti-LAD-1 antibody positivity",
+    "Oral ulcer",
+    "Bladder neoplasm",
+    "Epistaxis",
+    "Inflammation of the large intestine",
+    "Pruritus",
+    "Renal neoplasm",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

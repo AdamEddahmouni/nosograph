@@ -8,8 +8,16 @@ PIPELINE_LABEL = "epiandrosterone sulfate measurement (EPIANDROSTERONE_SULFATE_M
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of epiandrosterone sulfate measurement
-SYMPTOMS = []
+SYMPTOMS = [
+    "Autosomal recessive inheritance",
+    "Autosomal dominant inheritance",
+    "Scaling skin",
+    "Erythroderma",
+    "Epidermal acanthosis",
+    "Abnormal blistering of the skin",
+    "Congenital bullous ichthyosiform erythroderma",
+    "Palmoplantar hyperkeratosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

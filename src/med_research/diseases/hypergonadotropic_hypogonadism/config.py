@@ -8,8 +8,26 @@ PIPELINE_LABEL = "phenotype (HYPERGONADOTROPIC_HYPOGONADISM)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the voice",
+    "Absence of pubertal development",
+    "Absence of secondary sex characteristics",
+    "Azoospermia",
+    "Breast hypoplasia",
+    "Cryptorchidism",
+    "Decreased serum testosterone concentration",
+    "Decreased testicular size",
+    "Delayed skeletal maturation",
+    "Eunuchoid habitus",
+    "Female hypogonadism",
+    "Hypogonadotropic hypogonadism",
+    "Impotence",
+    "Increased female libido",
+    "Male hypogonadism",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

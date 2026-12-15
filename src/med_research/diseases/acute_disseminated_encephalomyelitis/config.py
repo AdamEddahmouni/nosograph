@@ -8,8 +8,26 @@ PIPELINE_LABEL = "acute disseminated encephalomyelitis (ACUTE_DISSEMINATED_ENCEP
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of acute disseminated encephalomyelitis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "CNS demyelination",
+    "Diffuse white matter abnormalities",
+    "EEG with generalized slow activity",
+    "Abnormal basal ganglia morphology",
+    "Abnormal brainstem MRI signal intensity",
+    "Abnormal cerebellum morphology",
+    "Abnormal periventricular white matter morphology",
+    "Abnormal pyramidal sign",
+    "Abnormal thalamic MRI signal intensity",
+    "Abnormality of the spinal cord",
+    "Anti-myelin oligodendrocyte glycoprotein antibody positivity",
+    "Ataxia",
+    "Atypical behavior",
+    "Cerebral edema",
+    "CSF lymphocytic pleiocytosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

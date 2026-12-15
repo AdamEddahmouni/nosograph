@@ -8,8 +8,23 @@ PIPELINE_LABEL = "severe aplastic anemia (SEVERE_APLASTIC_ANEMIA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of severe aplastic anemia
-SYMPTOMS = []
+SYMPTOMS = [
+    "Ulnar bowing",
+    "Megakaryocytopenia",
+    "Radioulnar synostosis",
+    "Overlapping fingers",
+    "MONDO_0015193",
+    "Short middle phalanx of the 4th finger",
+    "Mild intellectual disability",
+    "Shallow acetabular fossae",
+    "Hip dislocation",
+    "Proximal radio-ulnar synostosis",
+    "MONDO_0020678",
+    "MONDO_0021002",
+    "Petechiae",
+    "Thrombocytopenia",
+    "Amegakaryocytic thrombocytopenia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

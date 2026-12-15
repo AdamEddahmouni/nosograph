@@ -1,0 +1,28 @@
+{
+  "relationships": [
+    {
+      "source": "CSF2",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "CSF2 is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "CREG1",
+      "target": "acquired neutropenia (ACQUIRED_NEUTROPENIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CREG1 is associated with acquired neutropenia (ACQUIRED_NEUTROPENIA). Open Targets association score 0.32"
+    },
+    {
+      "source": "CSF3",
+      "target": "acquired neutropenia (ACQUIRED_NEUTROPENIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CSF3 is associated with acquired neutropenia (ACQUIRED_NEUTROPENIA). Open Targets association score 0.00"
+    },
+    {
+      "source": "CSF2",
+      "target": "acquired neutropenia (ACQUIRED_NEUTROPENIA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CSF2 is associated with acquired neutropenia (ACQUIRED_NEUTROPENIA). Open Targets association score 0.00"
+    }
+  ]
+}

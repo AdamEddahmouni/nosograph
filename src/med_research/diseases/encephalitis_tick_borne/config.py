@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Encephalitis, Tick-Borne (ENCEPHALITIS_TICK_BORNE)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Encephalitis, Tick-Borne
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "CSF pleocytosis",
+    "Abnormality of serum cytokine level",
+    "Anorexia",
+    "Arthralgia",
+    "Fatigue",
+    "Headache",
+    "Leukopenia",
+    "Myalgia",
+    "Nausea",
+    "Viremia",
+    "Abnormal autonomic nervous system physiology",
+    "Abnormal cranial nerve morphology",
+    "Abnormal glossopharyngeal nerve morphology",
+    "Abnormality of the vestibular nerve",
+    "Atypical behavior",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

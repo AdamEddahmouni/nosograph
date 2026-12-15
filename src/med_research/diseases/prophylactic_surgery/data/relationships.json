@@ -1,0 +1,28 @@
+{
+  "relationships": [
+    {
+      "source": "BRCA1",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "BRCA1 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "BRCA2",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "BRCA2 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "BRCA2",
+      "target": "prophylactic surgery (PROPHYLACTIC_SURGERY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BRCA2 is associated with prophylactic surgery (PROPHYLACTIC_SURGERY). Open Targets association score 0.60"
+    },
+    {
+      "source": "BRCA1",
+      "target": "prophylactic surgery (PROPHYLACTIC_SURGERY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BRCA1 is associated with prophylactic surgery (PROPHYLACTIC_SURGERY). Open Targets association score 0.59"
+    }
+  ]
+}

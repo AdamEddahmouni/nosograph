@@ -1,0 +1,46 @@
+{
+  "relationships": [
+    {
+      "source": "SRSF2",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "SRSF2 is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "JAK2",
+      "target": "jak-stat",
+      "type": "PARTICIPATES_IN",
+      "description": "JAK2 is a component of the JAK-STAT Signaling pathway."
+    },
+    {
+      "source": "TET2",
+      "target": "Common Hematopoietic Neoplasm (COMMON_HEMATOPOIETIC_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TET2 is associated with Common Hematopoietic Neoplasm (COMMON_HEMATOPOIETIC_NEOPLASM). Open Targets association score 0.56"
+    },
+    {
+      "source": "SRSF2",
+      "target": "Common Hematopoietic Neoplasm (COMMON_HEMATOPOIETIC_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SRSF2 is associated with Common Hematopoietic Neoplasm (COMMON_HEMATOPOIETIC_NEOPLASM). Open Targets association score 0.46"
+    },
+    {
+      "source": "ASXL1",
+      "target": "Common Hematopoietic Neoplasm (COMMON_HEMATOPOIETIC_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ASXL1 is associated with Common Hematopoietic Neoplasm (COMMON_HEMATOPOIETIC_NEOPLASM). Open Targets association score 0.42"
+    },
+    {
+      "source": "CALR",
+      "target": "Common Hematopoietic Neoplasm (COMMON_HEMATOPOIETIC_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CALR is associated with Common Hematopoietic Neoplasm (COMMON_HEMATOPOIETIC_NEOPLASM). Open Targets association score 0.26"
+    },
+    {
+      "source": "JAK2",
+      "target": "Common Hematopoietic Neoplasm (COMMON_HEMATOPOIETIC_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "JAK2 is associated with Common Hematopoietic Neoplasm (COMMON_HEMATOPOIETIC_NEOPLASM). Open Targets association score 0.12"
+    }
+  ]
+}

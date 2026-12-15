@@ -8,8 +8,19 @@ PIPELINE_LABEL = "HIV wasting syndrome (HIV_WASTING_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of HIV wasting syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal gonadotropin-releasing hormone concentration",
+    "Anorexia",
+    "Cachexia",
+    "Immunodeficiency",
+    "Malabsorption",
+    "Malnutrition",
+    "Skeletal muscle atrophy",
+    "Weight loss",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -1,0 +1,508 @@
+{
+  "relationships": [
+    {
+      "source": "BAX",
+      "target": "apoptosis",
+      "type": "PARTICIPATES_IN",
+      "description": "BAX is a component of the Apoptosis pathway."
+    },
+    {
+      "source": "MAP1LC3A",
+      "target": "autophagy",
+      "type": "PARTICIPATES_IN",
+      "description": "MAP1LC3A is a component of the Autophagy pathway."
+    },
+    {
+      "source": "ULK1",
+      "target": "autophagy",
+      "type": "PARTICIPATES_IN",
+      "description": "ULK1 is a component of the Autophagy pathway."
+    },
+    {
+      "source": "CACNA1G",
+      "target": "cardiac-ion-channel",
+      "type": "PARTICIPATES_IN",
+      "description": "CACNA1G is a component of the Cardiac Ion Channel / Conduction pathway."
+    },
+    {
+      "source": "PLN",
+      "target": "cardiac-ion-channel",
+      "type": "PARTICIPATES_IN",
+      "description": "PLN is a component of the Cardiac Ion Channel / Conduction pathway."
+    },
+    {
+      "source": "EIF2AK3",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "EIF2AK3 is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "FGF21",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "FGF21 is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "COL5A2",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "COL5A2 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "GCK",
+      "target": "glucose-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "GCK is a component of the Glucose Metabolism / Insulin Secretion pathway."
+    },
+    {
+      "source": "INS",
+      "target": "glucose-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "INS is a component of the Glucose Metabolism / Insulin Secretion pathway."
+    },
+    {
+      "source": "SLC2A1",
+      "target": "glucose-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "SLC2A1 is a component of the Glucose Metabolism / Insulin Secretion pathway."
+    },
+    {
+      "source": "IL10",
+      "target": "il1-inflammasome",
+      "type": "PARTICIPATES_IN",
+      "description": "IL10 is a component of the IL-1 / Inflammasome Pathway pathway."
+    },
+    {
+      "source": "NLRP3",
+      "target": "il1-inflammasome",
+      "type": "PARTICIPATES_IN",
+      "description": "NLRP3 is a component of the IL-1 / Inflammasome Pathway pathway."
+    },
+    {
+      "source": "ANGPTL4",
+      "target": "lipid-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "ANGPTL4 is a component of the Lipid Metabolism pathway."
+    },
+    {
+      "source": "PPARG",
+      "target": "lipid-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "PPARG is a component of the Lipid Metabolism pathway."
+    },
+    {
+      "source": "PPARGC1A",
+      "target": "lipid-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "PPARGC1A is a component of the Lipid Metabolism pathway."
+    },
+    {
+      "source": "NFKB1",
+      "target": "nfkb",
+      "type": "PARTICIPATES_IN",
+      "description": "NFKB1 is a component of the NF-κB Pathway pathway."
+    },
+    {
+      "source": "AKT1",
+      "target": "pi3k-akt-mtor",
+      "type": "PARTICIPATES_IN",
+      "description": "AKT1 is a component of the PI3K / AKT / mTOR Signaling pathway."
+    },
+    {
+      "source": "MTOR",
+      "target": "pi3k-akt-mtor",
+      "type": "PARTICIPATES_IN",
+      "description": "MTOR is a component of the PI3K / AKT / mTOR Signaling pathway."
+    },
+    {
+      "source": "CD36",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD36 is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "CD38",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD38 is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "HIF1A",
+      "target": "vegf-angiogenesis",
+      "type": "PARTICIPATES_IN",
+      "description": "HIF1A is a component of the VEGF / Angiogenesis pathway."
+    },
+    {
+      "source": "NLRP3",
+      "target": "wnt-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "NLRP3 is a component of the Wnt Signaling pathway."
+    },
+    {
+      "source": "CYP2E1",
+      "target": "xenobiotic-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "CYP2E1 is a component of the Xenobiotic Metabolism pathway."
+    },
+    {
+      "source": "CD38",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD38 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.02"
+    },
+    {
+      "source": "AKT1",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "AKT1 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.01"
+    },
+    {
+      "source": "MICU1",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MICU1 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.01"
+    },
+    {
+      "source": "NFKB1",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NFKB1 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.01"
+    },
+    {
+      "source": "SIRT3",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SIRT3 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.01"
+    },
+    {
+      "source": "MTOR",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MTOR is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.01"
+    },
+    {
+      "source": "CYCS",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CYCS is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.01"
+    },
+    {
+      "source": "MFF",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MFF is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.01"
+    },
+    {
+      "source": "ULK1",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ULK1 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.01"
+    },
+    {
+      "source": "FAAH",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FAAH is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.01"
+    },
+    {
+      "source": "MCU",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MCU is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.01"
+    },
+    {
+      "source": "PPARA",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PPARA is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.01"
+    },
+    {
+      "source": "LPIN1",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LPIN1 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.01"
+    },
+    {
+      "source": "APP",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "APP is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.01"
+    },
+    {
+      "source": "HIF1A",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HIF1A is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.01"
+    },
+    {
+      "source": "ANGPTL4",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ANGPTL4 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.01"
+    },
+    {
+      "source": "PPARGC1A",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PPARGC1A is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "COX6A2",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "COX6A2 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "CD36",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD36 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "AMFR",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "AMFR is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "CASR",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CASR is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "PKM",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PKM is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "FGF21",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FGF21 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "PDK1",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PDK1 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "ATP5MC1",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ATP5MC1 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "PLN",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PLN is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "CA2",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CA2 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "COX17",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "COX17 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "MT-ND2",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MT-ND2 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "GPT",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GPT is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "UCP2",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "UCP2 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "PRL",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PRL is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "NLRP3",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NLRP3 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "ACACB",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ACACB is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "DNM1L",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DNM1L is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "MFN2",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MFN2 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "ACAA2",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ACAA2 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "MAP1LC3A",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MAP1LC3A is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "COL5A2",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "COL5A2 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "CACNA1G",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CACNA1G is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "INS",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "INS is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "PPARG",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PPARG is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "CKB",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CKB is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "TFAM",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TFAM is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "ADPGK",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ADPGK is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "NDUFV1",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NDUFV1 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "NEU1",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NEU1 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "GCK",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GCK is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "HSPA5",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HSPA5 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "GYS2",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GYS2 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "FIS1",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FIS1 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "NRF1",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NRF1 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "EIF2AK3",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EIF2AK3 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "NQO1",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NQO1 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "BAX",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BAX is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "CYP2E1",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CYP2E1 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "ALDOB",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ALDOB is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "IL10",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL10 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "SLC2A1",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLC2A1 is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    },
+    {
+      "source": "PHKB",
+      "target": "inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PHKB is associated with inborn disorder of energy metabolism (INBORN_DISORDER_OF_ENERGY_METABOLISM). Open Targets association score 0.00"
+    }
+  ]
+}

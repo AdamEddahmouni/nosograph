@@ -1,0 +1,22 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL1324",
+      "target": "COMT",
+      "type": "TARGETS",
+      "description": "TOLCAPONE targets COMT."
+    },
+    {
+      "source": "COMT",
+      "target": "serotonin-dopamine",
+      "type": "PARTICIPATES_IN",
+      "description": "COMT is a component of the Serotonin / Dopamine Signaling pathway."
+    },
+    {
+      "source": "COMT",
+      "target": "executive function (EXECUTIVE_FUNCTION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "COMT is associated with executive function (EXECUTIVE_FUNCTION). Open Targets association score 0.02"
+    }
+  ]
+}

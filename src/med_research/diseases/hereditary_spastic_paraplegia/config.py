@@ -8,8 +8,23 @@ PIPELINE_LABEL = "hereditary spastic paraplegia (HEREDITARY_SPASTIC_PARAPLEGIA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hereditary spastic paraplegia
-SYMPTOMS = []
+SYMPTOMS = [
+    "Hammertoe",
+    "Foot dorsiflexor weakness",
+    "Frequent falls",
+    "Spasticity",
+    "Dysphonia",
+    "Peripheral axonal neuropathy",
+    "Limb muscle weakness",
+    "Distal amyotrophy",
+    "Autosomal dominant inheritance",
+    "Sensory neuropathy",
+    "Babinski sign",
+    "Hypertonia",
+    "Decreased motor nerve conduction velocity",
+    "Slowly progressive",
+    "Pes cavus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

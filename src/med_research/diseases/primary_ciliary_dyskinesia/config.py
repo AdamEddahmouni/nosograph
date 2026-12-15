@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Primary ciliary dyskinesia (PRIMARY_CILIARY_DYSKINESIA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Primary ciliary dyskinesia
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal sperm motility",
+    "Abnormal sputum",
+    "Chronic otitis media",
+    "Chronic rhinitis",
+    "Chronic sinusitis",
+    "Male infertility",
+    "Nasal congestion",
+    "Nasal polyposis",
+    "Neonatal respiratory distress",
+    "Productive cough",
+    "Recurrent otitis media",
+    "Recurrent sinopulmonary infections",
+    "Respiratory tract infection",
+    "Abnormal cardiovascular system morphology",
+    "Abnormal heart morphology",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = "osteogenesis imperfecta (OSTEOGENESIS_IMPERFECTA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of osteogenesis imperfecta
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal metaphysis morphology",
+    "Abnormal rib morphology",
+    "Abnormality of dental color",
+    "Abnormality of dental enamel",
+    "Abnormality of tibia morphology",
+    "Brachycephaly",
+    "Carious teeth",
+    "Convex nasal ridge",
+    "Decreased skull ossification",
+    "Diaphyseal thickening",
+    "Gait disturbance",
+    "Hearing impairment",
+    "Intrauterine growth retardation",
+    "Macrocephaly",
+    "Micrognathia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

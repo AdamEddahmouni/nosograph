@@ -1,0 +1,40 @@
+{
+  "relationships": [
+    {
+      "source": "CD79B",
+      "target": "bcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD79B is a component of the B Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "TP53",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "TP53 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "MYD88",
+      "target": "tlr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "MYD88 is a component of the TLR / Innate Sensing pathway."
+    },
+    {
+      "source": "MYD88",
+      "target": "Liver Diffuse Large B-Cell Lymphoma (LIVER_DIFFUSE_LARGE_B_CELL_LYMPHOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MYD88 is associated with Liver Diffuse Large B-Cell Lymphoma (LIVER_DIFFUSE_LARGE_B_CELL_LYMPHOMA). Open Targets association score 0.18"
+    },
+    {
+      "source": "CD79B",
+      "target": "Liver Diffuse Large B-Cell Lymphoma (LIVER_DIFFUSE_LARGE_B_CELL_LYMPHOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD79B is associated with Liver Diffuse Large B-Cell Lymphoma (LIVER_DIFFUSE_LARGE_B_CELL_LYMPHOMA). Open Targets association score 0.18"
+    },
+    {
+      "source": "TP53",
+      "target": "Liver Diffuse Large B-Cell Lymphoma (LIVER_DIFFUSE_LARGE_B_CELL_LYMPHOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TP53 is associated with Liver Diffuse Large B-Cell Lymphoma (LIVER_DIFFUSE_LARGE_B_CELL_LYMPHOMA). Open Targets association score 0.18"
+    }
+  ]
+}

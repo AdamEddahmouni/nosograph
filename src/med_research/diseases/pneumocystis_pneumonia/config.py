@@ -8,8 +8,26 @@ PIPELINE_LABEL = "pneumocystosis (PNEUMOCYSTIS_PNEUMONIA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of pneumocystosis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Acute infectious pneumonia",
+    "Dyspnea",
+    "Fever",
+    "Hypoxemia",
+    "Pneumocystis jirovecii pneumonia",
+    "Abnormal neutrophil count",
+    "Combined cystic and ground-glass pattern on pulmonary HRCT",
+    "Exertional dyspnea",
+    "Immunodeficiency",
+    "Increased circulating immunoglobulin concentration",
+    "Interstitial pneumonitis",
+    "Nonproductive cough",
+    "Pleural effusion",
+    "Respiratory failure",
+    "Respiratory failure requiring assisted ventilation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

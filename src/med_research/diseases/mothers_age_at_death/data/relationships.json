@@ -1,0 +1,28 @@
+{
+  "relationships": [
+    {
+      "source": "BRCA1",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "BRCA1 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "BRCA2",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "BRCA2 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "BRCA2",
+      "target": "mother's age at death (MOTHERS_AGE_AT_DEATH)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BRCA2 is associated with mother's age at death (MOTHERS_AGE_AT_DEATH). Open Targets association score 0.37"
+    },
+    {
+      "source": "BRCA1",
+      "target": "mother's age at death (MOTHERS_AGE_AT_DEATH)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BRCA1 is associated with mother's age at death (MOTHERS_AGE_AT_DEATH). Open Targets association score 0.37"
+    }
+  ]
+}

@@ -8,8 +8,26 @@ PIPELINE_LABEL = "non-functioning pituitary adenoma (NON_FUNCTIONING_PITUITARY_A
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of non-functioning pituitary adenoma
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Pituitary adenoma",
+    "Abnormal hair quantity",
+    "Abnormal muscle physiology",
+    "Abnormality of the menstrual cycle",
+    "Abnormality of the pituitary gland",
+    "Adrenal insufficiency",
+    "Adrenocorticotropic hormone deficiency",
+    "Adrenocorticotropin deficient adrenal insufficiency",
+    "Anemia of inadequate production",
+    "Anterior hypopituitarism",
+    "Bitemporal hemianopia",
+    "Central adrenal insufficiency",
+    "Decreased circulating ACTH level",
+    "Decreased female libido",
+    "Decreased fertility in females",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

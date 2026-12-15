@@ -8,8 +8,23 @@ PIPELINE_LABEL = "restrictive dermopathy (RESTRICTIVE_DERMOPATHY)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of restrictive dermopathy
-SYMPTOMS = []
+SYMPTOMS = [
+    "Flexion contracture",
+    "Osteolytic defects of the distal phalanges of the hand",
+    "Atrial septal defect",
+    "Natal tooth",
+    "Thin skin",
+    "Submucous cleft hard palate",
+    "Neonatal death",
+    "Hypertelorism",
+    "Temporomandibular joint ankylosis",
+    "Sparse eyelashes",
+    "Stillbirth",
+    "Large fontanelles",
+    "Sparse eyebrow",
+    "Patent ductus arteriosus",
+    "Entropion",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

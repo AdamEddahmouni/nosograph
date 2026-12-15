@@ -8,8 +8,26 @@ PIPELINE_LABEL = "congenital rubella (CONGENITAL_RUBELLA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of congenital rubella
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of speech or vocalization",
+    "Cataract",
+    "Intrauterine growth retardation",
+    "Sensorineural hearing impairment",
+    "Abnormality of retinal pigmentation",
+    "Abnormality of the fontanelles or cranial sutures",
+    "Abnormality of the pulmonary artery",
+    "Anemia",
+    "Aplasia/Hypoplasia of the iris",
+    "Atrial septal defect",
+    "Glaucoma",
+    "Hepatomegaly",
+    "Hypotonia",
+    "Intellectual disability",
+    "Microcephaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

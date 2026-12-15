@@ -8,8 +8,26 @@ PIPELINE_LABEL = "congenital syphilis (CONGENITAL_SYPHILIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of congenital syphilis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Extramedullary hematopoiesis",
+    "Hepatosplenomegaly",
+    "Hydrops fetalis",
+    "Large placenta",
+    "Maculopapular exanthema",
+    "Osteochondrosis",
+    "Periostitis",
+    "Petechiae",
+    "Premature birth",
+    "Purpura",
+    "Thrombocytopenia",
+    "Anemia",
+    "Cataract",
+    "Chorioretinitis",
+    "CSF pleocytosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

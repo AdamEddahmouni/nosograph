@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Systemic Mastocytosis with Associated Clonal Hematological non
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Systemic Mastocytosis with Associated Clonal Hematological non-Mast-Cell Lineage Disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal mast cell morphology",
+    "Hematological neoplasm",
+    "Increased serum mast cell beta-tryptase concentration",
+    "Myeloid leukemia",
+    "Bone marrow hypercellularity",
+    "Fatigue",
+    "Fever",
+    "Headache",
+    "Increased total eosinophil count",
+    "Increased total leukocyte count",
+    "Myeloproliferative disorder",
+    "Normochromic anemia",
+    "Normocytic anemia",
+    "Pallor",
+    "Pruritus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

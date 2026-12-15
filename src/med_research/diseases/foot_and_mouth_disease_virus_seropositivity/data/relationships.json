@@ -1,0 +1,28 @@
+{
+  "relationships": [
+    {
+      "source": "SYK",
+      "target": "bcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "SYK is a component of the B Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "DIRAS2",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "DIRAS2 is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "DIRAS2",
+      "target": "foot-and-mouth disease virus seropositivity (FOOT_AND_MOUTH_DISEASE_VIRUS_SEROPOSITIVITY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DIRAS2 is associated with foot-and-mouth disease virus seropositivity (FOOT_AND_MOUTH_DISEASE_VIRUS_SEROPOSITIVITY). Open Targets association score 0.35"
+    },
+    {
+      "source": "SYK",
+      "target": "foot-and-mouth disease virus seropositivity (FOOT_AND_MOUTH_DISEASE_VIRUS_SEROPOSITIVITY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SYK is associated with foot-and-mouth disease virus seropositivity (FOOT_AND_MOUTH_DISEASE_VIRUS_SEROPOSITIVITY). Open Targets association score 0.04"
+    }
+  ]
+}

@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Metachromatic leukodystrophy (METACHROMATIC_LEUKODYSTROPHY)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Metachromatic leukodystrophy
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal enzyme/coenzyme activity",
+    "Periventricular leukomalacia",
+    "Abnormality of visual evoked potentials",
+    "Ataxia",
+    "Decreased nerve conduction velocity",
+    "Developmental regression",
+    "Floppy infant",
+    "Frequent falls",
+    "Gait disturbance",
+    "Hearing impairment",
+    "Hyperintensity of cerebral white matter on MRI",
+    "Hyporeflexia",
+    "Increased CSF protein concentration",
+    "Muscle spasm",
+    "Muscle weakness",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

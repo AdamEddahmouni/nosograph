@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Rhabdoviridae infectious disease (RABIES)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Rhabdoviridae infectious disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Anorexia",
+    "Anxiety",
+    "Attention deficit hyperactivity disorder",
+    "Atypical behavior",
+    "Depression",
+    "Diarrhea",
+    "Excessive salivation",
+    "Fever",
+    "Hallucinations",
+    "Insomnia",
+    "Migraine",
+    "Nausea and vomiting",
+    "Paresthesia",
+    "Recurrent pharyngitis",
+    "Vocal cord paresis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

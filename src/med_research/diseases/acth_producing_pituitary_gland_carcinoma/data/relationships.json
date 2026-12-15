@@ -1,0 +1,40 @@
+{
+  "relationships": [
+    {
+      "source": "CACNA1D",
+      "target": "cardiac-ion-channel",
+      "type": "PARTICIPATES_IN",
+      "description": "CACNA1D is a component of the Cardiac Ion Channel / Conduction pathway."
+    },
+    {
+      "source": "HRAS",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "HRAS is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "HRAS",
+      "target": "ACTH-Producing Pituitary Gland Carcinoma (ACTH_PRODUCING_PITUITARY_GLAND_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HRAS is associated with ACTH-Producing Pituitary Gland Carcinoma (ACTH_PRODUCING_PITUITARY_GLAND_CARCINOMA). Open Targets association score 0.28"
+    },
+    {
+      "source": "CACNA1D",
+      "target": "ACTH-Producing Pituitary Gland Carcinoma (ACTH_PRODUCING_PITUITARY_GLAND_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CACNA1D is associated with ACTH-Producing Pituitary Gland Carcinoma (ACTH_PRODUCING_PITUITARY_GLAND_CARCINOMA). Open Targets association score 0.28"
+    },
+    {
+      "source": "USP8",
+      "target": "ACTH-Producing Pituitary Gland Carcinoma (ACTH_PRODUCING_PITUITARY_GLAND_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "USP8 is associated with ACTH-Producing Pituitary Gland Carcinoma (ACTH_PRODUCING_PITUITARY_GLAND_CARCINOMA). Open Targets association score 0.28"
+    },
+    {
+      "source": "USP9X",
+      "target": "ACTH-Producing Pituitary Gland Carcinoma (ACTH_PRODUCING_PITUITARY_GLAND_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "USP9X is associated with ACTH-Producing Pituitary Gland Carcinoma (ACTH_PRODUCING_PITUITARY_GLAND_CARCINOMA). Open Targets association score 0.09"
+    }
+  ]
+}

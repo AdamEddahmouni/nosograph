@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Hereditary hemorrhagic telangiectasia (HEREDITARY_HEMORRHAGIC_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Hereditary hemorrhagic telangiectasia
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Epistaxis",
+    "Lip telangiectasia",
+    "Mucosal telangiectasiae",
+    "Nasal mucosa telangiectasia",
+    "Spontaneous, recurrent epistaxis",
+    "Telangiectasia",
+    "Telangiectasia of the skin",
+    "Tongue telangiectasia",
+    "Abnormality of cardiovascular system physiology",
+    "Anemia",
+    "Arteriovenous malformation",
+    "Hepatic arteriovenous malformation",
+    "Migraine",
+    "Portal hypertension",
+    "Pulmonary arteriovenous malformation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

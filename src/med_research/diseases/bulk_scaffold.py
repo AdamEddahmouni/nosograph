@@ -265,7 +265,7 @@ def bulk_harvest(
             (
                 did,
                 entry.get("name") or did,
-                entry.get("efo_id"),
+                entry.get("efo_id") or entry.get("mondo_id"),
             )
         )
 

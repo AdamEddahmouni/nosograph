@@ -8,8 +8,23 @@ PIPELINE_LABEL = "chronic idiopathic urticaria (CHRONIC_IDIOPATHIC_URTICARIA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of chronic idiopathic urticaria
-SYMPTOMS = []
+SYMPTOMS = [
+    "Protein-losing enteropathy",
+    "Recurrent cutaneous fungal infections",
+    "MONDO_0005015",
+    "Decreased circulating iron concentration",
+    "Osteomyelitis",
+    "Recurrent respiratory infections",
+    "Hepatomegaly",
+    "Gastrointestinal eosinophilia",
+    "Immune dysregulation",
+    "Autosomal recessive inheritance",
+    "Increased circulating IgE concentration",
+    "Coccidioidomycosis",
+    "Muscle weakness",
+    "Recurrent oral thrush",
+    "Recurrent vulvovaginal candidiasis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

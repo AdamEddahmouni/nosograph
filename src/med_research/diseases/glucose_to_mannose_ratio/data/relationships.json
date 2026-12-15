@@ -1,0 +1,34 @@
+{
+  "relationships": [
+    {
+      "source": "ATRAID",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "ATRAID is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "GCKR",
+      "target": "glucose-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "GCKR is a component of the Glucose Metabolism / Insulin Secretion pathway."
+    },
+    {
+      "source": "GCKR",
+      "target": "glucose-to-mannose ratio (GLUCOSE_TO_MANNOSE_RATIO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GCKR is associated with glucose-to-mannose ratio (GLUCOSE_TO_MANNOSE_RATIO). Open Targets association score 0.41"
+    },
+    {
+      "source": "ATRAID",
+      "target": "glucose-to-mannose ratio (GLUCOSE_TO_MANNOSE_RATIO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ATRAID is associated with glucose-to-mannose ratio (GLUCOSE_TO_MANNOSE_RATIO). Open Targets association score 0.35"
+    },
+    {
+      "source": "KRTCAP3",
+      "target": "glucose-to-mannose ratio (GLUCOSE_TO_MANNOSE_RATIO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KRTCAP3 is associated with glucose-to-mannose ratio (GLUCOSE_TO_MANNOSE_RATIO). Open Targets association score 0.06"
+    }
+  ]
+}

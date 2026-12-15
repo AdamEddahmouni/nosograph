@@ -8,8 +8,23 @@ PIPELINE_LABEL = "osteosclerosis-developmental delay-craniosynostosis syndrome (
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of osteosclerosis-developmental delay-craniosynostosis syndrome
-SYMPTOMS = []
+SYMPTOMS = [
+    "Dysarthria",
+    "Ptosis",
+    "Abnormal autonomic nervous system physiology",
+    "Poor head control",
+    "Neonatal onset",
+    "Infantile onset",
+    "Elevated urinary homovanillic acid",
+    "Stooped posture",
+    "Ocular flutter",
+    "Feeding difficulties",
+    "Progressive",
+    "Bradykinesia",
+    "Dyskinesia",
+    "Autosomal recessive inheritance",
+    "Delayed gross motor development",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

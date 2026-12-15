@@ -8,8 +8,26 @@ PIPELINE_LABEL = "neuroleptic malignant syndrome (NEUROLEPTIC_MALIGNANT_SYNDROME
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neuroleptic malignant syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal autonomic nervous system physiology",
+    "Extrapyramidal muscular rigidity",
+    "Fever",
+    "Hyperhidrosis",
+    "Mutism",
+    "Reduced consciousness",
+    "Drooling",
+    "Dysphagia",
+    "Elevated circulating creatine kinase concentration",
+    "Excessive salivation",
+    "Fatigue",
+    "Hypertension",
+    "Increased total leukocyte count",
+    "Metabolic acidosis",
+    "Muscle spasm",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

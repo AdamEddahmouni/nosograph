@@ -1,0 +1,34 @@
+{
+  "relationships": [
+    {
+      "source": "CD4",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD4 is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "CD8A",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD8A is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "SHARPIN",
+      "target": "Sharpin-related autoinflammatory syndrome (SHARPIN_RELATED_AUTOINFLAMMATORY_SYNDROME)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SHARPIN is associated with Sharpin-related autoinflammatory syndrome (SHARPIN_RELATED_AUTOINFLAMMATORY_SYNDROME). Open Targets association score 0.34"
+    },
+    {
+      "source": "CD8A",
+      "target": "Sharpin-related autoinflammatory syndrome (SHARPIN_RELATED_AUTOINFLAMMATORY_SYNDROME)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD8A is associated with Sharpin-related autoinflammatory syndrome (SHARPIN_RELATED_AUTOINFLAMMATORY_SYNDROME). Open Targets association score 0.00"
+    },
+    {
+      "source": "CD4",
+      "target": "Sharpin-related autoinflammatory syndrome (SHARPIN_RELATED_AUTOINFLAMMATORY_SYNDROME)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD4 is associated with Sharpin-related autoinflammatory syndrome (SHARPIN_RELATED_AUTOINFLAMMATORY_SYNDROME). Open Targets association score 0.00"
+    }
+  ]
+}

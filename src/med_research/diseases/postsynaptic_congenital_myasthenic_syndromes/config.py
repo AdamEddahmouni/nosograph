@@ -8,8 +8,26 @@ PIPELINE_LABEL = "nervous system disease (POSTSYNAPTIC_CONGENITAL_MYASTHENIC_SYN
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of eye movement",
+    "Abnormality of masticatory muscle",
+    "Abnormality of the musculature of the upper limbs",
+    "Decreased miniature endplate potentials",
+    "Decreased size of nerve terminals",
+    "Easy fatigability",
+    "EMG: decremental response of compound muscle action potential to repetitive nerve stimulation",
+    "EMG: myopathic abnormalities",
+    "Facial palsy",
+    "Fatigable weakness of neck muscles",
+    "High palate",
+    "Muscle weakness",
+    "Neck flexor weakness",
+    "Ophthalmoparesis",
+    "Ptosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

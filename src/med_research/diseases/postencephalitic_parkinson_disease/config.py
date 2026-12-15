@@ -8,8 +8,26 @@ PIPELINE_LABEL = "postencephalitic Parkinson disease (POSTENCEPHALITIC_PARKINSON
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of postencephalitic Parkinson disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Resting tremor",
+    "Abnormal pyramidal sign",
+    "Babinski sign",
+    "Bradykinesia",
+    "Cogwheel rigidity",
+    "Drowsiness",
+    "Fever",
+    "Generalized muscle weakness",
+    "Involuntary movements",
+    "Oculogyric crisis",
+    "Poor speech",
+    "Abnormal CSF protein level",
+    "Abnormal respiratory system physiology",
+    "Abnormality of eye movement",
+    "Abnormality of higher mental function",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

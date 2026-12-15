@@ -1,0 +1,34 @@
+{
+  "relationships": [
+    {
+      "source": "INS",
+      "target": "glucose-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "INS is a component of the Glucose Metabolism / Insulin Secretion pathway."
+    },
+    {
+      "source": "CTH",
+      "target": "serotonin-dopamine",
+      "type": "PARTICIPATES_IN",
+      "description": "CTH is a component of the Serotonin / Dopamine Signaling pathway."
+    },
+    {
+      "source": "CBS",
+      "target": "sulfur metabolism disease (SULFUR_METABOLISM_DISEASE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CBS is associated with sulfur metabolism disease (SULFUR_METABOLISM_DISEASE). Open Targets association score 0.00"
+    },
+    {
+      "source": "INS",
+      "target": "sulfur metabolism disease (SULFUR_METABOLISM_DISEASE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "INS is associated with sulfur metabolism disease (SULFUR_METABOLISM_DISEASE). Open Targets association score 0.00"
+    },
+    {
+      "source": "CTH",
+      "target": "sulfur metabolism disease (SULFUR_METABOLISM_DISEASE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CTH is associated with sulfur metabolism disease (SULFUR_METABOLISM_DISEASE). Open Targets association score 0.00"
+    }
+  ]
+}

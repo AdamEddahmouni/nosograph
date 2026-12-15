@@ -8,8 +8,26 @@ PIPELINE_LABEL = "malacoplakia (MALACOPLAKIA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of malacoplakia
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abdominal pain",
+    "Abnormal bleeding",
+    "Abnormality of the menstrual cycle",
+    "Diarrhea",
+    "Dysuria",
+    "Fever",
+    "Hematuria",
+    "Inflammatory abnormality of the skin",
+    "Papule",
+    "Proteinuria",
+    "Pruritus",
+    "Skin rash",
+    "Skin ulcer",
+    "Subcutaneous nodule",
+    "Urinary bladder inflammation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

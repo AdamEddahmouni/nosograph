@@ -8,8 +8,26 @@ PIPELINE_LABEL = "trichinosis (TRICHINOSIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of trichinosis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Conjunctival hyperemia",
+    "Edema",
+    "EMG abnormality",
+    "Facial edema",
+    "Hyporeflexia",
+    "Increased circulating IgE concentration",
+    "Muscle weakness",
+    "Nausea",
+    "Periorbital edema",
+    "Abnormality of eye movement",
+    "Abnormality of the cardiovascular system",
+    "Abnormality of the cerebrospinal fluid",
+    "Apathy",
+    "Atypical behavior",
+    "Confusion",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

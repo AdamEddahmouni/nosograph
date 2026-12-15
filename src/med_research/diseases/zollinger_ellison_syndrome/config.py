@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Zollinger-Ellison Syndrome (ZOLLINGER_ELLISON_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Zollinger-Ellison Syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Diarrhea",
+    "Duodenal ulcer",
+    "Episodic abdominal pain",
+    "Esophagitis",
+    "Nausea",
+    "Peptic ulcer",
+    "Weight loss",
+    "Adrenocortical adenoma",
+    "Elevated circulating growth hormone concentration",
+    "Elevated circulating parathyroid hormone level",
+    "Erythema",
+    "Extrahepatic cholestasis",
+    "Gastrointestinal hemorrhage",
+    "Glucagonoma",
+    "Hematochezia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

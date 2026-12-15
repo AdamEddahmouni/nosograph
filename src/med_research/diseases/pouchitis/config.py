@@ -8,8 +8,21 @@ PIPELINE_LABEL = "pouchitis (POUCHITIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of pouchitis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abdominal cramps",
+    "Abdominal pain",
+    "Anal pain",
+    "Bowel incontinence",
+    "Bowel urgency",
+    "Clostridium difficile colitis",
+    "Diarrhea",
+    "Fever",
+    "Hematochezia",
+    "Tenesmus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

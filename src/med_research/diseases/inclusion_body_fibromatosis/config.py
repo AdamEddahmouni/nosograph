@@ -8,8 +8,16 @@ PIPELINE_LABEL = "Inclusion Body Fibromatosis (INCLUSION_BODY_FIBROMATOSIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Inclusion Body Fibromatosis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Epidermal acanthosis",
+    "Hyperkeratosis",
+    "Parakeratosis",
+    "Pain",
+    "Skin nodule",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

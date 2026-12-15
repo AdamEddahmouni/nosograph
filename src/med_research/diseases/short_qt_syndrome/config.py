@@ -8,8 +8,21 @@ PIPELINE_LABEL = "short QT syndrome (SHORT_QT_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of short QT syndrome
-SYMPTOMS = []
+SYMPTOMS = [
+    "Sudden cardiac death",
+    "Autosomal dominant inheritance",
+    "Presyncope",
+    "MONDO_0000190",
+    "Mildly reduced left ventricular ejection fraction",
+    "Cardiac arrest",
+    "Shortened QT interval",
+    "Atrial fibrillation",
+    "Juvenile onset",
+    "Palpitations",
+    "Paroxysmal atrial fibrillation",
+    "Syncope",
+    "Bradycardia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

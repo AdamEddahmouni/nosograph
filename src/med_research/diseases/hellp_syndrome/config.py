@@ -8,8 +8,26 @@ PIPELINE_LABEL = "HELLP syndrome (HELLP_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of HELLP syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Hemolytic anemia",
+    "Fatigue",
+    "Generalized edema",
+    "Headache",
+    "Hypofibrinogenemia",
+    "Increased body weight",
+    "Maternal hypertension",
+    "Preeclampsia",
+    "Prolonged prothrombin time",
+    "Proteinuria",
+    "Abdominal pain",
+    "Back pain",
+    "Decreased mean corpuscular hemoglobin concentration",
+    "Disseminated intravascular coagulation",
+    "Eclampsia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -1,0 +1,478 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL553",
+      "target": "EGFR",
+      "type": "TARGETS",
+      "description": "ERLOTINIB targets EGFR."
+    },
+    {
+      "source": "CDKN1B",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "CDKN1B is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "CDKN2A",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "CDKN2A is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "MSH6",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "MSH6 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "TP53",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "TP53 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "GRM7",
+      "target": "gaba-glutamate",
+      "type": "PARTICIPATES_IN",
+      "description": "GRM7 is a component of the GABA / Glutamate Signaling pathway."
+    },
+    {
+      "source": "HNF4A",
+      "target": "glucose-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "HNF4A is a component of the Glucose Metabolism / Insulin Secretion pathway."
+    },
+    {
+      "source": "SLC2A1",
+      "target": "glucose-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "SLC2A1 is a component of the Glucose Metabolism / Insulin Secretion pathway."
+    },
+    {
+      "source": "IL18",
+      "target": "il1-inflammasome",
+      "type": "PARTICIPATES_IN",
+      "description": "IL18 is a component of the IL-1 / Inflammasome Pathway pathway."
+    },
+    {
+      "source": "IL1B",
+      "target": "il1-inflammasome",
+      "type": "PARTICIPATES_IN",
+      "description": "IL1B is a component of the IL-1 / Inflammasome Pathway pathway."
+    },
+    {
+      "source": "CD274",
+      "target": "immune-checkpoint",
+      "type": "PARTICIPATES_IN",
+      "description": "CD274 is a component of the Immune Checkpoint Signaling pathway."
+    },
+    {
+      "source": "BRAF",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "BRAF is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "EGFR",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "EGFR is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "KRAS",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "KRAS is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "RASSF1",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "RASSF1 is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "PIK3CA",
+      "target": "pi3k-akt-mtor",
+      "type": "PARTICIPATES_IN",
+      "description": "PIK3CA is a component of the PI3K / AKT / mTOR Signaling pathway."
+    },
+    {
+      "source": "CD8A",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD8A is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "SMAD4",
+      "target": "tgf-beta",
+      "type": "PARTICIPATES_IN",
+      "description": "SMAD4 is a component of the TGF-β Signaling pathway."
+    },
+    {
+      "source": "TNF",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TNF is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "MAGI2",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MAGI2 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.35"
+    },
+    {
+      "source": "USH2A",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "USH2A is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.31"
+    },
+    {
+      "source": "IRX4",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IRX4 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.24"
+    },
+    {
+      "source": "GRM7",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GRM7 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.16"
+    },
+    {
+      "source": "MRPL36",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MRPL36 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.13"
+    },
+    {
+      "source": "MSH6",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MSH6 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.11"
+    },
+    {
+      "source": "GNAS",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GNAS is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.11"
+    },
+    {
+      "source": "KRAS",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KRAS is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.11"
+    },
+    {
+      "source": "FBXO11",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FBXO11 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.11"
+    },
+    {
+      "source": "MUC6",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MUC6 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.09"
+    },
+    {
+      "source": "EZH2",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EZH2 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.08"
+    },
+    {
+      "source": "CDX2",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CDX2 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.08"
+    },
+    {
+      "source": "KRT17",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KRT17 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.08"
+    },
+    {
+      "source": "EGFR",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EGFR is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.08"
+    },
+    {
+      "source": "CD55",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD55 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.08"
+    },
+    {
+      "source": "EPHA2",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EPHA2 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.08"
+    },
+    {
+      "source": "NFE2L2",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NFE2L2 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.07"
+    },
+    {
+      "source": "CPA1",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CPA1 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.07"
+    },
+    {
+      "source": "GGT1",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GGT1 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.07"
+    },
+    {
+      "source": "POU2F3",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "POU2F3 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.07"
+    },
+    {
+      "source": "RASSF1",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RASSF1 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.07"
+    },
+    {
+      "source": "CDH17",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CDH17 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.07"
+    },
+    {
+      "source": "CDKN1B",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CDKN1B is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.07"
+    },
+    {
+      "source": "ATOH1",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ATOH1 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.07"
+    },
+    {
+      "source": "HNF4A",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HNF4A is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.07"
+    },
+    {
+      "source": "SOX9",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SOX9 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.07"
+    },
+    {
+      "source": "MUC16",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MUC16 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.07"
+    },
+    {
+      "source": "TP53",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TP53 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.07"
+    },
+    {
+      "source": "FUT2",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FUT2 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.07"
+    },
+    {
+      "source": "CEACAM5",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CEACAM5 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.07"
+    },
+    {
+      "source": "CD8A",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD8A is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.07"
+    },
+    {
+      "source": "PIK3CA",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PIK3CA is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.06"
+    },
+    {
+      "source": "ARID1A",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ARID1A is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.06"
+    },
+    {
+      "source": "SLC2A1",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLC2A1 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.06"
+    },
+    {
+      "source": "RNF43",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RNF43 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.06"
+    },
+    {
+      "source": "PRDM16",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PRDM16 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.06"
+    },
+    {
+      "source": "CD274",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD274 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.06"
+    },
+    {
+      "source": "WWOX",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "WWOX is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.06"
+    },
+    {
+      "source": "ACTA1",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ACTA1 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.06"
+    },
+    {
+      "source": "AQP5",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "AQP5 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.06"
+    },
+    {
+      "source": "RET",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RET is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.06"
+    },
+    {
+      "source": "NDUFS6",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NDUFS6 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.06"
+    },
+    {
+      "source": "SPDEF",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SPDEF is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.06"
+    },
+    {
+      "source": "PDGFRB",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PDGFRB is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.05"
+    },
+    {
+      "source": "MUC5AC",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MUC5AC is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.05"
+    },
+    {
+      "source": "MUC1",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MUC1 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.05"
+    },
+    {
+      "source": "SPP1",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SPP1 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.05"
+    },
+    {
+      "source": "SMAD4",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SMAD4 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.05"
+    },
+    {
+      "source": "TNF",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNF is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.05"
+    },
+    {
+      "source": "IL1B",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL1B is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.05"
+    },
+    {
+      "source": "POSTN",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "POSTN is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.05"
+    },
+    {
+      "source": "IL18",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL18 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.05"
+    },
+    {
+      "source": "GPA33",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GPA33 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.05"
+    },
+    {
+      "source": "LGALS1",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LGALS1 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.05"
+    },
+    {
+      "source": "ERBB2",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ERBB2 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.05"
+    },
+    {
+      "source": "HOXB3",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HOXB3 is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.05"
+    },
+    {
+      "source": "HPGDS",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HPGDS is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.05"
+    },
+    {
+      "source": "BRAF",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BRAF is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.05"
+    },
+    {
+      "source": "CDKN2A",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CDKN2A is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.05"
+    },
+    {
+      "source": "FST",
+      "target": "pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FST is associated with pancreatic intraductal papillary-mucinous neoplasm (PANCREATIC_INTRADUCTAL_PAPILLARY_MUCINOUS_NEOPLASM). Open Targets association score 0.05"
+    }
+  ]
+}

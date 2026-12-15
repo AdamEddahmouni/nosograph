@@ -1,0 +1,64 @@
+{
+  "relationships": [
+    {
+      "source": "EGFR",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "EGFR is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "KRAS",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "KRAS is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "TGFA",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "TGFA is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "APC",
+      "target": "wnt-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "APC is a component of the Wnt Signaling pathway."
+    },
+    {
+      "source": "APC",
+      "target": "periampullary adenoma (PERIAMPULLARY_ADENOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "APC is associated with periampullary adenoma (PERIAMPULLARY_ADENOMA). Open Targets association score 0.48"
+    },
+    {
+      "source": "TGFA",
+      "target": "periampullary adenoma (PERIAMPULLARY_ADENOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TGFA is associated with periampullary adenoma (PERIAMPULLARY_ADENOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "EGFR",
+      "target": "periampullary adenoma (PERIAMPULLARY_ADENOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EGFR is associated with periampullary adenoma (PERIAMPULLARY_ADENOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "SST",
+      "target": "periampullary adenoma (PERIAMPULLARY_ADENOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SST is associated with periampullary adenoma (PERIAMPULLARY_ADENOMA). Open Targets association score 0.01"
+    },
+    {
+      "source": "KRAS",
+      "target": "periampullary adenoma (PERIAMPULLARY_ADENOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KRAS is associated with periampullary adenoma (PERIAMPULLARY_ADENOMA). Open Targets association score 0.00"
+    },
+    {
+      "source": "MIB1",
+      "target": "periampullary adenoma (PERIAMPULLARY_ADENOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MIB1 is associated with periampullary adenoma (PERIAMPULLARY_ADENOMA). Open Targets association score 0.00"
+    }
+  ]
+}

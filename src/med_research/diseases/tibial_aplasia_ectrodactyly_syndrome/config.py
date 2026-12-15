@@ -8,8 +8,23 @@ PIPELINE_LABEL = "tibial aplasia-ectrodactyly syndrome (TIBIAL_APLASIA_ECTRODACT
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of tibial aplasia-ectrodactyly syndrome
-SYMPTOMS = []
+SYMPTOMS = [
+    "Autosomal dominant inheritance",
+    "Absent forearm",
+    "Finger symphalangism",
+    "Talipes equinovarus",
+    "Ectrodactyly",
+    "Oligodactyly",
+    "Congenital onset",
+    "Absent hallux",
+    "Cupped ear",
+    "Aplasia of the 3rd finger",
+    "Short toe",
+    "Aplasia/Hypoplasia of the ulna",
+    "Absent tibia",
+    "Camptodactyly",
+    "Contracture of the proximal interphalangeal joint of the 4th finger",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

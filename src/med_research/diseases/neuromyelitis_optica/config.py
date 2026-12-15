@@ -8,8 +8,26 @@ PIPELINE_LABEL = "neuromyelitis optica (NEUROMYELITIS_OPTICA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neuromyelitis optica
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Autoimmune antibody positivity",
+    "Functional abnormality of the bladder",
+    "Myelitis",
+    "Neuronal loss in central nervous system",
+    "Ocular pain",
+    "Optic neuritis",
+    "Paraplegia",
+    "Peripheral demyelination",
+    "Somatic sensory dysfunction",
+    "Visual loss",
+    "Abnormality of brain morphology",
+    "Anti-aquaporin 4 antibody positivity",
+    "Anti-myelin oligodendrocyte glycoprotein antibody positivity",
+    "CSF pleocytosis",
+    "Nausea",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

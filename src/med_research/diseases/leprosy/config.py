@@ -8,8 +8,26 @@ PIPELINE_LABEL = "leprosy (LEPROSY)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of leprosy
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Peripheral neuropathy",
+    "Abnormal autonomic nervous system physiology",
+    "Acral ulceration",
+    "Acute episodes of neuropathic symptoms",
+    "Anti-sphingolipid antibody positivity",
+    "Dissociated sensory loss",
+    "Enlarged peripheral nerve",
+    "Entrapment neuropathy",
+    "Hyperkeratosis",
+    "Hypohidrosis",
+    "Hypopigmented macule",
+    "Impaired temperature sensition",
+    "Paresthesia",
+    "Skeletal muscle atrophy",
+    "Skin nodule",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

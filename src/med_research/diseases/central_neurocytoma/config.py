@@ -8,8 +8,26 @@ PIPELINE_LABEL = "central neurocytoma (CENTRAL_NEUROCYTOMA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of central neurocytoma
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal cellular phenotype",
+    "Abnormality of lateral ventricle",
+    "Intracranial cystic lesion",
+    "Abnormality of vision",
+    "Ataxia",
+    "Cerebral calcification",
+    "Decreased corneal reflex",
+    "Depression",
+    "Headache",
+    "Increased intracranial pressure",
+    "Nausea and vomiting",
+    "Babinski sign",
+    "Coma",
+    "Lethargy",
+    "Pain insensitivity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -1,0 +1,676 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL1201580",
+      "target": "TNF",
+      "type": "TARGETS",
+      "description": "ADALIMUMAB targets TNF."
+    },
+    {
+      "source": "CHEMBL1201581",
+      "target": "TNF",
+      "type": "TARGETS",
+      "description": "INFLIXIMAB targets TNF."
+    },
+    {
+      "source": "CHEMBL1742996",
+      "target": "IL17RA",
+      "type": "TARGETS",
+      "description": "BRODALUMAB targets IL17RA."
+    },
+    {
+      "source": "CHEMBL1743034",
+      "target": "IL17A",
+      "type": "TARGETS",
+      "description": "IXEKIZUMAB targets IL17A."
+    },
+    {
+      "source": "CHEMBL2364648",
+      "target": "IL12B",
+      "type": "TARGETS",
+      "description": "GUSELKUMAB targets IL12B."
+    },
+    {
+      "source": "CHEMBL3990029",
+      "target": "IL12B",
+      "type": "TARGETS",
+      "description": "RISANKIZUMAB targets IL12B."
+    },
+    {
+      "source": "CHEMBL4297911",
+      "target": "IL1RAP",
+      "type": "TARGETS",
+      "description": "SPESOLIMAB targets IL1RAP."
+    },
+    {
+      "source": "CHEMBL4435170",
+      "target": "TYK2",
+      "type": "TARGETS",
+      "description": "DEUCRAVACITINIB targets TYK2."
+    },
+    {
+      "source": "CD19",
+      "target": "bcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD19 is a component of the B Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "CCL17",
+      "target": "chemokine-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CCL17 is a component of the Chemokine Signaling pathway."
+    },
+    {
+      "source": "CCR4",
+      "target": "chemokine-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CCR4 is a component of the Chemokine Signaling pathway."
+    },
+    {
+      "source": "CXCL1",
+      "target": "chemokine-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CXCL1 is a component of the Chemokine Signaling pathway."
+    },
+    {
+      "source": "CXCL16",
+      "target": "chemokine-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CXCL16 is a component of the Chemokine Signaling pathway."
+    },
+    {
+      "source": "CXCL8",
+      "target": "chemokine-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CXCL8 is a component of the Chemokine Signaling pathway."
+    },
+    {
+      "source": "CSF2",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "CSF2 is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "ITGAM",
+      "target": "complement",
+      "type": "PARTICIPATES_IN",
+      "description": "ITGAM is a component of the Complement Cascade pathway."
+    },
+    {
+      "source": "ADAM17",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "ADAM17 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "IL12B",
+      "target": "il1-inflammasome",
+      "type": "PARTICIPATES_IN",
+      "description": "IL12B is a component of the IL-1 / Inflammasome Pathway pathway."
+    },
+    {
+      "source": "IL13",
+      "target": "il1-inflammasome",
+      "type": "PARTICIPATES_IN",
+      "description": "IL13 is a component of the IL-1 / Inflammasome Pathway pathway."
+    },
+    {
+      "source": "IL17A",
+      "target": "il1-inflammasome",
+      "type": "PARTICIPATES_IN",
+      "description": "IL17A is a component of the IL-1 / Inflammasome Pathway pathway."
+    },
+    {
+      "source": "IL17RA",
+      "target": "il1-inflammasome",
+      "type": "PARTICIPATES_IN",
+      "description": "IL17RA is a component of the IL-1 / Inflammasome Pathway pathway."
+    },
+    {
+      "source": "IL1A",
+      "target": "il1-inflammasome",
+      "type": "PARTICIPATES_IN",
+      "description": "IL1A is a component of the IL-1 / Inflammasome Pathway pathway."
+    },
+    {
+      "source": "IL1B",
+      "target": "il1-inflammasome",
+      "type": "PARTICIPATES_IN",
+      "description": "IL1B is a component of the IL-1 / Inflammasome Pathway pathway."
+    },
+    {
+      "source": "IL1RAP",
+      "target": "il1-inflammasome",
+      "type": "PARTICIPATES_IN",
+      "description": "IL1RAP is a component of the IL-1 / Inflammasome Pathway pathway."
+    },
+    {
+      "source": "NLRP1",
+      "target": "il1-inflammasome",
+      "type": "PARTICIPATES_IN",
+      "description": "NLRP1 is a component of the IL-1 / Inflammasome Pathway pathway."
+    },
+    {
+      "source": "IL13",
+      "target": "il4-il13",
+      "type": "PARTICIPATES_IN",
+      "description": "IL13 is a component of the IL-4 / IL-13 (Th2) Pathway pathway."
+    },
+    {
+      "source": "IL33",
+      "target": "il4-il13",
+      "type": "PARTICIPATES_IN",
+      "description": "IL33 is a component of the IL-4 / IL-13 (Th2) Pathway pathway."
+    },
+    {
+      "source": "IL4",
+      "target": "il4-il13",
+      "type": "PARTICIPATES_IN",
+      "description": "IL4 is a component of the IL-4 / IL-13 (Th2) Pathway pathway."
+    },
+    {
+      "source": "IL6",
+      "target": "il6-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "IL6 is a component of the IL-6 Signaling pathway."
+    },
+    {
+      "source": "CD274",
+      "target": "immune-checkpoint",
+      "type": "PARTICIPATES_IN",
+      "description": "CD274 is a component of the Immune Checkpoint Signaling pathway."
+    },
+    {
+      "source": "ICAM1",
+      "target": "integrin-adhesion",
+      "type": "PARTICIPATES_IN",
+      "description": "ICAM1 is a component of the Integrin / Cell Adhesion pathway."
+    },
+    {
+      "source": "ITGAM",
+      "target": "integrin-adhesion",
+      "type": "PARTICIPATES_IN",
+      "description": "ITGAM is a component of the Integrin / Cell Adhesion pathway."
+    },
+    {
+      "source": "TYK2",
+      "target": "jak-stat",
+      "type": "PARTICIPATES_IN",
+      "description": "TYK2 is a component of the JAK-STAT Signaling pathway."
+    },
+    {
+      "source": "FGFR3",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "FGFR3 is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "CARD14",
+      "target": "nfkb",
+      "type": "PARTICIPATES_IN",
+      "description": "CARD14 is a component of the NF-κB Pathway pathway."
+    },
+    {
+      "source": "TNFAIP3",
+      "target": "nfkb",
+      "type": "PARTICIPATES_IN",
+      "description": "TNFAIP3 is a component of the NF-κB Pathway pathway."
+    },
+    {
+      "source": "TNIP1",
+      "target": "nfkb",
+      "type": "PARTICIPATES_IN",
+      "description": "TNIP1 is a component of the NF-κB Pathway pathway."
+    },
+    {
+      "source": "CD4",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD4 is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "IL12B",
+      "target": "th17-il17",
+      "type": "PARTICIPATES_IN",
+      "description": "IL12B is a component of the Th17 / IL-17 Pathway pathway."
+    },
+    {
+      "source": "IL17A",
+      "target": "th17-il17",
+      "type": "PARTICIPATES_IN",
+      "description": "IL17A is a component of the Th17 / IL-17 Pathway pathway."
+    },
+    {
+      "source": "IL17RA",
+      "target": "th17-il17",
+      "type": "PARTICIPATES_IN",
+      "description": "IL17RA is a component of the Th17 / IL-17 Pathway pathway."
+    },
+    {
+      "source": "IL23A",
+      "target": "th17-il17",
+      "type": "PARTICIPATES_IN",
+      "description": "IL23A is a component of the Th17 / IL-17 Pathway pathway."
+    },
+    {
+      "source": "ITGAM",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "ITGAM is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "MYD88",
+      "target": "tlr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "MYD88 is a component of the TLR / Innate Sensing pathway."
+    },
+    {
+      "source": "TLR3",
+      "target": "tlr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TLR3 is a component of the TLR / Innate Sensing pathway."
+    },
+    {
+      "source": "TLR7",
+      "target": "tlr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TLR7 is a component of the TLR / Innate Sensing pathway."
+    },
+    {
+      "source": "TNF",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TNF is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "TNFAIP3",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TNFAIP3 is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "IFNA2",
+      "target": "type1-ifn",
+      "type": "PARTICIPATES_IN",
+      "description": "IFNA2 is a component of the Type I Interferon Pathway pathway."
+    },
+    {
+      "source": "MX1",
+      "target": "type1-ifn",
+      "type": "PARTICIPATES_IN",
+      "description": "MX1 is a component of the Type I Interferon Pathway pathway."
+    },
+    {
+      "source": "VEGFA",
+      "target": "vegf-angiogenesis",
+      "type": "PARTICIPATES_IN",
+      "description": "VEGFA is a component of the VEGF / Angiogenesis pathway."
+    },
+    {
+      "source": "NLRP1",
+      "target": "wnt-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "NLRP1 is a component of the Wnt Signaling pathway."
+    },
+    {
+      "source": "TNF",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNF is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.55"
+    },
+    {
+      "source": "IL36R",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL36R is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.47"
+    },
+    {
+      "source": "IL23A",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL23A is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.46"
+    },
+    {
+      "source": "IL12B",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL12B is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.46"
+    },
+    {
+      "source": "IL1RAP",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL1RAP is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.46"
+    },
+    {
+      "source": "IL17RA",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL17RA is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.44"
+    },
+    {
+      "source": "AP1S3",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "AP1S3 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.43"
+    },
+    {
+      "source": "IL17A",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL17A is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.37"
+    },
+    {
+      "source": "TYK2",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TYK2 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.37"
+    },
+    {
+      "source": "IL26",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL26 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.08"
+    },
+    {
+      "source": "CD19",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD19 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.04"
+    },
+    {
+      "source": "LCN2",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LCN2 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.03"
+    },
+    {
+      "source": "IL36RN",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL36RN is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.02"
+    },
+    {
+      "source": "ENTPD1",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ENTPD1 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.02"
+    },
+    {
+      "source": "IL1B",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL1B is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.02"
+    },
+    {
+      "source": "RAD21",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RAD21 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.02"
+    },
+    {
+      "source": "CXCL8",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CXCL8 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.02"
+    },
+    {
+      "source": "TNFAIP3",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNFAIP3 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.02"
+    },
+    {
+      "source": "PI3",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PI3 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.02"
+    },
+    {
+      "source": "ICAM1",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ICAM1 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.02"
+    },
+    {
+      "source": "IL1A",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL1A is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.02"
+    },
+    {
+      "source": "CTSS",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CTSS is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "CCR4",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CCR4 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "MYD88",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MYD88 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "TLR7",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TLR7 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "CXCL16",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CXCL16 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "IL37",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL37 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "IFNA2",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IFNA2 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "ITGAM",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ITGAM is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "CARD14",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CARD14 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "NT5E",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NT5E is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "MPO",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MPO is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "IL4",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL4 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "VEGFA",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "VEGFA is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "MX1",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MX1 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "TLR3",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TLR3 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "IL13",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL13 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "S100A8",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "S100A8 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "ADAM17",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ADAM17 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "CD274",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD274 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "CXCL1",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CXCL1 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "CD6",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD6 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "DCX",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DCX is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "IL33",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL33 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "TNIP1",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNIP1 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "IL36G",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL36G is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "FGFR3",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FGFR3 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "IL38",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL38 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "IL6",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL6 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "AICDA",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "AICDA is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "CCL17",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CCL17 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "ADORA2A",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ADORA2A is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "HSP90AA1",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HSP90AA1 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "HSP90AB1",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HSP90AB1 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "GSDMD",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GSDMD is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "CAV1",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CAV1 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.00"
+    },
+    {
+      "source": "CD4",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD4 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.00"
+    },
+    {
+      "source": "NLRP1",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NLRP1 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.00"
+    },
+    {
+      "source": "CSF2",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CSF2 is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.00"
+    },
+    {
+      "source": "IL36A",
+      "target": "pustular psoriasis (PUSTULAR_PSORIASIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL36A is associated with pustular psoriasis (PUSTULAR_PSORIASIS). Open Targets association score 0.00"
+    }
+  ]
+}

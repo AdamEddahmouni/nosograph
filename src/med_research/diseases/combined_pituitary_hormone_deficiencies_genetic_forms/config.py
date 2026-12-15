@@ -8,8 +8,26 @@ PIPELINE_LABEL = "genetic disorder (COMBINED_PITUITARY_HORMONE_DEFICIENCIES_GENE
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal prolactin level",
+    "Abnormality of secondary sexual hair",
+    "Amenorrhea",
+    "Anterior pituitary agenesis",
+    "Anterior pituitary hypoplasia",
+    "Aplasia/Hypoplasia of the breasts",
+    "Decreased circulating ACTH level",
+    "Decreased response to growth hormone stimulation test",
+    "Decreased testicular size",
+    "Depressed nasal ridge",
+    "Fatigue",
+    "Growth delay",
+    "Hypoglycemia",
+    "Hypogonadotropic hypogonadism",
+    "Hypotension",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

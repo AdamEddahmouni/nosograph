@@ -1,0 +1,34 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL596",
+      "target": "OPRM1",
+      "type": "TARGETS",
+      "description": "FENTANYL targets OPRM1."
+    },
+    {
+      "source": "CHEMBL70",
+      "target": "OPRM1",
+      "type": "TARGETS",
+      "description": "MORPHINE targets OPRM1."
+    },
+    {
+      "source": "CHEMBL688",
+      "target": "OPRM1",
+      "type": "TARGETS",
+      "description": "FENTANYL CITRATE targets OPRM1."
+    },
+    {
+      "source": "OPRM1",
+      "target": "opioid-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "OPRM1 is a component of the Opioid Signaling pathway."
+    },
+    {
+      "source": "OPRM1",
+      "target": "shortness of breath (SHORTNESS_OF_BREATH)",
+      "type": "ASSOCIATED_WITH",
+      "description": "OPRM1 is associated with shortness of breath (SHORTNESS_OF_BREATH). Open Targets association score 0.35"
+    }
+  ]
+}

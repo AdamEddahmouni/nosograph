@@ -1,0 +1,34 @@
+{
+  "relationships": [
+    {
+      "source": "ACE",
+      "target": "renin-angiotensin",
+      "type": "PARTICIPATES_IN",
+      "description": "ACE is a component of the Renin-Angiotensin System pathway."
+    },
+    {
+      "source": "REN",
+      "target": "renin-angiotensin",
+      "type": "PARTICIPATES_IN",
+      "description": "REN is a component of the Renin-Angiotensin System pathway."
+    },
+    {
+      "source": "ACE",
+      "target": "perinephritis (PERINEPHRITIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ACE is associated with perinephritis (PERINEPHRITIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "ASAH1",
+      "target": "perinephritis (PERINEPHRITIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ASAH1 is associated with perinephritis (PERINEPHRITIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "REN",
+      "target": "perinephritis (PERINEPHRITIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "REN is associated with perinephritis (PERINEPHRITIS). Open Targets association score 0.00"
+    }
+  ]
+}

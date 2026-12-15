@@ -8,8 +8,23 @@ PIPELINE_LABEL = "combined immunodeficiency due to partial RAG1 deficiency (COMB
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of combined immunodeficiency due to partial RAG1 deficiency
-SYMPTOMS = []
+SYMPTOMS = [
+    "Young adult onset",
+    "Childhood onset",
+    "Recurrent sinusitis",
+    "Splenomegaly",
+    "MONDO_0003799",
+    "Autoimmune neutropenia",
+    "Abnormal T cell physiology",
+    "Autosomal recessive inheritance",
+    "Decreased circulating IgA concentration",
+    "Recurrent pneumonia",
+    "MONDO_0005249",
+    "Abnormal total T cell number",
+    "Lymphadenopathy",
+    "Recurrent otitis media",
+    "Decreased class-switched memory B cell proportion",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

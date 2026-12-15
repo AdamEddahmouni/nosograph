@@ -55,6 +55,8 @@ class ChEMBLClient:
             for act in activities:
                 results.append(
                     {
+                        "activity_id": act.get("activity_id"),
+                        "target_chembl_id": act.get("target_chembl_id") or target_chembl_id,
                         "molecule_chembl_id": act.get("molecule_chembl_id"),
                         "molecule_pref_name": act.get("molecule_pref_name"),
                         "activity_type": act.get("standard_type"),

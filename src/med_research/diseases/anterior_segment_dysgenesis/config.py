@@ -8,8 +8,23 @@ PIPELINE_LABEL = "anterior segment dysgenesis (ANTERIOR_SEGMENT_DYSGENESIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of anterior segment dysgenesis
-SYMPTOMS = []
+SYMPTOMS = [
+    "Ectopia pupillae",
+    "Autosomal recessive inheritance",
+    "Iridodonesis",
+    "Ocular hypertension",
+    "Microcornea",
+    "Peters anomaly",
+    "Persistent pupillary membrane",
+    "Posterior polar cataract",
+    "Uveal ectropion",
+    "Ocular anterior segment dysgenesis",
+    "Ectopia lentis",
+    "MONDO_0005129",
+    "Corneal stromal edema",
+    "Iris transillumination defect",
+    "Childhood onset",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

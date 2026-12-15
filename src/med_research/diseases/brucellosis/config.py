@@ -8,8 +8,26 @@ PIPELINE_LABEL = "brucellosis (BRUCELLOSIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of brucellosis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the liver",
+    "Abnormality of hepatobiliary system physiology",
+    "Abnormality of the gastrointestinal tract",
+    "Anemia",
+    "Anorexia",
+    "Arthralgia",
+    "Arthritis",
+    "Asthenia",
+    "Elevated circulating C-reactive protein concentration",
+    "Elevated erythrocyte sedimentation rate",
+    "Fatigue",
+    "Fever",
+    "Hepatomegaly",
+    "Hyperhidrosis",
+    "Increased circulating IgG level",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

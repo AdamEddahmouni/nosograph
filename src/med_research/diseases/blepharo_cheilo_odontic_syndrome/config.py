@@ -8,8 +8,25 @@ PIPELINE_LABEL = "eye adnexa disease (BLEPHARO_CHEILO_ODONTIC_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of eye adnexa disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal eyelid morphology",
+    "Distichiasis",
+    "Ectropion of lower eyelids",
+    "Abnormality of the eye",
+    "Abnormality of vision",
+    "Carious teeth",
+    "Conductive hearing impairment",
+    "Conical tooth",
+    "Euryblepharon",
+    "Finger syndactyly",
+    "Hypertelorism",
+    "Abnormal hair quantity",
+    "Anal atresia",
+    "Epidermoid cyst",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

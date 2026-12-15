@@ -1,0 +1,520 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL1173655",
+      "target": "EGFR",
+      "type": "TARGETS",
+      "description": "AFATINIB targets EGFR."
+    },
+    {
+      "source": "CHEMBL1201577",
+      "target": "EGFR",
+      "type": "TARGETS",
+      "description": "CETUXIMAB targets EGFR."
+    },
+    {
+      "source": "CHEMBL1201583",
+      "target": "VEGFA",
+      "type": "TARGETS",
+      "description": "BEVACIZUMAB targets VEGFA."
+    },
+    {
+      "source": "CHEMBL1742982",
+      "target": "VEGFA",
+      "type": "TARGETS",
+      "description": "AFLIBERCEPT targets VEGFA."
+    },
+    {
+      "source": "CDK4",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "CDK4 is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "CDKN2A",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "CDKN2A is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "RB1",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "RB1 is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "ATM",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "ATM is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "ATR",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "ATR is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "BRCA1",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "BRCA1 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "BRCA2",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "BRCA2 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "CHEK2",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "CHEK2 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "MLH1",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "MLH1 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "MLH3",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "MLH3 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "MSH2",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "MSH2 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "MSH6",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "MSH6 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "RAD51",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "RAD51 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "RAD51C",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "RAD51C is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "RAD51D",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "RAD51D is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "TP53",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "TP53 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "EGFR",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "EGFR is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "RRAS",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "RRAS is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "PTEN",
+      "target": "pi3k-akt-mtor",
+      "type": "PARTICIPATES_IN",
+      "description": "PTEN is a component of the PI3K / AKT / mTOR Signaling pathway."
+    },
+    {
+      "source": "NTHL1",
+      "target": "serotonin-dopamine",
+      "type": "PARTICIPATES_IN",
+      "description": "NTHL1 is a component of the Serotonin / Dopamine Signaling pathway."
+    },
+    {
+      "source": "VEGFA",
+      "target": "vegf-angiogenesis",
+      "type": "PARTICIPATES_IN",
+      "description": "VEGFA is a component of the VEGF / Angiogenesis pathway."
+    },
+    {
+      "source": "APC",
+      "target": "wnt-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "APC is a component of the Wnt Signaling pathway."
+    },
+    {
+      "source": "PTEN",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PTEN is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.35"
+    },
+    {
+      "source": "ATM",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ATM is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.34"
+    },
+    {
+      "source": "C11orf65",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "C11orf65 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.31"
+    },
+    {
+      "source": "RAD51C",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RAD51C is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.27"
+    },
+    {
+      "source": "MLH1",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MLH1 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.27"
+    },
+    {
+      "source": "FH",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FH is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.27"
+    },
+    {
+      "source": "LRRFIP2",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LRRFIP2 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.27"
+    },
+    {
+      "source": "BRCA2",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BRCA2 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.19"
+    },
+    {
+      "source": "EGFR",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EGFR is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.19"
+    },
+    {
+      "source": "BARD1",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BARD1 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.18"
+    },
+    {
+      "source": "BLM",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BLM is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.17"
+    },
+    {
+      "source": "BRIP1",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BRIP1 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.17"
+    },
+    {
+      "source": "MSH6",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MSH6 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.17"
+    },
+    {
+      "source": "FBXO11",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FBXO11 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.16"
+    },
+    {
+      "source": "RET",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RET is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.15"
+    },
+    {
+      "source": "CDH1",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CDH1 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.15"
+    },
+    {
+      "source": "RAD51D",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RAD51D is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.15"
+    },
+    {
+      "source": "MET",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MET is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.15"
+    },
+    {
+      "source": "POT1",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "POT1 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.15"
+    },
+    {
+      "source": "CDKN2A",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CDKN2A is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.15"
+    },
+    {
+      "source": "BAP1",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BAP1 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.15"
+    },
+    {
+      "source": "PALB2",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PALB2 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.15"
+    },
+    {
+      "source": "SMARCA4",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SMARCA4 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.15"
+    },
+    {
+      "source": "DICER1",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DICER1 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.15"
+    },
+    {
+      "source": "POLE",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "POLE is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.13"
+    },
+    {
+      "source": "TP53",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TP53 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.13"
+    },
+    {
+      "source": "BRCA1",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BRCA1 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.13"
+    },
+    {
+      "source": "CHEK2",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CHEK2 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.13"
+    },
+    {
+      "source": "PMS2",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PMS2 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.13"
+    },
+    {
+      "source": "MSH2",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MSH2 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.12"
+    },
+    {
+      "source": "FANCM",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FANCM is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.12"
+    },
+    {
+      "source": "NF1",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NF1 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.12"
+    },
+    {
+      "source": "NTHL1",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NTHL1 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.12"
+    },
+    {
+      "source": "RB1",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RB1 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.12"
+    },
+    {
+      "source": "MLH3",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MLH3 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.12"
+    },
+    {
+      "source": "CDK4",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CDK4 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.12"
+    },
+    {
+      "source": "PBRM1",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PBRM1 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.12"
+    },
+    {
+      "source": "VHL",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "VHL is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.12"
+    },
+    {
+      "source": "LZTR1",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LZTR1 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.12"
+    },
+    {
+      "source": "ASXL1",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ASXL1 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.12"
+    },
+    {
+      "source": "TSPAN31",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TSPAN31 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.12"
+    },
+    {
+      "source": "RRAS",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RRAS is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.12"
+    },
+    {
+      "source": "SAMD9L",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SAMD9L is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.12"
+    },
+    {
+      "source": "DDX41",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DDX41 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.12"
+    },
+    {
+      "source": "SAMD9",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SAMD9 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.12"
+    },
+    {
+      "source": "CBL",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CBL is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.12"
+    },
+    {
+      "source": "POLD1",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "POLD1 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.03"
+    },
+    {
+      "source": "MUTYH",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MUTYH is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.03"
+    },
+    {
+      "source": "FANCA",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FANCA is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.02"
+    },
+    {
+      "source": "VEGFA",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "VEGFA is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.02"
+    },
+    {
+      "source": "ARL11",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ARL11 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.02"
+    },
+    {
+      "source": "APC",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "APC is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.01"
+    },
+    {
+      "source": "RAD51",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RAD51 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.01"
+    },
+    {
+      "source": "NBN",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NBN is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.01"
+    },
+    {
+      "source": "FANCC",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FANCC is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.01"
+    },
+    {
+      "source": "SLX4",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLX4 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.01"
+    },
+    {
+      "source": "ESR1",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ESR1 is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.01"
+    },
+    {
+      "source": "ATR",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ATR is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.01"
+    },
+    {
+      "source": "FANCL",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FANCL is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.01"
+    },
+    {
+      "source": "RECQL",
+      "target": "hereditary cancer (HEREDITARY_CANCER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RECQL is associated with hereditary cancer (HEREDITARY_CANCER). Open Targets association score 0.01"
+    }
+  ]
+}

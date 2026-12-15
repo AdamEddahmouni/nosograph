@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Anti-synthetase syndrome (ANTI_SYNTHETASE_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Anti-synthetase syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal pulmonary interstitial morphology",
+    "Autoimmunity",
+    "Chest pain",
+    "Cough",
+    "Muscle weakness",
+    "Myalgia",
+    "Myositis",
+    "Pulmonary fibrosis",
+    "Respiratory insufficiency",
+    "Anti-alanyl-tRNA synthetase antibody positivity",
+    "Anti-aminoacyl-tRNA synthetase antibody positivity",
+    "Anti-asparaginyl-tRNA synthetase antibody positivity",
+    "Anti-cytosolic-5-nucleotidase-1A antibody positivity",
+    "Anti-glycyl tRNA-synthetase antibody positivity",
+    "Anti-histidyl tRNA synthetase antibody positivity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

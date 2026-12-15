@@ -8,8 +8,26 @@ PIPELINE_LABEL = "coccidioidomycosis (COCCIDIOIDOMYCOSIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of coccidioidomycosis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Fever",
+    "Immunodeficiency",
+    "Increased circulating IgG level",
+    "Increased circulating IgM level",
+    "Pneumonia",
+    "Abnormality of the nervous system",
+    "Abscess",
+    "Arthritis",
+    "Atypical scarring of skin",
+    "Chest pain",
+    "Cough",
+    "CSF lymphocytic pleiocytosis",
+    "CSF pleocytosis",
+    "Erythema nodosum",
+    "Exudative pleural effusion",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

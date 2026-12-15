@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "results": {"skip": 0, "limit": 2, "total": 2}
+  },
+  "results": [
+    {
+      "safetyreportid": "1001",
+      "receivedate": "20240101",
+      "patient": {
+        "drug": [
+          {
+            "medicinalproduct": "HYDROXYCHLOROQUINE",
+            "openfda": {"generic_name": ["HYDROXYCHLOROQUINE"]}
+          }
+        ],
+        "reaction": [
+          {"reactionmeddrapt": "Systemic lupus erythematosus"},
+          {"reactionmeddrapt": "Headache"}
+        ]
+      }
+    },
+    {
+      "safetyreportid": "1002",
+      "patient": {
+        "drug": [{"medicinalproduct": "ALLOPURINOL"}],
+        "reaction": [{"reactionmeddrapt": "Gout"}]
+      }
+    }
+  ]
+}

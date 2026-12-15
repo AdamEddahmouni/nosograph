@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Merkel cell skin cancer (MERKEL_CELL_SKIN_CANCER)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Merkel cell skin cancer
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cellular immunodeficiency",
+    "Chronic noninfectious lymphadenopathy",
+    "Cutaneous photosensitivity",
+    "Erythematous macule",
+    "Erythematous plaque",
+    "Regional abnormality of skin",
+    "Skin nodule",
+    "Basal cell carcinoma",
+    "Carcinoid tumor",
+    "Lymphoid leukemia",
+    "Multiple myeloma",
+    "Squamous cell carcinoma of the skin",
+    "Abnormal brain FDG positron emission tomography",
+    "Brain neoplasm",
+    "Merkel cell skin cancer",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

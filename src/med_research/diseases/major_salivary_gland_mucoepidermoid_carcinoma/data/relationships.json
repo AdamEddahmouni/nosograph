@@ -1,0 +1,58 @@
+{
+  "relationships": [
+    {
+      "source": "TP53",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "TP53 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "HRAS",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "HRAS is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "MAML2",
+      "target": "notch-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "MAML2 is a component of the Notch Signaling pathway."
+    },
+    {
+      "source": "MAML2",
+      "target": "Major Salivary Gland Mucoepidermoid Carcinoma (MAJOR_SALIVARY_GLAND_MUCOEPIDERMOID_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MAML2 is associated with Major Salivary Gland Mucoepidermoid Carcinoma (MAJOR_SALIVARY_GLAND_MUCOEPIDERMOID_CARCINOMA). Open Targets association score 0.37"
+    },
+    {
+      "source": "CRTC1",
+      "target": "Major Salivary Gland Mucoepidermoid Carcinoma (MAJOR_SALIVARY_GLAND_MUCOEPIDERMOID_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CRTC1 is associated with Major Salivary Gland Mucoepidermoid Carcinoma (MAJOR_SALIVARY_GLAND_MUCOEPIDERMOID_CARCINOMA). Open Targets association score 0.37"
+    },
+    {
+      "source": "HRAS",
+      "target": "Major Salivary Gland Mucoepidermoid Carcinoma (MAJOR_SALIVARY_GLAND_MUCOEPIDERMOID_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HRAS is associated with Major Salivary Gland Mucoepidermoid Carcinoma (MAJOR_SALIVARY_GLAND_MUCOEPIDERMOID_CARCINOMA). Open Targets association score 0.28"
+    },
+    {
+      "source": "TP53",
+      "target": "Major Salivary Gland Mucoepidermoid Carcinoma (MAJOR_SALIVARY_GLAND_MUCOEPIDERMOID_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TP53 is associated with Major Salivary Gland Mucoepidermoid Carcinoma (MAJOR_SALIVARY_GLAND_MUCOEPIDERMOID_CARCINOMA). Open Targets association score 0.28"
+    },
+    {
+      "source": "SDHA",
+      "target": "Major Salivary Gland Mucoepidermoid Carcinoma (MAJOR_SALIVARY_GLAND_MUCOEPIDERMOID_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SDHA is associated with Major Salivary Gland Mucoepidermoid Carcinoma (MAJOR_SALIVARY_GLAND_MUCOEPIDERMOID_CARCINOMA). Open Targets association score 0.18"
+    },
+    {
+      "source": "BAP1",
+      "target": "Major Salivary Gland Mucoepidermoid Carcinoma (MAJOR_SALIVARY_GLAND_MUCOEPIDERMOID_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BAP1 is associated with Major Salivary Gland Mucoepidermoid Carcinoma (MAJOR_SALIVARY_GLAND_MUCOEPIDERMOID_CARCINOMA). Open Targets association score 0.18"
+    }
+  ]
+}

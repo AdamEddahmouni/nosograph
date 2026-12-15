@@ -10,8 +10,26 @@ PIPELINE_LABEL = (
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Prolactin-Producing Pituitary Gland Adenoma
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the menstrual cycle",
+    "Abnormality of the pituitary gland",
+    "Amenorrhea",
+    "Decreased female libido",
+    "Decreased fertility in females",
+    "Decreased fertility in males",
+    "Erectile dysfunction",
+    "Female hypogonadism",
+    "Galactorrhea",
+    "Hypogonadism",
+    "Hypogonadotropic hypogonadism",
+    "Impotence",
+    "Irregular menstruation",
+    "Male hypogonadism",
+    "Abnormal hair quantity",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

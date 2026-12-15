@@ -8,8 +8,26 @@ PIPELINE_LABEL = "leishmaniasis (LEISHMANIASIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of leishmaniasis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal bleeding",
+    "Abnormal macrophage morphology",
+    "Abnormal oral cavity morphology",
+    "Abnormal oral mucosa morphology",
+    "Hepatomegaly",
+    "Lymphadenopathy",
+    "Night sweats",
+    "Pancytopenia",
+    "Papule",
+    "Recurrent fever",
+    "Rhinitis",
+    "Skin plaque",
+    "Skin ulcer",
+    "Splenomegaly",
+    "Anemia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

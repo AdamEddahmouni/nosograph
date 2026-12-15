@@ -1,0 +1,562 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL3301581",
+      "target": "PTH1R",
+      "type": "TARGETS",
+      "description": "ABALOPARATIDE targets PTH1R."
+    },
+    {
+      "source": "CHEMBL2109171",
+      "target": "BMPR1A",
+      "type": "TARGETS",
+      "description": "DIBOTERMIN ALFA targets BMPR1A."
+    },
+    {
+      "source": "BAX",
+      "target": "apoptosis",
+      "type": "PARTICIPATES_IN",
+      "description": "BAX is a component of the Apoptosis pathway."
+    },
+    {
+      "source": "BCL2",
+      "target": "apoptosis",
+      "type": "PARTICIPATES_IN",
+      "description": "BCL2 is a component of the Apoptosis pathway."
+    },
+    {
+      "source": "CASP3",
+      "target": "apoptosis",
+      "type": "PARTICIPATES_IN",
+      "description": "CASP3 is a component of the Apoptosis pathway."
+    },
+    {
+      "source": "CASP9",
+      "target": "apoptosis",
+      "type": "PARTICIPATES_IN",
+      "description": "CASP9 is a component of the Apoptosis pathway."
+    },
+    {
+      "source": "CCL5",
+      "target": "chemokine-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CCL5 is a component of the Chemokine Signaling pathway."
+    },
+    {
+      "source": "ADAMTS4",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "ADAMTS4 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "ADAMTS5",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "ADAMTS5 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "COL1A1",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "COL1A1 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "COL9A2",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "COL9A2 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "COL9A3",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "COL9A3 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "MMP1",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "MMP1 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "MMP13",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "MMP13 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "MMP2",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "MMP2 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "MMP3",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "MMP3 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "MMP9",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "MMP9 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "TIMP1",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "TIMP1 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "BMP2",
+      "target": "hepcidin-iron",
+      "type": "PARTICIPATES_IN",
+      "description": "BMP2 is a component of the Hepcidin / Iron Homeostasis pathway."
+    },
+    {
+      "source": "BMPR1A",
+      "target": "hepcidin-iron",
+      "type": "PARTICIPATES_IN",
+      "description": "BMPR1A is a component of the Hepcidin / Iron Homeostasis pathway."
+    },
+    {
+      "source": "BMPR1B",
+      "target": "hepcidin-iron",
+      "type": "PARTICIPATES_IN",
+      "description": "BMPR1B is a component of the Hepcidin / Iron Homeostasis pathway."
+    },
+    {
+      "source": "BMPR2",
+      "target": "hepcidin-iron",
+      "type": "PARTICIPATES_IN",
+      "description": "BMPR2 is a component of the Hepcidin / Iron Homeostasis pathway."
+    },
+    {
+      "source": "IL18",
+      "target": "il1-inflammasome",
+      "type": "PARTICIPATES_IN",
+      "description": "IL18 is a component of the IL-1 / Inflammasome Pathway pathway."
+    },
+    {
+      "source": "IL1B",
+      "target": "il1-inflammasome",
+      "type": "PARTICIPATES_IN",
+      "description": "IL1B is a component of the IL-1 / Inflammasome Pathway pathway."
+    },
+    {
+      "source": "IL6",
+      "target": "il6-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "IL6 is a component of the IL-6 Signaling pathway."
+    },
+    {
+      "source": "NFKB1",
+      "target": "nfkb",
+      "type": "PARTICIPATES_IN",
+      "description": "NFKB1 is a component of the NF-κB Pathway pathway."
+    },
+    {
+      "source": "PTH1R",
+      "target": "serotonin-dopamine",
+      "type": "PARTICIPATES_IN",
+      "description": "PTH1R is a component of the Serotonin / Dopamine Signaling pathway."
+    },
+    {
+      "source": "CD4",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD4 is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "TGFB1",
+      "target": "tgf-beta",
+      "type": "PARTICIPATES_IN",
+      "description": "TGFB1 is a component of the TGF-β Signaling pathway."
+    },
+    {
+      "source": "PTGS2",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "PTGS2 is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "TGFB1",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "TGFB1 is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "TLR4",
+      "target": "tlr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TLR4 is a component of the TLR / Innate Sensing pathway."
+    },
+    {
+      "source": "TNF",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TNF is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "CILP",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CILP is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.19"
+    },
+    {
+      "source": "COL9A3",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "COL9A3 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.19"
+    },
+    {
+      "source": "COL9A2",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "COL9A2 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.11"
+    },
+    {
+      "source": "PTH1R",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PTH1R is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.07"
+    },
+    {
+      "source": "BMPR2",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BMPR2 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.06"
+    },
+    {
+      "source": "ACVR2B",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ACVR2B is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.06"
+    },
+    {
+      "source": "BMPR1B",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BMPR1B is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.06"
+    },
+    {
+      "source": "BMPR1A",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BMPR1A is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.06"
+    },
+    {
+      "source": "ACVR2A",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ACVR2A is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.06"
+    },
+    {
+      "source": "ACVR1",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ACVR1 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.06"
+    },
+    {
+      "source": "CD4",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD4 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.02"
+    },
+    {
+      "source": "ACAN",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ACAN is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.02"
+    },
+    {
+      "source": "MMP3",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MMP3 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.02"
+    },
+    {
+      "source": "VDR",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "VDR is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.02"
+    },
+    {
+      "source": "CCN2",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CCN2 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.02"
+    },
+    {
+      "source": "IL1B",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL1B is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "NDUFV2",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NDUFV2 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "GDF5",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GDF5 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "MMP2",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MMP2 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "ENTPD1",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ENTPD1 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "CASP9",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CASP9 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "TIMP1",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TIMP1 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "CASP3",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CASP3 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "BAX",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BAX is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "MMP1",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MMP1 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "CRP",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CRP is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "ADAMTS4",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ADAMTS4 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "IL18",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL18 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "SLC13A1",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLC13A1 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "ADAMTS5",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ADAMTS5 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "COL1A1",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "COL1A1 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "IL6",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL6 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "AQP3",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "AQP3 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "AIFM1",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "AIFM1 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "FMO5",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FMO5 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "SIRT6",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SIRT6 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "GALNS",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GALNS is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "BCL2",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BCL2 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "CILP2",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CILP2 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "PDK4",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PDK4 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "TLR4",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TLR4 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "SOX5",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SOX5 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "BMP2",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BMP2 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "TGFB1",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TGFB1 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.01"
+    },
+    {
+      "source": "TNF",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNF is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.00"
+    },
+    {
+      "source": "MMP9",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MMP9 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.00"
+    },
+    {
+      "source": "MMP13",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MMP13 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.00"
+    },
+    {
+      "source": "NFKB1",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NFKB1 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.00"
+    },
+    {
+      "source": "CHST3",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CHST3 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.00"
+    },
+    {
+      "source": "ASPN",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ASPN is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.00"
+    },
+    {
+      "source": "GSDMC",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GSDMC is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.00"
+    },
+    {
+      "source": "CYCS",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CYCS is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.00"
+    },
+    {
+      "source": "PTGS2",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PTGS2 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.00"
+    },
+    {
+      "source": "AQP1",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "AQP1 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.00"
+    },
+    {
+      "source": "ENPEP",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ENPEP is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.00"
+    },
+    {
+      "source": "MRPL23",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MRPL23 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.00"
+    },
+    {
+      "source": "TNIK",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNIK is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.00"
+    },
+    {
+      "source": "SLC26A1",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLC26A1 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.00"
+    },
+    {
+      "source": "CCL5",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CCL5 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.00"
+    },
+    {
+      "source": "COPS8",
+      "target": "lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "COPS8 is associated with lumbar disk degenerative disorder (LUMBAR_DISK_DEGENERATIVE_DISORDER). Open Targets association score 0.00"
+    }
+  ]
+}

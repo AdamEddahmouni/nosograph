@@ -8,7 +8,12 @@ from pathlib import Path
 import pytest
 
 from med_research.diseases.bulk_store import OpenTargetsBulkStore, manifest_path
-from med_research.diseases.id_resolver import DiseaseIdResolver, ResolutionResult
+from med_research.diseases.id_resolver import (
+    DiseaseIdResolver,
+    ResolutionResult,
+    _bridge_efo_via_xrefs,
+    _normalize_xref,
+)
 
 FIXTURES = Path(__file__).resolve().parent / "fixtures" / "opentargets" / "25.03"
 
@@ -81,3 +86,24 @@ def test_build_report(resolver: DiseaseIdResolver) -> None:
     assert report["total"] == 2
     assert report["resolved"] == 1
     assert report["failed"] == 1
+
+
+def test_normalize_xref_uppercases_namespace() -> None:
+    assert _normalize_xref("Orphanet:123") == "ORPHANET:123"
+    assert _normalize_xref("NCIt:C1") == "NCIT:C1"
+    assert _normalize_xref(" plain ") == "PLAIN"
+
+
+def test_bridge_votes_shared_xrefs_and_leaves_ties_unresolved() -> None:
+    rows = [
+        {"id": "EFO_1", "dbXRefs": ["OMIM:1", "DOID:2"]},
+        {"id": "EFO_2", "dbXRefs": ["OMIM:3"]},
+        {"id": "MONDO_9", "dbXRefs": ["OMIM:1"]},
+    ]
+    xref_to_mondo = {
+        "OMIM:1": {"MONDO:9"},
+        "DOID:2": {"MONDO:9", "MONDO:8"},
+        "OMIM:3": {"MONDO:7", "MONDO:6"},
+    }
+    # EFO_1 has two votes for MONDO:9; EFO_2 is a 1-1 tie, so it is not guessed.
+    assert _bridge_efo_via_xrefs(rows, xref_to_mondo) == {"EFO_1": "MONDO:9"}

@@ -8,8 +8,26 @@ PIPELINE_LABEL = "malignant rhabdoid tumour (MALIGNANT_RHABDOID_TUMOUR)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of malignant rhabdoid tumour
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abdominal pain",
+    "Cerebral palsy",
+    "Cranial nerve paralysis",
+    "Fever",
+    "Headache",
+    "Hematuria",
+    "Hypertension",
+    "Internal hemorrhage",
+    "Irritability",
+    "Lymphadenopathy",
+    "Nausea and vomiting",
+    "Neoplasm of the central nervous system",
+    "Neoplasm of the liver",
+    "Oculomotor nerve palsy",
+    "Poor appetite",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

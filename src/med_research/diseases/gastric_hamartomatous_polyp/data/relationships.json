@@ -1,0 +1,34 @@
+{
+  "relationships": [
+    {
+      "source": "TP53",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "TP53 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "CTNNB1",
+      "target": "wnt-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CTNNB1 is a component of the Wnt Signaling pathway."
+    },
+    {
+      "source": "CTNNB1",
+      "target": "Gastric Hamartomatous Polyp (GASTRIC_HAMARTOMATOUS_POLYP)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CTNNB1 is associated with Gastric Hamartomatous Polyp (GASTRIC_HAMARTOMATOUS_POLYP). Open Targets association score 0.18"
+    },
+    {
+      "source": "GNAS",
+      "target": "Gastric Hamartomatous Polyp (GASTRIC_HAMARTOMATOUS_POLYP)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GNAS is associated with Gastric Hamartomatous Polyp (GASTRIC_HAMARTOMATOUS_POLYP). Open Targets association score 0.18"
+    },
+    {
+      "source": "TP53",
+      "target": "Gastric Hamartomatous Polyp (GASTRIC_HAMARTOMATOUS_POLYP)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TP53 is associated with Gastric Hamartomatous Polyp (GASTRIC_HAMARTOMATOUS_POLYP). Open Targets association score 0.00"
+    }
+  ]
+}

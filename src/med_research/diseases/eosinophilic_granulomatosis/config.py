@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Eosinophilic granulomatosis with polyangiitis (EOSINOPHILIC_GR
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Eosinophilic granulomatosis with polyangiitis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Asthma",
+    "Autoimmunity",
+    "Central nervous system degeneration",
+    "Increased inflammatory response",
+    "Increased total eosinophil count",
+    "Peripheral neuropathy",
+    "Pulmonary infiltrates",
+    "Purpura",
+    "Sinusitis",
+    "Urticaria",
+    "Vasculitis",
+    "Weight loss",
+    "Abdominal pain",
+    "Abnormal pericardium morphology",
+    "Abnormality of the pleura",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

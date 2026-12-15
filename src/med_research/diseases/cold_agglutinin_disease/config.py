@@ -8,8 +8,25 @@ PIPELINE_LABEL = "Cold agglutinin disease (COLD_AGGLUTININ_DISEASE)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Cold agglutinin disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Arthralgia",
+    "Autoimmunity",
+    "Fatigue",
+    "Hemolytic anemia",
+    "Muscle weakness",
+    "Pallor",
+    "Abnormal urinary color",
+    "Back pain",
+    "Diarrhea",
+    "Headache",
+    "Hepatomegaly",
+    "Lymphadenopathy",
+    "Nausea and vomiting",
+    "Splenomegaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

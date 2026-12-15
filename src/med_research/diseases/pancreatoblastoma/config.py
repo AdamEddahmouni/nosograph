@@ -8,8 +8,20 @@ PIPELINE_LABEL = "Pancreatoblastoma (PANCREATOBLASTOMA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Pancreatoblastoma
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abdominal distention",
+    "Abdominal pain",
+    "Diarrhea",
+    "Elevated maternal circulating alpha-fetoprotein concentration",
+    "Pancreatic calcification",
+    "Vomiting",
+    "Weight loss",
+    "Abnormality of the lymph nodes",
+    "Jaundice",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

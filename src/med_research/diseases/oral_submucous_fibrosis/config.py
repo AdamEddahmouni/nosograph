@@ -8,8 +8,18 @@ PIPELINE_LABEL = "oral submucous fibrosis (ORAL_SUBMUCOUS_FIBROSIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of oral submucous fibrosis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal oral cavity morphology",
+    "Abnormality of the pharynx",
+    "Cheilitis",
+    "Narrow mouth",
+    "Flexion contracture",
+    "Trismus",
+    "Oropharyngeal squamous cell carcinoma",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

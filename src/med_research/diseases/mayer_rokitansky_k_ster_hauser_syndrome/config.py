@@ -8,8 +8,26 @@ PIPELINE_LABEL = "female reproductive system disease (MAYER_ROKITANSKY_K_STER_HA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of female reproductive system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Aplasia of the uterus",
+    "Hypoplasia of the vagina",
+    "Primary amenorrhea",
+    "Abdominal pain",
+    "Abnormality of the kidney",
+    "Anxiety",
+    "Depression",
+    "Dyspareunia",
+    "Abnormal ear morphology",
+    "Abnormal form of the vertebral bodies",
+    "Abnormal sacrum morphology",
+    "Addictive substance use",
+    "Aplasia of the ovary",
+    "Bipolar affective disorder",
+    "Ectopic kidney",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

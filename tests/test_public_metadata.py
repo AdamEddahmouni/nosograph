@@ -18,6 +18,14 @@ CURRENT_VERSION = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="ut
 ]
 
 
+def _status_value(field: str) -> str:
+    """Live value from public-status.yaml, so overlays track the real counts."""
+    text = (ROOT / "docs" / "generated" / "public-status.yaml").read_text(encoding="utf-8")
+    match = re.search(rf"^\s*{field}:\s*(\d+)\s*$", text, re.MULTILINE)
+    assert match, f"{field} missing from public-status.yaml"
+    return match.group(1)
+
+
 def _load_checker():
     spec = importlib.util.spec_from_file_location(
         "check_public_metadata", ROOT / "scripts" / "check_public_metadata.py"
@@ -301,10 +309,13 @@ def test_readme_is_a_balanced_repository_front_door() -> None:
 
 def test_rejects_stale_readme_public_metric(monkeypatch: pytest.MonkeyPatch) -> None:
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    live = int(_status_value("discoverable_modules"))
     _assert_overlay_fails(
         monkeypatch,
         "README.md",
-        readme.replace("| Discoverable modules | 10,404 |", "| Discoverable modules | 10,403 |"),
+        readme.replace(
+            f"| Discoverable modules | {live:,} |", f"| Discoverable modules | {live - 1:,} |"
+        ),
         "README.md discoverable modules",
     )
 
@@ -333,12 +344,13 @@ def test_copy_drift_fails_when_package_missing(monkeypatch: pytest.MonkeyPatch) 
     monkeypatch.setattr(checker, "_package_importable", lambda _name: False)
     original_text = checker._text
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    live = int(_status_value("discoverable_modules"))
 
     def overlay(path: str) -> str:
         if path == "README.md":
             return readme.replace(
-                "| Discoverable modules | 10,404 |",
-                "| Discoverable modules | 10,403 |",
+                f"| Discoverable modules | {live:,} |",
+                f"| Discoverable modules | {live - 1:,} |",
             )
         return original_text(path)
 
@@ -357,7 +369,8 @@ def test_live_metric_mismatch_fails_when_package_present(
     def overlay(path: str) -> str:
         text = original_text(path)
         if path == "docs/generated/public-status.yaml":
-            return text.replace("discoverable_modules: 10404", "discoverable_modules: 1")
+            live = _status_value("discoverable_modules")
+            return text.replace(f"discoverable_modules: {live}", "discoverable_modules: 1")
         return text
 
     monkeypatch.setattr(checker, "_text", overlay)
@@ -365,15 +378,17 @@ def test_live_metric_mismatch_fails_when_package_present(
         checker.main()
 
 
-def test_rejects_historical_10407_as_live_registry_metric(
+def test_rejects_stale_registry_metric(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
     yaml_text = (ROOT / "docs" / "generated" / "public-status.yaml").read_text(encoding="utf-8")
+    live = _status_value("registry_modules")
+    stale = str(int(live) - 1)
     _assert_overlay_fails(
         monkeypatch,
         "docs/generated/public-status.yaml",
-        yaml_text.replace("registry_modules: 10404", "registry_modules: 10407"),
-        "10407",
+        yaml_text.replace(f"registry_modules: {live}", f"registry_modules: {stale}"),
+        stale,
     )
 
 

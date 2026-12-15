@@ -8,8 +8,26 @@ PIPELINE_LABEL = "pituitary apoplexy (PITUITARY_APOPLEXY)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of pituitary apoplexy
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Bitemporal hemianopia",
+    "Thunderclap headache",
+    "Abnormal kinetic perimetry test",
+    "Abnormal static automated perimetry test",
+    "Adrenocorticotropic hormone deficiency",
+    "Cranial nerve paralysis",
+    "Diplopia",
+    "Headache",
+    "Hypergonadotropic hypogonadism",
+    "Hypertension",
+    "Hypoglycemia",
+    "Hyponatremia",
+    "Hypotension",
+    "Impotence",
+    "Nausea and vomiting",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

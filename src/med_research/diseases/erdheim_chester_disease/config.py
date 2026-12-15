@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Erdheim-Chester disease (ERDHEIM_CHESTER_DISEASE)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Erdheim-Chester disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal metaphysis morphology",
+    "Abnormality of epiphysis morphology",
+    "Bone pain",
+    "Diabetes insipidus",
+    "Dysuria",
+    "Fatigue",
+    "Fever",
+    "Hyperhidrosis",
+    "Hypogonadotropic hypogonadism",
+    "Increased bone mineral density",
+    "Osteolysis",
+    "Osteomyelitis",
+    "Polydipsia",
+    "Proptosis",
+    "Weight loss",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

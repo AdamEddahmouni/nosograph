@@ -1,0 +1,34 @@
+{
+  "relationships": [
+    {
+      "source": "TP53",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "TP53 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "MMP9",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "MMP9 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "TP53",
+      "target": "Middle Ear Squamous Cell Carcinoma (MIDDLE_EAR_SQUAMOUS_CELL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TP53 is associated with Middle Ear Squamous Cell Carcinoma (MIDDLE_EAR_SQUAMOUS_CELL_CARCINOMA). Open Targets association score 0.09"
+    },
+    {
+      "source": "MMP9",
+      "target": "Middle Ear Squamous Cell Carcinoma (MIDDLE_EAR_SQUAMOUS_CELL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MMP9 is associated with Middle Ear Squamous Cell Carcinoma (MIDDLE_EAR_SQUAMOUS_CELL_CARCINOMA). Open Targets association score 0.02"
+    },
+    {
+      "source": "RECK",
+      "target": "Middle Ear Squamous Cell Carcinoma (MIDDLE_EAR_SQUAMOUS_CELL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RECK is associated with Middle Ear Squamous Cell Carcinoma (MIDDLE_EAR_SQUAMOUS_CELL_CARCINOMA). Open Targets association score 0.01"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL4577523",
+      "target": "JAK1",
+      "type": "TARGETS",
+      "description": "GOLIDOCITINIB targets JAK1."
+    },
+    {
+      "source": "JAK1",
+      "target": "jak-stat",
+      "type": "PARTICIPATES_IN",
+      "description": "JAK1 is a component of the JAK-STAT Signaling pathway."
+    },
+    {
+      "source": "CD34",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD34 is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "GSTM1",
+      "target": "xenobiotic-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "GSTM1 is a component of the Xenobiotic Metabolism pathway."
+    },
+    {
+      "source": "JAK1",
+      "target": "hematological toxicity (HEMATOLOGICAL_TOXICITY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "JAK1 is associated with hematological toxicity (HEMATOLOGICAL_TOXICITY). Open Targets association score 0.07"
+    },
+    {
+      "source": "CD34",
+      "target": "hematological toxicity (HEMATOLOGICAL_TOXICITY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD34 is associated with hematological toxicity (HEMATOLOGICAL_TOXICITY). Open Targets association score 0.00"
+    },
+    {
+      "source": "GSTM1",
+      "target": "hematological toxicity (HEMATOLOGICAL_TOXICITY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GSTM1 is associated with hematological toxicity (HEMATOLOGICAL_TOXICITY). Open Targets association score 0.00"
+    }
+  ]
+}

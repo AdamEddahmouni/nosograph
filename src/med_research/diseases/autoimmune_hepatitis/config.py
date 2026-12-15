@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Autoimmune hepatitis (AUTOIMMUNE_HEPATITIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Autoimmune hepatitis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Anti-liver cytosolic antigen type 1 antibody positivity",
+    "Antineutrophil antibody positivity",
+    "Antinuclear antibody positivity",
+    "Elevated circulating hepatic transaminase concentration",
+    "Liver kidney microsome type 1 antibody positivity",
+    "Rosette",
+    "Smooth muscle antibody positivity",
+    "Abdominal pain",
+    "Anti-asialoglycoprotein receptor antibody positivity",
+    "Arthralgia",
+    "Chronic fatigue",
+    "Depression",
+    "Spider hemangioma",
+    "Acute hepatitis",
+    "Anxiety",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

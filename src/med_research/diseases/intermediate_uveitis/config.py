@@ -8,8 +8,26 @@ PIPELINE_LABEL = "intermediate uveitis (INTERMEDIATE_UVEITIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of intermediate uveitis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Macular edema",
+    "Anterior uveitis",
+    "Band keratopathy",
+    "Cataract",
+    "Cystoid macular edema",
+    "Epiretinal membrane",
+    "Glaucoma",
+    "Optic neuritis",
+    "Posterior synechiae of the anterior chamber",
+    "Reduced visual acuity",
+    "Vasculitis",
+    "Vitreous floaters",
+    "Vitreous haze",
+    "Vitreous snowballs",
+    "Chronic infection",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

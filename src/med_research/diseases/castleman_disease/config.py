@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Castleman disease (CASTLEMAN_DISEASE)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Castleman disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Lymphadenopathy",
+    "Abdominal pain",
+    "Anemia",
+    "Constitutional symptom",
+    "Elevated circulating C-reactive protein concentration",
+    "Elevated erythrocyte sedimentation rate",
+    "Fatigue",
+    "Follicular hyperplasia",
+    "Increased circulating interleukin 6 concentration",
+    "Mediastinal lymphadenopathy",
+    "Weight loss",
+    "Abdominal distention",
+    "Abdominal mass",
+    "Abnormality of the gastrointestinal tract",
+    "Cough",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

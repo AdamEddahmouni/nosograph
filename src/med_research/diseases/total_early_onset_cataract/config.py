@@ -8,8 +8,23 @@ PIPELINE_LABEL = "total early-onset cataract (TOTAL_EARLY_ONSET_CATARACT)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of total early-onset cataract
-SYMPTOMS = []
+SYMPTOMS = [
+    "Posterior polar cataract",
+    "Juvenile onset",
+    "X-linked inheritance",
+    "Autosomal recessive inheritance",
+    "Nuclear cataract",
+    "Congenital onset",
+    "Lamellar cataract",
+    "Cortical cataract",
+    "Chorioretinal scalloped atrophy",
+    "Cerulean cataract",
+    "Anterior polar cataract",
+    "MONDO_0001384",
+    "Severely reduced visual acuity",
+    "Nuclear pulverulent cataract",
+    "Developmental cataract",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Lyme disease (LYME_DISEASE)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Lyme disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Arthritis",
+    "Cranial nerve paralysis",
+    "Joint swelling",
+    "Meningitis",
+    "Amaurosis fugax",
+    "Arrhythmia",
+    "Arthralgia",
+    "Atrioventricular block",
+    "Atypical behavior",
+    "Dermal atrophy",
+    "Fatigue",
+    "Fever",
+    "Headache",
+    "Infectious encephalitis",
+    "Insomnia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

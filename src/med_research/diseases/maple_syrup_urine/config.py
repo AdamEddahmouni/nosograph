@@ -8,8 +8,22 @@ PIPELINE_LABEL = "maple syrup urine disease (MAPLE_SYRUP_URINE)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of maple syrup urine disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the pharynx",
+    "Abnormality of the voice",
+    "Elevated plasma branched chain amino acids",
+    "Global developmental delay",
+    "Hypotonia",
+    "Intellectual disability",
+    "Reduced tendon reflexes",
+    "Respiratory insufficiency",
+    "Seizure",
+    "Ataxia",
+    "Hemiplegia/hemiparesis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

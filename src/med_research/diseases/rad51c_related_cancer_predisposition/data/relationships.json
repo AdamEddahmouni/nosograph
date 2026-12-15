@@ -1,0 +1,28 @@
+{
+  "relationships": [
+    {
+      "source": "RAD51C",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "RAD51C is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "RAD51D",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "RAD51D is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "RAD51C",
+      "target": "RAD51C-related cancer predisposition (RAD51C_RELATED_CANCER_PREDISPOSITION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RAD51C is associated with RAD51C-related cancer predisposition (RAD51C_RELATED_CANCER_PREDISPOSITION). Open Targets association score 0.64"
+    },
+    {
+      "source": "RAD51D",
+      "target": "RAD51C-related cancer predisposition (RAD51C_RELATED_CANCER_PREDISPOSITION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RAD51D is associated with RAD51C-related cancer predisposition (RAD51C_RELATED_CANCER_PREDISPOSITION). Open Targets association score 0.34"
+    }
+  ]
+}

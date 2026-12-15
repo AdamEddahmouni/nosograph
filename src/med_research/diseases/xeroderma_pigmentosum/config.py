@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Xeroderma pigmentosum (XERODERMA_PIGMENTOSUM)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Xeroderma pigmentosum
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the dentition",
+    "Arthralgia",
+    "Cognitive impairment",
+    "Conjunctival telangiectasia",
+    "Cutaneous photosensitivity",
+    "Developmental regression",
+    "Dry skin",
+    "EEG abnormality",
+    "Failure to thrive",
+    "Fatigue",
+    "Fever",
+    "Freckling",
+    "Hypogonadism",
+    "Intellectual disability, progressive",
+    "Optic atrophy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,24 @@ PIPELINE_LABEL = "Thymic Carcinoma (THYMIC_CARCINOMA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Thymic Carcinoma
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Mediastinal lymphadenopathy",
+    "Neoplasm of the thymus",
+    "Abnormal vena cava morphology",
+    "Chest pain",
+    "Cough",
+    "Diaphragmatic paralysis",
+    "Dyspnea",
+    "Edema",
+    "Palpebral edema",
+    "Fatigable weakness",
+    "Fatigue",
+    "Hyperhidrosis",
+    "Weight loss",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,23 @@ PIPELINE_LABEL = "aniridia (ANIRIDIA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of aniridia
-SYMPTOMS = []
+SYMPTOMS = [
+    "Chorioretinal hypopigmentation",
+    "Autosomal dominant inheritance",
+    "Increased proinsulin:insulin ratio",
+    "MONDO_0019172",
+    "Congenital onset",
+    "MONDO_0005129",
+    "Polymicrogyria",
+    "Bilateral ptosis",
+    "Ectopia pupillae",
+    "Strabismus",
+    "Glaucoma",
+    "Hypoplasia of the iris",
+    "Corneal erosion",
+    "MONDO_0001286",
+    "Macular agenesis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

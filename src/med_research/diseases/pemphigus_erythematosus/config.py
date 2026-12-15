@@ -8,8 +8,25 @@ PIPELINE_LABEL = "pemphigus erythematosus (PEMPHIGUS_ERYTHEMATOSUS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of pemphigus erythematosus
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Acantholysis",
+    "Autoimmunity",
+    "Erythematous plaque",
+    "Localized skin lesion",
+    "Malar rash",
+    "Abnormal blistering of the skin",
+    "Antinuclear antibody positivity",
+    "Linear IgG deposits along the epidermal basement membrane zone",
+    "Acetylcholine receptor antibody positivity",
+    "Focal dermal aplasia/hypoplasia",
+    "Hypopigmented skin patches",
+    "Oral ulcer",
+    "Skin erosion",
+    "Systemic lupus erythematosus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

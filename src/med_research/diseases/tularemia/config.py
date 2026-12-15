@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Tularemia (TULAREMIA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Tularemia
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Arthralgia",
+    "Asthenia",
+    "Chills",
+    "Fever",
+    "Headache",
+    "Increased circulating immunoglobulin concentration",
+    "Increased total leukocyte count",
+    "Myalgia",
+    "Pneumonia",
+    "Tachycardia",
+    "Abnormal pulmonary thoracic imaging finding",
+    "Anemia",
+    "Cervical lymphadenopathy",
+    "Cough",
+    "Localized skin lesion",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Heparin-induced thrombocytopenia (HEPARIN_INDUCED_THROMBOCYTOP
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Heparin-induced thrombocytopenia
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Autoimmune thrombocytopenia",
+    "Hypercoagulability",
+    "Thromboembolism",
+    "Arterial thrombosis",
+    "Deep venous thrombosis",
+    "Increased serum serotonin",
+    "Venous thrombosis",
+    "Cerebral ischemia",
+    "Disseminated intravascular coagulation",
+    "Increased inflammatory response",
+    "Mesenteric venous thrombosis",
+    "Myocardial infarction",
+    "Pulmonary embolism",
+    "Stroke",
+    "Abnormal onset of bleeding",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

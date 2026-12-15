@@ -8,8 +8,26 @@ PIPELINE_LABEL = "genetic disorder (GENERALIZED_EPILEPSY_WITH_FEBRILE_SEIZURES_P
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Generalized-onset seizure",
+    "Febrile seizure (within the age range of 3 months to 6 years)",
+    "Generalized non-motor (absence) seizure",
+    "Ataxia",
+    "Atonic seizure",
+    "Bilateral tonic-clonic seizure",
+    "Cognitive impairment",
+    "Cortical dysplasia",
+    "Developmental regression",
+    "EEG with spike-wave complexes",
+    "Generalized cerebral atrophy/hypoplasia",
+    "Generalized myoclonic seizure",
+    "Hypotonia",
+    "Incoordination",
+    "Obtundation status",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

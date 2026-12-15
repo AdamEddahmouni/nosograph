@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Microscopic polyangiitis (MICROSCOPIC_POLYANGIITIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Microscopic polyangiitis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Autoimmunity",
+    "Crescentic glomerulonephritis",
+    "Erythema",
+    "Fever",
+    "Glomerulonephritis",
+    "Glomerulopathy",
+    "Hematuria",
+    "Hemoptysis",
+    "Increased inflammatory response",
+    "Oliguria",
+    "Renal insufficiency",
+    "Skin rash",
+    "Vasculitis",
+    "Abdominal pain",
+    "Abnormal urine cytology",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

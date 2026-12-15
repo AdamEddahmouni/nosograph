@@ -8,8 +8,23 @@ PIPELINE_LABEL = "Meier-Gorlin syndrome (MEIER_GORLIN_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Meier-Gorlin syndrome
-SYMPTOMS = []
+SYMPTOMS = [
+    "Intellectual disability",
+    "Dyspnea",
+    "Smooth philtrum",
+    "Hemivertebrae",
+    "Birth length less than 3rd percentile",
+    "MONDO_0020678",
+    "Bilateral cryptorchidism",
+    "Umbilical hernia",
+    "Sparse pubic hair",
+    "Breech presentation",
+    "Depressed nasal ridge",
+    "MONDO_0016064",
+    "Aplasia/Hypoplasia of the patella",
+    "Mild intellectual disability",
+    "Conductive hearing impairment",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,20 @@ PIPELINE_LABEL = "nervous system disease (AUTOSOMAL_RECESSIVE_SPASTIC_PARAPLEGIA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Gait disturbance",
+    "Impaired vibration sensation in the lower limbs",
+    "Intellectual disability, mild",
+    "Limb hypertonia",
+    "Lower limb spasticity",
+    "Motor axonal neuropathy",
+    "Nystagmus",
+    "Spastic gait",
+    "Spastic paraplegia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

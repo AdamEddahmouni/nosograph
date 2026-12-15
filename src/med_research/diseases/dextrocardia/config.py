@@ -8,8 +8,26 @@ PIPELINE_LABEL = "phenotype (DEXTROCARDIA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal EKG",
+    "Abnormal heart morphology",
+    "T-wave inversion",
+    "Congenital malformation of the great arteries",
+    "Situs inversus totalis",
+    "Abnormal lung lobation",
+    "Abnormal renal morphology",
+    "Abnormal reproductive system morphology",
+    "Abnormality of abdominal situs",
+    "Abnormality of pulmonary situs",
+    "Abnormality of the pulmonary artery",
+    "Abnormality of the spleen",
+    "Abnormality of the ureter",
+    "Intestinal malrotation",
+    "Abnormal foot morphology",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

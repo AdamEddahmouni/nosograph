@@ -1,0 +1,46 @@
+{
+  "relationships": [
+    {
+      "source": "VWF",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "VWF is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "ITGA2B",
+      "target": "integrin-adhesion",
+      "type": "PARTICIPATES_IN",
+      "description": "ITGA2B is a component of the Integrin / Cell Adhesion pathway."
+    },
+    {
+      "source": "ITGA2B",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "ITGA2B is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "ITGA2B",
+      "target": "autoerythrocyte sensitization syndrome (AUTOERYTHROCYTE_SENSITIZATION_SYNDROME)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ITGA2B is associated with autoerythrocyte sensitization syndrome (AUTOERYTHROCYTE_SENSITIZATION_SYNDROME). Open Targets association score 0.03"
+    },
+    {
+      "source": "FGA",
+      "target": "autoerythrocyte sensitization syndrome (AUTOERYTHROCYTE_SENSITIZATION_SYNDROME)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FGA is associated with autoerythrocyte sensitization syndrome (AUTOERYTHROCYTE_SENSITIZATION_SYNDROME). Open Targets association score 0.03"
+    },
+    {
+      "source": "KLK4",
+      "target": "autoerythrocyte sensitization syndrome (AUTOERYTHROCYTE_SENSITIZATION_SYNDROME)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KLK4 is associated with autoerythrocyte sensitization syndrome (AUTOERYTHROCYTE_SENSITIZATION_SYNDROME). Open Targets association score 0.01"
+    },
+    {
+      "source": "VWF",
+      "target": "autoerythrocyte sensitization syndrome (AUTOERYTHROCYTE_SENSITIZATION_SYNDROME)",
+      "type": "ASSOCIATED_WITH",
+      "description": "VWF is associated with autoerythrocyte sensitization syndrome (AUTOERYTHROCYTE_SENSITIZATION_SYNDROME). Open Targets association score 0.00"
+    }
+  ]
+}

@@ -8,8 +8,16 @@ PIPELINE_LABEL = "hyperlipoproteinemia type 3 (HYPERLIPOPROTEINEMIA_TYPE_3)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hyperlipoproteinemia type 3
-SYMPTOMS = []
+SYMPTOMS = [
+    "Precocious atherosclerosis",
+    "Xanthomatosis",
+    "Elevated circulating VLDL-C concentration",
+    "Hypercholesterolemia",
+    "Peripheral arterial stenosis",
+    "Autosomal recessive inheritance",
+    "Autosomal dominant inheritance",
+    "Hypertriglyceridemia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

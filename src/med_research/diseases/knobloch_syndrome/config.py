@@ -8,8 +8,23 @@ PIPELINE_LABEL = "Knobloch syndrome (KNOBLOCH_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Knobloch syndrome
-SYMPTOMS = []
+SYMPTOMS = [
+    "Patent ductus arteriosus",
+    "Peripapillary atrophy",
+    "Absent septum pellucidum",
+    "Telecanthus",
+    "Optic disc pallor",
+    "Slow pupillary light response",
+    "Narrow forehead",
+    "Depressed nasal bridge",
+    "Cerebral atrophy",
+    "Horizontal eyebrow",
+    "Midface retrusion",
+    "Macular hypoplasia",
+    "Chorioretinal atrophy",
+    "Childhood onset",
+    "Intellectual disability",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

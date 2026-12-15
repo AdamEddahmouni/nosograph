@@ -8,8 +8,26 @@ PIPELINE_LABEL = "dengue disease (DENGUE_DISEASE)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of dengue disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Fever",
+    "Headache",
+    "Abdominal pain",
+    "Arthralgia",
+    "Pruritus",
+    "Skin rash",
+    "Ascites",
+    "Bruising susceptibility",
+    "Cardiorespiratory arrest",
+    "Cerebral hemorrhage",
+    "Diarrhea",
+    "Epistaxis",
+    "Gastrointestinal hemorrhage",
+    "Gingival bleeding",
+    "Hepatomegaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

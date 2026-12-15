@@ -1,0 +1,34 @@
+{
+  "relationships": [
+    {
+      "source": "PLAT",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "PLAT is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "KRAS",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "KRAS is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "PLAT",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "PLAT is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "KRAS",
+      "target": "trachea carcinoma (TRACHEA_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KRAS is associated with trachea carcinoma (TRACHEA_CARCINOMA). Open Targets association score 0.19"
+    },
+    {
+      "source": "PLAT",
+      "target": "trachea carcinoma (TRACHEA_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PLAT is associated with trachea carcinoma (TRACHEA_CARCINOMA). Open Targets association score 0.00"
+    }
+  ]
+}

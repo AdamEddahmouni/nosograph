@@ -8,8 +8,26 @@ PIPELINE_LABEL = "manganese poisoning (MANGANESE_POISONING)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of manganese poisoning
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal globus pallidus morphology",
+    "Abnormality of extrapyramidal motor function",
+    "Abnormality of mitochondrial metabolism",
+    "Bradykinesia",
+    "Cogwheel rigidity",
+    "Dystonia",
+    "Emotional lability",
+    "Gait disturbance",
+    "Headache",
+    "Hypertonia",
+    "Increased reactive oxygen species production",
+    "Memory impairment",
+    "Postural instability",
+    "Postural tremor",
+    "Sleep-wake cycle disturbance",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -1,0 +1,40 @@
+{
+  "relationships": [
+    {
+      "source": "CDKN2A",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "CDKN2A is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "KRAS",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "KRAS is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "PIK3CA",
+      "target": "pi3k-akt-mtor",
+      "type": "PARTICIPATES_IN",
+      "description": "PIK3CA is a component of the PI3K / AKT / mTOR Signaling pathway."
+    },
+    {
+      "source": "CDKN2A",
+      "target": "Borderline Ovarian Brenner Tumor (BORDERLINE_OVARIAN_BRENNER_TUMOR)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CDKN2A is associated with Borderline Ovarian Brenner Tumor (BORDERLINE_OVARIAN_BRENNER_TUMOR). Open Targets association score 0.28"
+    },
+    {
+      "source": "PIK3CA",
+      "target": "Borderline Ovarian Brenner Tumor (BORDERLINE_OVARIAN_BRENNER_TUMOR)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PIK3CA is associated with Borderline Ovarian Brenner Tumor (BORDERLINE_OVARIAN_BRENNER_TUMOR). Open Targets association score 0.28"
+    },
+    {
+      "source": "KRAS",
+      "target": "Borderline Ovarian Brenner Tumor (BORDERLINE_OVARIAN_BRENNER_TUMOR)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KRAS is associated with Borderline Ovarian Brenner Tumor (BORDERLINE_OVARIAN_BRENNER_TUMOR). Open Targets association score 0.18"
+    }
+  ]
+}

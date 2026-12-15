@@ -8,8 +8,26 @@ PIPELINE_LABEL = "septopreoptic holoprosencephaly (SEPTOPREOPTIC_HOLOPROSENCEPHA
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of septopreoptic holoprosencephaly
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal corpus callosum morphology",
+    "Abnormal rib morphology",
+    "Abnormal vertebral morphology",
+    "Abnormality of midbrain morphology",
+    "Anterior hypopituitarism",
+    "Central diabetes insipidus",
+    "Expressive language delay",
+    "Generalized hypotonia",
+    "Impulsivity",
+    "Intellectual disability",
+    "Precocious puberty",
+    "Short attention span",
+    "Specific learning disability",
+    "Abnormality of the septum pellucidum",
+    "Anteriorly placed anus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -1,0 +1,22 @@
+{
+  "relationships": [
+    {
+      "source": "TNFRSF13B",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TNFRSF13B is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "TNFRSF13B",
+      "target": "age at medical procedure (AGE_AT_MEDICAL_PROCEDURE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNFRSF13B is associated with age at medical procedure (AGE_AT_MEDICAL_PROCEDURE). Open Targets association score 0.36"
+    },
+    {
+      "source": "PLD6",
+      "target": "age at medical procedure (AGE_AT_MEDICAL_PROCEDURE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PLD6 is associated with age at medical procedure (AGE_AT_MEDICAL_PROCEDURE). Open Targets association score 0.02"
+    }
+  ]
+}

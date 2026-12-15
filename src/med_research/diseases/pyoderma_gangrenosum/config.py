@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Pyoderma gangrenosum (PYODERMA_GANGRENOSUM)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Pyoderma gangrenosum
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Arthralgia",
+    "Fever",
+    "Myalgia",
+    "Myositis",
+    "Papule",
+    "Skin ulcer",
+    "Atrophic scars",
+    "Increased circulating immunoglobulin concentration",
+    "Inflammation of the large intestine",
+    "Myelodysplasia",
+    "Myeloid leukemia",
+    "Pustule",
+    "Rheumatoid arthritis",
+    "Abnormal blistering of the skin",
+    "Skin vesicle",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

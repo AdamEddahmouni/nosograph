@@ -8,8 +8,15 @@ PIPELINE_LABEL = "hereditary motor and sensory neuropathy (HEREDITARY_MOTOR_AND_
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of hereditary motor and sensory neuropathy
-SYMPTOMS = []
+SYMPTOMS = [
+    "Reduced visual acuity",
+    "Peripapillary atrophy",
+    "Nonarteritic anterior ischemic optic neuropathy",
+    "Autosomal recessive inheritance",
+    "Visual field defect",
+    "Nyctalopia",
+    "Autosomal dominant inheritance",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Atrial septal defect (ATRIAL_SEPTAL_DEFECT)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Atrial septal defect
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Atrial septal defect",
+    "Secundum atrial septal defect",
+    "Atrial fibrillation",
+    "Systolic heart murmur",
+    "Atrial flutter",
+    "Cardiomegaly",
+    "Congestive heart failure",
+    "Exertional dyspnea",
+    "Fatigue",
+    "Palpitations",
+    "Primum atrial septal defect",
+    "Pulmonary arterial hypertension",
+    "Recurrent respiratory infections",
+    "Right axis deviation",
+    "Right bundle branch block",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

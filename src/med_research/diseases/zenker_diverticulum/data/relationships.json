@@ -1,0 +1,28 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL1502",
+      "target": "ATP4A",
+      "type": "TARGETS",
+      "description": "PANTOPRAZOLE targets ATP4A."
+    },
+    {
+      "source": "CHEMBL1370",
+      "target": "Zenker diverticulum (ZENKER_DIVERTICULUM)",
+      "type": "TREATS",
+      "description": "BUDESONIDE is phase 4 / marketed for Zenker diverticulum (ZENKER_DIVERTICULUM)."
+    },
+    {
+      "source": "ATP4A",
+      "target": "Zenker diverticulum (ZENKER_DIVERTICULUM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ATP4A is associated with Zenker diverticulum (ZENKER_DIVERTICULUM). Open Targets association score 0.00"
+    },
+    {
+      "source": "ATP12A",
+      "target": "Zenker diverticulum (ZENKER_DIVERTICULUM)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ATP12A is associated with Zenker diverticulum (ZENKER_DIVERTICULUM). Open Targets association score 0.00"
+    }
+  ]
+}

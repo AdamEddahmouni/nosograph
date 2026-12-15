@@ -8,8 +8,23 @@ PIPELINE_LABEL = "Juvenile Xanthogranuloma (JUVENILE_XANTHOGRANULOMA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Juvenile Xanthogranuloma
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal oral mucosa morphology",
+    "Abnormality of the respiratory system",
+    "Asymmetry of iris pigmentation",
+    "Blepharitis",
+    "Glaucoma",
+    "Hyphema",
+    "Iritis",
+    "Multiple cafe-au-lait spots",
+    "Myeloproliferative disorder",
+    "Proptosis",
+    "Uveitis",
+    "Visual loss",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

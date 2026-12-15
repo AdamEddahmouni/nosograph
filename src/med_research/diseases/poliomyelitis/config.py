@@ -8,8 +8,26 @@ PIPELINE_LABEL = "poliomyelitis (POLIOMYELITIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of poliomyelitis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Muscle weakness",
+    "Pain",
+    "Abnormal motor nerve conduction velocity",
+    "Abnormal skeletal muscle morphology",
+    "Anorexia",
+    "Areflexia",
+    "Arthralgia",
+    "Brisk reflexes",
+    "Exercise intolerance",
+    "Fatigue",
+    "Fever",
+    "Functional motor deficit",
+    "Headache",
+    "Hypoplasia of the musculature",
+    "Low self esteem",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Marchiafava-Bignami Disease (MARCHIAFAVA_BIGNAMI_DISEASE)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Marchiafava-Bignami Disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal corpus callosum morphology",
+    "Alcoholism",
+    "Low levels of vitamin B1",
+    "Malnutrition",
+    "Abnormal emotion/affect behavior",
+    "CNS demyelination",
+    "Cognitive impairment",
+    "Coma",
+    "Dysarthria",
+    "Gait ataxia",
+    "Gait disturbance",
+    "Headache",
+    "Limb hypertonia",
+    "Loss of consciousness",
+    "Memory impairment",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

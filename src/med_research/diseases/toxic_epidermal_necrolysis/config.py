@@ -8,8 +8,26 @@ PIPELINE_LABEL = "toxic epidermal necrolysis (TOXIC_EPIDERMAL_NECROLYSIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of toxic epidermal necrolysis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal blistering of the skin",
+    "Conjunctival hyperemia",
+    "Fatigue",
+    "Fever",
+    "Inflammatory abnormality of the skin",
+    "Abnormal bronchus morphology",
+    "Abnormality of the pharynx",
+    "Acantholysis",
+    "Anemia",
+    "Anorexia",
+    "Anxiety",
+    "Atypical scarring of skin",
+    "Conjunctivitis",
+    "Cough",
+    "Elevated circulating hepatic transaminase concentration",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

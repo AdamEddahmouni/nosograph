@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Opsoclonus-Myoclonus Syndrome (OPSOCLONUS_MYOCLONUS_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Opsoclonus-Myoclonus Syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal saccadic eye movements",
+    "Ataxia",
+    "Myoclonus",
+    "Opsoclonus",
+    "Sleep abnormality",
+    "Anti-Amphiphysin antibody",
+    "Atypical behavior",
+    "Cognitive impairment",
+    "Irritability",
+    "Limb myoclonus",
+    "Neoplasm",
+    "Neuroblastoma",
+    "Vertigo",
+    "Autoimmune antibody positivity",
+    "Breast carcinoma",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

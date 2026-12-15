@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Adult-onset Still disease (ADULT_ONSET_STILLS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Adult-onset Still disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Arthralgia",
+    "Arthralgia/arthritis",
+    "Arthritis",
+    "Elevated circulating C-reactive protein concentration",
+    "Elevated erythrocyte sedimentation rate",
+    "Erythema",
+    "Fatigue",
+    "Fever",
+    "Increased circulating ferritin concentration",
+    "Increased total leukocyte count",
+    "Joint swelling",
+    "Neutrophilia",
+    "Pruritus",
+    "Skin rash",
+    "Abdominal pain",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

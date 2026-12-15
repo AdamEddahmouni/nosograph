@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Mucopolysaccharidosis type I (MUCOPOLYSACCHARIDOSIS_I)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Mucopolysaccharidosis type I
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal form of the vertebral bodies",
+    "Abnormal metaphysis morphology",
+    "Abnormality of epiphysis morphology",
+    "Abnormality of the voice",
+    "Chronic otitis media",
+    "Coarse facial features",
+    "Corneal opacity",
+    "Generalized hirsutism",
+    "Hernia",
+    "Inguinal hernia",
+    "Joint stiffness",
+    "Mucopolysacchariduria",
+    "Scoliosis",
+    "Short stature",
+    "Sinusitis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

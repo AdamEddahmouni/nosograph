@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Q fever (Q_FEVER)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Q fever
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Granuloma",
+    "Diarrhea",
+    "Elevated circulating hepatic transaminase concentration",
+    "Elevated erythrocyte sedimentation rate",
+    "Fatigue",
+    "Fever",
+    "Headache",
+    "Muscle weakness",
+    "Myalgia",
+    "Nausea and vomiting",
+    "Photophobia",
+    "Skin rash",
+    "Splenomegaly",
+    "Abnormality of the cardiovascular system",
+    "Abnormality of the liver",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,24 @@ PIPELINE_LABEL = "cerebral amyloid angiopathy (CEREBRAL_AMYLOID_ANGIOPATHY)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of cerebral amyloid angiopathy
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cerebral amyloid angiopathy",
+    "Cerebral cortical atrophy",
+    "Cerebral hemorrhage",
+    "Dilation of Virchow-Robin spaces",
+    "Headache",
+    "Progressive neurologic deterioration",
+    "Seizure",
+    "Subarachnoid hemorrhage",
+    "Cerebral cortical microinfarct",
+    "CSF pleocytosis",
+    "Dementia",
+    "Hyperintensity of cerebral white matter on MRI",
+    "Increased CSF protein concentration",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

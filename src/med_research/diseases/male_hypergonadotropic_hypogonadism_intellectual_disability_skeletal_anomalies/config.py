@@ -8,8 +8,26 @@ PIPELINE_LABEL = "reproductive system disease (MALE_HYPERGONADOTROPIC_HYPOGONADI
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of reproductive system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal form of the vertebral bodies",
+    "Atypical behavior",
+    "Decreased fertility",
+    "Decreased testicular size",
+    "Eunuchoid habitus",
+    "Gynecomastia",
+    "Hemivertebrae",
+    "Hypogonadism",
+    "Hypoplasia of penis",
+    "Intellectual disability",
+    "Small scrotum",
+    "Type II diabetes mellitus",
+    "Abnormal rib morphology",
+    "Abnormality of the humeroulnar joint",
+    "Abnormality of the thyroid gland",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

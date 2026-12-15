@@ -8,8 +8,26 @@ PIPELINE_LABEL = "asbestosis (ASBESTOSIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of asbestosis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal pulmonary interstitial morphology",
+    "Abnormality of the respiratory system",
+    "Decreased DLCO",
+    "Diffuse reticular or finely nodular infiltrations",
+    "Dyspnea",
+    "Exercise intolerance",
+    "Exertional dyspnea",
+    "Late inspiratory crackles",
+    "Nonproductive cough",
+    "Oxygen desaturation on exertion",
+    "Pleural thickening",
+    "Reduced forced vital capacity",
+    "Reduced vital capacity",
+    "Restrictive ventilatory defect",
+    "Subpleural honeycombing",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

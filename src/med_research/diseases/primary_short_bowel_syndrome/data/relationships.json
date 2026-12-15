@@ -1,0 +1,28 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL1201621",
+      "target": "GHR",
+      "type": "TARGETS",
+      "description": "SOMATROPIN targets GHR."
+    },
+    {
+      "source": "CHEMBL2104987",
+      "target": "GLP2R",
+      "type": "TARGETS",
+      "description": "TEDUGLUTIDE targets GLP2R."
+    },
+    {
+      "source": "GLP2R",
+      "target": "primary short bowel syndrome (PRIMARY_SHORT_BOWEL_SYNDROME)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GLP2R is associated with primary short bowel syndrome (PRIMARY_SHORT_BOWEL_SYNDROME). Open Targets association score 0.37"
+    },
+    {
+      "source": "GHR",
+      "target": "primary short bowel syndrome (PRIMARY_SHORT_BOWEL_SYNDROME)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GHR is associated with primary short bowel syndrome (PRIMARY_SHORT_BOWEL_SYNDROME). Open Targets association score 0.37"
+    }
+  ]
+}

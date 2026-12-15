@@ -1,0 +1,40 @@
+{
+  "relationships": [
+    {
+      "source": "IL6",
+      "target": "il6-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "IL6 is a component of the IL-6 Signaling pathway."
+    },
+    {
+      "source": "TNF",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TNF is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "TNF",
+      "target": "abdominal injury (ABDOMINAL_INJURY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNF is associated with abdominal injury (ABDOMINAL_INJURY). Open Targets association score 0.01"
+    },
+    {
+      "source": "IL6",
+      "target": "abdominal injury (ABDOMINAL_INJURY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL6 is associated with abdominal injury (ABDOMINAL_INJURY). Open Targets association score 0.00"
+    },
+    {
+      "source": "UROD",
+      "target": "abdominal injury (ABDOMINAL_INJURY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "UROD is associated with abdominal injury (ABDOMINAL_INJURY). Open Targets association score 0.00"
+    },
+    {
+      "source": "CALCA",
+      "target": "abdominal injury (ABDOMINAL_INJURY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CALCA is associated with abdominal injury (ABDOMINAL_INJURY). Open Targets association score 0.00"
+    }
+  ]
+}

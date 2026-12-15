@@ -1,0 +1,58 @@
+{
+  "relationships": [
+    {
+      "source": "TP53",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "TP53 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "GATA3",
+      "target": "il4-il13",
+      "type": "PARTICIPATES_IN",
+      "description": "GATA3 is a component of the IL-4 / IL-13 (Th2) Pathway pathway."
+    },
+    {
+      "source": "PIK3CA",
+      "target": "pi3k-akt-mtor",
+      "type": "PARTICIPATES_IN",
+      "description": "PIK3CA is a component of the PI3K / AKT / mTOR Signaling pathway."
+    },
+    {
+      "source": "CTNNB1",
+      "target": "wnt-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CTNNB1 is a component of the Wnt Signaling pathway."
+    },
+    {
+      "source": "TP53",
+      "target": "Benign Ovarian Brenner Tumor (BENIGN_OVARIAN_BRENNER_TUMOR)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TP53 is associated with Benign Ovarian Brenner Tumor (BENIGN_OVARIAN_BRENNER_TUMOR). Open Targets association score 0.18"
+    },
+    {
+      "source": "CTNNB1",
+      "target": "Benign Ovarian Brenner Tumor (BENIGN_OVARIAN_BRENNER_TUMOR)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CTNNB1 is associated with Benign Ovarian Brenner Tumor (BENIGN_OVARIAN_BRENNER_TUMOR). Open Targets association score 0.18"
+    },
+    {
+      "source": "PIK3CA",
+      "target": "Benign Ovarian Brenner Tumor (BENIGN_OVARIAN_BRENNER_TUMOR)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PIK3CA is associated with Benign Ovarian Brenner Tumor (BENIGN_OVARIAN_BRENNER_TUMOR). Open Targets association score 0.18"
+    },
+    {
+      "source": "GATA3",
+      "target": "Benign Ovarian Brenner Tumor (BENIGN_OVARIAN_BRENNER_TUMOR)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GATA3 is associated with Benign Ovarian Brenner Tumor (BENIGN_OVARIAN_BRENNER_TUMOR). Open Targets association score 0.00"
+    },
+    {
+      "source": "S100P",
+      "target": "Benign Ovarian Brenner Tumor (BENIGN_OVARIAN_BRENNER_TUMOR)",
+      "type": "ASSOCIATED_WITH",
+      "description": "S100P is associated with Benign Ovarian Brenner Tumor (BENIGN_OVARIAN_BRENNER_TUMOR). Open Targets association score 0.00"
+    }
+  ]
+}

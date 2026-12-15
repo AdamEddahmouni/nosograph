@@ -1,0 +1,22 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL260538",
+      "target": "PGR",
+      "type": "TARGETS",
+      "description": "ULIPRISTAL ACETATE targets PGR."
+    },
+    {
+      "source": "CHEMBL260538",
+      "target": "contraception (CONTRACEPTION)",
+      "type": "TREATS",
+      "description": "ULIPRISTAL ACETATE is phase 4 / marketed for contraception (CONTRACEPTION)."
+    },
+    {
+      "source": "PGR",
+      "target": "contraception (CONTRACEPTION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PGR is associated with contraception (CONTRACEPTION). Open Targets association score 0.37"
+    }
+  ]
+}

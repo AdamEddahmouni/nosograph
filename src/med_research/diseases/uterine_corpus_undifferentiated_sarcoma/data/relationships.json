@@ -1,0 +1,22 @@
+{
+  "relationships": [
+    {
+      "source": "TP53",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "TP53 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "TP53",
+      "target": "uterine corpus undifferentiated sarcoma (UTERINE_CORPUS_UNDIFFERENTIATED_SARCOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TP53 is associated with uterine corpus undifferentiated sarcoma (UTERINE_CORPUS_UNDIFFERENTIATED_SARCOMA). Open Targets association score 0.18"
+    },
+    {
+      "source": "MED12",
+      "target": "uterine corpus undifferentiated sarcoma (UTERINE_CORPUS_UNDIFFERENTIATED_SARCOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MED12 is associated with uterine corpus undifferentiated sarcoma (UTERINE_CORPUS_UNDIFFERENTIATED_SARCOMA). Open Targets association score 0.18"
+    }
+  ]
+}

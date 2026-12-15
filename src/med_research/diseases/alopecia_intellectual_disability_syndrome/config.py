@@ -8,8 +8,26 @@ PIPELINE_LABEL = "genetic disorder (ALOPECIA_INTELLECTUAL_DISABILITY_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Alopecia",
+    "Aplasia/Hypoplasia of the eyebrow",
+    "Delayed skeletal maturation",
+    "Hearing impairment",
+    "Hypotonia",
+    "Intellectual disability",
+    "Microcephaly",
+    "Sparse body hair",
+    "Sparse scalp hair",
+    "Abnormality of skeletal morphology",
+    "Brachydactyly",
+    "EEG abnormality",
+    "Growth delay",
+    "Hypergonadotropic hypogonadism",
+    "Ichthyosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

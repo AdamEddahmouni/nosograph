@@ -1,0 +1,28 @@
+{
+  "relationships": [
+    {
+      "source": "KRAS",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "KRAS is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "APC",
+      "target": "wnt-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "APC is a component of the Wnt Signaling pathway."
+    },
+    {
+      "source": "KRAS",
+      "target": "Duodenal Villous Adenoma (DUODENAL_VILLOUS_ADENOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KRAS is associated with Duodenal Villous Adenoma (DUODENAL_VILLOUS_ADENOMA). Open Targets association score 0.28"
+    },
+    {
+      "source": "APC",
+      "target": "Duodenal Villous Adenoma (DUODENAL_VILLOUS_ADENOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "APC is associated with Duodenal Villous Adenoma (DUODENAL_VILLOUS_ADENOMA). Open Targets association score 0.18"
+    }
+  ]
+}

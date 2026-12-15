@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Stickler syndrom, recessive (STICKLER_SYNDROM_RECESSIVE)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Stickler syndrom, recessive
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Epiphyseal dysplasia",
+    "Flat face",
+    "High myopia",
+    "Sensorineural hearing impairment",
+    "Abnormal vitreous humor morphology",
+    "Abnormality of epiphysis morphology",
+    "Arthralgia",
+    "Cataract",
+    "Irregular vertebral endplates",
+    "Joint hypermobility",
+    "Malar flattening",
+    "Micrognathia",
+    "Midface retrusion",
+    "Myopia",
+    "Vitreoretinopathy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

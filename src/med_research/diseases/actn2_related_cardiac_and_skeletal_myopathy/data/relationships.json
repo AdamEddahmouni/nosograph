@@ -1,0 +1,436 @@
+{
+  "relationships": [
+    {
+      "source": "CASP8",
+      "target": "apoptosis",
+      "type": "PARTICIPATES_IN",
+      "description": "CASP8 is a component of the Apoptosis pathway."
+    },
+    {
+      "source": "RYR2",
+      "target": "cardiac-ion-channel",
+      "type": "PARTICIPATES_IN",
+      "description": "RYR2 is a component of the Cardiac Ion Channel / Conduction pathway."
+    },
+    {
+      "source": "SCN5A",
+      "target": "cardiac-ion-channel",
+      "type": "PARTICIPATES_IN",
+      "description": "SCN5A is a component of the Cardiac Ion Channel / Conduction pathway."
+    },
+    {
+      "source": "ACKR3",
+      "target": "chemokine-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "ACKR3 is a component of the Chemokine Signaling pathway."
+    },
+    {
+      "source": "ADAMTS19",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "ADAMTS19 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "BMPR2",
+      "target": "hepcidin-iron",
+      "type": "PARTICIPATES_IN",
+      "description": "BMPR2 is a component of the Hepcidin / Iron Homeostasis pathway."
+    },
+    {
+      "source": "MAPKAP1",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "MAPKAP1 is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "MRGPRD",
+      "target": "mast-cell",
+      "type": "PARTICIPATES_IN",
+      "description": "MRGPRD is a component of the Mast Cell / IgE Signaling pathway."
+    },
+    {
+      "source": "NOTCH1",
+      "target": "notch-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "NOTCH1 is a component of the Notch Signaling pathway."
+    },
+    {
+      "source": "SMARCD3",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "SMARCD3 is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "CYP26B1",
+      "target": "xenobiotic-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "CYP26B1 is a component of the Xenobiotic Metabolism pathway."
+    },
+    {
+      "source": "SLCO2A1",
+      "target": "xenobiotic-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "SLCO2A1 is a component of the Xenobiotic Metabolism pathway."
+    },
+    {
+      "source": "ACTN2",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ACTN2 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.46"
+    },
+    {
+      "source": "NKX2-5",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NKX2-5 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.07"
+    },
+    {
+      "source": "MYH6",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MYH6 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.07"
+    },
+    {
+      "source": "MYBPC3",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MYBPC3 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.07"
+    },
+    {
+      "source": "DES",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DES is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.06"
+    },
+    {
+      "source": "RYR2",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RYR2 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.06"
+    },
+    {
+      "source": "SCN5A",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SCN5A is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.06"
+    },
+    {
+      "source": "NEXN",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NEXN is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.06"
+    },
+    {
+      "source": "ACKR3",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ACKR3 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.06"
+    },
+    {
+      "source": "TTN",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TTN is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.06"
+    },
+    {
+      "source": "HEY2",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HEY2 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.06"
+    },
+    {
+      "source": "ADAMTS19",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ADAMTS19 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.06"
+    },
+    {
+      "source": "XIRP1",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "XIRP1 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.06"
+    },
+    {
+      "source": "RBM20",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RBM20 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.06"
+    },
+    {
+      "source": "FOXM1",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FOXM1 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.06"
+    },
+    {
+      "source": "RXRA",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RXRA is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.05"
+    },
+    {
+      "source": "CHD7",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CHD7 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.05"
+    },
+    {
+      "source": "HBEGF",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HBEGF is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.05"
+    },
+    {
+      "source": "MYLK3",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MYLK3 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.05"
+    },
+    {
+      "source": "BAZ1B",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BAZ1B is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.05"
+    },
+    {
+      "source": "TBX5",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TBX5 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.05"
+    },
+    {
+      "source": "CSRP3",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CSRP3 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.05"
+    },
+    {
+      "source": "ALPK3",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ALPK3 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.05"
+    },
+    {
+      "source": "SOD2",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SOD2 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.05"
+    },
+    {
+      "source": "HEXIM1",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HEXIM1 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.05"
+    },
+    {
+      "source": "CAV3",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CAV3 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.05"
+    },
+    {
+      "source": "IRX4",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IRX4 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.05"
+    },
+    {
+      "source": "TBX20",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TBX20 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.05"
+    },
+    {
+      "source": "LMNA",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LMNA is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.05"
+    },
+    {
+      "source": "LRRC10",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LRRC10 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.05"
+    },
+    {
+      "source": "ECSIT",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ECSIT is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.05"
+    },
+    {
+      "source": "SLCO2A1",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLCO2A1 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.05"
+    },
+    {
+      "source": "LEMD2",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LEMD2 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.05"
+    },
+    {
+      "source": "NOTCH1",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NOTCH1 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.05"
+    },
+    {
+      "source": "SGCD",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SGCD is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.05"
+    },
+    {
+      "source": "MRGPRD",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MRGPRD is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.05"
+    },
+    {
+      "source": "PPP1R13L",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PPP1R13L is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.05"
+    },
+    {
+      "source": "A1CF",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "A1CF is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.05"
+    },
+    {
+      "source": "MYH10",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MYH10 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.05"
+    },
+    {
+      "source": "PLXND1",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PLXND1 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.05"
+    },
+    {
+      "source": "BMPR2",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BMPR2 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.04"
+    },
+    {
+      "source": "CASP8",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CASP8 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.04"
+    },
+    {
+      "source": "GATA5",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GATA5 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.04"
+    },
+    {
+      "source": "MAPKAP1",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MAPKAP1 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.04"
+    },
+    {
+      "source": "ABL1",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ABL1 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.04"
+    },
+    {
+      "source": "DCHS1",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DCHS1 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.04"
+    },
+    {
+      "source": "DEFB107A",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DEFB107A is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.04"
+    },
+    {
+      "source": "SCN2B",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SCN2B is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.04"
+    },
+    {
+      "source": "DEFB107B",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DEFB107B is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.04"
+    },
+    {
+      "source": "CYP26B1",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CYP26B1 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.04"
+    },
+    {
+      "source": "PDLIM5",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PDLIM5 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.04"
+    },
+    {
+      "source": "IER3",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IER3 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.04"
+    },
+    {
+      "source": "MOSPD3",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MOSPD3 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.04"
+    },
+    {
+      "source": "SMARCD3",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SMARCD3 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.04"
+    },
+    {
+      "source": "CTNNA3",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CTNNA3 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.04"
+    },
+    {
+      "source": "PRDM15",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PRDM15 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.04"
+    },
+    {
+      "source": "ERBB2",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ERBB2 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.04"
+    },
+    {
+      "source": "ZMYM6",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ZMYM6 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.04"
+    },
+    {
+      "source": "NGF",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NGF is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.04"
+    },
+    {
+      "source": "TNS1",
+      "target": "ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNS1 is associated with ACTN2-related cardiac and skeletal myopathy (ACTN2_RELATED_CARDIAC_AND_SKELETAL_MYOPATHY). Open Targets association score 0.04"
+    }
+  ]
+}

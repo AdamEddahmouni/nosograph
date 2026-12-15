@@ -8,8 +8,23 @@ PIPELINE_LABEL = "familial cold autoinflammatory syndrome (FAMILIAL_COLD_AUTOINF
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of familial cold autoinflammatory syndrome
-SYMPTOMS = []
+SYMPTOMS = [
+    "Arthralgia",
+    "Elevated circulating C-reactive protein concentration",
+    "Fatigue",
+    "Autosomal dominant inheritance",
+    "Hearing impairment",
+    "Headache",
+    "MONDO_0003799",
+    "Myalgia",
+    "MONDO_0020283",
+    "Urticaria",
+    "Cold urticaria",
+    "Increased total leukocyte count",
+    "Fever",
+    "Chills",
+    "Infantile onset",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

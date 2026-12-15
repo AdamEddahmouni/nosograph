@@ -1,0 +1,40 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL25",
+      "target": "PTGS1",
+      "type": "TARGETS",
+      "description": "ASPIRIN targets PTGS1."
+    },
+    {
+      "source": "CHEMBL25",
+      "target": "PTGS2",
+      "type": "TARGETS",
+      "description": "ASPIRIN targets PTGS2."
+    },
+    {
+      "source": "PTGS1",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "PTGS1 is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "PTGS2",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "PTGS2 is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "PTGS2",
+      "target": "high-risk pregnancy (HIGH_RISK_PREGNANCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PTGS2 is associated with high-risk pregnancy (HIGH_RISK_PREGNANCY). Open Targets association score 0.07"
+    },
+    {
+      "source": "PTGS1",
+      "target": "high-risk pregnancy (HIGH_RISK_PREGNANCY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PTGS1 is associated with high-risk pregnancy (HIGH_RISK_PREGNANCY). Open Targets association score 0.07"
+    }
+  ]
+}

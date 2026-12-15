@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Diamond-Blackfan anemia (DIAMOND_BLACKFAN_ANEMIA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Diamond-Blackfan anemia
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Elevated red cell adenosine deaminase activity",
+    "Pure red cell aplasia",
+    "Abnormality of the head",
+    "Erythroid hypoplasia",
+    "Growth delay",
+    "Increased mean corpuscular volume",
+    "Lethargy",
+    "Macrocytic dyserythropoietic anemia",
+    "Pallor",
+    "Persistence of hemoglobin F",
+    "Reticulocytopenia",
+    "Small for gestational age",
+    "Abnormal heart morphology",
+    "Abnormality of the genitourinary system",
+    "Abnormality of the thenar eminence",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

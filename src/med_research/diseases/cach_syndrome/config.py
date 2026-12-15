@@ -8,8 +8,26 @@ PIPELINE_LABEL = "neurodegenerative disease (CACH_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neurodegenerative disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal pattern of respiration",
+    "Aplasia/Hypoplasia of the cerebellum",
+    "Apnea",
+    "Ataxia",
+    "Cerebellar vermis hypoplasia",
+    "Congenital hepatic fibrosis",
+    "Elevated circulating hepatic transaminase concentration",
+    "Hepatomegaly",
+    "Hypotonia",
+    "Intellectual disability, moderate",
+    "Intrahepatic biliary atresia",
+    "Oculomotor apraxia",
+    "Biparietal narrowing",
+    "Chorioretinal coloboma",
+    "Feeding difficulties in infancy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,15 @@ PIPELINE_LABEL = "placental site trophoblastic tumor (PLACENTAL_SITE_TROPHOBLAST
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of placental site trophoblastic tumor
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Amenorrhea",
+    "Low maternal serum chorionic gonadotropin",
+    "Metrorrhagia",
+    "Spontaneous abortion",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

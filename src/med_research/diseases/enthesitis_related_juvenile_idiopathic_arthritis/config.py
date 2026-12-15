@@ -8,8 +8,26 @@ PIPELINE_LABEL = "enthesitis-related juvenile idiopathic arthritis (ENTHESITIS_R
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of enthesitis-related juvenile idiopathic arthritis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Arthralgia",
+    "Arthritis",
+    "Enthesitis",
+    "Abnormal lumbar spine morphology",
+    "Abnormality of the ankles",
+    "Abnormality of the calcaneus",
+    "Abnormality of the fascia",
+    "Abnormality of the hip joint",
+    "Abnormality of the vertebral column",
+    "Back pain",
+    "Hip osteoarthritis",
+    "Knee osteoarthritis",
+    "Oligoarthritis",
+    "Sacroiliac arthritis",
+    "Thickened Achilles tendon",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

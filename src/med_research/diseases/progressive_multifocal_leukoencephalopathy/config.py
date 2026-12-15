@@ -10,8 +10,26 @@ PIPELINE_LABEL = (
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of progressive multifocal leukoencephalopathy
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal astrocyte morphology",
+    "Abnormal proportion of CD4 T cells",
+    "Abnormality of the cerebrospinal fluid",
+    "Abnormality of the nervous system",
+    "Abnormality of the oligodendroglia",
+    "CNS demyelination",
+    "Functional motor deficit",
+    "Immunodeficiency",
+    "Abnormality of speech or vocalization",
+    "Cognitive impairment",
+    "Decreased proportion of CD8-positive T cells",
+    "Dysarthria",
+    "Gait ataxia",
+    "Headache",
+    "Hemiplegia/hemiparesis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -1,0 +1,28 @@
+{
+  "relationships": [
+    {
+      "source": "TLR4",
+      "target": "tlr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TLR4 is a component of the TLR / Innate Sensing pathway."
+    },
+    {
+      "source": "TNF",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TNF is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "TLR4",
+      "target": "heart transplant rejection (HEART_TRANSPLANT_REJECTION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TLR4 is associated with heart transplant rejection (HEART_TRANSPLANT_REJECTION). Open Targets association score 0.00"
+    },
+    {
+      "source": "TNF",
+      "target": "heart transplant rejection (HEART_TRANSPLANT_REJECTION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNF is associated with heart transplant rejection (HEART_TRANSPLANT_REJECTION). Open Targets association score 0.00"
+    }
+  ]
+}

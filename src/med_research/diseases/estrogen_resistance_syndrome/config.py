@@ -8,8 +8,29 @@ PIPELINE_LABEL = "Estrogen resistance syndrome (ESTROGEN_RESISTANCE_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Estrogen resistance syndrome
-SYMPTOMS = []
+# Source: HPOA (HPO release 2026-06-23); disease annotation MONDO:0014148.
+# Phenotype labels are reproduced verbatim from positive HPO annotations.
+# Attribution: Human Phenotype Ontology Consortium.
+# Citation: Köhler S, et al. The Human Phenotype Ontology project. Nucleic Acids Res.
+# 2014;42(D1):D966-D974. doi:10.1093/nar/gkt1026.
+# HPO license and use terms: https://human-phenotype-ontology.github.io/license.html
+SYMPTOMS = [
+    "Acne",
+    "Breast aplasia",
+    "Delayed puberty",
+    "Delayed skeletal maturation",
+    "Elevated alkaline phosphatase of bone origin",
+    "Hypoplasia of the uterus",
+    "Increased circulating osteocalcin level",
+    "Increased serum estradiol",
+    "Osteopenia",
+    "Polycystic ovaries",
+    "Primary amenorrhea",
+    "Acanthosis nigricans",
+    "Glucose intolerance",
+    "Hyperinsulinemia",
+    "Impaired glucose tolerance",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

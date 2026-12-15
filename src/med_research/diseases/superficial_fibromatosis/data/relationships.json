@@ -1,0 +1,40 @@
+{
+  "relationships": [
+    {
+      "source": "APC",
+      "target": "wnt-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "APC is a component of the Wnt Signaling pathway."
+    },
+    {
+      "source": "CTNNB1",
+      "target": "wnt-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CTNNB1 is a component of the Wnt Signaling pathway."
+    },
+    {
+      "source": "LEF1",
+      "target": "wnt-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "LEF1 is a component of the Wnt Signaling pathway."
+    },
+    {
+      "source": "LEF1",
+      "target": "Superficial Fibromatosis (SUPERFICIAL_FIBROMATOSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LEF1 is associated with Superficial Fibromatosis (SUPERFICIAL_FIBROMATOSIS). Open Targets association score 0.00"
+    },
+    {
+      "source": "APC",
+      "target": "Superficial Fibromatosis (SUPERFICIAL_FIBROMATOSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "APC is associated with Superficial Fibromatosis (SUPERFICIAL_FIBROMATOSIS). Open Targets association score 0.00"
+    },
+    {
+      "source": "CTNNB1",
+      "target": "Superficial Fibromatosis (SUPERFICIAL_FIBROMATOSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CTNNB1 is associated with Superficial Fibromatosis (SUPERFICIAL_FIBROMATOSIS). Open Targets association score 0.00"
+    }
+  ]
+}

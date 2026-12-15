@@ -8,8 +8,26 @@ PIPELINE_LABEL = "cat-scratch disease (CAT_SCRATCH_DISEASE)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of cat-scratch disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Erythematous papule",
+    "Fever",
+    "Lymphadenopathy",
+    "Anorexia",
+    "Malaise",
+    "Abdominal pain",
+    "Arthralgia",
+    "Arthritis",
+    "Branch retinal artery occlusion",
+    "Branch retinal vein occlusion",
+    "Elevated circulating C-reactive protein concentration",
+    "Elevated erythrocyte sedimentation rate",
+    "Hepatosplenomegaly",
+    "Myalgia",
+    "Optic neuritis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

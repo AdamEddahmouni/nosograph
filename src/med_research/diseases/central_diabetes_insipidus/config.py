@@ -8,8 +8,26 @@ PIPELINE_LABEL = "phenotype (CENTRAL_DIABETES_INSIPIDUS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of phenotype
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Anorexia",
+    "Dehydration",
+    "Diabetes insipidus",
+    "Failure to thrive",
+    "Nocturia",
+    "Polydipsia",
+    "Weight loss",
+    "Anxiety",
+    "Depression",
+    "Excessive daytime somnolence",
+    "Fever",
+    "Headache",
+    "Lethargy",
+    "Diarrhea",
+    "Hyponatremia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

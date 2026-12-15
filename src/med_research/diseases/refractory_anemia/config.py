@@ -8,8 +8,25 @@ PIPELINE_LABEL = "refractory anemia (REFRACTORY_ANEMIA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of refractory anemia
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Anemia of inadequate production",
+    "Myelodysplasia",
+    "Erythroid hypoplasia",
+    "Fatigue",
+    "Macrocytic anemia",
+    "Single lineage myelodysplasia",
+    "Abnormal cardiac ventricular function",
+    "Bone marrow hypocellularity",
+    "Dyspnea",
+    "Normochromic anemia",
+    "Normocytic anemia",
+    "Abnormal bleeding",
+    "Decreased total neutrophil count",
+    "Thrombocytopenia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

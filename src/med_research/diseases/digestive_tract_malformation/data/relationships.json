@@ -1,0 +1,28 @@
+{
+  "relationships": [
+    {
+      "source": "BMP4",
+      "target": "hepcidin-iron",
+      "type": "PARTICIPATES_IN",
+      "description": "BMP4 is a component of the Hepcidin / Iron Homeostasis pathway."
+    },
+    {
+      "source": "SMAD1",
+      "target": "tgf-beta",
+      "type": "PARTICIPATES_IN",
+      "description": "SMAD1 is a component of the TGF-β Signaling pathway."
+    },
+    {
+      "source": "SMAD1",
+      "target": "digestive tract malformation (DIGESTIVE_TRACT_MALFORMATION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SMAD1 is associated with digestive tract malformation (DIGESTIVE_TRACT_MALFORMATION). Open Targets association score 0.00"
+    },
+    {
+      "source": "BMP4",
+      "target": "digestive tract malformation (DIGESTIVE_TRACT_MALFORMATION)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BMP4 is associated with digestive tract malformation (DIGESTIVE_TRACT_MALFORMATION). Open Targets association score 0.00"
+    }
+  ]
+}

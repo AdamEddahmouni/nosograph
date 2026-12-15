@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Polyarteritis nodosa (POLYARTERITIS_NODOSA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Polyarteritis nodosa
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal skin morphology",
+    "Abnormality of the kidney",
+    "Arthralgia",
+    "Elevated circulating C-reactive protein concentration",
+    "Fever",
+    "Livedo racemosa",
+    "Myalgia",
+    "Peripheral neuropathy",
+    "Polyarticular arthritis",
+    "Polyneuritis",
+    "Weight loss",
+    "Abdominal pain",
+    "Abnormal cardiovascular system morphology",
+    "Abnormal lung morphology",
+    "Abnormality of the gastrointestinal tract",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

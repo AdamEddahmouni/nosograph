@@ -8,8 +8,26 @@ PIPELINE_LABEL = "refractory anemia with excess blasts (REFRACTORY_ANEMIA_WITH_E
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of refractory anemia with excess blasts
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Anemia of inadequate production",
+    "Fatigue",
+    "Anemic pallor",
+    "Exertional dyspnea",
+    "Fever",
+    "Palpitations",
+    "Abnormal albumin level",
+    "Abnormal bleeding",
+    "Abnormal circulating protein level",
+    "Abnormal mean corpuscular volume",
+    "Abnormality of bone marrow cell morphology",
+    "Acute myeloid leukemia",
+    "Bone marrow hypocellularity",
+    "Bone pain",
+    "Chronic infection",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

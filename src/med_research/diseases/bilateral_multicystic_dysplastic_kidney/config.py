@@ -8,8 +8,23 @@ PIPELINE_LABEL = "bilateral multicystic dysplastic kidney (BILATERAL_MULTICYSTIC
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of bilateral multicystic dysplastic kidney
-SYMPTOMS = []
+SYMPTOMS = [
+    "Renal insufficiency",
+    "Mild global developmental delay",
+    "MONDO_0020678",
+    "Unilateral renal hypoplasia",
+    "Lacrimation abnormality",
+    "Autosomal dominant inheritance",
+    "Hemifacial hypoplasia",
+    "Cupped ear",
+    "Mixed hearing impairment",
+    "Unilateral renal agenesis",
+    "Hypoplasia of the cochlea",
+    "Abnormal renal collecting system morphology",
+    "Euthyroid goiter",
+    "Gustatory lacrimation",
+    "Renal malrotation",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

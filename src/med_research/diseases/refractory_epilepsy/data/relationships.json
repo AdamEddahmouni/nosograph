@@ -1,0 +1,544 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL1042",
+      "target": "VDR",
+      "type": "TARGETS",
+      "description": "CHOLECALCIFEROL targets VDR."
+    },
+    {
+      "source": "CHEMBL25",
+      "target": "PTGS1",
+      "type": "TARGETS",
+      "description": "ASPIRIN targets PTGS1."
+    },
+    {
+      "source": "CHEMBL87493",
+      "target": "HTR1D",
+      "type": "TARGETS",
+      "description": "FENFLURAMINE targets HTR1D."
+    },
+    {
+      "source": "BAX",
+      "target": "apoptosis",
+      "type": "PARTICIPATES_IN",
+      "description": "BAX is a component of the Apoptosis pathway."
+    },
+    {
+      "source": "CASP9",
+      "target": "apoptosis",
+      "type": "PARTICIPATES_IN",
+      "description": "CASP9 is a component of the Apoptosis pathway."
+    },
+    {
+      "source": "CACNA1A",
+      "target": "cardiac-ion-channel",
+      "type": "PARTICIPATES_IN",
+      "description": "CACNA1A is a component of the Cardiac Ion Channel / Conduction pathway."
+    },
+    {
+      "source": "KCNA3",
+      "target": "cardiac-ion-channel",
+      "type": "PARTICIPATES_IN",
+      "description": "KCNA3 is a component of the Cardiac Ion Channel / Conduction pathway."
+    },
+    {
+      "source": "CDKL5",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "CDKL5 is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "CCL2",
+      "target": "chemokine-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CCL2 is a component of the Chemokine Signaling pathway."
+    },
+    {
+      "source": "MMP9",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "MMP9 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "IL10",
+      "target": "il1-inflammasome",
+      "type": "PARTICIPATES_IN",
+      "description": "IL10 is a component of the IL-1 / Inflammasome Pathway pathway."
+    },
+    {
+      "source": "IL1B",
+      "target": "il1-inflammasome",
+      "type": "PARTICIPATES_IN",
+      "description": "IL1B is a component of the IL-1 / Inflammasome Pathway pathway."
+    },
+    {
+      "source": "IL6",
+      "target": "il6-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "IL6 is a component of the IL-6 Signaling pathway."
+    },
+    {
+      "source": "PDCD1",
+      "target": "immune-checkpoint",
+      "type": "PARTICIPATES_IN",
+      "description": "PDCD1 is a component of the Immune Checkpoint Signaling pathway."
+    },
+    {
+      "source": "APOE",
+      "target": "lipid-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "APOE is a component of the Lipid Metabolism pathway."
+    },
+    {
+      "source": "POMC",
+      "target": "opioid-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "POMC is a component of the Opioid Signaling pathway."
+    },
+    {
+      "source": "AKT1",
+      "target": "pi3k-akt-mtor",
+      "type": "PARTICIPATES_IN",
+      "description": "AKT1 is a component of the PI3K / AKT / mTOR Signaling pathway."
+    },
+    {
+      "source": "MTOR",
+      "target": "pi3k-akt-mtor",
+      "type": "PARTICIPATES_IN",
+      "description": "MTOR is a component of the PI3K / AKT / mTOR Signaling pathway."
+    },
+    {
+      "source": "PIK3CA",
+      "target": "pi3k-akt-mtor",
+      "type": "PARTICIPATES_IN",
+      "description": "PIK3CA is a component of the PI3K / AKT / mTOR Signaling pathway."
+    },
+    {
+      "source": "TSC1",
+      "target": "pi3k-akt-mtor",
+      "type": "PARTICIPATES_IN",
+      "description": "TSC1 is a component of the PI3K / AKT / mTOR Signaling pathway."
+    },
+    {
+      "source": "HTR1D",
+      "target": "serotonin-dopamine",
+      "type": "PARTICIPATES_IN",
+      "description": "HTR1D is a component of the Serotonin / Dopamine Signaling pathway."
+    },
+    {
+      "source": "HTR2C",
+      "target": "serotonin-dopamine",
+      "type": "PARTICIPATES_IN",
+      "description": "HTR2C is a component of the Serotonin / Dopamine Signaling pathway."
+    },
+    {
+      "source": "CD34",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD34 is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "PTGS1",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "PTGS1 is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "PTGS2",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "PTGS2 is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "TGM2",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "TGM2 is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "TNF",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TNF is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "HIF1A",
+      "target": "vegf-angiogenesis",
+      "type": "PARTICIPATES_IN",
+      "description": "HIF1A is a component of the VEGF / Angiogenesis pathway."
+    },
+    {
+      "source": "ABCB1",
+      "target": "xenobiotic-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "ABCB1 is a component of the Xenobiotic Metabolism pathway."
+    },
+    {
+      "source": "ABCC1",
+      "target": "xenobiotic-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "ABCC1 is a component of the Xenobiotic Metabolism pathway."
+    },
+    {
+      "source": "DNM1L",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DNM1L is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.37"
+    },
+    {
+      "source": "SIGMAR1",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SIGMAR1 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.26"
+    },
+    {
+      "source": "HTR2C",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HTR2C is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.26"
+    },
+    {
+      "source": "VDR",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "VDR is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.26"
+    },
+    {
+      "source": "HTR1D",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HTR1D is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.26"
+    },
+    {
+      "source": "BAX",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BAX is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.08"
+    },
+    {
+      "source": "PTGS2",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PTGS2 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.07"
+    },
+    {
+      "source": "VDAC1",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "VDAC1 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.07"
+    },
+    {
+      "source": "PTGS1",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PTGS1 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.07"
+    },
+    {
+      "source": "FUT8",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FUT8 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.07"
+    },
+    {
+      "source": "CYCS",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CYCS is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.06"
+    },
+    {
+      "source": "ABCC1",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ABCC1 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.06"
+    },
+    {
+      "source": "PGP",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PGP is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.06"
+    },
+    {
+      "source": "CASP9",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CASP9 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.05"
+    },
+    {
+      "source": "SIRT3",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SIRT3 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.05"
+    },
+    {
+      "source": "NTRK2",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NTRK2 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.04"
+    },
+    {
+      "source": "ABCB1",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ABCB1 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.04"
+    },
+    {
+      "source": "POLG",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "POLG is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.03"
+    },
+    {
+      "source": "HIF1A",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HIF1A is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.03"
+    },
+    {
+      "source": "LAMB2",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LAMB2 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.03"
+    },
+    {
+      "source": "LMAN2L",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LMAN2L is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.03"
+    },
+    {
+      "source": "HMGB1",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HMGB1 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.03"
+    },
+    {
+      "source": "IL7",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL7 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.03"
+    },
+    {
+      "source": "IL1B",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL1B is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.03"
+    },
+    {
+      "source": "PDCD1",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PDCD1 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.03"
+    },
+    {
+      "source": "TNF",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNF is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.03"
+    },
+    {
+      "source": "CACNA1A",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CACNA1A is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "CAT",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CAT is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "SYT1",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SYT1 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "CAPN2",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CAPN2 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "SCN1A",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SCN1A is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "TSC1",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TSC1 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "TGM2",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TGM2 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "ABCG2",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ABCG2 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "MMP9",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MMP9 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "SOD1",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SOD1 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "RBFOX1",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RBFOX1 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "IL6",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL6 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "CDKL5",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CDKL5 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "MTOR",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MTOR is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "S100B",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "S100B is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "CCL2",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CCL2 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "CD34",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD34 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "PIK3CA",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PIK3CA is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "GFAP",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GFAP is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "SV2A",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SV2A is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "IL10",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL10 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "ANXA7",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ANXA7 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "ADK",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ADK is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "POMC",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "POMC is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "GHRL",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GHRL is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "KCNA3",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KCNA3 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "IDH1",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IDH1 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "IDH2",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IDH2 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "APOE",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "APOE is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "CNTNAP2",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CNTNAP2 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "AKT1",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "AKT1 is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "SCN2A",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SCN2A is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.02"
+    },
+    {
+      "source": "BDNF",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BDNF is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.01"
+    },
+    {
+      "source": "MAPT",
+      "target": "refractory epilepsy (REFRACTORY_EPILEPSY)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MAPT is associated with refractory epilepsy (REFRACTORY_EPILEPSY). Open Targets association score 0.01"
+    }
+  ]
+}

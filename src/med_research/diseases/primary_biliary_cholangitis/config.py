@@ -8,8 +8,26 @@ PIPELINE_LABEL = "primary biliary cholangitis (PRIMARY_BILIARY_CHOLANGITIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of primary biliary cholangitis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Antimitochondrial antibody positivity",
+    "Biliary cirrhosis",
+    "Cirrhosis",
+    "Conjugated hyperbilirubinemia",
+    "Dermatographic urticaria",
+    "Hyperpigmentation of the skin",
+    "Abnormal circulating lipid concentration",
+    "Abnormality of the intrahepatic bile duct",
+    "Abnormality of the thyroid gland",
+    "Antinuclear antibody positivity",
+    "Autoimmunity",
+    "Elevated circulating alkaline phosphatase concentration",
+    "Elevated gamma-glutamyltransferase level",
+    "Hepatic failure",
+    "Hepatic fibrosis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

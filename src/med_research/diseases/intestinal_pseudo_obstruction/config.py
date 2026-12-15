@@ -8,8 +8,17 @@ PIPELINE_LABEL = "Chronic intestinal pseudo-obstruction (INTESTINAL_PSEUDO_OBSTR
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Chronic intestinal pseudo-obstruction
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal intestine morphology",
+    "Abnormal nervous system morphology",
+    "Intestinal malrotation",
+    "Pyloric stenosis",
+    "Abnormal platelet morphology",
+    "Patent ductus arteriosus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

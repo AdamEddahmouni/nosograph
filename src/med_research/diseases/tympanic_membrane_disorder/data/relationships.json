@@ -1,0 +1,430 @@
+{
+  "relationships": [
+    {
+      "source": "E2F7",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "E2F7 is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "E2F8",
+      "target": "cell-cycle",
+      "type": "PARTICIPATES_IN",
+      "description": "E2F8 is a component of the Cell Cycle Regulation pathway."
+    },
+    {
+      "source": "E2F7",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "E2F7 is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "E2F8",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "E2F8 is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "PARP1",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "PARP1 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "COL18A1",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "COL18A1 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "GLP1R",
+      "target": "glucose-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "GLP1R is a component of the Glucose Metabolism / Insulin Secretion pathway."
+    },
+    {
+      "source": "TFRC",
+      "target": "hepcidin-iron",
+      "type": "PARTICIPATES_IN",
+      "description": "TFRC is a component of the Hepcidin / Iron Homeostasis pathway."
+    },
+    {
+      "source": "EGFR",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "EGFR is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "NR3C2",
+      "target": "renin-angiotensin",
+      "type": "PARTICIPATES_IN",
+      "description": "NR3C2 is a component of the Renin-Angiotensin System pathway."
+    },
+    {
+      "source": "THBS2",
+      "target": "serotonin-dopamine",
+      "type": "PARTICIPATES_IN",
+      "description": "THBS2 is a component of the Serotonin / Dopamine Signaling pathway."
+    },
+    {
+      "source": "MMS22L",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MMS22L is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.33"
+    },
+    {
+      "source": "LIPC",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LIPC is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.32"
+    },
+    {
+      "source": "ANXA13",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ANXA13 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.31"
+    },
+    {
+      "source": "ATP13A3",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ATP13A3 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.30"
+    },
+    {
+      "source": "DYNLT1",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DYNLT1 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.29"
+    },
+    {
+      "source": "NAXD",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NAXD is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.29"
+    },
+    {
+      "source": "GABRG2",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GABRG2 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.28"
+    },
+    {
+      "source": "TWIST1",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TWIST1 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.26"
+    },
+    {
+      "source": "E2F7",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "E2F7 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.25"
+    },
+    {
+      "source": "DTNBP1",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DTNBP1 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.24"
+    },
+    {
+      "source": "MAN1A1",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MAN1A1 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.22"
+    },
+    {
+      "source": "TSHZ2",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TSHZ2 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.21"
+    },
+    {
+      "source": "HDAC9",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "HDAC9 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.21"
+    },
+    {
+      "source": "THBS2",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "THBS2 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.20"
+    },
+    {
+      "source": "EGFR",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EGFR is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.20"
+    },
+    {
+      "source": "ACTA2",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ACTA2 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.20"
+    },
+    {
+      "source": "NDUFS4",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NDUFS4 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.19"
+    },
+    {
+      "source": "RALYL",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "RALYL is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.19"
+    },
+    {
+      "source": "E2F8",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "E2F8 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.19"
+    },
+    {
+      "source": "GDAP1",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GDAP1 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.19"
+    },
+    {
+      "source": "KIAA0825",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KIAA0825 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.19"
+    },
+    {
+      "source": "IPCEF1",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IPCEF1 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.18"
+    },
+    {
+      "source": "EPHB2",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EPHB2 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.18"
+    },
+    {
+      "source": "ACTR8",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ACTR8 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.18"
+    },
+    {
+      "source": "JDP2",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "JDP2 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.18"
+    },
+    {
+      "source": "SH3BP5",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SH3BP5 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.18"
+    },
+    {
+      "source": "KLF14",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KLF14 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.18"
+    },
+    {
+      "source": "KLF4",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KLF4 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.17"
+    },
+    {
+      "source": "ARHGAP10",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ARHGAP10 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.17"
+    },
+    {
+      "source": "CLINT1",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CLINT1 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.17"
+    },
+    {
+      "source": "ZNF689",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ZNF689 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.16"
+    },
+    {
+      "source": "EVA1C",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EVA1C is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.16"
+    },
+    {
+      "source": "SYTL3",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SYTL3 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.16"
+    },
+    {
+      "source": "FST",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FST is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.15"
+    },
+    {
+      "source": "TIMM21",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TIMM21 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.15"
+    },
+    {
+      "source": "GALNTL6",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GALNTL6 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.14"
+    },
+    {
+      "source": "CTNNA3",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CTNNA3 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.14"
+    },
+    {
+      "source": "KIF4B",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KIF4B is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.14"
+    },
+    {
+      "source": "PKD1L1",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PKD1L1 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.14"
+    },
+    {
+      "source": "CTNNA2",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CTNNA2 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.13"
+    },
+    {
+      "source": "TFRC",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TFRC is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.13"
+    },
+    {
+      "source": "CSRP2",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CSRP2 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.12"
+    },
+    {
+      "source": "FBXO15",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FBXO15 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.11"
+    },
+    {
+      "source": "SFI1",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SFI1 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.11"
+    },
+    {
+      "source": "COL18A1",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "COL18A1 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.11"
+    },
+    {
+      "source": "GLP1R",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GLP1R is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.11"
+    },
+    {
+      "source": "CAMK4",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CAMK4 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.11"
+    },
+    {
+      "source": "BRINP3",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BRINP3 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.11"
+    },
+    {
+      "source": "LIN9",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LIN9 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.10"
+    },
+    {
+      "source": "SLC45A1",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLC45A1 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.10"
+    },
+    {
+      "source": "FERD3L",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FERD3L is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.10"
+    },
+    {
+      "source": "DNAH8",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "DNAH8 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.09"
+    },
+    {
+      "source": "LRRTM1",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LRRTM1 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.09"
+    },
+    {
+      "source": "JPH1",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "JPH1 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.09"
+    },
+    {
+      "source": "NTMT1",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NTMT1 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.09"
+    },
+    {
+      "source": "C9orf50",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "C9orf50 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.08"
+    },
+    {
+      "source": "NR3C2",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NR3C2 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.08"
+    },
+    {
+      "source": "MGAM",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MGAM is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.08"
+    },
+    {
+      "source": "PARP1",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PARP1 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.08"
+    },
+    {
+      "source": "GEMIN5",
+      "target": "tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GEMIN5 is associated with tympanic membrane disorder (TYMPANIC_MEMBRANE_DISORDER). Open Targets association score 0.08"
+    }
+  ]
+}

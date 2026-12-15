@@ -8,8 +8,26 @@ PIPELINE_LABEL = "integumentary system disease (AMELO_ONYCHO_HYPOHIDROTIC_SYNDRO
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of integumentary system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal fingernail morphology",
+    "Abnormality of dental color",
+    "Abnormality of dental enamel",
+    "Hyperkeratosis",
+    "Hypohidrosis",
+    "Hypoplastic toenails",
+    "Onycholysis",
+    "Yellow-brown discoloration of the teeth",
+    "Abnormal dental morphology",
+    "Advanced eruption of teeth",
+    "Delayed eruption of teeth",
+    "Dry skin",
+    "Fine hair",
+    "Tooth agenesis",
+    "Everted lower lip vermilion",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

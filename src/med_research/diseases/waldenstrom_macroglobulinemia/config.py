@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Waldenström macroglobulinemia (WALDENSTROM_MACROGLOBULINEMIA)
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Waldenström macroglobulinemia
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Leukemia",
+    "Lymphoma",
+    "Monoclonal immunoglobulin M proteinemia",
+    "Abnormality of neutrophils",
+    "Gingival bleeding",
+    "Hypercoagulability",
+    "Normocytic anemia",
+    "Pallor",
+    "Respiratory insufficiency",
+    "Vertigo",
+    "Abnormal retinal vascular morphology",
+    "Anorexia",
+    "Ataxia",
+    "Congestive heart failure",
+    "Cranial nerve paralysis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

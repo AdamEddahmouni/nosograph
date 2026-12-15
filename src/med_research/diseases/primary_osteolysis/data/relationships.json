@@ -1,0 +1,580 @@
+{
+  "relationships": [
+    {
+      "source": "SOST",
+      "target": "bone-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "SOST is a component of the Bone Remodeling pathway."
+    },
+    {
+      "source": "TNFRSF11A",
+      "target": "bone-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "TNFRSF11A is a component of the Bone Remodeling pathway."
+    },
+    {
+      "source": "TNFRSF11B",
+      "target": "bone-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "TNFRSF11B is a component of the Bone Remodeling pathway."
+    },
+    {
+      "source": "TNFSF11",
+      "target": "bone-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "TNFSF11 is a component of the Bone Remodeling pathway."
+    },
+    {
+      "source": "CCL18",
+      "target": "chemokine-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CCL18 is a component of the Chemokine Signaling pathway."
+    },
+    {
+      "source": "CCL2",
+      "target": "chemokine-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CCL2 is a component of the Chemokine Signaling pathway."
+    },
+    {
+      "source": "CCL3",
+      "target": "chemokine-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CCL3 is a component of the Chemokine Signaling pathway."
+    },
+    {
+      "source": "CCL5",
+      "target": "chemokine-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CCL5 is a component of the Chemokine Signaling pathway."
+    },
+    {
+      "source": "XCL1",
+      "target": "chemokine-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "XCL1 is a component of the Chemokine Signaling pathway."
+    },
+    {
+      "source": "MEF2A",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "MEF2A is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "LOX",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "LOX is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "MMP2",
+      "target": "ecm-remodeling",
+      "type": "PARTICIPATES_IN",
+      "description": "MMP2 is a component of the ECM Remodeling pathway."
+    },
+    {
+      "source": "IL1B",
+      "target": "il1-inflammasome",
+      "type": "PARTICIPATES_IN",
+      "description": "IL1B is a component of the IL-1 / Inflammasome Pathway pathway."
+    },
+    {
+      "source": "NLRP3",
+      "target": "il1-inflammasome",
+      "type": "PARTICIPATES_IN",
+      "description": "NLRP3 is a component of the IL-1 / Inflammasome Pathway pathway."
+    },
+    {
+      "source": "IL6",
+      "target": "il6-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "IL6 is a component of the IL-6 Signaling pathway."
+    },
+    {
+      "source": "MAPK8",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "MAPK8 is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "NFATC1",
+      "target": "nfkb",
+      "type": "PARTICIPATES_IN",
+      "description": "NFATC1 is a component of the NF-κB Pathway pathway."
+    },
+    {
+      "source": "NFKB1",
+      "target": "nfkb",
+      "type": "PARTICIPATES_IN",
+      "description": "NFKB1 is a component of the NF-κB Pathway pathway."
+    },
+    {
+      "source": "OPRM1",
+      "target": "opioid-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "OPRM1 is a component of the Opioid Signaling pathway."
+    },
+    {
+      "source": "AKT1",
+      "target": "pi3k-akt-mtor",
+      "type": "PARTICIPATES_IN",
+      "description": "AKT1 is a component of the PI3K / AKT / mTOR Signaling pathway."
+    },
+    {
+      "source": "PIK3CD",
+      "target": "pi3k-akt-mtor",
+      "type": "PARTICIPATES_IN",
+      "description": "PIK3CD is a component of the PI3K / AKT / mTOR Signaling pathway."
+    },
+    {
+      "source": "ACE",
+      "target": "renin-angiotensin",
+      "type": "PARTICIPATES_IN",
+      "description": "ACE is a component of the Renin-Angiotensin System pathway."
+    },
+    {
+      "source": "REN",
+      "target": "renin-angiotensin",
+      "type": "PARTICIPATES_IN",
+      "description": "REN is a component of the Renin-Angiotensin System pathway."
+    },
+    {
+      "source": "PTH",
+      "target": "serotonin-dopamine",
+      "type": "PARTICIPATES_IN",
+      "description": "PTH is a component of the Serotonin / Dopamine Signaling pathway."
+    },
+    {
+      "source": "YTHDF1",
+      "target": "serotonin-dopamine",
+      "type": "PARTICIPATES_IN",
+      "description": "YTHDF1 is a component of the Serotonin / Dopamine Signaling pathway."
+    },
+    {
+      "source": "CD8A",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD8A is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "CD8B",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "CD8B is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "PTGS2",
+      "target": "thyroid-hormone",
+      "type": "PARTICIPATES_IN",
+      "description": "PTGS2 is a component of the Thyroid Hormone Signaling pathway."
+    },
+    {
+      "source": "LTB4R2",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "LTB4R2 is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "TNF",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TNF is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "TNFRSF11A",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TNFRSF11A is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "TNFRSF11B",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TNFRSF11B is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "TNFSF11",
+      "target": "tnf-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "TNFSF11 is a component of the TNF Signaling pathway."
+    },
+    {
+      "source": "LMX1B",
+      "target": "type1-ifn",
+      "type": "PARTICIPATES_IN",
+      "description": "LMX1B is a component of the Type I Interferon Pathway pathway."
+    },
+    {
+      "source": "VEGFC",
+      "target": "vegf-angiogenesis",
+      "type": "PARTICIPATES_IN",
+      "description": "VEGFC is a component of the VEGF / Angiogenesis pathway."
+    },
+    {
+      "source": "NLRP3",
+      "target": "wnt-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "NLRP3 is a component of the Wnt Signaling pathway."
+    },
+    {
+      "source": "TNFSF11",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNFSF11 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.04"
+    },
+    {
+      "source": "TNFRSF11B",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNFRSF11B is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.03"
+    },
+    {
+      "source": "TYMP",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TYMP is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.03"
+    },
+    {
+      "source": "SOST",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SOST is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.02"
+    },
+    {
+      "source": "YTHDF1",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "YTHDF1 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.02"
+    },
+    {
+      "source": "ANXA1",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ANXA1 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.02"
+    },
+    {
+      "source": "TCF4",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TCF4 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.02"
+    },
+    {
+      "source": "CCL2",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CCL2 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.02"
+    },
+    {
+      "source": "CCL3",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CCL3 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.02"
+    },
+    {
+      "source": "TNF",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNF is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.02"
+    },
+    {
+      "source": "MMP2",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MMP2 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.02"
+    },
+    {
+      "source": "XAF1",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "XAF1 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.02"
+    },
+    {
+      "source": "CD8A",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD8A is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.02"
+    },
+    {
+      "source": "ACE",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ACE is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.02"
+    },
+    {
+      "source": "NLRP3",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NLRP3 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.02"
+    },
+    {
+      "source": "SIRT3",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SIRT3 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "GPX4",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GPX4 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "TNFRSF11A",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TNFRSF11A is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "LMX1B",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LMX1B is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "CHIT1",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CHIT1 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "PLAU",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PLAU is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "SIRT1",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SIRT1 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "NFKB1",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NFKB1 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "PTH",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PTH is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "NFE2L2",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NFE2L2 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "IL1B",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL1B is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "CCL18",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CCL18 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "SLC7A11",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SLC7A11 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "METTL3",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "METTL3 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "CTSB",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CTSB is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "IL6",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "IL6 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "PTGS2",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PTGS2 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "LCP1",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LCP1 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "NFATC1",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "NFATC1 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "KLF4",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KLF4 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "XCL1",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "XCL1 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "AKT1",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "AKT1 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "CCL5",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CCL5 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "PIK3CD",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PIK3CD is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "MAFB",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MAFB is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "CD8B",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "CD8B is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "TAL1",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "TAL1 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "VDR",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "VDR is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "MAPK8",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MAPK8 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "VEGFC",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "VEGFC is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "MEF2A",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MEF2A is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "LTB4R2",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LTB4R2 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "GATA6",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GATA6 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "EIF3A",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EIF3A is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "EPHB4",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "EPHB4 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "POU2F3",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "POU2F3 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "ARK2C",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ARK2C is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "OPRM1",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "OPRM1 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "MTURN",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MTURN is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "OTUD1",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "OTUD1 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "FERMT1",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "FERMT1 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "PAK1",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PAK1 is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "LOX",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "LOX is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "REN",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "REN is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    },
+    {
+      "source": "AHSG",
+      "target": "primary osteolysis (PRIMARY_OSTEOLYSIS)",
+      "type": "ASSOCIATED_WITH",
+      "description": "AHSG is associated with primary osteolysis (PRIMARY_OSTEOLYSIS). Open Targets association score 0.01"
+    }
+  ]
+}

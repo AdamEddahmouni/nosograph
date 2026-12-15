@@ -28,6 +28,14 @@ from med_research.biomed.models import (
 )
 
 
+def _target_curie(target_id: str) -> str:
+    """Normalize a ChEMBL target id or UniProt accession to a CURIE."""
+    value = str(target_id).strip()
+    if value.startswith("CHEMBL"):
+        return value if ":" in value else f"CHEMBL:{value}"
+    return f"UNIPROT:{value}"
+
+
 class ChEMBLImportAdapter(ImportAdapter):
     """Adapter for importing ChEMBL drug-target bioactivity claims from JSON artifacts."""
 
@@ -78,9 +86,7 @@ class ChEMBLImportAdapter(ImportAdapter):
                 continue
 
             drug_curie = f"CHEMBL:{drug_id}"
-            target_curie = (
-                f"UNIPROT:{target_id}" if not target_id.startswith("CHEMBL:") else target_id
-            )
+            target_curie = _target_curie(str(target_id))
 
             if drug_curie not in seen_entities:
                 seen_entities.add(drug_curie)

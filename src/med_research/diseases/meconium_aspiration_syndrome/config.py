@@ -8,8 +8,26 @@ PIPELINE_LABEL = "meconium aspiration syndrome (MECONIUM_ASPIRATION_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of meconium aspiration syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal heart rate variability",
+    "Abnormal pulmonary thoracic imaging finding",
+    "Caesarian section",
+    "Fetal distress",
+    "Postterm pregnancy",
+    "Respiratory distress",
+    "Transient pulmonary infiltrates",
+    "Aspiration pneumonia",
+    "Atelectasis",
+    "Hypoxemia",
+    "Intrauterine growth retardation",
+    "Maternal diabetes",
+    "Maternal hypertension",
+    "Meconium stained amniotic fluid",
+    "Neonatal asphyxia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

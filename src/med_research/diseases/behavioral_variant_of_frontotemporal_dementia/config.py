@@ -10,8 +10,18 @@ PIPELINE_LABEL = (
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of behavioral variant of frontotemporal dementia
-SYMPTOMS = []
+SYMPTOMS = [
+    "Febrile seizure (within the age range of 3 months to 6 years)",
+    "Infantile onset",
+    "Focal clonic seizure",
+    "Motor delay",
+    "Myokymia",
+    "Autosomal dominant inheritance",
+    "Bilateral tonic-clonic seizure",
+    "Global developmental delay",
+    "Neonatal onset",
+    "Intellectual disability",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

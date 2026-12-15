@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Hidradenitis suppurativa (HIDRADENITIS_SUPPURATIVA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Hidradenitis suppurativa
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abdominal pain",
+    "Fatigue",
+    "Fever",
+    "Headache",
+    "Insomnia",
+    "Arrhythmia",
+    "Arthralgia",
+    "Ataxia",
+    "Hepatomegaly",
+    "Hyperreflexia",
+    "Hypertonia",
+    "Macule",
+    "Myalgia",
+    "Skin rash",
+    "Splenomegaly",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

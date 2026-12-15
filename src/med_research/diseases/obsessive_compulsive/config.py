@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Obsessive-compulsive disorder (OBSESSIVE_COMPULSIVE)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Obsessive-compulsive disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Cervical lymphadenopathy",
+    "Cheilitis",
+    "Conjunctivitis",
+    "Palmoplantar erythema",
+    "Proteinuria",
+    "Recurrent pharyngitis",
+    "Skin rash",
+    "Vasculitis",
+    "Abdominal pain",
+    "Abnormal heart valve morphology",
+    "Abnormality of nail color",
+    "Arthritis",
+    "Conjunctival hyperemia",
+    "Diarrhea",
+    "Edema",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

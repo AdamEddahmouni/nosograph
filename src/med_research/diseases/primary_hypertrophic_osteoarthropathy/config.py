@@ -8,8 +8,23 @@ PIPELINE_LABEL = "primary hypertrophic osteoarthropathy (PRIMARY_HYPERTROPHIC_OS
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of primary hypertrophic osteoarthropathy
-SYMPTOMS = []
+SYMPTOMS = [
+    "Erythema",
+    "Redundant skin",
+    "MONDO_0004980",
+    "Juvenile onset",
+    "Cutis gyrata of scalp",
+    "Periosteal thickening of long tubular bones",
+    "Arthralgia",
+    "Acne",
+    "Disproportionate tall stature",
+    "High palate",
+    "Young adult onset",
+    "Knee pain",
+    "Flushing",
+    "Ptosis",
+    "Coarse facial features",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

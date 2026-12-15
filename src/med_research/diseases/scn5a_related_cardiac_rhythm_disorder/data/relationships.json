@@ -1,0 +1,34 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL1404",
+      "target": "SCN5A",
+      "type": "TARGETS",
+      "description": "RANOLAZINE targets SCN5A."
+    },
+    {
+      "source": "CHEMBL652",
+      "target": "SCN5A",
+      "type": "TARGETS",
+      "description": "FLECAINIDE targets SCN5A."
+    },
+    {
+      "source": "CHEMBL1997663",
+      "target": "SCN5A",
+      "type": "TARGETS",
+      "description": "ETHACIZINE targets SCN5A."
+    },
+    {
+      "source": "SCN5A",
+      "target": "cardiac-ion-channel",
+      "type": "PARTICIPATES_IN",
+      "description": "SCN5A is a component of the Cardiac Ion Channel / Conduction pathway."
+    },
+    {
+      "source": "SCN5A",
+      "target": "SCN5A-related cardiac rhythm disorder (SCN5A_RELATED_CARDIAC_RHYTHM_DISORDER)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SCN5A is associated with SCN5A-related cardiac rhythm disorder (SCN5A_RELATED_CARDIAC_RHYTHM_DISORDER). Open Targets association score 0.37"
+    }
+  ]
+}

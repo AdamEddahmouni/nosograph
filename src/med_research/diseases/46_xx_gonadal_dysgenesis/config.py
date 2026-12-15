@@ -8,8 +8,26 @@ PIPELINE_LABEL = "genetic disorder (46_XX_GONADAL_DYSGENESIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of secondary sexual hair",
+    "Decreased fertility",
+    "Decreased serum estradiol",
+    "Delayed puberty",
+    "Increased circulating gonadotropin level",
+    "Primary amenorrhea",
+    "Aplasia/Hypoplasia of the breasts",
+    "Aplasia/hypoplasia of the uterus",
+    "Delayed skeletal maturation",
+    "Osteopenia",
+    "Osteoporosis of vertebrae",
+    "Reduced bone mineral density",
+    "Sparse pubic hair",
+    "Streak ovary",
+    "Abnormality of metabolism/homeostasis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

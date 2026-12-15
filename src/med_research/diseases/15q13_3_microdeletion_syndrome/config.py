@@ -8,8 +8,26 @@ PIPELINE_LABEL = "nervous system disease (15Q13_3_MICRODELETION_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of nervous system disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Autistic behavior",
+    "Broad forehead",
+    "Delayed speech and language development",
+    "High forehead",
+    "Hypotonia",
+    "Intellectual disability, severe",
+    "Seizure",
+    "Abnormal nervous system morphology",
+    "Abnormal repetitive mannerisms",
+    "Hypoplasia of the corpus callosum",
+    "Short nose",
+    "Short philtrum",
+    "Upslanted palpebral fissure",
+    "Ventriculomegaly",
+    "Agenesis of cerebellar vermis",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Eisenmenger syndrome (EISENMENGER_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Eisenmenger syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal heart morphology",
+    "Exercise intolerance",
+    "Pulmonary arterial hypertension",
+    "Atrial fibrillation",
+    "Exertional dyspnea",
+    "Fatigue",
+    "Heart murmur",
+    "Hypoxemia",
+    "Increased pulmonary vascular resistance",
+    "Muscle weakness",
+    "Palpitations",
+    "Supraventricular arrhythmia",
+    "Supraventricular tachycardia",
+    "Abdominal distention",
+    "Abnormal B-type natriuretic peptide level",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

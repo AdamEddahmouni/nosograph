@@ -8,8 +8,26 @@ PIPELINE_LABEL = "genetic disorder (3C_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Epicanthus inversus",
+    "Hearing impairment",
+    "Highly arched eyebrow",
+    "Limited pronation/supination of forearm",
+    "Ptosis",
+    "Radioulnar synostosis",
+    "Abnormal anterior chamber morphology",
+    "Bilateral cryptorchidism",
+    "Blepharophimosis",
+    "Craniosynostosis",
+    "Diastasis recti",
+    "Downslanted palpebral fissures",
+    "Downturned corners of mouth",
+    "Hyperlordosis",
+    "Hypertelorism",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

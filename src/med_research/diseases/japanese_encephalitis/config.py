@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Japanese encephalitis (JAPANESE_ENCEPHALITIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Japanese encephalitis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "EEG abnormality",
+    "Fever",
+    "Infectious encephalitis",
+    "Anorexia",
+    "Bilateral tonic-clonic seizure",
+    "Chills",
+    "Cogwheel rigidity",
+    "CSF lymphocytic pleiocytosis",
+    "CSF pleocytosis",
+    "Decreased motor nerve conduction velocity",
+    "Distal lower limb muscle weakness",
+    "EMG: chronic denervation signs",
+    "Facial grimacing",
+    "Fatigue",
+    "Focal T2 hyperintense thalamic lesion",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

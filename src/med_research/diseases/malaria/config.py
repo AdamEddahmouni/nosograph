@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Malaria (MALARIA)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Malaria
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Acute kidney injury",
+    "Anemia",
+    "Elevated circulating C-reactive protein concentration",
+    "Fever",
+    "Headache",
+    "Morphological central nervous system abnormality",
+    "Nausea and vomiting",
+    "Abnormality of blood and blood-forming tissues",
+    "Cognitive impairment",
+    "Gait imbalance",
+    "Hyperbilirubinemia",
+    "Myalgia",
+    "Reduced consciousness",
+    "Respiratory distress",
+    "Thrombocytopenia",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

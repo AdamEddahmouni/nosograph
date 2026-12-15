@@ -37,6 +37,19 @@ Machine-readable registry: [`data/sources/registry.yaml`](https://github.com/Ada
 
 Open Targets synchronization is an experimental vertical slice with a dry-run path. HPOA is registered in the same sync lifecycle for operator-supplied annotation files: there is no download automation, the artifact must be placed at `data/bulk/hpoa/*.tsv` (or passed explicitly), and version provenance comes from an explicit `VERSION` pin or a local artifact-mtime token rather than an invented upstream release. Source synchronization belongs in advanced workflows; it is not required for the first-time tutorial. MONDO is registered in the same lifecycle for operator-supplied OBO-JSON artifacts; see [MONDO synchronization](#mondo-synchronization) below.
 
+## Local evidence fetchers
+
+Bounded fetchers for the evidence sources the registry and research tools use:
+
+- `scripts/fetch_clinvar_records.py` - ClinVar variant summary to adapter JSON.
+- `scripts/fetch_openfda_records.py` - OpenFDA labels/events, mapped to disease CURIEs.
+- `scripts/fetch_chembl_bioactivities.py` - ChEMBL IC50 activities for CI-validated module genes.
+- `scripts/fetch_pubchem_bioactivities.py` - PubChem bioactivities for the same genes.
+- `scripts/fetch_gwas_catalog_associations.py` - GWAS Catalog associations filtered to registry traits.
+- Orphanet phenotypes are read from `src/data/orphanet/en_product4.xml` (CC-BY-4.0).
+
+All caches live under `src/data/` (gitignored) and each script validates into a temporary store rather than publishing to `data/biomedical.sqlite3`.
+
 ## MONDO synchronization
 
 `MondoSyncSource` runs the same DISCOVER → FETCH → VERIFY → NORMALIZE → DIFF → PROVENANCE lifecycle as the other sources against a local Mondo OBO-JSON artifact. There is no download automation: place the artifact at `data/bulk/mondo/*.json`, or pass `artifact_path=...`. With neither present the source falls back to the checked-in minimal fixture, so the offline test tier never touches the network.

@@ -8,8 +8,26 @@ PIPELINE_LABEL = "neuromuscular disease (CLASSIC_MULTIMINICORE_MYOPATHY)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neuromuscular disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Muscular dystrophy",
+    "Abnormally high-pitched voice",
+    "Axial muscle weakness",
+    "Delayed gross motor development",
+    "Failure to thrive",
+    "Generalized amyotrophy",
+    "Generalized hypotonia",
+    "High palate",
+    "Increased muscle lipid content",
+    "Intermittent episodes of respiratory insufficiency due to muscle weakness",
+    "Limited neck flexion",
+    "Multiple joint contractures",
+    "Muscle fiber atrophy",
+    "Nocturnal hypoventilation",
+    "Poor head control",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

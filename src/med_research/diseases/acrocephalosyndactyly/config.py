@@ -8,8 +8,23 @@ PIPELINE_LABEL = "acrocephalosyndactyly (ACROCEPHALOSYNDACTYLY)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of acrocephalosyndactyly
-SYMPTOMS = []
+SYMPTOMS = [
+    "Cloverleaf skull",
+    "Ectopic anus",
+    "Coronal craniosynostosis",
+    "Toe syndactyly",
+    "Mandibular prognathia",
+    "Acne",
+    "Hearing impairment",
+    "Broad distal hallux",
+    "Abnormal pelvic girdle bone morphology",
+    "Frontal bossing",
+    "Overriding aorta",
+    "3-4 toe cutaneous syndactyly",
+    "Pyloric stenosis",
+    "Elbow ankylosis",
+    "Breast carcinoma",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

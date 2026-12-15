@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care.",
+    "results": {"skip": 0, "limit": 4, "total": 4}
+  },
+  "results": [
+    {
+      "id": "label-sle",
+      "set_id": "set-sle",
+      "effective_time": "20240101",
+      "indications_and_usage": [
+        "For the treatment of systemic lupus erythematosus in adults."
+      ],
+      "openfda": {
+        "generic_name": ["HYDROXYCHLOROQUINE SULFATE"],
+        "brand_name": ["PLAQUENIL"]
+      }
+    },
+    {
+      "id": "label-gout",
+      "set_id": "set-gout",
+      "indications_and_usage": ["Indicated for the management of gout."],
+      "openfda": {"generic_name": ["ALLOPURINOL"]}
+    },
+    {
+      "id": "label-xref",
+      "set_id": "set-xref",
+      "indications_and_usage": [
+        "Indicated for a disorder catalogued as OMIM:152700 in the reference database."
+      ],
+      "openfda": {"brand_name": ["XREFDRUG"]}
+    },
+    {
+      "id": "label-unmapped",
+      "set_id": "set-unmapped",
+      "indications_and_usage": ["For the treatment of an unlisted syndrome."],
+      "openfda": {"generic_name": ["MYSTERYDRUG"]}
+    }
+  ]
+}

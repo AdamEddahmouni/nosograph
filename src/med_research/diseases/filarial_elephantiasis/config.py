@@ -8,8 +8,26 @@ PIPELINE_LABEL = "filarial elephantiasis (FILARIAL_ELEPHANTIASIS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of filarial elephantiasis
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormality of the lymphatic system",
+    "Lymphadenopathy",
+    "Lymphedema",
+    "Predominantly lower limb lymphedema",
+    "Circulating immune complexes",
+    "Fatigue",
+    "Hypereosinophilia",
+    "Hyperkeratosis",
+    "Hyperpigmentation of the skin",
+    "Lymphadenitis",
+    "Pain",
+    "Abnormal lung morphology",
+    "Abnormality of the kidney",
+    "Abnormality of the scrotum",
+    "Cough",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

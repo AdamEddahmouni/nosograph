@@ -8,8 +8,26 @@ PIPELINE_LABEL = "neuromuscular disease (CONGENITAL_MYASTHENIC_SYNDROMES)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of neuromuscular disease
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Dysphagia",
+    "Fatigable weakness",
+    "Feeding difficulties",
+    "Frontalis muscle weakness",
+    "Intermittent episodes of respiratory insufficiency due to muscle weakness",
+    "Neck muscle weakness",
+    "Poor suck",
+    "Proximal muscle weakness",
+    "Ptosis",
+    "Sudden episodic apnea",
+    "Apneic episodes precipitated by illness, fatigue, stress",
+    "Arthrogryposis multiplex congenita",
+    "Ataxia",
+    "Bulbar palsy",
+    "Central sleep apnea",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

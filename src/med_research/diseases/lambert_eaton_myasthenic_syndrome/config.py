@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Lambert-Eaton myasthenic syndrome (LAMBERT_EATON_MYASTHENIC_SY
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Lambert-Eaton myasthenic syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal autonomic nervous system physiology",
+    "Calcium channel antibody positivity",
+    "EMG: decremental response of compound muscle action potential to repetitive nerve stimulation",
+    "EMG: repetitive nerve stimulation abnormality",
+    "Progressive proximal muscle weakness",
+    "Reduced tendon reflexes",
+    "Xerostomia",
+    "Abnormality of the orbital region",
+    "Anti-P/Q-type VGCC antibody positivity",
+    "Bulbar signs",
+    "Constipation",
+    "Impotence",
+    "Small cell lung carcinoma",
+    "Hypohidrosis",
+    "Keratoconjunctivitis sicca",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

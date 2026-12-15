@@ -1,0 +1,40 @@
+{
+  "relationships": [
+    {
+      "source": "CHEMBL465",
+      "target": "Tracheal Carcinoma (TRACHEAL_CARCINOMA)",
+      "type": "TREATS",
+      "description": "DRONABINOL is phase 4 / marketed for Tracheal Carcinoma (TRACHEAL_CARCINOMA)."
+    },
+    {
+      "source": "PLAT",
+      "target": "coagulation",
+      "type": "PARTICIPATES_IN",
+      "description": "PLAT is a component of the Coagulation Cascade pathway."
+    },
+    {
+      "source": "KRAS",
+      "target": "mapk-erk",
+      "type": "PARTICIPATES_IN",
+      "description": "KRAS is a component of the MAPK / ERK Signaling pathway."
+    },
+    {
+      "source": "PLAT",
+      "target": "tcr-signaling",
+      "type": "PARTICIPATES_IN",
+      "description": "PLAT is a component of the T Cell Receptor Signaling pathway."
+    },
+    {
+      "source": "KRAS",
+      "target": "Tracheal Carcinoma (TRACHEAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "KRAS is associated with Tracheal Carcinoma (TRACHEAL_CARCINOMA). Open Targets association score 0.18"
+    },
+    {
+      "source": "PLAT",
+      "target": "Tracheal Carcinoma (TRACHEAL_CARCINOMA)",
+      "type": "ASSOCIATED_WITH",
+      "description": "PLAT is associated with Tracheal Carcinoma (TRACHEAL_CARCINOMA). Open Targets association score 0.00"
+    }
+  ]
+}

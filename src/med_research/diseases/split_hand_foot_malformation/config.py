@@ -8,8 +8,23 @@ PIPELINE_LABEL = "split hand-foot malformation (SPLIT_HAND_FOOT_MALFORMATION)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of split hand-foot malformation
-SYMPTOMS = []
+SYMPTOMS = [
+    "Bone marrow maturation arrest",
+    "Infantile onset",
+    "Death in infancy",
+    "Posteriorly rotated ears",
+    "Neutrophil nuclear clefts",
+    "Intractable diarrhea",
+    "MONDO_0001475",
+    "MONDO_0021004",
+    "Hyperextensible skin",
+    "Absent neutrophil specific granules",
+    "Recurrent otitis media",
+    "Low neutrophil alkaline phosphatase",
+    "Congenital onset",
+    "Failure to thrive",
+    "Amelogenesis imperfecta",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

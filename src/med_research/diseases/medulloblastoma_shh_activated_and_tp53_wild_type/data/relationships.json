@@ -1,0 +1,22 @@
+{
+  "relationships": [
+    {
+      "source": "BRCA2",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "BRCA2 is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "MUTYH",
+      "target": "medulloblastoma SHH activated and TP53 wild-type (MEDULLOBLASTOMA_SHH_ACTIVATED_AND_TP53_WILD_TYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "MUTYH is associated with medulloblastoma SHH activated and TP53 wild-type (MEDULLOBLASTOMA_SHH_ACTIVATED_AND_TP53_WILD_TYPE). Open Targets association score 0.41"
+    },
+    {
+      "source": "BRCA2",
+      "target": "medulloblastoma SHH activated and TP53 wild-type (MEDULLOBLASTOMA_SHH_ACTIVATED_AND_TP53_WILD_TYPE)",
+      "type": "ASSOCIATED_WITH",
+      "description": "BRCA2 is associated with medulloblastoma SHH activated and TP53 wild-type (MEDULLOBLASTOMA_SHH_ACTIVATED_AND_TP53_WILD_TYPE). Open Targets association score 0.12"
+    }
+  ]
+}

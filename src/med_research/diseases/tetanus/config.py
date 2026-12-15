@@ -8,8 +8,26 @@ PIPELINE_LABEL = "tetanus (TETANUS)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of tetanus
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Dysphagia",
+    "Muscle stiffness",
+    "Opisthotonus",
+    "Risus sardonicus",
+    "Trismus",
+    "Fever",
+    "Humoral immunodeficiency",
+    "Hypertonia",
+    "Intermittent painful muscle spasms",
+    "Localized skin lesion",
+    "Rigidity",
+    "Stiff neck",
+    "Tachycardia",
+    "Abdominal pain",
+    "Abnormal autonomic nervous system physiology",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

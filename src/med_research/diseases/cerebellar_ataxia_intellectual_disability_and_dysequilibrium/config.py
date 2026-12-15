@@ -8,8 +8,23 @@ PIPELINE_LABEL = "cerebellar ataxia, intellectual disability, and dysequilibrium
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of cerebellar ataxia, intellectual disability, and dysequilibrium
-SYMPTOMS = []
+SYMPTOMS = [
+    "Short foot",
+    "Strabismus",
+    "Dysarthria",
+    "Dysdiadochokinesis",
+    "Dysmetria",
+    "Gaze-evoked nystagmus",
+    "Ataxia",
+    "Delayed speech and language development",
+    "Pachygyria",
+    "MONDO_0005129",
+    "Hyporeflexia",
+    "Intention tremor",
+    "Coarse facial features",
+    "Hypoplasia of the corpus callosum",
+    "Atrophy of the dentate nucleus",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

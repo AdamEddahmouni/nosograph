@@ -8,8 +8,23 @@ PIPELINE_LABEL = "Cernunnos-XLF deficiency (CERNUNNOS_XLF_DEFICIENCY)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Cernunnos-XLF deficiency
-SYMPTOMS = []
+SYMPTOMS = [
+    "Decreased total T cell count",
+    "Small for gestational age",
+    "Increased circulating IgM concentration",
+    "Pleural thickening",
+    "Thrombocytopenia",
+    "Increased memory T cell proportion",
+    "Splenomegaly",
+    "MONDO_0003783",
+    "Immunodeficiency",
+    "Decreased circulating IgA concentration",
+    "Intermittent diarrhea",
+    "Failure to thrive",
+    "Otitis media with effusion",
+    "Methicillin-resistant Staphylococcus aureus infection",
+    "Increased naive CD4+ T cell proportion",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

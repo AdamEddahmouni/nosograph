@@ -8,8 +8,26 @@ PIPELINE_LABEL = "Susac Syndrome (SUSAC_SYNDROME)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of Susac Syndrome
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Headache",
+    "Abnormal corpus callosum morphology",
+    "Cognitive impairment",
+    "Confusion",
+    "Generalized hypotonia",
+    "Sensorineural hearing impairment",
+    "Visual loss",
+    "Abnormal emotion/affect behavior",
+    "Abnormality of eye movement",
+    "Apathy",
+    "Atypical behavior",
+    "Diplopia",
+    "Dysarthria",
+    "Gait ataxia",
+    "Lethargy",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

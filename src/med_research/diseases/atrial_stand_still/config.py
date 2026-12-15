@@ -8,8 +8,26 @@ PIPELINE_LABEL = "genetic disorder (ATRIAL_STAND_STILL)"
 DEFAULT_SAMPLE_SIZE = 50
 
 # ── Symptoms (used by adverse_events/profiler.py) ────────────────────────
-# TODO: add the clinical symptoms of genetic disorder
-SYMPTOMS = []
+# Source: Orphanet HPO phenotype annotations (en_product4.xml).
+# Attribution: Orphanet (https://www.orphadata.com/); license CC-BY-4.0.
+# Phenotype labels are reproduced verbatim from Orphanet HPO annotations.
+SYMPTOMS = [
+    "Abnormal P wave",
+    "Atrial standstill",
+    "Cardiac conduction abnormality",
+    "Palpitations",
+    "Ventricular escape rhythm",
+    "Abnormal heart morphology",
+    "Arrhythmia",
+    "Dyspnea",
+    "Fatigue",
+    "Increased circulating troponin T concentration",
+    "Left ventricular noncompaction",
+    "Muscular dystrophy",
+    "Postexertional malaise",
+    "Reduced left ventricular ejection fraction",
+    "Right bundle branch block",
+]
 
 # ── Literature Mining ────────────────────────────────────────────────────
 PUBMED_QUERIES = [

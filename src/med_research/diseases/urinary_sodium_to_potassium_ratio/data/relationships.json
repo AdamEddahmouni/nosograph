@@ -1,0 +1,34 @@
+{
+  "relationships": [
+    {
+      "source": "ATRAID",
+      "target": "dna-repair",
+      "type": "PARTICIPATES_IN",
+      "description": "ATRAID is a component of the DNA Repair pathway."
+    },
+    {
+      "source": "GCKR",
+      "target": "glucose-metabolism",
+      "type": "PARTICIPATES_IN",
+      "description": "GCKR is a component of the Glucose Metabolism / Insulin Secretion pathway."
+    },
+    {
+      "source": "ATRAID",
+      "target": "urinary sodium to potassium ratio (URINARY_SODIUM_TO_POTASSIUM_RATIO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "ATRAID is associated with urinary sodium to potassium ratio (URINARY_SODIUM_TO_POTASSIUM_RATIO). Open Targets association score 0.27"
+    },
+    {
+      "source": "GCKR",
+      "target": "urinary sodium to potassium ratio (URINARY_SODIUM_TO_POTASSIUM_RATIO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "GCKR is associated with urinary sodium to potassium ratio (URINARY_SODIUM_TO_POTASSIUM_RATIO). Open Targets association score 0.24"
+    },
+    {
+      "source": "SNX17",
+      "target": "urinary sodium to potassium ratio (URINARY_SODIUM_TO_POTASSIUM_RATIO)",
+      "type": "ASSOCIATED_WITH",
+      "description": "SNX17 is associated with urinary sodium to potassium ratio (URINARY_SODIUM_TO_POTASSIUM_RATIO). Open Targets association score 0.08"
+    }
+  ]
+}
