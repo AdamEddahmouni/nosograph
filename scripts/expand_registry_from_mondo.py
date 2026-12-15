@@ -1,11 +1,11 @@
 #!/usr/bin/env python
 """Append evidence-backed MONDO diseases to the curated registry.
 
-The registry now covers every Open Targets disease id from the local 25.03
-release. The next source is MONDO itself: the local biomedical store holds
-36,082 MONDO terms. Adding all of them would create empty shells, so this script
-admits only non-obsolete terms that already have HPOA phenotype claims in the
-store (and are not already present by id or name).
+The registry now covers every Open Targets disease id from the local release. The
+next source is MONDO itself: the local biomedical store holds 36,082 MONDO terms.
+Adding all of them would create empty shells, so this script admits only
+non-obsolete terms that already have evidence - HPOA phenotype claims or Orphanet
+phenotype annotations - and are not already present by id or name.
 
 Bounded and reversible: ``--dry-run`` reports, ``--limit`` caps a batch.
 
@@ -31,7 +31,7 @@ from med_research.diseases.scaffold import (
 REPO_ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_STORE = REPO_ROOT / "data" / "biomedical.sqlite3"
 DEFAULT_REGISTRY = REPO_ROOT / "src" / "med_research" / "diseases" / "disease_registry.json"
-RESOLUTION_SOURCE = "mondo_store_with_hpoa_evidence"
+RESOLUTION_SOURCE = "mondo_store_with_evidence"
 
 
 def _name_key(value: object) -> str:
@@ -67,12 +67,30 @@ def collect_candidates(store_path: Path) -> list[dict[str, str]]:
                 "select distinct subject_curie from claims where predicate = 'HAS_PHENOTYPE'"
             )
         }
+        orphanet_subjects: set[str] = set()
+        try:
+            from med_research.diseases.orphanet import load_orphanet_phenotypes
+
+            disorders = load_orphanet_phenotypes()
+            if disorders:
+                for mondo, orpha in connection.execute(
+                    "SELECT m.subject_curie, m.object_curie FROM entity_mappings m "
+                    "JOIN resource_snapshots s ON s.id = m.snapshot_id "
+                    "WHERE s.resource_name = 'mondo' AND m.subject_curie LIKE 'MONDO:%' "
+                    "AND m.object_curie LIKE 'ORPHANET:%'"
+                ):
+                    if str(orpha).split(":", 1)[1] in disorders:
+                        orphanet_subjects.add(str(mondo))
+        except Exception:  # noqa: BLE001 - Orphanet is an optional enrichment
+            orphanet_subjects = set()
     finally:
         connection.close()
 
     candidates: list[dict[str, str]] = []
     for curie, (label, obsolete) in latest.items():
-        if obsolete or curie in known_ids or curie not in phenotype_subjects:
+        if obsolete or curie in known_ids:
+            continue
+        if curie not in phenotype_subjects and curie not in orphanet_subjects:
             continue
         name = label.strip()
         key = _name_key(name)
