@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 480" role="img" aria-labelledby="title desc">
+  <title id="title">NosoGraph - Disease Intelligence. Connected.</title>
+  <desc id="desc">The NosoGraph mark beside the wordmark, with a connected evidence trace from disease to claim, evidence, provenance and source.</desc>
+  <defs>
+    <linearGradient id="ng-gradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#19D2C7"/>
+      <stop offset="0.52" stop-color="#2F86FF"/>
+      <stop offset="1" stop-color="#7252F4"/>
+    </linearGradient>
+    <pattern id="ng-dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.5" fill="#2F86FF" opacity=".16"/>
+    </pattern>
+  </defs>
+
+  <rect width="1440" height="480" fill="#08142D"/>
+  <rect x="820" width="620" height="480" fill="url(#ng-dots)"/>
+
+  <!-- Mark -->
+  <g transform="translate(96 116) scale(1.5)"><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 16 V104" stroke="#19D2C7" stroke-width="5"/>
+    <path d="M104 24 V104" stroke="url(#ng-gradient)" stroke-width="4"/>
+    <path d="M24 16 L68 60 L104 104" stroke="url(#ng-gradient)" stroke-width="7"/>
+    <path d="M24 56 L48 80 L68 60" stroke="#2F86FF" stroke-width="3"/>
+    <path d="M24 104 L48 80 L104 24" stroke="#2F86FF" stroke-width="3"/>
+    <path d="M24 56 L68 60" stroke="url(#ng-gradient)" stroke-width="3"/>
+    <path d="M48 80 L104 104" stroke="#7252F4" stroke-width="3"/>
+    <circle cx="24" cy="16" r="11" fill="#19D2C7" stroke="none"/>
+    <circle cx="24" cy="56" r="6" fill="none" stroke="#19D2C7" stroke-width="3"/>
+    <circle cx="24" cy="104" r="8" fill="none" stroke="#19D2C7" stroke-width="4"/>
+    <circle cx="68" cy="60" r="10" fill="#2F86FF" stroke="none"/>
+    <circle cx="48" cy="80" r="6" fill="none" stroke="#2F86FF" stroke-width="3"/>
+    <circle cx="104" cy="24" r="8" fill="none" stroke="#2F86FF" stroke-width="4"/>
+    <circle cx="104" cy="104" r="13" fill="#7252F4" stroke="none"/>
+  </g></g>
+
+  <!-- Wordmark and copy -->
+  <text x="330" y="238" font-family="Sora, Inter, Arial, sans-serif" font-size="92" font-weight="300" letter-spacing="-1.6" fill="#F8FBFF">Noso<tspan fill="url(#ng-gradient)">Graph</tspan></text>
+  <text x="334" y="292" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="5.6" fill="#DCE4EF">DISEASE INTELLIGENCE. <tspan fill="#19D2C7">CONNECTED.</tspan></text>
+  <text x="334" y="336" font-family="Inter, Arial, sans-serif" font-size="19" fill="#A9B8CE">Open-source research software for connected biomedical discovery.</text>
+  <text x="334" y="388" font-family="JetBrains Mono, Consolas, monospace" font-size="12.5" letter-spacing="1.5" fill="#73819A">APACHE-2.0 · RESEARCH USE ONLY · LOCAL-FIRST · v0.3.0</text>
+
+  <!-- Evidence trace -->
+  <g fill="none" stroke="url(#ng-gradient)" stroke-width="2">
+    <path d="M900 196 L1036 132 L1172 196"/>
+    <path d="M1172 196 L1118 306 L1272 322"/>
+    <path d="M1036 132 L1272 322" opacity=".35"/>
+  </g>
+
+  <g stroke-linecap="round">
+    <g transform="translate(900 196)">
+      <circle r="12" fill="#08142D" stroke="#19D2C7" stroke-width="3"/>
+      <circle r="4" fill="#19D2C7"/>
+    </g>
+    <g transform="translate(1036 132)">
+      <circle r="12" fill="#08142D" stroke="#2F86FF" stroke-width="3"/>
+      <circle r="4" fill="#2F86FF"/>
+    </g>
+    <g transform="translate(1172 196)">
+      <circle r="12" fill="#08142D" stroke="#7252F4" stroke-width="3"/>
+      <circle r="4" fill="#7252F4"/>
+    </g>
+    <g transform="translate(1118 306)">
+      <circle r="10" fill="#08142D" stroke="#A892FF" stroke-width="2.5"/>
+      <circle r="3.5" fill="#A892FF"/>
+    </g>
+    <g transform="translate(1272 322)">
+      <circle r="10" fill="#08142D" stroke="#A9B8CE" stroke-width="2.5"/>
+      <circle r="3.5" fill="#A9B8CE"/>
+    </g>
+  </g>
+
+  <g font-family="JetBrains Mono, Consolas, monospace" font-size="11.5" letter-spacing="1.4" fill="#A9B8CE" text-anchor="middle">
+    <text x="900" y="238">DISEASE</text>
+    <text x="900" y="254" fill="#73819A" font-size="10">MONDO:0007915</text>
+    <text x="1036" y="110">CLAIM</text>
+    <text x="1036" y="126" fill="#73819A" font-size="10">associated_with</text>
+    <text x="1172" y="238">EVIDENCE</text>
+    <text x="1172" y="254" fill="#73819A" font-size="10">SUPPORTS</text>
+    <text x="1118" y="336">PROVENANCE</text>
+    <text x="1272" y="352">SOURCE</text>
+  </g>
+</svg>

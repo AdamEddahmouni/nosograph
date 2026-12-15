@@ -1,19 +1,11 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/brand/logo-dark.svg">
-    <img src="docs/assets/brand/logo-light.svg" alt="NosoGraph — Disease Intelligence. Connected." width="620">
-  </picture>
-</p>
-
-<p align="center"><strong>Disease Intelligence. Connected.</strong></p>
-
-<p align="center">
-  Open-source research software for connecting disease knowledge, evidence, and provenance across biomedical sources.
+  <img src="docs/assets/brand/hero-readme.svg" alt="NosoGraph - Disease Intelligence. Connected. Disease context connected to claims, evidence, provenance and sources." width="100%">
 </p>
 
 <p align="center">
-  <a href="https://adameddahmouni.github.io/nosograph/"><strong>Explore the documentation</strong></a>
+  <a href="https://adameddahmouni.github.io/nosograph/"><strong>Documentation</strong></a>
   · <a href="#quick-start">Run locally</a>
+  · <a href="docs/project/roadmap.md">Roadmap</a>
   · <a href="CONTRIBUTING.md">Contribute</a>
 </p>
 
