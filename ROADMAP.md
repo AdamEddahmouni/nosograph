@@ -4,7 +4,18 @@ Status key: **STABLE** | **BETA** | **EXPERIMENTAL** | **PROTOTYPE** | **PLANNED
 
 Use these labels honestly: **implemented** (code on `master`), **tested**, **CI-enforced**, **merge-blocking**, **documented**, **deployed**, **publicly available**. Related code existing is not “done.”
 
-## Current release (v0.2.1 — stabilization)
+## Current release (v0.3.0 — beta gate preparation)
+
+Released 2026-12-07 (MINOR; public alpha). Included in v0.3.0:
+
+- [x] Tier-gated Atlas filters with explicit curation labels across the Atlas browser and disease picker (#139)
+- [x] Disease-level phenotype evidence export, evidence-coverage inspection, identifier audits, evidence-density gates, MONDO/HPOA sync-source registration, and RA ClinVar provenance (#134)
+- [x] Local demo safety package: snapshot-backed `DEMO_MODE`, the `demo` CLI, and the Compose demo profile (#109)
+- [x] Public documentation website redesign and visual-system revamp (#54, `005d447c4`)
+- [x] mypy ratchet expanded to 295 files; all tracked runtime modules outside the generated scaffold registry type-check (#115)
+- [x] chromadb CVEs and code-scanning alerts resolved; certifi/Pillow/urllib3 advisories remediated (#97, #120, #132)
+
+## Previous release (v0.2.1 — stabilization)
 
 Included in v0.2.1 (2026-08-22; backward-compatible stabilization patch):
 
@@ -44,7 +55,7 @@ Shipped in v2.3.0 (2026-08-21):
 
 Internal assessment: [Post-v2.3 roadmap assessment](docs/audits/post-v2.3-roadmap-assessment.md) · Engineering plan: [P2 master plan](docs/roadmaps/p2-master-plan.md) · Current sprint: [December 2026 sprint plan](docs/roadmaps/sprint-2026-12-plan.md)
 
-Backlog reconciliation (2026-11-30, `master` `271bdca73`): PR #134 merged and PR #116 was auto-closed by that merge. Issues #33, #55, #59, #61, #64, #65, #67, and #69 are closed with code/commit evidence; #62, #63, #70, and #71 are partially landed and remain open pending their full acceptance criteria. See the reconciliation note on [issue #96](https://github.com/AdamEddahmouni/nosograph/issues/96). Published package version remains 0.2.1.
+Backlog reconciliation (2026-11-30, `master` `271bdca73`): PR #134 merged and PR #116 was auto-closed by that merge. Issues #33, #55, #59, #61, #64, #65, #67, and #69 are closed with code/commit evidence; #62, #63, #70, and #71 are partially landed and remain open pending their full acceptance criteria. See the reconciliation note on [issue #96](https://github.com/AdamEddahmouni/nosograph/issues/96). Current repository version is 0.3.0 (v0.3.0 released 2026-12-07); nothing is published to PyPI yet.
 
 ---
 
@@ -97,7 +108,7 @@ Backlog reconciliation (2026-11-30, `master` `271bdca73`): PR #134 merged and PR
 | mypy ratchet | **Implemented, CI-enforced, and merge-blocking** via the `Tests` aggregator `needs:` list (`make typecheck` job, strict Makefile file-list). Not a separate ruleset required check; required PR approvals remain **0**. Issue #55 tracker may still be open. |
 | Automated SPDX license report in CI | **Completed and CI-enforced** (security job, required by `Tests` aggregator). GitHub issue #59 may still be open as a tracker leftover. |
 | PyPI publish workflow | PLANNED (#60). Neither `med-research` nor `nosograph` is published. |
-| CodeQL | GitHub default/dynamic scanning has been observed to run; **no workflow file in this repo**. Not a ruleset required check. Scope was not verified via admin API in this environment (403). |
+| CodeQL | Explicit `.github/workflows/codeql.yml` (python + javascript-typescript) merged in #175 after default setup was disabled; green on its PR and two consecutive `master` pushes. Not a ruleset required check. |
 | Secret scanning / push protection | Documented as enabled in maintainer notes. **Not re-verified** here (GitHub API returned null / 403). Not changed. |
 | Required PR approvals | Ruleset `master protection` requires **0** approvals (not 1). Docs below match the ruleset; repository settings were **not** changed. |
 

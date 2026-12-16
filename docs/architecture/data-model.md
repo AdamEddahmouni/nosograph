@@ -23,13 +23,14 @@ Optional: `adverse_events.json`, `scores.py`, expression overlays in config.
 
 ## Validation contract
 
-`Disease.validate()` returns per-field status (`ok`, `missing`, `invalid`). Strict mode (`disease validate --strict`) gates L2 readiness.
+`Disease.validate()` returns per-field status (`ok`, `empty`, `missing`, or `invalid: <message>`). Strict mode (`disease validate --strict`) gates L2 readiness.
 
-Required config fields for L2:
+Required config fields for L2 (`tier_model.CONFIG_FIELDS`):
 
 - `SYMPTOMS`, `PUBMED_QUERIES`, `TRIAL_QUERY`, `GWAS_SEARCH_TERMS`
 - `CAR_T_SCORES`, `DRUG_SAFETY_RISK` (when drugs exist)
-- `SCREENING_PROFILE` (via populate script)
+
+`SCREENING_PROFILE` is populated by `scripts/populate_disease_configs.py` but is not part of the strict L2 gate.
 
 ## Readiness tiers
 
@@ -50,7 +51,7 @@ SQLite database (default `data/biomedical.sqlite3`):
 |--------|-------------|
 | `entities` | Ontology terms (MONDO, HP, GO, …) |
 | `claims` | Typed assertions (e.g., HAS_PHENOTYPE) |
-| `evidence` | Supporting evidence records |
+| `claim_evidence` | Supporting evidence records linked to claims |
 | `resource_snapshots` | Import provenance |
 
 Import adapters: `biomed/imports/`.
@@ -59,7 +60,7 @@ Import adapters: `biomed/imports/`.
 
 SQLite (default `data/evidence_workspace.sqlite3`):
 
-- Saved dossiers, comparison history, alerts
+- Saved workspace dossiers, alerts, notification settings, deliveries, and reviews (Compare V2 history lives in the biomedical store's research runs)
 - Session-scoped researcher auth
 
 ## Runtime vs versioned data
@@ -71,9 +72,9 @@ SQLite (default `data/evidence_workspace.sqlite3`):
 | Workspace DB | `data/evidence_workspace.sqlite3` | No |
 | Batch reports | `data/reports/` | Partial |
 
-## Corpus statistics (v0.2.1 snapshot)
+## Corpus statistics (current public snapshot)
 
-- **10,404** discoverable modules — broad registry coverage, not equivalent to curation depth (see [coverage](../data/coverage.md))
-- **8** CI-validated curated diseases (original set)
+- **{{NG_REGISTRY_MODULES}}** discoverable modules — broad registry coverage, not equivalent to curation depth (see [coverage](../data/coverage.md))
+- **{{NG_CI_VALIDATED}}** CI-validated curated diseases (original set)
 - **{{NG_L2_STRICT_VALIDATED}}** strict L2-validated modules (n=500 sample)
 - **2** L3 curated literature consensus modules (n=500 sample; consensus membership is 23)

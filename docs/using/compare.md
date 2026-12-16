@@ -61,7 +61,7 @@ The JSON and Markdown exports are deterministic for the same canonical inputs an
 
 ## Compatibility and limits
 
-`POST /api/v1/nosograph/compare` is deprecated but retained for existing clients as a two-condition projection of Compare V2. The separate scored `POST /api/v1/comparisons` API remains distinct. Compare history UI, Workspace save, and CLI export are outside the current Compare workflow.
+`POST /api/v1/nosograph/compare` is deprecated but retained for existing clients as a two-condition projection of Compare V2. The separate scored `POST /api/v1/comparisons` API remains distinct. The Compare history UI and Workspace save are outside the current Compare workflow; the CLI does support export and history via `compare run --format`, `compare show`, and `compare history`.
 
 Compare can show differences in what is recorded, validated, or imported. It cannot determine diagnosis, severity, treatment choice, or causal mechanism from a comparison result.
 

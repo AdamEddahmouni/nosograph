@@ -68,11 +68,11 @@ each public fact.
 ## Check your work locally
 
 ```bash
-make commitlint     # validate every commit since the last release tag
-make release-plan   # preview the classification and next version (read-only)
+python scripts/check_commit_messages.py               # validate every commit since the last release tag
+python scripts/next_release.py --range v0.3.0..HEAD   # preview the classification and next version (read-only)
 ```
 
-Both commands work offline. `make release-plan` mirrors the release configuration, so it
+Both commands work offline. `scripts/next_release.py` mirrors the release configuration, so it
 answers "is this none, patch, minor, or major?" without a token or a network call.
 
 The same commit check runs on pull requests as an **advisory** CI job: it annotates
@@ -96,8 +96,8 @@ a release by itself.
 ## Version numbers
 
 Versions follow [Semantic Versioning](https://semver.org/) as
-`MAJOR.MINOR.PATCH`, tagged `vMAJOR.MINOR.PATCH` (`v0.2.1`). Prereleases use the standard
-identifiers — `0.3.0-alpha.1`, `0.3.0-beta.1`, `0.3.0-rc.1` — and are published as GitHub
+`MAJOR.MINOR.PATCH`, tagged `vMAJOR.MINOR.PATCH` (`v0.3.0`). Prereleases use the standard
+identifiers — `0.4.0-alpha.1`, `0.4.0-beta.1`, `0.4.0-rc.1` — and are published as GitHub
 pre-releases.
 
 `pyproject.toml` is the source of truth for the version. Every other metadata file is

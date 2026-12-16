@@ -45,9 +45,10 @@ nosograph disease validate sle --strict
 make ci-local
 ```
 
-Documentation validation:
+Documentation validation (`mkdocs` lives in `requirements-docs.txt`, not the dev lock):
 
 ```bash
+python -m pip install -r requirements-docs.txt
 .venv/Scripts/python.exe -m mkdocs build --strict
 ```
 

@@ -17,7 +17,7 @@ The FastAPI application is `med_research.web.main:app`. It serves the dashboard 
 python -m med_research.cli serve --host 127.0.0.1 --port 8000
 ```
 
-The CLI parser defaults are `--host 0.0.0.0` and `--port 8000`; explicit CLI values therefore take precedence when using `med-research serve`. The web application configuration also reads `HOST`, `PORT`, and `DEBUG` from the environment when the app is launched directly. `--reload` is honored only when `DEBUG=true`; otherwise the CLI logs a warning and starts without reload.
+The CLI parser defaults are `--host 0.0.0.0` and `--port` unset; `serve` binds `args.port or PORT`, so an explicit `--port` wins and otherwise the `PORT` environment variable applies (8000 when unset). The web application configuration also reads `HOST`, `PORT`, and `DEBUG` from the environment when the app is launched directly. `--reload` is honored only when `DEBUG=true`; otherwise the CLI logs a warning and starts without reload.
 
 Useful URLs:
 
@@ -36,8 +36,8 @@ Example response:
 ```json
 {
   "status": "ok",
-  "version": "0.2.1",
-  "timestamp": "2026-12-06T14:03:11.123456"
+  "version": "0.3.0",
+  "timestamp": "2026-12-16T12:00:00+00:00"
 }
 ```
 
@@ -122,7 +122,7 @@ The store is research-only public biomedical knowledge. It does not accept patie
 
 ### Universal biomedical API (`/api/v1`)
 
-Versioned read-only condition endpoints backed by the canonical biomedical store. Every response includes a `disclaimer` field with research-only language. Pagination defaults to `limit=50` (allowed range `1–200`). Hierarchy traversal accepts `depth` `0–3`.
+Versioned read-only condition endpoints backed by the canonical biomedical store. Paged and most top-level responses include a `disclaimer` field with research-only language (bare-list views such as analytics target lists and claim provenance/related do not). Pagination defaults to `limit=50` (allowed range `1–200`). Hierarchy traversal accepts `depth` `0–3`.
 
 | Method | Path | Purpose |
 |---|---|---|
@@ -145,6 +145,21 @@ Versioned read-only condition endpoints backed by the canonical biomedical store
 | GET | `/api/v1/analytics/subgraph/{curie}` | Multi-hop subgraph traversal around an entity CURIE (`max_hops` 1–4, `limit` 1–500) |
 | GET | `/api/v1/biomed/pathways` | Find claim paths between an entity pair (`max_depth` 1–5, `limit` 1–50) |
 | GET | `/api/v1/biomed/target-prioritization/{disease_curie}` | Rank targets for a disease by supporting/contradictory evidence and normalized centrality (`top_k` 1–50) |
+| POST | `/api/v1/nosograph/comparisons/preview` | Non-persisting Compare V2 preview across 2–5 conditions |
+| POST | `/api/v1/nosograph/comparisons/preview/export` | Deterministic JSON/Markdown export of a Compare preview (no run is saved) |
+| GET | `/api/v1/conditions/{curie}/knowledge-gaps` | Knowledge-gap report for one condition |
+| GET | `/api/v1/nosograph/knowledge-gaps` | Cohort-level knowledge-gap report |
+| GET | `/api/v1/conditions/{curie}/phenopacket` | Disease-level phenotype evidence bundle (EXPERIMENTAL; Phenopacket-aligned, not schema-conformant) |
+| GET | `/api/v1/conditions/{curie}/phenopacket/export` | Download the phenotype evidence bundle as JSON |
+| GET | `/api/v1/nosograph/phenopackets` | Phenotype evidence bundles for a condition cohort |
+| GET | `/api/v1/claims/{claim_id}/provenance` | Machine-readable provenance chain for a claim |
+| GET | `/api/v1/claims/{claim_id}/related` | Related claims sharing subject/object |
+| GET | `/api/v1/biomed/analytics/summary` | DuckDB summary statistics across the canonical knowledge store |
+| GET | `/api/v1/biomed/analytics/shared-mechanisms` | Shared pathways/genes and Jaccard similarity between two conditions |
+| GET | `/api/v1/biomed/analytics/subgraph` | Multi-hop neighborhood subgraph around a starting node |
+| GET | `/api/v1/biomed/analytics/matrix` | N×N cross-disease biological similarity matrix |
+| GET | `/api/v1/biomed/analytics/druggability` | Target druggability and evidence-predicate distributions |
+| GET | `/api/v1/biomed/structures/{target_identifier}` | 3D protein structure, AlphaFold pLDDT, domain boundaries, and binding pockets |
 
 #### Uninitialized store responses
 
@@ -346,9 +361,21 @@ All routes below are `GET` unless stated otherwise. Disease-query support is lis
 | `/api/cross-disease/similarity` | — | Disease similarity matrix. |
 | `/api/cross-disease/drugs` | `top` | Multi-disease drug rankings. |
 | `/api/cross-disease/modules` | `top_synergy` | Comparative module results. |
+| `/api/kg/multi-network` | `disease_id` | Multi-disease merged graph elements for the interactive Cytoscape.js explorer. |
+| `/api/demo_mode` | — | Public metadata describing the current demo boundary. |
+| `/api/system/evidence-coverage` | `disease` (repeatable), `tier`, `search`, `limit` 1–50, `offset` | Recorded evidence coverage for the diseases on screen. |
+| `/api/dossier/generate` | — | Generate an IND-ready dossier as PDF and Markdown. |
+| `/api/agent/chat` | JSON `ChatQueryRequest` | Interactive translational-biology and drug-discovery reasoning. |
+| `/api/agent/hypothesis/generate` | JSON `TargetHypothesisRequest` | Structured target hypothesis with multi-omics, pathway, and pharmacological synthesis. |
+| `/api/lead-opt/analyze` | JSON `SingleMoleculeRequest` | ADMET descriptors and lead-likeness for one molecule. |
+| `/api/lead-opt/batch-screen` | JSON `BatchMoleculesRequest` | Ranked ADMET screen across multiple molecules. |
+| `/api/matching/match` | JSON `PatientVectorInput` | Eligibility evaluation and ranked clinical-trial matches for a patient vector. |
+| `/api/matching/generate-cohort` | JSON `CohortGenerationRequest` | Synthetic patient vectors with clinical covariates for simulation. |
+| `/api/spatial/sample-data` | — | Synthetic Visium spot grid with tumor–immune margin expression. |
+| `/api/spatial/analyze` | JSON `SpatialAnalysisRequest` | Moran's I spatial clustering and ligand–receptor co-localization. |
 | `/api/system/diseases` | — | Discovered disease registry and counts (`Disease.list_all()`, currently 10,404). |
 | `/api/system/corpus-status` | — | Corpus readiness tier aggregate from latest batch report. |
-| `/api/system/modules` | `disease` (default `sle`) | Pipeline module catalog (registry module IDs, aliases, request schemas, contracts). |
+| `/api/system/modules` | `disease` (optional; defaults to the first CI-validated module on disk, currently `ad`; `disease_id` is a legacy alias) | Pipeline module catalog (registry module IDs, aliases, request schemas, contracts). |
 | `/api/ready` | — | Readiness check across Redis, Celery, workspace DB, and KG preload. |
 | `/api/stats` | `disease_id` where supported | Platform summary statistics (disease, modules, KG counts, coverage summary). |
 

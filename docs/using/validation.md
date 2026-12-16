@@ -1,5 +1,5 @@
 ---
-description: Validating disease modules with nosograph validate commands, and what the strict validation gate does and does not cover.
+description: Validating disease modules with nosograph disease validate commands, and what the strict validation gate does and does not cover.
 ---
 
 # Validation

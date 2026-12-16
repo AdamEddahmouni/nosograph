@@ -136,7 +136,8 @@ this payload.
 - **Disease-level, not individual-level.** Nothing here can be interpreted as an
   observation of a person.
 - **No FHIR/OMOP mapping and no PHI/EHR ingestion.** There is no persistence
-  layer, no API route and no CLI verb for this export yet.
+  layer for the export; it is available through the CLI (`biomed phenopacket`)
+  and the read-only `/api/v1` phenopacket routes.
 - **No frequency normalization.** A `frequency` string is passed through as
   supplied; denominators, ratios and HPO frequency terms are not validated.
 - **No ontology verification.** The export does not check that an HPO term is

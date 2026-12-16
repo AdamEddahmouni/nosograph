@@ -46,7 +46,7 @@ A run can have complete provenance while reporting `limited_coverage`.
 
 ## Package version note
 
-`package_version()` reads distribution metadata for `med-research`. After NosoGraph rebrand, display name may differ while import path remains `med_research`.
+`package_version()` returns the `med_research.__version__` constant (currently `0.3.0`); it does not read distribution metadata. After the NosoGraph rebrand, the display name may differ while the import path remains `med_research`.
 
 ## Limitations
 

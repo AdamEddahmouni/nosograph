@@ -7,7 +7,7 @@
 
 NosoVolution is the approved name for the proposed evolution of **NosoGraph**, an open-source biomedical research application. Its ambition is to connect scientific claims, provenance, mathematics, simulations, reproducible experiments, biomedical research methods, and cross-specialty discovery in a modular research environment.
 
-The **existing software** is NosoGraph v0.2.1 Public Alpha, with evidence exploration, traceable claims, local CLI/API workflows, and deterministic comparison of two to five conditions. The NosoVolution program is a **research and engineering roadmap**, not a claim that all future components exist.
+The **existing software** is NosoGraph v0.3.0 Public Alpha, with evidence exploration, traceable claims, local CLI/API workflows, and deterministic comparison of two to five conditions. The NosoVolution program is a **research and engineering roadmap**, not a claim that all future components exist.
 
 ### Program inventory (planning scope, not completed features)
 

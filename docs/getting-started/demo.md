@@ -26,7 +26,7 @@ Open http://127.0.0.1:8000/. This is a **local** read-only instance, not a produ
 
 With Docker Compose, use the **`demo`** profile (see [Docker](docker.md#read-only-demo-profile)).
 
-Operator details: [local demo operator notes](../deployment/local-demo-operator.md) (repository copy; not a claim of a public URL).
+Operator details: `docs/deployment/local-demo-operator.md` (repository copy; not a claim of a public URL).
 
 ## `DEMO_MODE` (opt-in, default off)
 
@@ -47,4 +47,4 @@ BIOMEDICAL_DB_PATH=data/biomedical.sqlite3
 
 ## Hosted demo (design only)
 
-See [public hosted demo](../deployment/public-demo.md) for snapshot-first **design** notes. A public URL requires explicit operator deploy and is **not** offered by merging code alone. Do not ship an open proxy.
+See `docs/deployment/public-demo.md` for snapshot-first **design** notes. A public URL requires explicit operator deploy and is **not** offered by merging code alone. Do not ship an open proxy.
