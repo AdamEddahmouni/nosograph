@@ -100,7 +100,7 @@ Evidence records support claims; they are not automatic proof. Supporting, contr
 | Reference modules | 6 |
 | CI-validated modules | 8 |
 | Registered pipeline adapters | 25 |
-| Offline tests selected in the v0.3.0 suite | 3,334 |
+| Offline tests selected at HEAD (snapshot) | 3,334 |
 
 Values come from [`docs/generated/public-status.yaml`](docs/generated/public-status.yaml). **Discoverable ≠ harvest JSON ≠ curation depth.** Most modules are Open Targets scaffolds. L2=88 and L3=2 are an n=500 alphabetical sample, not a full-corpus count; the consensus set is 23. L3 is a hand-curated **literature consensus**, not a computed expression analysis; per-gene study accessions are not recorded. The stale public figure 10,407 was discoverable (10,404) plus the 3-id blocklist (including a test-only fixture). Regenerate live counts with `python scripts/refresh_public_status.py`. See [coverage](docs/data/coverage.md).
 

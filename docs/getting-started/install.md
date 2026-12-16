@@ -53,9 +53,11 @@ The canonical product command is `nosograph`; the Python distribution remains `m
 
 ## Contributor setup
 
-For the repository's locked development environment and local gate:
+For the repository's locked development environment and local gate (create `.venv` first and install `uv` if you have not):
 
 ```bash
+uv venv
+pip install uv
 make venv-sync
 make ci-local
 ```

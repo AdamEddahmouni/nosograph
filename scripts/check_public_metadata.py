@@ -337,7 +337,7 @@ def main() -> None:
         ),
         "offline_tests": (
             "offline tests",
-            f"| Offline tests selected in the v{version} suite | "
+            f"| Offline tests selected at HEAD (snapshot) | "
             f"{int(_status_metric('offline_tests')):,} |",
         ),
         "registered_pipeline_adapters": (

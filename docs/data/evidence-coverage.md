@@ -165,7 +165,7 @@ The report schema identifier is `nosograph.evidence_coverage/1`.
 nosograph disease evidence-coverage
 
 # One module, written to JSON
-nosograph disease evidence-coverage --disease sle --json data/reports/sle_coverage.json
+nosograph disease evidence-coverage --disease sle --json --output data/reports/sle_coverage.json
 
 # A tier slice, deterministically sampled
 nosograph disease evidence-coverage --tier L2 --sample 200 --seed 0 \

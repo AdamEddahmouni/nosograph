@@ -17,7 +17,7 @@ Use the repository `CITATION.cff` for canonical software metadata. The current v
   author  = {Eddahmouni, Adam and NosoGraph contributors},
   year    = {2026},
   url     = {https://github.com/AdamEddahmouni/nosograph},
-  version = {0.2.1},
+  version = {0.3.0},
   doi     = {10.5281/zenodo.22055279}
 }
 ```

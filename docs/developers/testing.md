@@ -15,7 +15,7 @@ Use the repository's local gate before a contribution:
 make ci-local
 ```
 
-The release metadata records 2,445 offline tests selected in the v0.2.1 release suite. That number is a labeled snapshot, not a live collect-gate. Suite growth since v0.2.1 is new unit modules (DEMO_MODE, a11y, harvest, license SBOM, public-metadata, CSP), on the order of +34 tests; passed vs collected can differ by skips, so CI does not assert an exact live integer.
+The offline selection is a labeled snapshot, not a live collect-gate. At the v0.3.0 tag the release record measured 2,913 passed and 21 skipped; a re-collection at HEAD on 2026-12-15 selected 3,334 tests (152 deselected). Suite growth comes from new unit modules (DEMO_MODE, a11y, harvest, license SBOM, public-metadata, CSP, and post-release features). Passed vs collected can differ by skips, so CI does not assert an exact live integer.
 
 ## Test tiers
 
@@ -32,6 +32,7 @@ For a single pytest test, pass `-n 0` because the project config enables xdist b
 ## Documentation checks
 
 ```bash
+python -m pip install -r requirements-docs.txt   # mkdocs is not in the dev lock
 .venv/Scripts/python.exe -m mkdocs build --strict
 .venv/Scripts/python.exe scripts/check_public_fonts.py
 .venv/Scripts/python.exe scripts/check_public_metadata.py

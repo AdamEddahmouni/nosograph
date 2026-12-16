@@ -15,19 +15,19 @@ description: Why NosoGraph builds on standard biomedical ontologies — MONDO, H
 
 | Ontology | Use | Import module |
 |----------|-----|---------------|
-| MONDO | Disease identifiers | `biomed/imports/mondo` |
-| HPO | Phenotypes | `biomed/imports/hpo` |
-| HPOA | Phenotype associations | `biomed/imports/hpoa` |
-| GO | Biological processes | `biomed/imports/go` |
-| Reactome | Pathways | `biomed/imports/reactome` |
-| Uberon | Anatomy | `biomed/imports/uberon` |
-| ClinVar | Variants | `biomed/imports/clinvar` |
-| openFDA | Drug labels | `biomed/imports/openfda` |
+| MONDO | Disease identifiers | `biomed/imports/mondo.py` |
+| HPO | Phenotypes | `biomed/imports/hpo.py` |
+| HPOA | Phenotype associations | `biomed/imports/hpoa.py` |
+| GO | Biological processes | `biomed/imports/go_adapter.py` |
+| Reactome | Pathways | `biomed/imports/reactome_adapter.py` |
+| Uberon | Anatomy | `biomed/imports/uberon_adapter.py` |
+| ClinVar | Variants | `biomed/imports/clinvar_adapter.py` |
+| openFDA | Drug labels | `biomed/imports/openfda_adapter.py` |
 
 ## Disease module identifiers
 
 - Scaffold modules map to MONDO/EFO via Open Targets bulk harvest
-- Curated modules include `kg_node_id` and EFO/MONDO references in `profile.json`
+- Curated modules include `kg_node_id` in `profile.json`; EFO/MONDO alignment is recorded through identifiers and Open Targets mapping, not in `profile.json`
 - Slug (`disease_id`) is the stable internal key — not always equal to MONDO label
 
 ## Interoperability status

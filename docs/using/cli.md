@@ -17,8 +17,11 @@ Task-oriented groups:
 |------|----------|
 | Explore / list | `diseases`, `modules` |
 | Validate | `disease validate`, `disease validate-batch`, `disease coverage`, `disease corpus-status` |
-| Sources | `biomed sync`, `biomed init` |
-| Analyze | pipeline subcommands (`kg`, `repurpose`, …) |
+| Compare | `compare run` (preview by default; `--save` persists), `compare show`, `compare history` |
+| Workspace | `workspace`, `workspace-migrate` |
+| Sources / data | `biomed init`, `biomed import`, `biomed snapshots`, `biomed sync`, `biomed phenopacket`, `biomed migrate`, `biomed compare`, `biomed analytics`, `live` |
+| Analyze | module commands (`kg`, `repurpose`, `screening`, `network`, `admet`, `crispr`, `structure-3d`, …) and `run-all` |
+| Demo / operations | `demo build`, `demo serve`, `cache`, `test` |
 | Web | `serve` |
 
 Use `nosograph <command> --help` for flags. Compatibility notes stay below the primary flow: Python import remains `med_research`.

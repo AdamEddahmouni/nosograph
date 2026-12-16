@@ -112,8 +112,9 @@ Cloud Run, App Runner) needs no Dockerfile override. Bind the host publish to
 loopback when the instance is not meant to be reachable beyond the machine.
 
 Do not set `PORT` in `.env` for Compose *and* pass a different `--port` to the
-CLI at the same time; the environment value wins and the mismatch is a common
-source of "container is healthy but nothing answers on my expected port".
+CLI at the same time; an explicit `--port` wins over `PORT` (the CLI resolves
+`args.port or PORT`), and the mismatch is a common source of "container is
+healthy but nothing answers on my expected port".
 
 ## Health and readiness probes
 

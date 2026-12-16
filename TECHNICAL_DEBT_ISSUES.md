@@ -1,11 +1,15 @@
 # Technical Debt — Active Backlog & Historical Audit
 
-## Active backlog (prioritized 2026-08-22, v0.2.1)
+## Active backlog (prioritized 2026-08-22; reconciled 2026-12-15 for v0.3.0)
 
 This is the current open work queue. Everything below the divider is the preserved
 2026-07-25 audit plus its dated resolution notes; resolved findings there are
 historical records, not open defects. Deferred work must not be described as
-fixed by v0.2.1.
+fixed by a release that did not include it.
+
+Version note (2026-12-15): the repository is now **v0.3.0** (released 2026-12-07).
+Statements inside resolved entries that "the published package version remains
+0.2.1" were true when written; nothing has ever been published to PyPI (see A6).
 
 Reconciliation (2026-11-30, `master` `271bdca73`): A1 and A5 were already resolved via
 PR #102/#115; A7 is now resolved on `master` (commit `fada676cf`, tier-scoped validation).
@@ -29,21 +33,21 @@ A2 (httpx2), A3 (SHAP/Matplotlib), A4 (UTC utility), and A6 (PyPI publishing) re
 - **Impact/rationale:** Every web test emits `StarletteDeprecationWarning: Using 'httpx' with 'starlette.testclient' is deprecated; install 'httpx2' instead.` When the compatibility window closes, the whole API test tier breaks at once.
 - **Evidence:** Warning originates from `.venv/Lib/site-packages/fastapi/testclient.py:1` on every pytest run that imports `fastapi.testclient` (visible in the v0.2.1 verification warning summary).
 - **Acceptance criteria:** Dependency-family migration executed behind a tested upgrade: locks regenerated, full offline + integration tiers green, zero TestClient deprecation warnings, no warning filters added to hide it.
-- **Recommended release target:** v0.3.0.
+- **Recommended release target:** next minor release after v0.3.0 (not shipped in v0.3.0).
 
 ### A3. Resolve SHAP/Matplotlib deprecated color-map usage through a tested dependency upgrade or isolation
 
 - **Impact/rationale:** Third-party deprecation warnings from the SHAP/Matplotlib color-map path will become hard failures on future upgrades and currently pollute the warning summary for ML-tier runs.
 - **Evidence:** SHAP/Matplotlib colormap `MatplotlibDeprecationWarning`s observed in the offline-suite warning summary (third-party frames under `shap`/`matplotlib`).
 - **Acceptance criteria:** Either a locked dependency upgrade eliminates the warnings in the exercised ML paths, or the usage is isolated behind an owned adapter with tests; warnings are gone without suppression filters.
-- **Recommended release target:** v0.3.0.
+- **Recommended release target:** next minor release after v0.3.0 (not shipped in v0.3.0).
 
 ### A4. Standardize remaining timestamp creation and serialization behind one UTC utility
 
 - **Impact/rationale:** v0.2.1 removed all project-owned `datetime.utcnow()` uses in its scoped surfaces, but the repository still carries two conventions side by side (`datetime.now(UTC)` and `datetime.now(timezone.utc)`) and repeats ISO/filename-token formatting inline. Divergent helpers invite naive-datetime regressions.
 - **Evidence:** `rg "now\(UTC\)|now\(timezone\.utc\)" src/med_research` shows both conventions across biomed models/repository, sync lifecycle, evidence workspace, rate limiter, provenance, and web services. No repository-wide datetime utility exists (v0.2.1 deliberately did not introduce one).
 - **Acceptance criteria:** One owned UTC utility module provides aware-now, machine ISO serialization, and filename-token helpers; runtime code stops calling module-level datetime constructors directly; regression tests pin explicit-offset output and the `YYYYMMDDTHHMMSSZ` filename shape.
-- **Recommended release target:** v0.3.0.
+- **Recommended release target:** next minor release after v0.3.0 (not shipped in v0.3.0).
 
 ### A5. Add a reproducible SPDX/SBOM license report to release gates
 

@@ -90,7 +90,7 @@ if it exists only locally or unpushed. GitHub Pages is not the app.
   Typecheck is therefore **merge-blocking** transitively via the required
   `Tests` check (no GitHub ruleset UI change; approvals stay 0). License
   policy audit and SPDX SBOM generation run in the `security` job (which the
-  aggregator does require). Published package version remains `0.2.1`.
+  aggregator does require). Current repository version: `0.3.0` (v0.3.0 released 2026-12-07; nothing published to PyPI).
 - `disease validate --all --strict` is **not** a merge gate: the 10k scaffold
   registry is expected to exit non-zero. Hosted CI validates the original
   curated eight (`sle` … `ad`) only.

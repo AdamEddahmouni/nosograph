@@ -7,7 +7,7 @@ description: How the SyncService imports, refreshes, and reports on biomedical s
 Production sync is orchestrated by `med_research.biomed.sync.SyncService` and exposed via:
 
 ```bash
-python -m med_research.cli biomed sync list
+python -m med_research.cli biomed sync --help
 python -m med_research.cli biomed sync open_targets --dry-run
 python -m med_research.cli biomed sync open_targets
 ```

@@ -17,7 +17,7 @@ Local fixture for design-system primitives. Not published (`exclude_docs` in `mk
 
 <p class="ng-lede" style="font-size: var(--ng-text-lede); line-height: var(--ng-leading-lede); color: var(--ng-ink-soft);">Lede: NosoGraph connects disease knowledge, evidence, and provenance across biomedical sources — research use only.</p>
 
-<p>Body 16px — registry breadth is not curation depth: 88 strict L2-validated modules, 6 reference modules, 8 CI-validated modules out of 10,407 scaffold registry entries.</p>
+<p>Body 16px — registry breadth is not curation depth: 88 strict L2-validated modules (n=500 sample), 6 reference modules, 8 CI-validated modules out of 10,404 discoverable registry modules.</p>
 
 <p><span class="ng-eyebrow">Eyebrow · metadata floor 12px</span></p>
 
@@ -89,9 +89,9 @@ Local fixture for design-system primitives. Not published (`exclude_docs` in `mk
 ## Metadata strip
 
 <p class="ng-meta-strip">
-<span class="ng-meta">v0.2.1</span>
+<span class="ng-meta">v0.3.0</span>
 <span class="ng-meta ng-meta--caps">PUBLIC_ALPHA</span>
-<span class="ng-meta">2026-08-22</span>
+<span class="ng-meta">2026-12-07</span>
 <span class="ng-meta">source: public-status.yaml</span>
 </p>
 
@@ -104,7 +104,7 @@ Local fixture for design-system primitives. Not published (`exclude_docs` in `mk
     <img src="../assets/screenshots/dashboard.png" alt="NosoGraph dashboard, local run" loading="lazy">
   </div>
   <figcaption>NosoGraph web dashboard — Evidence Workspace and pipeline modules on a local run.</figcaption>
-  <div class="ng-figure__meta ng-meta">LOCAL RUN · v0.2.1 · 2026-08-22</div>
+  <div class="ng-figure__meta ng-meta">LOCAL RUN · v0.3.0 · 2026-12-07</div>
 </figure>
 
 <p class="ng-note">Annotation primitive: hairline leader note for figure callouts, max three per figure.</p>
@@ -130,10 +130,10 @@ Local fixture for design-system primitives. Not published (`exclude_docs` in `mk
 ## Stat rail
 
 <div class="ng-statrail">
-  <div class="ng-stat"><span class="ng-stat__value">10,407</span><span class="ng-stat__label">Registry modules (breadth ≠ depth)</span></div>
+  <div class="ng-stat"><span class="ng-stat__value">10,404</span><span class="ng-stat__label">Registry modules (breadth ≠ depth)</span></div>
   <div class="ng-stat"><span class="ng-stat__value">88</span><span class="ng-stat__label">Strict L2-validated modules</span></div>
   <div class="ng-stat"><span class="ng-stat__value">8</span><span class="ng-stat__label">CI-validated (curated eight)</span></div>
-  <div class="ng-stat"><span class="ng-stat__value">2,445</span><span class="ng-stat__label">Offline tests in v0.2.1 gate</span></div>
+  <div class="ng-stat"><span class="ng-stat__value">3,334</span><span class="ng-stat__label">Offline tests in v0.3.0 selection</span></div>
 </div>
 
 ## Code surfaces

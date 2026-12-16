@@ -26,18 +26,18 @@ Defined in `pipeline/evidence_workspace/schemas.py`:
 
 ## Source adapters
 
-Adapters under `pipeline/evidence_workspace/sources/` and related modules:
+Adapters in `pipeline/evidence_workspace/sources.py` and related modules:
 
 | Source | Status |
 |--------|--------|
-| PubMed (Entrez) | STABLE |
+| PubMed (via Europe PMC) | STABLE |
 | ClinicalTrials.gov v2 | STABLE |
 | GWAS Catalog | BETA |
 | FDA labels (openFDA) | BETA |
 | Open Targets | BETA |
 | GTEx, ChEMBL, bioRxiv | BETA (live connectors) |
 
-Each adapter reports `SourceStatus` (fresh/stale/error).
+Each adapter reports `SourceStatus` (`ok`/`warning`/`error`/`skipped`).
 
 ## Claim generation
 
@@ -48,7 +48,7 @@ Each adapter reports `SourceStatus` (fresh/stale/error).
 ## Deduplication & ranking
 
 - `deduplicate_evidence()` merges near-duplicate records
-- Ranking combines evidence strength, graph proximity, and configured weights
+- Ranking is a heuristic score from support (claim count and confidence, evidence-quality weighted), a contradiction penalty, recency, a clinical-trial bonus, average claim confidence, and evidence quality. `graph_signal` is currently hardcoded to `0.0`, and the component weights are literals rather than user-configurable settings.
 - Outputs include limitations and coverage warnings
 
 ## Integrity controls
@@ -67,5 +67,5 @@ Evidence claims may reference entities in the per-disease JSON KG. The universal
 ## Not implemented
 
 - FHIR Evidence resource export (PLANNED)
-- Phenopacket bundles (PLANNED)
+- Phenopacket bundles: implemented as an **EXPERIMENTAL** disease-level export (`biomed/phenopacket/`, `biomed phenopacket` CLI, `/api/v1/conditions/{curie}/phenopacket`); not schema-conformant and not patient records
 - Real-world evidence ingestion (NOT_IMPLEMENTED)

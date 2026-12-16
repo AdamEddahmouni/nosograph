@@ -5,7 +5,7 @@ description: Current NosoGraph release, maturity, repository metrics, and suppor
 
 # Current status
 
-**NosoGraph v0.3.0 · Public Alpha · 2026-08-22** (backlog reconciled 2026-11-30 at `master` `271bdca73`; see [issue #96](https://github.com/AdamEddahmouni/nosograph/issues/96))
+**NosoGraph v0.3.0 · Public Alpha · 2026-12-07** (backlog reconciled 2026-11-30 at `master` `271bdca73`; see [issue #96](https://github.com/AdamEddahmouni/nosograph/issues/96))
 
 NosoGraph is open-source research software for connecting biomedical knowledge, evidence, and provenance. It is for research use only, not medical advice, diagnosis, or clinical decision support. Live documentation is whatever SHA GitHub Pages currently serves from `master`; **GitHub Pages is documentation, not the FastAPI app**. The dashboard is local or self-hosted. There is **no hosted public demo**. Community/patient posting is not implemented.
 
@@ -22,7 +22,7 @@ NosoGraph is open-source research software for connecting biomedical knowledge, 
 | Reference modules | 6 | full-corpus |
 | CI-validated modules | 8 | full-corpus; hosted CI `--strict` |
 | Registered pipeline adapters | 25 | full-corpus (`list_modules()`) |
-| Offline tests selected in v0.2.1 suite | 2,445 | snapshot (suite has grown; not a live collect-gate) |
+| Offline tests selected at HEAD | 3,334 | snapshot (re-collected 2026-12-15; not a merge-gate integer) |
 
 Authoritative file: [`public-status.yaml`](../generated/public-status.yaml). Regeneration: `python scripts/refresh_public_status.py`. Harvest drift: `python scripts/check_registry_harvest.py`. Definitions: [coverage](../data/coverage.md).
 
@@ -42,7 +42,8 @@ Registry breadth is not curation depth. L2=88 is not “88 of 88 of the whole re
 | `DEMO_MODE` | implemented, default off | Local opt-in read-only mode with fail-closed safety controls (PR #116). **Not deployed.** |
 | Public hosted demo | `PLANNED` | Not deployed. No public app URL. |
 | Optional LLM enrichment | `EXPERIMENTAL` | Not required for deterministic core workflows. |
-| FHIR / OMOP / Phenopackets | `NOT_IMPLEMENTED` | No current interoperability implementation. |
+| FHIR / OMOP | `NOT_IMPLEMENTED` | No interoperability implementation. |
+| Phenopacket export | `EXPERIMENTAL` | Disease-level phenotype evidence export (`biomed phenopacket`); Phenopacket-aligned, not schema-conformant, and never patient records. |
 | PyPI package | `NOT_IMPLEMENTED` | Install from source. |
 
 Maturity describes NosoGraph implementation state. Source maturity is tracked separately in the [source matrix](../data/sources.md).

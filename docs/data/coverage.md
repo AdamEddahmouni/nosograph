@@ -5,7 +5,7 @@ description: Read NosoGraph registry breadth, validation subsets, and curation-d
 
 # Disease coverage
 
-This page describes repository coverage metadata, not clinical coverage or scientific completeness. The current public snapshot is v0.3.0, released 2026-12-18; authoritative numbers live in [public-status.yaml](../generated/public-status.yaml).
+This page describes repository coverage metadata, not clinical coverage or scientific completeness. The current public snapshot is v0.3.0, released 2026-12-07; authoritative numbers live in [public-status.yaml](../generated/public-status.yaml).
 
 **These counts measure different things. Do not substitute one for another.**
 
@@ -25,8 +25,8 @@ The historical public figure **10,407** was discoverable (10,404) plus the three
 
 Evidence density is a separate gate from structural readiness. The checked-out
 reference and CI-validated sets currently exceed the 80% record-level target:
-100% (167/167) and 89.0% (439/493) of their gene, drug, and pathway records
-carry a resolvable identifier. Run `nosograph disease evidence-coverage --tier
+100% (184/184) and 89.0% (439/493) of their gene, drug, and pathway records
+carry a resolvable identifier (verified 2026-12-16). Run `nosograph disease evidence-coverage --tier
 reference --require-evidence` for live counts; see [evidence coverage](evidence-coverage.md).
 
 ## Harvest catalog vs discovery

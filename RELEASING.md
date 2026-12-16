@@ -17,7 +17,7 @@ same policy — it answers "none, patch, minor, or major?" without a token or ne
 call:
 
 ```bash
-python scripts/next_release.py --range v0.2.1..HEAD
+python scripts/next_release.py --range v0.3.0..HEAD
 ```
 
 The manual checklist under [Manual release checklist](#manual-release-checklist-fallback)
