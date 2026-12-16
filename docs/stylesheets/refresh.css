@@ -141,6 +141,58 @@
   border-radius: 12px;
 }
 
+/* ---- Interactive states --------------------------------------------------- */
+
+.ng-homepage .ng-btn {
+  border-radius: var(--ng-radius-pill);
+  transition:
+    transform var(--ng-fast) var(--ng-ease),
+    box-shadow var(--ng-fast) var(--ng-ease),
+    background var(--ng-fast) var(--ng-ease);
+}
+
+.ng-homepage .ng-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--ng-refresh-lift);
+}
+
+.ng-homepage .ng-btn:active {
+  transform: translateY(0);
+}
+
+.ng-homepage a:focus-visible,
+.ng-homepage button:focus-visible,
+.md-typeset a:focus-visible,
+.md-typeset button:focus-visible {
+  outline: var(--ng-focus-ring-width) solid var(--ng-focus-ring);
+  outline-offset: var(--ng-focus-ring-offset);
+}
+
+/* ---- Tables and code ------------------------------------------------------- */
+
+.ng-source-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.ng-source-table tbody tr {
+  transition: background var(--ng-fast) var(--ng-ease);
+}
+
+.ng-source-table tbody tr:hover {
+  background: var(--ng-hover);
+}
+
+.md-typeset pre > code,
+.md-typeset .highlight {
+  border-radius: 12px;
+}
+
+.md-typeset :not(pre) > code {
+  border-radius: 6px;
+}
+
 /* ---- Theme chrome --------------------------------------------------------- */
 
 .md-header {
@@ -154,7 +206,9 @@
 @media (prefers-reduced-motion: reduce) {
   .ng-homepage .ng-cap-card,
   .ng-homepage .ng-cap-card::before,
-  .ng-homepage .ng-metric {
+  .ng-homepage .ng-metric,
+  .ng-homepage .ng-btn,
+  .ng-source-table tbody tr {
     transition: none;
   }
 }
