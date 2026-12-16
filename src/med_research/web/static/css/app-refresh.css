@@ -1,0 +1,91 @@
+/* ==========================================================================
+   Application visual refresh - additive layer over dashboard.css.
+
+   tokens.css is a kept-in-sync pair with the documentation site and
+   tests/test_design_tokens.py enforces parity, so nothing here edits it.
+   Only surfaces and motion are touched; no text colour changes.
+   ========================================================================== */
+
+:root {
+  --ng-app-refresh-radius: 14px;
+  --ng-app-refresh-line: color-mix(in srgb, var(--ng-ink) 12%, transparent);
+  --ng-app-refresh-lift: 0 12px 32px rgba(4, 10, 24, 0.28);
+}
+
+/* ---- Shell ----------------------------------------------------------------- */
+
+.top-nav {
+  box-shadow: 0 1px 0 var(--ng-app-refresh-line);
+}
+
+.nav-link {
+  border-radius: var(--ng-radius-pill);
+  transition:
+    background var(--ng-fast) var(--ng-ease),
+    color var(--ng-fast) var(--ng-ease);
+}
+
+.nav-link.active {
+  box-shadow: inset 0 -2px 0 var(--ng-teal);
+}
+
+/* ---- Surfaces -------------------------------------------------------------- */
+
+.stat-card {
+  border-radius: var(--ng-app-refresh-radius);
+  transition:
+    background var(--ng-fast) var(--ng-ease),
+    transform var(--ng-fast) var(--ng-ease),
+    box-shadow var(--ng-fast) var(--ng-ease);
+}
+
+.stat-card:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--ng-app-refresh-lift);
+}
+
+.module-card {
+  position: relative;
+  border-radius: var(--ng-app-refresh-radius);
+  transition:
+    border-color var(--ng-fast) var(--ng-ease),
+    background var(--ng-fast) var(--ng-ease),
+    transform var(--ng-fast) var(--ng-ease),
+    box-shadow var(--ng-fast) var(--ng-ease);
+}
+
+.module-card::before {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 3px;
+  border-radius: var(--ng-radius-sm) var(--ng-radius-sm) 0 0;
+  background: var(--ng-brand-gradient);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--ng-normal) var(--ng-ease);
+  content: "";
+}
+
+.module-card:hover::before,
+.module-card:focus-within::before {
+  transform: scaleX(1);
+}
+
+.module-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--ng-app-refresh-lift);
+}
+
+.section-title {
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stat-card,
+  .module-card,
+  .module-card::before,
+  .nav-link {
+    transition: none;
+  }
+}
