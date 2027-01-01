@@ -23,7 +23,13 @@ description: Frequently asked questions about NosoGraph scope, data, citation, a
 
 **Does it use OpenAI?** Only if you set `OPENAI_API_KEY` for optional workflows.
 
-**Can I add a disease?** Yes, via the curation path.
+**Can I add a disease?** Yes, via the [curation path](../contributing/curation.md). After adding or editing a module, run strict validation before opening a pull request:
+
+```bash
+nosograph disease validate sle --strict
+```
+
+Replace `sle` with your disease id. A passing run lists the checked sections and exits `0`. The summary line reports two separate results: `Structural validity: PASS` means the module can be loaded and used, and the evidence-density gate checks how many records carry a resolvable identifier. For example, one checkout of the SLE reference module reported `74/74 records carry a resolvable identifier (100.0%, target 80%) — PASS`; the counts change as the module grows. A scaffold directory alone is not a curated module.
 
 **Can I add a data source?** Propose it with the data-source issue template; integration is a reviewed engineering change.
 
